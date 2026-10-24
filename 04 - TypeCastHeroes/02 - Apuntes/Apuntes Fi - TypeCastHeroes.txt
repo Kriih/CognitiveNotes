@@ -1,0 +1,488 @@
+APUNTES Fi (Sentimiento Introvertido) — TYPE CAST HEROES
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Comparación Fe/Fi: Fe pasa por encima de la Fi ajena
+En nombre de la armonía grupal, Fe hero puede decir "no me importa quién
+tiene razón, dejen de pelear", deteniendo el conflicto sin resolver nada
+de fondo para la Fi de la otra persona.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt
+
+[#2] Diferencia Fe/Fi en la empatía (comparación con Fe)
+Fi se pregunta "¿qué haría yo en esa situación?"; Fe hero, en cambio,
+entiende los matices de por qué el otro hace lo que hace, sin partir de
+sí mismo.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt
+
+[#3] Definición general de Fi
+Sistema personal de valores: qué le parece correcto o incorrecto a la
+persona, qué considera importante, con qué criterios propios evalúa una
+situación.
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+
+[#4] Fi parent en ENFP/ESFP: consejo por defecto
+Al aconsejar o cuidar a alguien, la recomendación por defecto tiende a
+ser "sé fiel a vos mismo, escuchá lo que sentís" — orientar al otro hacia
+su propia autenticidad, no hacia una norma externa.
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+
+[#5] Dificultad de Fi parent: proyección y desprecio por lo "poco auténtico"
+Tendencia a proyectar Fi sobre personas admiradas, asumiendo que actúan
+desde una brújula moral propia cuando puede no ser así; y a mirar con
+desprecio a quien no parece auténtico, queriendo corregirlo — ejemplo:
+una presentadora usuaria de Fi interpreta como "poco auténtico" un
+comportamiento de su compañera usuaria de Fe que en realidad es solo su
+forma de complacer al entorno, no una traición a sí misma.
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt
+
+[#6] Fi auxiliar descuidada por la acción constante
+Como ENFP y ESFP son extravertidos y orientados a la acción (Ne/Se
+dominante), pueden mantenerse tan ocupados haciendo cosas que no chequean
+si esas acciones encajan con su propio sistema de valores; al detenerse
+puede aparecer una culpa retrospectiva marcada, descrita como "sentirse
+regañado por la propia Fi" — tensión constante, no un evento aislado.
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+
+[#7] Fi auxiliar como filtro ante presión social externa
+Una Fi auxiliar bien integrada permite chequear una idea contra los
+propios valores antes de adoptarla automáticamente, en vez de seguir la
+corriente por comodidad, en un entorno saturado de información y presión
+externa (noticias, política, redes).
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+
+[#8] Consejo de crecimiento: resistir el salto directo a Te terciaria
+Los tipos con Fi auxiliar suelen saltearla e ir directo a su Te terciaria
+porque combinar la percepción extravertida dominante con Te resulta más
+cómodo y placentero; recomendación de consultar siempre primero con la
+propia Fi, incluso escribiendo explícitamente los propios valores (lista
+o categorías) como criterio para decisiones futuras.
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#9] Fi auxiliar y el riesgo de "looping" en Te child
+Cuando ENFP/ESFP saltan de su función dominante extravertida directo a su
+Te terciaria sin pasar por su Fi auxiliar, quedan atrapados en pura
+acción sin preguntarse qué significa esa acción para ellos, lo que puede
+generar una crisis existencial tardía.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#10] Aclaración: Fi no equivale a ser efusivo
+Fi no equivale a ser una persona emocional o efusiva: puede convivir con
+una personalidad poco sentimental en el trato cotidiano.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#11] Fi inferior poco desarrollada en ENTJ jóvenes
+Conecta con que muchos ENTJ entrevistados eran jóvenes y todavía no
+habían desarrollado demasiado su Fi inferior, lo cual explicaría que solo
+un 42% definiera su código moral con algo de detalle.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#12] Definición de la posición "inferior" aplicada a Fi
+La posición inferior genera más vergüenza, vulnerabilidad y actitud
+defensiva que las demás: se supone que "debería" manejarse bien pero no
+es así.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#13] Definición de Fi (variante): decidir sin razones externas
+Decidir qué se valora sin necesidad de razones lógicas ni datos externos
+— "esto es lo que creo, así de simple".
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+
+[#14] Fi inferior en ENTJ/ESTJ: rango emocional percibido como acotado
+Lleva a que otros tipos con Fe puedan malinterpretar a un ENTJ o ESTJ
+como alguien "sin control emocional" o "distante", cuando en realidad sí
+hay una respuesta emocional, solo que expresada de forma menos
+convencional y más difícil de reconocer desde afuera.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt
+
+[#15] Mecanismo de proyección de Fi inferior: acusar de "falta de integridad"
+Al sentirse inseguros respecto a su propia integridad o valores (función
+poco desarrollada), ENTJ y ESTJ tenderían a proyectar esa inseguridad
+acusando a otros de "no tener integridad" — reacción defensiva casi
+automática; una de las formas más rápidas de herirlos es decirles que
+"no tienen sentimientos" o "no tienen integridad".
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+
+[#16] Fi inferior y expresión de afecto no convencional
+Al no tener un rango emocional muy amplio, ENTJ y ESTJ pueden expresar
+cariño de formas no reconocidas fácilmente como tales: señalar con
+detalle por qué una idea ajena está mal, o mejorar la organización de la
+casa o el sistema de alguien sin que se lo pidan.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+
+[#17] Interés tardío por temas antes ignorados (Fi inferior vs. Te dominante)
+Con la edad puede aparecer un interés tardío por temas antes ignorados
+(religión, romance, la propia identidad) al que la función dominante (Te)
+suele resistirse por considerarlo "una pérdida de tiempo" — proceso que,
+bien encarado, puede ser liberador, o parecerse a una crisis de la
+mediana edad si se posterga demasiado.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#18] Aspecto positivo de Fi inferior: firmeza de convicción
+Al no cuestionarse tanto a sí misma, una Fi inferior puede sostener una
+convicción con mucha firmeza una vez que se desarrolla.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+
+[#19] Fi dominante en INFP/ISFP: juicio de valores propio e independiente
+Filtra toda decisión importante antes de actuar; bajo estrés, decidir sin
+ese chequeo lleva a arrepentimiento.
+Fuente: Resumen - INFP and ISFP - Fi Hero (Introverted Feeling) - TypeCastHeroes.txt
+
+[#20] Riesgo de "inflación heroica" en Fi hero
+Cerrazón absoluta a otros puntos de vista, sosteniendo el propio código
+por encima de todo aunque genere fricción social — típico de la
+adolescencia/juventud, se modera con el desarrollo de otras funciones;
+con la edad, el rango de expresión emocional se estabiliza y hay menos
+estallidos que en la juventud.
+Fuente: Resumen - INFP and ISFP - Fi Hero (Introverted Feeling) - TypeCastHeroes.txt
+
+[#21] Fi hero sana: sostener convicciones sin ceder a la presión social
+La sociedad necesita Fi hero sana: son quienes sostienen convicciones sin
+ceder ante la presión social, motor de cambios profundos aunque no
+siempre agradables en el momento; su aporte suele subestimarse frente al
+pensamiento lógico.
+Fuente: Resumen - INFP and ISFP - Fi Hero (Introverted Feeling) - TypeCastHeroes.txt
+
+[#22] Consejo de crecimiento: poner en palabras los propios valores
+Poner en palabras (aunque sea para uno mismo) los propios valores
+centrales, ya que ayuda a entender y comunicar después las propias
+decisiones.
+Fuente: Resumen - INFP and ISFP - Fi Hero (Introverted Feeling) - TypeCastHeroes.txt
+
+[#23] Te inferior: confundir razonar-desde-Fi con ser lógico (comparación con Te)
+Al sentir la presión social de "ser lógicos", INFP/ISFP pueden
+convencerse de que ya lo son, sin el vocabulario para notar que en
+realidad razonan desde Fi — lo cual dificulta el propio autoconocimiento
+(creer haber superado un punto débil que en realidad no se trabajó).
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#24] Fi como "brújula moral" que necesita de Te para concretarse
+La sociedad necesita la Te sana de INFP/ISFP porque funcionan como
+"brújula moral", pero solo logran traducir sus valores en resultados
+concretos si desarrollan su función de acción (Te).
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#25] Niño INFP (Fi dominante): sensibilidad emocional y cierre por agotamiento
+Procesa todo lo que ocurre a su alrededor —compañeros, familia, contenido
+de clase— a través de lo que le genera sentir; un estímulo fuerte (ej.
+documentales sobre la Segunda Guerra Mundial) puede afectarlo de forma
+desproporcionada. Esa intensidad constante puede llevar, paradójicamente,
+a que el niño se cierre emocionalmente por agotamiento, pareciendo frío
+cuando en realidad está sobrepasado.
+Fuente: Resumen - INFPs and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#26] Fi terciaria en INTJ/ISTJ: se activa mejor en entornos privados
+Se activa mejor en entornos privados o seguros, donde pueden "jugar" con
+sus valores sin exponerlos; en público, sobre todo los varones de estos
+tipos, tienden a mantenerla oculta.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+
+[#27] Fi child: volatilidad entre jugar con ideas y terquedad (comparación con Te)
+Como toda función child, es volátil: un día puede salir a jugar con ideas
+y creencias, otro día presentarse como terquedad ("no tengo ganas de
+hacer esto") enfrentada a su propia Te auxiliar, que empuja a ser
+eficiente.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#28] Fi child de rango menor: estereotipo de "robot"
+Por tener un rango emocional menor, su expresión de enojo o malestar
+puede pasar desapercibida desde afuera (de ahí el estereotipo de "robot"
+para estos tipos) sin que eso signifique que no sienten con intensidad.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+
+[#29] Proyección de Fi child sobre tipos Fi dominante/auxiliar
+Proyectan esta función sobre tipos Fi dominante/auxiliar (INFP, ISFP),
+viéndolos como infantiles y tendiendo a "parentarlos" sin que haga falta.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+
+[#30] Recomendación para la Fi child caprichosa
+Apoyarse más en la Te auxiliar cuando la Fi child se pone caprichosa, sin
+reprimirla del todo — dejarla salir en el momento y contexto adecuados en
+vez de mantenerla siempre oculta.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#31] Riesgo de looping de Te auxiliar hacia Fi terciaria (comparación con Te)
+Sin la Te auxiliar bien desarrollada, INTJ/ISTJ corren riesgo de looping
+hacia su Fi terciaria y quedar en "parálisis por análisis".
+Fuente: Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#32] Comparación Fi/Fe: código moral interno vs. valores del entorno
+Distinguen Fi (código moral propio, interno) de Fe (valores y emociones
+del entorno, externos) — parte de una explicación introductoria de la
+letra F/T del MBTI; aclaran que "objetivo/subjetivo" se usa en sentido
+técnico junguiano, no como juicio de valor.
+Fuente: Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#33] Desmontaje de estereotipo: un Fi puede parecer "frío" por cansancio
+Un Fi puede parecer "frío" por cansancio de procesar tanta emoción
+propia, no por ausencia de sentimiento.
+Fuente: Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#34] Fi auxiliar en ENFP: retirarse a solas para chequear valores
+Necesitan retirarse a solas para chequear una decisión contra sus
+valores, lo cual puede confundir a quienes esperan que sigan siendo
+extrovertidos todo el tiempo; expresan emociones de forma poco
+convencional (a veces solo el enojo es "aceptable" para ellos) por lo que
+se los tacha injustamente de "falsos".
+Fuente: Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+
+[#35] Riesgo de looping ENFP hacia Te terciaria (saltando la Fi)
+Pueden parecer ENTJ, tomando el control de una situación de forma muy
+eficiente sin haber chequeado antes si eso realmente les importa.
+Fuente: Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#36] Desmontan estereotipo de ENFP "volador" (no puede comprometerse)
+Si algo conecta con sus valores, sí lo sostienen.
+Fuente: Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+
+[#37] Fi inferior en ENTJ: reaccionan mal si dicen que "no tienen corazón"
+Pueden reaccionar mal si se les dice que "no tienen corazón" o que no
+saben lo que valoran, justamente porque ya lo sospechan de sí mismos;
+pueden descartar como "tontos" a quienes deciden por convicción sin
+lógica de por medio.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+
+[#38] Un ENTJ con buena Fi puede liderar con fines genuinamente positivos
+Destacan que un ENTJ con buena Fi puede liderar organizaciones con fines
+genuinamente positivos, no solo de poder.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+
+[#39] Fi auxiliar en ESFP: riesgo de no desarrollarla
+Si no se desarrolla, riesgo de despertar un día sin saber quién se es o,
+peor, descubrir que las propias acciones contradicen los valores que se
+dicen sostener.
+Fuente: Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+
+[#40] Riesgo de looping ESFP hacia Te terciaria (saltando la Fi)
+Riesgo de looping entre Se y su Te terciaria (saltando la Fi): pueden
+volverse muy "business", organizados y eficientes, a costa de esa
+introspección.
+Fuente: Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#41] Consejo de crecimiento ESFP: tomarse tiempo a solas para definir valores
+Tomarse tiempo a solas para definir los propios valores (Fi) antes de que
+la vida tome un rumbo que no refleje lo que realmente importa.
+Fuente: Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+
+[#42] Fi inferior en ESTJ: se ofenden si los llaman "sin valores"
+Se ofenden si los llaman "sin valores" o "sin emociones"; pueden tener
+estallidos de humor fuera de lo habitual al evitar procesarla.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#43] ESTJ: la acción concreta como su forma de demostrar cariño
+Su forma de demostrar cariño es a través de la acción concreta (hacerse
+cargo de tareas o logística familiar), no de conversaciones emocionales,
+y eso merece el mismo respeto que cualquier otro "lenguaje del amor".
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#44] Consejo de crecimiento ESTJ: que la elección de vida conecte con la Fi
+No asumir un rol de liderazgo o carrera solo porque "encaja" con el tipo
+— que la elección de vida realmente conecte con la propia Fi, desarrollada
+con tiempo e introspección antes de la mediana edad.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#45] Fi hero en INFP: sistema de valores bajo el cual todo se evalúa
+Puede parecer "cerrado de mente" cuando en realidad puede aceptar una
+idea nueva si logra encajarla en ese marco ya existente (que cambia
+lentamente, no de un día para otro).
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#46] Contra el estereotipo de INFP "excesivamente emocional"
+La expresión de Fi es tan interna que muchos INFP parecen fríos o hasta
+se autotipan como pensadores.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#47] Fi hero en INFP: costo emocional de ponerse en el lugar del otro
+Su forma de procesar el dolor ajeno (ponerse en el lugar del otro) tiene
+un costo emocional real y necesitan tiempo a solas para descargarlo, en
+formas que no siempre se anuncian ni se explican — que no debe leerse
+como egoísmo.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#48] Consejo de cierre INFP: nadie puede exigirles justificar su Fi
+Nadie tiene derecho a exigirles justificar lógicamente su Fi; seguir esa
+brújula interna es, según las presentadoras, la mejor guía posible para
+este tipo.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#49] Fi terciaria en INTJ: identidad y empatía, o capricho inmaduro
+Da identidad y empatía genuina una vez desarrollada, pero de forma
+inmadura puede manifestarse como negarse a algo de forma caprichosa ("hoy
+no quiero"), sin verdadera razón de valores detrás.
+Fuente: Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+
+[#50] Fi hero en ISFP: sistema de valores propio, poco impositivo
+Sistema de valores propio e independiente, poco interesado en imponerlo a
+otros; puede parecer "robótico" porque procesa mucha emoción hacia
+adentro sin mostrarla.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+
+[#51] Desmontan estereotipos de ISFP ("solo artistas sensibles", "emocional")
+Pueden ser igual de buenos en campos técnicos o científicos que en el
+arte; el estereotipo de "demasiado emocionales" no se sostiene, ya que
+Fi no implica más emoción, sino un criterio propio de valores.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+
+[#52] Fi terciaria "apachurrada" por presión de género en ISTJ
+Varones ISTJ tienden a reprimir su Fi terciaria inclinándose más a su
+Te; mujeres ISTJ, a la inversa.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+
+[#53] Consejo de crecimiento ISTJ: no reprimir la Fi por expectativas de género
+No reprimir del todo la Fi terciaria por expectativas de género, y
+animarse a la Ne inferior antes de la mediana edad.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt
+
+[#54] Definición general de Fi: código moral propio e interno, "función sagrada"
+Decisiones basadas en un código moral propio y muy interno, no en datos
+externos; no es sinónimo de "puro llanto" ni de intensidad emocional
+constante, sino un proceso de valorar hacia adentro. La empatía de Fi es
+ponerse en el lugar del otro y sentir el dolor imaginado como propio —
+la llaman "la función sagrada e innegociable", porque no tiene sentido
+discutirle a alguien sus valores o emociones.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+
+[#55] Fi hero (INFP, ISFP): vivir todo filtrado por el código moral propio
+Pueden volverse algo distantes o "apagados" como forma de protegerse de
+sentir con tanta intensidad todo el tiempo, sobre todo los varones,
+presionados socialmente a no mostrarlo.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+
+[#56] Fi auxiliar (ENFP, ESFP): riesgo de saltarla por su Te terciaria (comparación con Te)
+Corren el riesgo de saltarse esta función e ir directo a su Te terciaria
+por comodidad, lo cual puede generar una disonancia interna (acciones
+que no calzan con lo que realmente valoran) que después se manifiesta
+como tristeza, enojo o ansiedad sin causa clara — de ahí la importancia
+de dedicarle tiempo consciente a definir sus propios valores.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#57] Consejo a la sociedad: no pisar la Fi diciendo que los valores son "ilógicos"
+Dirigido explícitamente a usuarios de Ti; para acompañar a alguien
+procesando su Fi, basta con escuchar sin dar consejos ni intentar
+resolver nada.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt
+
+[#58] Cierre: sentir y pensar conviven en todo el mundo (Fi)
+Dedicarle tiempo consciente a esta función, aunque no sea la dominante,
+evita acumular una desconexión entre las propias acciones y lo que
+realmente importa.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+
+[#59] Comparación Fi/Fe: mirar hacia adentro vs. hacia afuera
+Ambas evalúan lo que causa emoción, pero Fi lo hace mirando hacia adentro
+(un código de valores propio, subjetivo) y Fe mirando hacia afuera
+(valores y emociones "crowdsourceados" del entorno); ninguna es
+inherentemente más o menos egoísta, empática o válida que la otra — es
+un error común de la comunidad de MBTI asumir superioridad de una sobre
+la otra.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#60] Comparación Fi/Fe: la empatía
+Fi se imagina a sí misma en la situación del otro y siente lo que ella
+sentiría en su lugar; Fe intenta entender la situación desde la
+perspectiva real del otro, preguntando activamente para construirla.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#61] Comparación Fi/Fe: validación y normas sociales
+Fe necesita validación de forma más explícita (por ser un proceso
+externo); Fi menos, porque el criterio ya está resuelto internamente.
+Ante las normas sociales, Fe tiende a aceptarlas tal cual llegan; Fi
+solo las adopta si encajan con su propio código ya filtrado.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#62] Comparación Fi/Fe: manejo de un conflicto ajeno
+Fi tiende a dejar que las partes lo resuelvan solas (salvo que choque con
+un valor propio concreto); Fe siente una compulsión más fuerte a
+restaurar la armonía del grupo, sin importar quién tenga razón.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#63] Comparación Fi/Fe: expresión emocional y demostración de amor
+Fe expresa emociones según lo que la sociedad reconoce como apropiado
+(llorar si está triste); Fi las vive y expresa a su manera propia, lo
+cual puede leerse erróneamente como frialdad o falsedad. Fe demuestra
+amor haciendo lo que la sociedad espera de un rol (cuidar, sostener); Fi
+lo demuestra bajando la guardia y mostrando su mundo interno tal cual es.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#64] Comparación Fi/Fe: mitos desmontados y consejo práctico
+Ni los modales, ni saber lo que a uno le gusta, ni la motivación, ni la
+lealtad son exclusivos de una función — ambas pueden tenerlos, solo
+cambia de dónde viene el criterio. Consejo: si cuesta distinguir Fi de
+Fe en uno mismo, conviene resolver primero el eje Ti/Te, ya que Fi y Fe
+están cada una emparejada con una de esas dos funciones y suele ser más
+fácil de identificar.
+Fuente: Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#65] Comparación Fi/Ti: el par que más se confunde entre sí
+Ambas son funciones de juicio introvertido: Ti construye un sistema
+lógico propio a partir de datos externos; Fi construye un sistema de
+valores propio a partir de experiencias propias. Los sistemas de cada
+persona, aun compartiendo función, se ven muy distintos entre sí, pero
+el proceso de fondo (una línea limpia y trazable de razonamiento causal
+para Ti; un conjunto de "paraguas" de valores para Fi) es reconocible
+una vez que se sabe qué buscar; una de las presentadoras cuenta que
+durante años se identificó como pensadora hasta reconocerse como Fi.
+Fuente: Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#66] Comparación Fi/Ti: evaluar un trabajo nuevo y organizar un espacio
+Al evaluar un trabajo nuevo, Ti revisa la lógica y viabilidad concreta de
+la propuesta; Fi revisa si encaja dentro de sus valores ya establecidos.
+Al organizar un espacio, Ti sigue una lógica interna propia aunque no
+sea estéticamente convencional (justificable paso a paso); Fi organiza
+según lo que le genera bienestar o coherencia interna, sin necesidad de
+justificarlo con lógica.
+Fuente: Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#67] Comparación Fi/Ti: temas abstractos como política o religión
+Ti evalúa hechos concretos y antecedentes; Fi evalúa si la postura de una
+persona o doctrina encaja con valores ya sentidos, y a veces resuelve
+por "corazonada" cuando no hay manera clara de decidir.
+Fuente: Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#68] Comparación Fi/Ti: mitos desmontados
+Contra el mito, todo usuario de Ti tiene valores debajo de su lógica si
+se rastrea lo suficiente hacia atrás, y toda persona, aunque use Fi,
+puede argumentar con rigor cuando decide hacerlo — de hecho, una Fi que
+aún no resolvió sus valores puede parecer "argumentativa" porque discute
+distintas posturas para descubrir con cuál se identifica de verdad, no
+por gusto de discutir.
+Fuente: Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#69] Comparación Fi/Ti: consejo práctico para distinguirlas
+Si cuesta distinguir Fi de Ti en uno mismo, conviene resolver primero el
+eje Te/Ne o Se (según extraversión/introversión), ya que suele ser más
+fácil de identificar y de ahí se deduce el resto de la pila.
+Fuente: Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt

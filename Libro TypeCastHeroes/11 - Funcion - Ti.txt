@@ -1,0 +1,514 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Ti — PENSAMIENTO INTROVERTIDO
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Ti es una función de juicio (organiza y evalúa información, no la
+percibe por primera vez) orientada hacia adentro: en vez de aplicar un
+procedimiento lógico pensado para funcionar igual para cualquiera (eso
+sería Te), construye un marco lógico interno, propio, desarrollado con
+el tiempo de forma introspectiva y retrospectiva, contra el cual se
+contrasta cualquier información nueva para aceptarla o descartarla.
+Type Cast Heroes lo resume en una fórmula que repite en varios videos:
+"mi lógica, mis datos" — un sistema que el sujeto posee y por el que
+siente verdadera propiedad, en contraste explícito con Te, descrita por
+el mismo canal como lógica "crowdsourceada" que no le pertenece
+personalmente a quien la usa. El canal aclara además que, aunque un
+dato nuevo puede incorporarse rápido, cambiar el marco de fondo lleva
+tiempo real — de ahí que a veces se la perciba como terquedad, cuando
+refleja cuánto ya se invirtió en construir ese sistema.
+
+Como en el resto de esta carpeta, la idea de ocho funciones distribuidas
+en cuatro posiciones fijas (dominante, auxiliar, terciaria, inferior) es
+un desarrollo posterior a Jung, elaborado por Isabel Myers y, sobre
+todo, por John Beebe — el propio canal lo aclara de forma explícita, y
+usa esa terminología (Beebe llama a las posiciones "Hero", "Parent",
+"Child" e "Inferior") por preferencia propia. En el texto original de
+Jung no hay una función "Ti" con ese nombre ni esa sigla: hay un "Tipo
+Pensante Introvertido", un tipo completo de persona, no una pieza dentro
+de una pila de cuatro. La lectura autónoma de ese texto se desarrolla en
+la sección 5.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+Antes de aplicar el marco de "Las 4 posiciones - que implica cada una"
+al caso de Ti conviene señalar algo que el propio canal explicita en su
+video introductorio sobre la pila de funciones: la posición dominante es
+la que el ego siente "casi invisible de tan automática"; la auxiliar se
+vive más como una "compulsión que empuja a ser responsable"; la
+terciaria la llaman deliberadamente "bratty" (caprichosa) en vez de
+"inocente", para no sugerir que sea buena por naturaleza; y la inferior
+es la más defendida y la fuente de mayor inseguridad. Ti atraviesa las
+cuatro con el mismo núcleo (evaluar si algo encaja en un marco lógico
+propio) pero con un grado de madurez, control y carga emocional muy
+distinto en cada una.
+
+a) DOMINANTE (INTP, ISTP)
+   - Consciencia y control: aquí Ti organiza casi toda la vida interior
+     del sujeto. El video dedicado ("INTP and ISTP: Ti Hero") la
+     describe como un sistema lógico interno que filtra la información
+     y la acepta o descarta según encaje en ese marco, con habilidad
+     marcada para detectar fallas lógicas ajenas. El video general de
+     la función agrega un matiz: un dato nuevo puntual puede
+     incorporarse rápido, pero el marco de fondo tarda en moverse — el
+     control es alto, no apertura inmediata a cualquier idea.
+   - Momento de desarrollo: es la primera función en consolidarse,
+     típicamente en la niñez, y para la adultez ya es el lente por
+     defecto con el que se procesa cualquier problema, según la
+     cronología general del modelo (el canal no ofrece aquí un dato
+     propio de edad).
+   - Relación con la identidad: se vive como "así pienso, así soy", no
+     como una herramienta entre otras. El video sobre ISTP en la serie
+     de los 16 tipos lo ilustra con crudeza: cambiar una convicción ya
+     asentada "puede sentirse casi como una crisis de identidad", no
+     como un simple ajuste de opinión. El mismo video introductorio de
+     ISTP suma, además, cómo esta Ti dominante se combina en la práctica
+     con la Se auxiliar y la Ni terciaria: esa combinación les permite
+     fijarse metas realistas y alcanzarlas con pasos concretos, y el
+     video se resiste explícitamente a la idea de que esta combinación
+     solo sirva para oficios manuales —pueden destacar igual de bien en
+     medicina, derecho o ciencia—.
+   - Esfuerzo: mínimo puertas adentro — pensar es, para estos tipos, la
+     vía de menor resistencia. El esfuerzo real, según el video general
+     de la función, aparece al traducir ese proceso hacia afuera:
+     compartir una opinión ya trabajada es una forma genuina de
+     confianza y cariño, aunque rara vez se lea así desde fuera. La
+     encuesta del canal sobre ISTP y educación agrega un dato en la
+     misma línea: ante una pregunta deliberadamente vaga, los ISTP
+     encuestados respondieron en un promedio de apenas 63 palabras,
+     devolviendo algo abstracto en pasos prácticos y replicables.
+   - Riesgo característico (unilateralidad): el canal lo llama
+     "inflación heroica": creer que la propia lógica es la única válida,
+     y aplicarla en terrenos donde no funciona bien, como el duelo o los
+     vínculos afectivos. El costo relacional es específico: las
+     relaciones pueden sentirse instrumentales ("me buscan por mis
+     ideas, no por mí"). El consejo de crecimiento es apoyarse más en
+     las dos funciones extravertidas propias para no perder de vista el
+     panorama amplio ni las necesidades ajenas, en vez de limitarse a
+     desarmar el argumento.
+
+   Esta posición corresponde a INTP (Ne auxiliar, Si terciaria, Fe
+   inferior) e ISTP (Se auxiliar, Ni terciaria, Fe inferior).
+
+b) AUXILIAR (ENTP, ESTP)
+   - Consciencia y control: Ti deja de ser un fin en sí mismo y pasa a
+     filtrar y organizar lo que trae la percepción dominante (Ne en
+     ENTP, Se en ESTP). El video dedicado ("ENTP and ESTP: Ti Parent")
+     la describe como la función que "los hace parar" e introspeccionar,
+     fuente de sus "debería" internos: se siente como hacer lo correcto,
+     no como la vía de menor resistencia que sí es en la dominante.
+   - Momento de desarrollo: se consolida después que la percepción
+     dominante, típicamente en la adolescencia.
+   - Relación con la identidad: se vive como herramienta filosa e
+     independiente antes que como identidad contemplativa. El video
+     introductorio de ENTP describe un marco lógico propio que los
+     vuelve "fieramente independientes y difíciles de convencer",
+     capaces de desarmar la lógica ajena "como una piraña". El de ESTP
+     coincide (los vuelve directos y seguros de lo que piensan) pero
+     agrega que, de más jóvenes, con esta función poco desarrollada,
+     puede generarse una crisis de identidad si nunca introspeccionan;
+     el mismo video agrega un consejo de crecimiento puntual para este
+     tipo: la combinación de Se con esta Ti les facilita cambiar de
+     rumbo con soltura, así que no conviene abandonar un proyecto o una
+     relación a la primera frustración solo porque cambiar de dirección
+     les resulta fácil — vale la pena tomarse un momento antes de
+     reaccionar.
+   - Esfuerzo: bajo una vez activada, pero exige el esfuerzo deliberado
+     de detenerse a consultarla. El video dedicado describe el riesgo
+     contrario como el más frecuente: ENTP y ESTP pueden saltar de su
+     percepción dominante directamente a su Fe terciaria (ambas
+     extravertidas), dejando de lado esta Ti, y terminar decidiendo para
+     agradar al entorno sin filtro propio — el video sobre Fe terciaria
+     en estos mismos tipos lo detalla como "people pleasing" y recomienda
+     chequear cualquier decisión grupal contra la propia Ti antes de
+     actuar.
+   - Riesgo característico (subordinación, o su reverso): el video
+     dedicado describe el "loop" recién señalado, que deja a la Ti sin
+     ejercitar, y su opuesto más adelante en la vida: volverse
+     "hipercrítico", criticando con dureza las ideas ajenas o imponiendo
+     el propio sistema de gestión en un liderazgo sin espacio para otros
+     enfoques. Señalan también un riesgo de proyección — asumir que
+     alguien admirado razona con el mismo rigor propio — ilustrado con el
+     relato de una presentadora sobre el rol de "padre lógico" que
+     ejerció su padre ESTP con ella de niña.
+
+   Esta posición corresponde a ENTP (Ne dominante, Fe terciaria, Si
+   inferior) y ESTP (Se dominante, Fe terciaria, Ni inferior).
+
+c) TERCIARIA (INFJ, ISFJ)
+   - Consciencia y control: se usa con gusto genuino pero sin la
+     autocrítica de las dos posiciones anteriores. El video dedicado
+     ("INFJ and ISFJ: Ti Child") describe el riesgo de "looping" entre
+     la percepción dominante y esta Ti (saltando la Fe auxiliar), una
+     cámara de eco propia desconectada de las emociones ajenas — aunque
+     también puede ser una faceta juguetona cuando el sujeto se siente
+     cómodo, desarmando ideas por el placer de hacerlo.
+   - Momento de desarrollo: maduraría en la adultez temprana, después de
+     la percepción dominante (Ni o Si) y de la Fe auxiliar.
+   - Relación con la identidad: puede vivirse con más apego del
+     esperado para una terciaria. El video introductorio de INFJ ofrece
+     un dato de encuesta informal en esa dirección: hasta la mitad de
+     los INFJ reales usarían más Ti que Fe, contra el estereotipo de
+     "empático por naturaleza". El de ISFJ, en cambio, la describe menos
+     como identidad y más como parte de un ciclo cerrado: "mi
+     experiencia (Si) más mi lógica propia (Ti)", que puede volverse
+     rígido si se usa sin pasar por la Fe auxiliar.
+   - Esfuerzo: bajo dentro de un marco ya adoptado, pero el video
+     dedicado describe un patrón "de calor y frío": el sujeto puede
+     parecer cómodo en medio de un debate y, de golpe, sentirse atacado
+     si alguien le señala un error lógico, con una intensidad emocional
+     desproporcionada a la situación real.
+   - Riesgo característico (sobrecompensación ingenua, aquí como
+     proyección): al reconocer la Ti como su función menos desarrollada,
+     INFJ e ISFJ pueden ver como "infantiles" a los tipos con Ti
+     dominante o auxiliar (INTP, ISTP, ENTP, ESTP), queriendo "cuidarlos"
+     sin que haga falta. El video introductorio de INFJ agrega el riesgo
+     de volverse "quisquillosos" con la lógica de un argumento ajeno.
+
+   Esta posición corresponde a INFJ (Ni dominante, Fe auxiliar, Se
+   inferior) e ISFJ (Si dominante, Fe auxiliar, Ne inferior).
+
+d) INFERIOR (ESFJ, ENFJ)
+   - Consciencia y control: la de menor control consciente de las
+     cuatro. El video dedicado ("ESFJ and ENFJ: Ti Inferior") lo
+     describe como un verdadero "complejo de inferioridad": pueden
+     sentirse lógicos sin serlo en sentido riguroso, lo que amenaza la
+     autoestima porque la sociedad valora mucho el pensamiento lógico.
+   - Momento de desarrollo: según la cronología general, recién en la
+     mediana edad y de forma parcial. El video introductorio de ENFJ
+     agrega un matiz: de jóvenes puede faltarles un sistema lógico
+     propio bien asentado, que se desarrolla con la edad y termina
+     dándole base racional a sus visiones de futuro.
+   - Relación con la identidad: doblemente vulnerable, según el video
+     dedicado, porque la Fe dominante ya necesita validación externa de
+     por sí, así que dudar también de la propia lógica es "golpear dos
+     veces". A la vez, describen un costado positivo: tener permiso
+     para preguntarse "¿qué pienso yo?", sin que importe la opinión
+     ajena, puede sentirse liberador para alguien siempre disponible
+     para los demás — retoman el término junguiano "posición
+     aspiracional".
+   - Esfuerzo: alto para sostenerla de forma consciente. El video
+     introductorio de ESFJ lo resume así: se ofenden si los llaman
+     "ilógicos", y al intentar probar lo contrario pueden sobrecompensar
+     de forma torpe. El mismo video agrega un consejo de crecimiento
+     concreto: dedicar tiempo a esta introspección lógica antes de que
+     la mediana edad los obligue a hacerlo de golpe.
+   - Riesgo característico (desborde primitivo, aquí defensivo más que
+     explosivo): al sentirse inseguros de su propia capacidad lógica,
+     ESFJ y ENFJ pueden mirar con desdén a los usuarios de Ti dominante,
+     o resistirse a que corrijan sus propios sistemas incluso cuando
+     sería útil. El video general sobre Fe agrega el riesgo de fondo:
+     sin una función de juicio introvertida propia que dé criterio
+     personal, esta Fe puede no saber qué piensa ella misma — de ahí que
+     ignorar esta función por completo pueda derivar en agotamiento.
+
+   Esta posición corresponde a ESFJ (Fe dominante, Si auxiliar, Ne
+   terciaria) y ENFJ (Fe dominante, Ni auxiliar, Se terciaria).
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+Lo que las cuatro comparten: siempre se trata de contrastar información
+contra un marco lógico interno propio, nunca contra un procedimiento
+pensado para funcionar igual desde afuera (eso sería Te) — cambia cuánto
+pesa ese marco, qué tan bien se lo controla y qué tan expuesto queda el
+sujeto cuando falla.
+- Control: total, autocrítico y capaz de filtrar información con rigor
+  (dominante) → alto pero orientado a parar y decidir rápido, no a
+  explorar con calma (auxiliar) → suficiente dentro de un marco ya
+  adoptado, pero con sobresaltos de "calor y frío" ante la crítica
+  (terciaria) → esporádico, defensivo y fácil de herir (inferior).
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad
+  (y, para ENFJ según el propio canal, de forma explícitamente gradual
+  incluso dentro de esa etapa).
+- Identidad: "así pienso, así soy" (dominante) → "mi herramienta más
+  independiente y filosa" (auxiliar) → "una faceta que disfruto, a veces
+  más de lo que debería" (terciaria) → "algo que amenaza quién creo que
+  soy" (inferior).
+- Esfuerzo: mínimo puertas adentro, alto para comunicarlo hacia afuera
+  (dominante) → bajo pero exige la disciplina de detenerse a
+  consultarla antes de seguir el ánimo del grupo (auxiliar) → cómodo
+  dentro del marco adoptado, costoso cuando alguien lo cuestiona
+  (terciaria) → alto y con riesgo de sobrecompensación torpe
+  (inferior).
+- Riesgo: creer que la propia lógica es la única válida e instrumentalizar
+  los vínculos (dominante) → saltarla por completo y caer en "people
+  pleasing", o volverse hipercrítico si empieza a pesar de más
+  (auxiliar) → mirar con condescendencia a quien la tiene mejor
+  desarrollada, mientras se la usa de forma rígida (terciaria) →
+  sentirla como amenaza a la autoestima y resistirse a la corrección
+  ajena aun cuando sería útil (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE TYPE CAST HEROES
+------------------------------------------------
+Búsqueda realizada sobre los 77 resúmenes de la carpeta "01 -
+Resumenes": por nombre de archivo con "Ti", por los ocho tipos
+correspondientes a las cuatro posiciones (INTP, ISTP, ENTP, ESTP, INFJ,
+ISFJ, ESFJ, ENFJ), por los videos de la serie "The 16 Personality
+Types", por los dos videos "The Definitive Video" que involucran a Ti
+(Ti vs. Te, Fi vs Ti), y por los videos de la serie "... and Education".
+
+Dominante (INTP, ISTP):
+- "INTP and ISTP: Ti Hero" — video dedicado; base de la sección 2a.
+- "The Cognitive Functions: Introverted Thinking (INTP, ISTP, ENTP,
+  ESTP)" — cubre Ti en sus cuatro posiciones; confirma el mecanismo
+  dominante en eje con la Fe inferior común a los cuatro tipos.
+- "The 16 Personality Types: INTP" — filtro lógico muy afinado (ejemplo
+  del amigo que consume contenido a doble velocidad).
+- "The 16 Personality Types: ISTP" — patrón de "verdad al pasar";
+  cambiar una convicción asentada como crisis de identidad.
+- "ISTP and Education: The Final Results" — encuesta propia del canal;
+  dato cuantitativo (63 palabras promedio) sobre traducir lo abstracto
+  en pasos concretos.
+- "The Definitive Video: Ti vs. Te" y "Fi vs Ti" — comparativos que
+  reafirman, con ejemplos cotidianos propios, los rasgos ya descritos.
+Seis fuentes independientes: la posición mejor respaldada del documento.
+
+Auxiliar (ENTP, ESTP):
+- "ENTP and ESTP: Ti Parent" — video dedicado; base de la sección 2b.
+- "The Cognitive Functions: Introverted Thinking..." — confirma el
+  riesgo de "loop" hacia la Fe terciaria saltando esta Ti.
+- "The 16 Personality Types: ENTP" — marco lógico "fieramente
+  independiente"; desarma lógica ajena con rapidez.
+- "The 16 Personality Types: ESTP" — marco lógico que da seguridad;
+  riesgo de crisis de identidad si nunca se introspecciona.
+- "ENTP and ESTP: Fe Child" — mismo par de tipos desde su Fe terciaria;
+  detalla el "people pleasing" que surge al saltear esta Ti.
+Cinco fuentes independientes, coincidentes en el mecanismo del "loop".
+
+Terciaria (INFJ, ISFJ):
+- "INFJ and ISFJ: Ti Child" — video dedicado; base de la sección 2c.
+- "The 16 Personality Types: INFJ" — encuesta informal (hasta la mitad
+  de los INFJ reales usarían más Ti que Fe); riesgo de volverse
+  "quisquillosos" con la lógica ajena.
+- "The 16 Personality Types: ISFJ" — riesgo de looping cerrado entre Si
+  y Ti, saltando la Fe auxiliar.
+Tres fuentes independientes — menos que las otras posiciones, aunque
+coincidentes en el riesgo de looping.
+
+Inferior (ESFJ, ENFJ):
+- "ESFJ and ENFJ: Ti Inferior" — video dedicado; base de la sección 2d.
+- "The 16 Personality Types: ESFJ" — se ofenden si los llaman
+  "ilógicos"; riesgo de sobrecompensación torpe.
+- "The 16 Personality Types: ENFJ" — de jóvenes falta un sistema lógico
+  propio, que se desarrolla con la edad.
+- "The Cognitive Functions: Extroverted Feeling (ENFJ, ESFJ, INFJ,
+  ISFJ)" — confirma que la Fe de estos tipos necesita apoyarse en Ti
+  para no perder de vista el propio criterio.
+Cuatro fuentes independientes: a diferencia de lo habitual en otras
+funciones de este proyecto, acá la inferior sí tiene un video propio y
+coincidencia con otras tres fuentes.
+
+Se suma, en eje con Fi, el video comparativo "The Definitive Video: Fi
+vs Ti", que el canal presenta como el par de funciones que más se
+confunde entre sí: ambas son juicio introvertido, pero Ti construye un
+sistema lógico a partir de datos externos y Fi un sistema de valores a
+partir de experiencias propias. El video ilustra la diferencia con
+ejemplos concretos —evaluar un trabajo nuevo (Ti revisa la lógica y
+viabilidad de la propuesta; Fi revisa si encaja con valores ya
+establecidos), organizar un espacio, o posicionarse frente a un tema
+como la política o la religión (Ti evalúa hechos y antecedentes; Fi
+puede resolver por "corazonada" cuando no hay una vía lógica clara)— y
+cierra con un consejo práctico para quien duda cuál de las dos tiene:
+resolver primero el eje de extraversión/introversión de percepción
+(Te/Ne o Se), porque suele ser más fácil de identificar y de ahí se
+deduce el resto de la pila. Una de las presentadoras cuenta, como dato
+personal, que se identificó como pensadora durante años antes de
+reconocerse como usuaria de Fi.
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Type Cast Heroes es un canal de YouTube de dos presentadoras (Jessie,
+ENFP, y Amanda, INFJ), no un estudio académico: sus categorías,
+ejemplos y anécdotas personales reflejan su propia lectura del material,
+no una muestra representativa. El canal no declara un método propio
+equivalente a una "regla de tres"; el criterio aplicado acá fue
+distinguir lo que aparece en un solo video (observación puntual) de lo
+que coincide entre el video dedicado a una posición y al menos otra
+fuente independiente (algo más de confianza). Además, la variación
+individual dentro de un mismo tipo puede ser grande: el dato de que
+hasta la mitad de los INFJ reales usarían más Ti que Fe lo ilustra bien.
+
+Dicho esto, Ti resultó ser, dentro de este canal, una de las funciones
+mejor cubiertas del proyecto: tiene un video dedicado a cada una de sus
+cuatro posiciones, un video adicional que cubre dos de ellas en
+conjunto, y dos videos comparativos ("Definitive Video") que la tratan
+en profundidad frente a Te y frente a Fi. Ninguna posición quedó sin
+respaldo directo. La terciaria (INFJ, ISFJ) es la que tiene menos
+fuentes independientes (tres, contra cuatro o más en las otras tres
+posiciones), por lo que sus observaciones —en particular el patrón de
+"calor y frío" y el riesgo de looping— conviene sostenerlas con algo
+menos de confianza que las de las posiciones dominante y auxiliar.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "T:
+Pensamiento / Ti: El Tipo Pensante Introvertido", dentro de "EL TIPO
+INTROVERTIDO" (párrafos [628] a [637] aproximadamente). Esta sección es
+una lectura autónoma de ese texto, sin ninguna referencia a Type Cast
+Heroes.
+
+Hacia dónde se orienta: el pensamiento introvertido "está orientado
+principalmente por el factor subjetivo" [628]; no busca reconstruir el
+hecho concreto sino "conformar esa imagen oscura en una idea luminosa"
+[628], y considera su tarea completa cuando la idea resultante "parece
+emerger tan inevitablemente de los hechos externos que realmente
+prueban su validez" [628]. Jung contrasta a Darwin (extravertido) con
+Kant (introvertido) como ejemplos puros: "el uno habla con hechos, el
+otro se basa en el factor subjetivo" [632]. Busca intensidad, no
+extensidad: "seguirá sus ideas como el extravertido, pero en la
+dirección inversa: hacia adentro y no hacia afuera" [633]. La fórmula
+que usa para llevar esta lógica a su extremo es elocuente: mientras el
+pensamiento extravertido dice "Est, ergo est", el introvertido dice
+"Cogito, ergo cogito" [630].
+
+Tipo de vida y rasgos prácticos: Jung lo describe como poco práctico y
+con "horror a la publicidad en cualquier forma" [634]; su trabajo "va
+lento y con dificultad", cargado de "adjuntos, accesorios,
+calificaciones, retractaciones, cláusulas de salvaguarda, dudas" que
+vienen de su propia escrupulosidad [634]. Como maestro tiene poca
+influencia porque "la mentalidad de sus estudiantes le es extraña" y,
+mientras enseña, su pensamiento sigue ocupado en el material mismo y no
+en la presentación [635]. En lo personal, Jung anota que puede terminar
+como "un soltero misántropo con un corazón infantil", o convertirse en
+presa fácil de alguien que sepa aprovechar su falta de destreza en
+asuntos prácticos [635].
+
+Relación con otros, en las dos direcciones: (a) cómo ve a los demás —
+la relación con el objeto "va desde la indiferencia hasta la aversión"
+[633]; si el objeto es una persona, "tiene un sentimiento distinto de
+que importa solo de manera negativa", y en casos más extremos "se
+siente rechazado como algo definitivamente perturbador" [633]. Jung
+señala una paradoja marcada: es "obstinado, testarudo, y completamente
+inaccesible a la influencia" en la búsqueda de sus ideas, pero
+extrañamente sugestionable ante quien le parece inofensivo, al punto de
+"dejarse brutalizar y explotar de la manera más ignominiosa si solo se
+le puede dejar en paz para perseguir sus ideas" [634]. (b) cómo lo ven
+los demás — "para los forasteros parece espinoso, inaccesible, y
+arrogante" y los conocidos casuales lo consideran "desconsiderado y
+dominante" [635]; pero, aclara Jung explícitamente, "cuanto mejor uno lo
+conoce, más favorable se vuelve el juicio de uno, y sus amigos más
+cercanos valoran mucho su intimidad" [635]. El malentendido es, para
+Jung, casi estructural: "este tipo tiende a desvanecerse detrás de una
+nube de malentendido, que se vuelve tanto más espesa cuanto más intenta
+asumir... un aire de urbanidad que contrasta llamativamente con su
+naturaleza real" [634].
+
+Relación con arquetipos / imágenes primordiales: acá la conexión es
+explícita, a diferencia de las funciones extravertidas (donde lo
+arquetípico queda del lado de la función reprimida, no de la
+consciente). Jung sostiene que el poder de convicción de una idea de
+este tipo "deriva del arquetipo inconsciente, que, como tal, es
+eternamente válido y verdadero" [629], y que este pensamiento es
+"positivo y sintético al desarrollar ideas que se aproximan más y más a
+la validez eterna de las imágenes primordiales" [637] — aunque, si
+pierde contacto con la experiencia objetiva, esas ideas "toman un
+colorido mitológico y ya no son válidas para la situación
+contemporánea" [637].
+
+Neurosis asociada: Jung nombra explícitamente la psicastenia, "un
+estado de disociación... caracterizado por debilidad interna y
+agotamiento cerebral creciente" [631]. Dentro de la economía psíquica,
+describe una compensación: "el empobrecimiento extraordinario del
+pensamiento introvertido es compensado por una riqueza de hechos
+inconscientes" [630] — cuanto más se confina la consciencia al círculo
+estrecho de esta función, más se cargan las fantasías inconscientes de
+contenido arcaico, un "pandaemonium de figuras irracionales y mágicas"
+[630]. Lo que la vuelve dañina cuando se usa de forma unilateral es la
+rigidez creciente: "sus convicciones se vuelven tanto más rígidas e
+inflexibles" [636], el sujeto "confunde su verdad subjetiva con su
+propia personalidad" y puede estallar "con represalias viciosas,
+personales contra toda crítica, por justa que sea" [636], en un
+aislamiento que "solo lo sumerge más profundamente en el conflicto que
+lo está destruyendo desde dentro" [636]. Entre las dificultades
+concretas de vida que señala están la mala relación con colegas y
+rivales de su propio campo, porque "nunca entiende cómo ganarse su
+favor" [634], y un estilo de trabajo lento, dificultado por su propia
+escrupulosidad [634].
+
+Camino de vida / salida: a diferencia de otras funciones de este
+proyecto, en este pasaje Jung no ofrece una pista tan explícita hacia
+una "regeneración de actitud sobre una base diferente" — la trayectoria
+que describe hacia la unilateralidad termina, más bien, en aislamiento
+y en un conflicto interno que se profundiza [636], sin que el texto
+indique aquí un camino de vuelta. Lo más cercano a una indicación de
+salida es la afirmación de que este pensamiento conserva su valor "solo
+mientras esté manifiesta e inteligiblemente relacionado con los hechos
+conocidos del tiempo" [637] — sugiriendo, sin decirlo de forma
+prescriptiva, que mantener algún contacto activo con los hechos
+objetivos sería lo que evita la deriva hacia lo puramente mitológico y
+el aislamiento creciente. Conviene decirlo con honestidad: el texto no
+desarrolla aquí, de forma tan explícita como en otros apartados, una
+vía concreta de integración de la función reprimida.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es afinar, pieza por pieza, un mecanismo privado que
+solo uno mismo llega a ver girar entero: cada idea nueva se prueba
+contra el engranaje ya armado, y solo entra si encastra sin forzar
+nada. No importa demasiado si, visto desde afuera, el mecanismo parece
+pequeño, extraño, o inservible para cualquier otro fin: lo que importa
+es que gire sin fricción, que cada pieza sostenga exactamente el peso
+que le corresponde. Quien lo habita puede pasar horas ajustando un solo
+diente de una sola rueda que nadie más va a notar jamás, y sentir, al
+fin, que ahora sí encaja.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: el mecanismo interno funciona; el problema aparece
+casi siempre al querer mostrarlo hacia afuera, o al confundir su
+alcance. Esta persona puede convencerse de que su lógica es la única
+válida y aplicarla en terrenos donde simplemente no rinde —un duelo, un
+conflicto afectivo— tratando de "resolver" con argumentos algo que no
+pedía ser resuelto así. También le cuesta soltar una convicción ya
+asentada: cambiar de opinión sobre algo importante puede sentirse, más
+que como un ajuste razonable, como una amenaza real a quién es. Y como
+es hábil detectando la falla lógica ajena, puede ejercer esa habilidad
+sin medir el costo: señalar el error preciso de un argumento, en el
+momento menos oportuno, sin registrar que lo que para ella es un simple
+ejercicio de precisión, para la otra persona puede sentirse como un
+ataque.
+
+RELACIONES: acá aparece la fricción más incómoda de vivir con esta
+función al mando. Compartir una idea ya trabajada es, para esta
+persona, una forma genuina de intimidad y cariño —del mismo orden que
+para otros sería un gesto afectivo más convencional— pero rara vez se
+lee así desde afuera: puede sentirse fría, desapegada, o interesada
+solo en la idea y no en quien la escucha. El costo más señalado es que
+las relaciones terminen sintiéndose instrumentales, resumibles en "me
+buscan por mis ideas, no por mí". A la vez, es genuinamente vulnerable
+si alguien ataca la idea atacándola a ella como persona, en vez de
+discutir el argumento en sí: ahí la reacción sí es visible, y a veces
+desproporcionada para quien mira desde afuera. La recomendación de
+apoyarse más en las propias funciones extravertidas no es un capricho:
+sin ese esfuerzo adicional, esta persona puede perder de vista el
+panorama más amplio, y las necesidades concretas de la gente que tiene
+enfrente, mientras sigue perfeccionando el argumento en su cabeza.
+
+AUTOPERCEPCIÓN: la conciencia sobre el propio impacto hacia afuera
+suele ser baja mientras el argumento sigue en marcha. Esta persona
+tiende a dar por hecho que, si algo le resulta lógico, cualquiera
+dispuesto a pensarlo debería llegar a la misma conclusión —y cuando eso
+no ocurre, la lectura instintiva no es "no me expliqué bien" sino que
+el otro no lo pensó lo suficiente, o no está dispuesto a hacerlo. Rara
+vez nota, en el momento mismo de una discusión, que está siendo torpe o
+hiriente al defender una idea; el trabajo de advertirlo —y de frenar a
+tiempo, consultando el propio criterio antes de que se vuelva el único
+criterio posible— es, precisamente, lo que separa a una versión más
+integrada de esta función de una atrapada en su propia "inflación
+heroica".
+
+8. NOTAS ADICIONALES
+-------------------------
+El video general del canal sobre esta función cierra con un pedido
+explícito hacia el resto de la comunidad de tipología: ninguno de estos
+cuatro tipos (INTP, ISTP, ENTP, ESTP) es "robótico" solo por tener Ti en
+posición dominante o auxiliar —los cuatro tienen Fe en su cuarta
+posición, y sí les importa genuinamente el vínculo con otros, solo que
+lo expresan compartiendo su lógica y su tiempo en vez de mostrar emoción
+de forma abierta—; piden no rechazar ese "idioma del cariño" distinto
+solo por no reconocerlo. En esa misma línea, el canal dirige un consejo
+puntual a los propios usuarios de Ti, pensando en su relación con los
+tipos Fi: no pisar la función de alguien diciéndole que sus valores son
+"ilógicos" — Fi opera con una lógica de otro tipo, no con ausencia de
+ella.

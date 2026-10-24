@@ -1,0 +1,89 @@
+PLAY — PERSONALITY TRAINER
+Basado en "Apuntes Animales - PersonalityTrainer.txt" (entradas sobre
+las cuatro variantes de Play) y en las entradas correspondientes de los
+ocho archivos de "Apuntes <Función>".
+==============================================================
+
+QUÉ ES "PLAY"
+-----------------
+Play es la combinación de dos funciones extravertidas (una perceptiva y
+una de juicio) que actúan juntas como un patrón de interacción social.
+Como todo animal extravertido, Play se usa para gastar energía
+activamente en la tribu: es la forma que toma, en este sistema, el
+intercambio social tipo "ida y vuelta" — conversación, humor, colaborar
+en tiempo real —, y a diferencia de Blast (que enseña algo ya sabido) no
+busca necesariamente transmitir una conclusión, sino sostener el propio
+intercambio.
+
+LAS CUATRO VARIANTES
+-------------------------
+
+NT Play (Ne+Te) — típico de ENFP, ESTJ, ISTJ e INFP. Definido como un
+animal "orientado a resolver el rompecabezas de la tribu": gastar
+energía activamente resolviendo problemas ajenos, reunir conceptos
+lógicos del entorno, usar el humor de forma ingenioso y a veces
+provocador. La fuente desarrolla en particular la dimensión de delegar y
+contratar personal —usar Ne+Fi para leer los valores y fortalezas de las
+personas del entorno y comunicar esa lectura al equipo—, y contrasta
+esta combinación con su eje opuesto, SF Sleep: quienes tienen NT Play
+como Savior por sobre Sleep tienden a "matarse" resolviendo problemas
+ajenos sin que se los pidan, y en algún punto deben aprender que no toda
+ayuda es bienvenida ni solicitada.
+
+SF Play (Se+Fe) — típico de INFJ, ENFJ, ISTP y ESTP, aunque la fuente
+aclara que en la práctica es mucho más probable encontrarlo en posición
+demonio en ISTP e INFJ que en ESTP o ENFJ. Es una interacción social
+tipo "ping-pong": conversación o humor de ida y vuelta, mostrar fluidez
+social, reflejar el estado de ánimo del grupo, reunir lo que está "de
+moda". La fuente plantea una observación central sobre el eje NT
+Sleep/SF Play: tomarse a uno mismo muy en serio (NT Sleep) no garantiza
+que los demás lo tomen en serio a uno; en cambio, desarrollar bien SF
+Play —aunque el rol público sea entretenido o cómico— suele generar más
+estatus, simpatía e importancia social, a veces más que la percepción de
+inteligencia. Un entrevistado del propio canal (INFJ) que orientó su
+carrera hacia la comedia, aprovechando deliberadamente su animal más
+débil, se cita como ejemplo de "trabajar la propia debilidad hasta
+dominarla". Cierra con la observación de que SF Play se entiende mejor
+en acción que analizándolo en abstracto: cuanto más se intenta analizar,
+más lejos se está de usarlo bien, por tratarse de algo espontáneo y del
+momento.
+
+ST Play (Se+Te) — típico de INTJ, ESFP, ENTJ e ISFP; puede darse en el
+orden Se+Te o Te+Se según el tipo. Se manifiesta como interacción de
+ida y vuelta enfocada en trabajo colaborativo concreto —la fuente señala
+explícitamente que "trabajo en equipo" es, literalmente, ST Play en
+acción—, reunir hechos de otros, y usar humor obvio o "chistes de
+papá". El video dedicado a esta combinación se centra casi
+exclusivamente en ejemplos de figuras públicas más que en desarrollo
+teórico, respondiendo además a por qué el Play de un INTJ (con esta
+combinación en posición intermedia) no se siente igual al de los tipos
+EJ/EP más típicos que la tienen como Savior directo.
+
+NF Play (Ne+Fe) — típico de INTP, ENTP, ISFJ y ESFJ. Es la única de las
+cuatro combinaciones de Play sin un video propio dedicado en esta
+fuente: el video "INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play"
+es uno de los 6 resúmenes "stub" de la fuente, sin subtítulos
+disponibles. Su única descripción viene de los "Beginner's Guide" de Ne
+y de Fe: interacción de ida y vuelta sobre emociones y valores
+abstractos, usada a veces para tender "trampas emocionales" divertidas
+a la tribu por diversión propia, y para hablar de pasiones, misiones y
+proyectos.
+
+PLAY LAST (COMO ANIMAL AUSENTE)
+-------------------------------------
+La fuente señala que quienes tienen Play Last no se toman el tiempo de
+gastar su energía activamente, creyendo erróneamente que así conservan
+más energía —cuando en realidad hacer ejercicio y gastar energía genera,
+de forma paradójica, más energía disponible después—. Como consecuencia,
+tienden a quedar estancados por no lograr tanto como quienes sí gastan
+su energía de forma activa. La recomendación general del video
+introductorio al sistema es comprometerse a pasar tiempo regular con la
+tribu para no terminar solo pese a los propios logros.
+
+LÍMITES
+-----------
+NT Play, SF Play y ST Play cuentan con un video propio y extenso cada
+uno. NF Play es, de las cuatro variantes de Play, la peor respaldada de
+toda la fuente: depende enteramente de lo que aportan los "Beginner's
+Guide" de sus dos funciones componentes, sin un solo ejemplo concreto ni
+consejo práctico propio más allá de esa definición general.

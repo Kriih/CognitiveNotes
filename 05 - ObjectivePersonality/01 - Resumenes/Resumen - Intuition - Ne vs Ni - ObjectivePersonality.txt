@@ -1,0 +1,21 @@
+RESUMEN: Intuition: Ne vs Ni
+Fuente: Objective Personality — https://www.youtube.com/watch?v=m8UlqJxSqLU
+==============================================================
+
+NOTA METODOLÓGICA: este video no tiene subtítulos automáticos ni
+manuales disponibles en YouTube al momento de procesar esta fuente
+(verificado con "yt-dlp --list-subs"), por lo que no fue posible generar
+un resumen detallado de su contenido real siguiendo el método habitual
+de esta serie (lectura de subtítulos + parafraseo extenso en palabras
+propias). No se inventa contenido para rellenar este archivo.
+
+Por su título y su posición en la playlist (justo entre "OBSERVERS: Se
+Si Ne Ni" y otros videos comparativos como "Ni: Which pattern is best
+for me?" y "Ne: What are the patterns in the data?"), es razonable
+esperar que trate sobre las diferencias prácticas entre Ne y Ni, pero
+esto es solo una expectativa basada en el patrón general de la serie,
+NO un resumen del contenido real de este video específico, que
+permanece desconocido.
+
+Pendiente de revisión manual si se necesita el contenido exacto — ver
+la URL arriba.

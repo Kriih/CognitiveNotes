@@ -1,0 +1,24 @@
+RESUMEN: Organize vs Gather
+Fuente: Objective Personality — https://www.youtube.com/watch?v=UBujdfk-ZxQ
+==============================================================
+
+NOTA METODOLÓGICA: este video no tiene subtítulos automáticos ni
+manuales disponibles en YouTube al momento de procesar esta fuente
+(verificado con "yt-dlp --list-subs"), por lo que no fue posible generar
+un resumen detallado de su contenido real siguiendo el método habitual
+de esta serie (lectura de subtítulos + parafraseo extenso en palabras
+propias). No se inventa contenido para rellenar este archivo.
+
+Por su título, y por referencias explícitas hechas en otros videos ya
+procesados de esta misma fuente (por ejemplo "Double Observers: IxxP &
+ExxJ", donde se menciona la pregunta diagnóstica "¿es esta persona más
+bien recolectora (gatherer) o más bien organizadora (organizer)?" como
+paso clave para distinguir la función Observer dominante de alguien),
+es razonable esperar que este video desarrolle en profundidad
+exactamente esa distinción "recolectar vs. organizar" como herramienta
+de tipado. Esto es solo una expectativa razonable basada en referencias
+cruzadas dentro de la misma serie, NO un resumen del contenido real de
+este video específico, que permanece desconocido.
+
+Pendiente de revisión manual si se necesita el contenido exacto — ver
+la URL arriba.

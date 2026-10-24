@@ -1,0 +1,226 @@
+Ni — INTUICIÓN INTROVERTIDA
+Las 4 posiciones de una misma función, contrastadas
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Ni es una función de percepción orientada hacia adentro: sintetiza datos
+dispersos (externos e internos) en una única imagen o conclusión interna,
+a menudo antes de poder justificarla del todo con palabras o evidencia
+explícita. Como en el resto de esta carpeta, la distribución de esta
+función en cuatro posiciones fijas es un aporte posterior a Jung (Myers,
+Beebe); la lectura independiente del texto original se desarrolla en la
+sección 5.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (INFJ, INTJ)
+   - Consciencia y control: "Sorts of INFJs" y "Meeting INFJs" describen
+     esta posición como el eje organizador central de la personalidad: una
+     síntesis interna muy fuerte que se percibe desde afuera como una
+     "mirada" particular, una sensación de estar "presente y ausente a la
+     vez", con un control total sobre el propio proceso interno de
+     síntesis, aunque poco dispuesto a compartirlo abiertamente.
+   - Momento de desarrollo: primera función en consolidarse, desde la
+     infancia.
+   - Relación con la identidad: "Meeting INFJs" describe un estilo
+     conversacional "fascinante pero poco orientado a una conclusión
+     concreta" que refleja cómo esta función organiza la experiencia: no
+     busca cerrar un tema, busca profundizar la propia síntesis interna
+     sobre él.
+   - Esfuerzo: mínimo para generar la síntesis; el esfuerzo real aparece
+     al intentar verbalizarla de forma clara para otros.
+   - Riesgo característico (unilateralidad): "Sorts of INFJs" señala el
+     riesgo central de esta posición: sostener una síntesis interna
+     incluso cuando los datos concretos del entorno la contradicen (ver
+     Se inferior en el documento correspondiente), generando el patrón
+     que ese mismo video llama "profecía autocumplida".
+
+b) AUXILIAR (ENFJ, ENTJ)
+   - Consciencia y control: al servicio de una función de juicio
+     extravertida dominante (Fe o Te), sigue siendo poderosa pero no es
+     el centro de la personalidad. "ENTJ Self-Perception", "ENTJs are
+     Delicate" y "Meeting ENTJs" describen una capacidad de predicción
+     "eeriemente certera" en el ENTJ, apoyada en la Ni junto con la Se
+     terciaria.
+   - Momento de desarrollo: adolescencia.
+   - Relación con la identidad: se vive como una herramienta de
+     anticipación puesta al servicio de la acción (Te), no como un fin
+     contemplativo en sí mismo.
+   - Esfuerzo: bajo como apoyo a la acción; "ENTJs are Delicate" sostiene
+     que, al tener más datos concretos disponibles (por la Se terciaria)
+     para alimentar esta síntesis, el ENTJ resultaría algo menos
+     paranoico que los tipos con Ni dominante.
+   - Riesgo característico (subordinación completa): "ENTJs Aren't
+     Planners" (citado también en el documento de Te) sugiere un matiz
+     relevante: la síntesis anticipatoria de esta Ni auxiliar puede
+     confundirse, incluso para la propia persona, con una planificación
+     sostenida real, cuando en realidad genera más impulso y dirección
+     puntual que estructura de largo plazo.
+
+c) TERCIARIA (ISTP, ISFP)
+   - Consciencia y control: "ISTPs are Interesting" ofrece una cita
+     directa: describe al "ISTP soldado" como alguien "particularmente
+     atento a la línea de tiempo" histórica y a los grandes patrones que
+     atraviesan generaciones, con un deseo de "tejerse" dentro de esa
+     narrativa más amplia — y señala que esta variante suele coincidir
+     con el eneatipo Seis del Eneagrama.
+   - Momento de desarrollo: adultez temprana.
+   - Relación con la identidad: es una fascinación genuina por el
+     panorama histórico y los patrones de largo plazo, sin ser el eje
+     organizador consciente de la personalidad (ese lugar lo ocupan Ti y
+     Se).
+   - Esfuerzo: bajo pero infrecuente. "Te and Visual Calculus + Se
+     Observations" agrega, para los tipos Se (ISTP y ESTP), que sus
+     corazonadas o intuiciones serían "menos frecuentes que las de un
+     tipo Ni dominante, pero más certeras cuando ocurren" — una especie
+     de "profecía" puntual en vez de una predicción generada con
+     frecuencia y menos precisión.
+   - Riesgo característico (sobrecompensación ingenua): al ser
+     infrecuente pero certera, puede llevar a sobrevalorar cada
+     corazonada puntual como si fuera infalible, sin el ejercicio
+     constante de contraste que sí tiene un tipo con Ni dominante o
+     auxiliar.
+
+d) INFERIOR (ESTP, ESFP)
+   - Consciencia y control: "ESTPs Are Cool" ofrece la cita más directa
+     para esta posición: describe la función inferior de este tipo (Ni)
+     actuando como una especie de "red de contención" — no genera picos
+     de felicidad tan altos como se le atribuye popularmente al tipo,
+     pero tampoco permite caídas emocionales catastróficas, a diferencia
+     de los tipos con intuición introvertida inferior que sí tendrían,
+     según el mismo video, "sin límite inferior real para su malestar" en
+     otros casos (una comparación que en rigor describería mejor a un
+     tipo con Ni en posición distinta, y que el propio video no termina
+     de precisar del todo).
+   - Momento de desarrollo: según la cronología general del modelo,
+     recién en la mediana edad, y de forma parcial.
+   - Relación con la identidad: "Te and Visual Calculus + Se
+     Observations" coincide en que estos tipos tendrían intuiciones
+     infrecuentes pero certeras cuando aparecen, consistente con una
+     función inferior que existe pero rara vez se activa de forma
+     voluntaria.
+   - Esfuerzo: alto si se intenta desarrollar de forma consciente y
+     sostenida.
+   - Riesgo característico (desborde primitivo): sin un ejemplo directo
+     adicional en el material disponible más allá de la "red de
+     contención" ya descrita; ver "Límites de este material".
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+- Control: total sobre la propia síntesis interna, aunque poco
+  verbalizable (dominante, "Meeting INFJs") → alto pero al servicio de la
+  acción (auxiliar, "ENTJs are Delicate") → infrecuente pero certero
+  (terciaria, "Te and Visual Calculus + Se Observations") → mínimo, actúa
+  más como amortiguador que como guía activa (inferior, "ESTPs Are
+  Cool").
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad.
+- Identidad: "mi síntesis interna es quien soy" → "mi radar al servicio
+  de mis metas" → "una corazonada ocasional que rara vez falla" → "un
+  amortiguador silencioso que ni noto que está ahí".
+- Esfuerzo: mínimo (dominante) → bajo (auxiliar) → bajo pero poco
+  frecuente (terciaria) → alto si se fuerza (inferior).
+- Riesgo: profecías autocumplidas que ignoran evidencia contraria
+  (dominante) → confundir impulso puntual con planificación sostenida
+  (auxiliar) → sobrevalorar cada corazonada aislada (terciaria) → sin
+  ejemplo directo adicional (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE SKIMMERLIT
+------------------------------------------
+- Dominante (INFJ/INTJ): "Sorts of INFJs" (usado con las salvedades de
+  contenido ya señaladas en su resumen original), "Meeting INFJs".
+- Auxiliar (ENFJ/ENTJ): "ENTJ Self-Perception", "ENTJs are Delicate",
+  "Meeting ENTJs", "ENTJs Aren't Planners".
+- Terciaria (ISTP/ISFP): "ISTPs are Interesting", "Te and Visual
+  Calculus + Se Observations".
+- Inferior (ESTP/ESFP): "ESTPs Are Cool", "Te and Visual Calculus + Se
+  Observations".
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. No hay
+un video dedicado a ENFJ ni a ISFP ni a ESFP como tema central; sus
+posiciones respectivas se apoyan en menciones dentro de videos centrados
+en otro tipo (ENTJ, ISTP, ESTP).
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "N: Intuición
+/ Ni: El Tipo Intuitivo Introvertido", dentro de "EL TIPO INTROVERTIDO"
+(párrafos [655] a [660] aproximadamente).
+
+Hacia dónde se orienta: Jung dice que esta intuición "está dirigida al
+objeto interior, un término que justamente podría ser aplicado a los
+contenidos del inconsciente" [655], percibiendo "imágenes subjetivas de
+cosas que, aunque no se encuentran en el mundo exterior, constituyen los
+contenidos del inconsciente" [655]. Ilustra el mecanismo con un ejemplo
+clínico: ante un ataque de vértigo psicógeno, mientras la sensación
+registra solo el síntoma físico, "la intuición... se asoma detrás de las
+escenas, percibiendo rápidamente la imagen interior que dio lugar a esta
+forma particular de expresión" — en el ejemplo de Jung, "la imagen de un
+hombre tambaleante perforado a través del corazón por una flecha" [656].
+
+Rasgos de carácter: Jung nota una desconexión curiosa entre la imagen
+percibida y el propio sujeto: "el intuitivo introvertido, si es atacado
+por vértigo, nunca imaginaría que la imagen que percibió podría de alguna
+manera referirse a sí mismo" [657]. Comparte con el intuitivo
+extravertido una "indiferencia notable" hacia los objetos —en este caso,
+interiores—, moviéndose "de imagen a imagen... sin establecer ninguna
+conexión entre ellas y él mismo" [658]. Jung defiende explícitamente el
+valor cultural de este tipo, pese a su aparente desconexión práctica:
+"si este tipo no hubiera existido, no habría habido profetas en Israel"
+[658].
+
+Riesgo o patología, y su valor: a diferencia de otras funciones, Jung
+enfatiza aquí más el valor potencial que la patología: esta intuición "a
+través de su percepción de estos procesos internos, puede suministrar
+ciertos datos que pueden ser de la máxima importancia para entender lo
+que está pasando en el mundo. Incluso puede prever nuevas posibilidades
+en contorno más o menos claro, así como eventos que más tarde realmente
+suceden" [660], una "previsión profética" que Jung explica por su
+relación con los arquetipos [660]. El riesgo de unilateralidad para este
+tipo se describe en términos generales en la sección sobre la actitud
+introvertida: la psicastenia y el aislamiento progresivo del objeto
+externo que afecta a los cuatro tipos introvertidos por igual.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es mirar una escena y ver, superpuesta sobre ella, la
+imagen completa de hacia dónde se dirige — no como un cálculo consciente,
+sino como una fotografía que ya reveló sola, en algún cuarto oscuro
+interior, mucho antes de que el resto de la escena termine de ocurrir.
+La certeza de esa imagen no necesita esperar a los hechos para
+sostenerse: para quien la tiene, los hechos son apenas la confirmación
+tardía de algo que ya se sabía.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: la mayor dificultad de esta función no es equivocarse
+—de hecho, acierta con una frecuencia notable— sino no poder distinguir,
+desde adentro, cuándo esa certeza está bien fundada y cuándo es una
+lectura que se sostiene más por convicción interna que por evidencia
+real. Esto puede llevar a sostener una interpretación de una persona o
+una situación mucho después de que la realidad concreta empezó a
+contradecirla, simplemente porque la síntesis interna ya se cerró y
+cuesta mucho reabrirla sin un motivo igual de fuerte que el que la generó.
+
+RELACIONES: hacia afuera, esta capacidad de síntesis puede generar una
+sensación real de ser comprendido de una forma poco común: esta persona
+a veces nombra lo que otro está sintiendo antes de que esa persona
+misma lo termine de procesar. El costo aparece cuando esa lectura interna
+sobre alguien se vuelve difícil de modificar: una vez formada una
+impresión sobre una persona o una situación, cambiarla —aunque los
+hechos lo justifiquen— exige un esfuerzo desproporcionado, lo cual puede
+generar la sensación, en el otro, de estar siendo juzgado por una versión
+fija de sí mismo que ya no representa quién es.
+
+AUTOPERCEPCIÓN: esta persona rara vez distingue con claridad, en el
+momento, entre una intuición bien fundada y una proyección propia
+disfrazada de certeza. Ambas se sienten exactamente igual desde adentro:
+una convicción sólida, difícil de cuestionar, que no siempre viene
+acompañada de la evidencia que la sostenga. Reconocer que una lectura
+propia estuvo equivocada suele requerir una acumulación de contradicción
+externa mucho mayor de la que necesitaría cualquier otra función para
+ceder terreno.

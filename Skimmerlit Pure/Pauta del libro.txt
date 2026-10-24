@@ -1,0 +1,224 @@
+PAUTA DEL LIBRO — SKIMMERLIT PURE
+Proyecto: versión personal, en primera persona, del libro integrador de
+Jung + funciones cognitivas + Skimmerlit
+Versión: 1.0 — 2026-09-12
+
+QUÉ ES ESTO Y POR QUÉ LO ESCRIBO ASÍ
+------------------------------------------
+Escribo esta pauta como si fuera yo — la persona que se sentó a mirar
+los 127 videos de Skimmerlit, que fue anotando cada idea suelta en la
+carpeta de apuntes, función por función, y que después ayudó a armar los
+ocho documentos de "Funciones Cognitivas" y el libro "Libro Skimmerlit"
+con todo eso ya ordenado y prolijo. Ese libro quedó bien, pero quedó
+escrito como lo escribiría un proyecto: en tercera persona, citando "el
+video X dice", separando con cuidado quirúrgico qué es de Jung, qué es
+de Skimmerlit, qué es mío. Está bien que exista esa versión. Pero
+después de pasar tantas horas metida en este material, tengo ganas de
+escribir la otra versión: la que sale si me siento a contar, con mis
+propias palabras y en primera persona, qué entendí de todo esto — sin
+la distancia de "este proyecto documenta que...".
+
+"Skimmerlit Pure" es eso: el mismo contenido de fondo (mismas fuentes,
+mismos límites, misma honestidad sobre qué es especulación de un solo
+video y qué no), pero contado como lo contaría yo si un amigo me
+preguntara "che, ¿y qué aprendiste mirando tanto tipología este último
+tiempo?" — en primera persona, con mis dudas, con lo que me gustó más y
+lo que me convenció menos, con alguna comparación con mi propia vida
+cuando venga al caso, sin fingir la neutralidad de un manual.
+
+QUÉ NO CAMBIA RESPECTO A "LIBRO SKIMMERLIT"
+--------------------------------------------------
+- Las fuentes son las mismas tres: el texto original de Jung
+  ("../00 - Fuente Original de Jung/"), los documentos ya redactados de
+  "../03 - Skimmerlit/03 - Funciones Cognitivas/", y mis propios apuntes
+  crudos en "../03 - Skimmerlit/02 - Apuntes/".
+- Los límites metodológicos se mantienen intactos: sigo marcando qué es
+  textualmente de Jung y qué es una capa agregada después (Myers, Beebe,
+  la comunidad de tipología); sigo aplicando la "regla de tres" de
+  Skimmerlit (un patrón visto en un solo video es una observación
+  aislada, no una regla); sigo sin reproducir el contenido ya excluido
+  por deshumanizante o manipulador.
+- No exagero ni le bajo el rigor a nada de esto solo porque ahora hablo
+  en primera persona. Puedo decir "esto me pareció medio flojo como
+  evidencia" en vez de "este material presenta limitaciones
+  metodológicas", pero el grado real de certeza que transmito tiene que
+  ser el mismo.
+- No invento nada que no esté respaldado por alguna de las tres fuentes.
+  Hablar en primera persona no es licencia para inventar anécdotas
+  propias que no pasaron — cuando cuento algo "mío", tiene que ser una
+  reacción o reflexión genuina sobre el material real, no un relato de
+  vida ficticio.
+
+QUÉ SÍ CAMBIA
+------------------
+- Persona gramatical: primera persona del singular ("yo") en vez de la
+  voz de proyecto ("este libro", "este documento"). Me refiero a "mis
+  apuntes", "cuando estaba mirando estos videos", "lo que más me costó
+  entender fue...".
+- Forma de citar: en vez de la fórmula fija "el video 'X' describe...",
+  puedo variar: "hay un video que...", "en uno de los videos que más
+  vueltas le di...", "esto lo sacié de un video sobre...". El nombre del
+  video sigue apareciendo cuando ayuda a ubicar la idea, pero no como
+  fórmula mecánica repetida en cada párrafo.
+- Puedo mostrar mi propio proceso de entendimiento: qué me costó, qué
+  idea me cambió la cabeza, dónde dudé del propio Skimmerlit, dónde
+  Jung me sorprendió por lo distinto que es del MBTI popular. Esto no
+  existía en "Libro Skimmerlit" (que evita la primera persona) y es el
+  corazón de esta versión.
+- Puedo usar humor seco o ironía puntual cuando venga naturalmente
+  (nunca vulgaridad ni el tono hostil que ya excluimos del material
+  fuente).
+- Las dos narraciones finales de cada capítulo de función (la poética y
+  la realista) ya estaban escritas en segunda o tercera persona en los
+  documentos base — acá las reescribo en primera persona, como si
+  describiera mi propia experiencia imaginada de tener esa función al
+  mando, no la de "una persona" genérica.
+
+ESTRUCTURA GENERAL DEL LIBRO
+---------------------------------
+Portada / Introducción (capítulo 0)
+Parte 1 — LO QUE ENTENDÍ SOBRE EL MODELO (equivalente a "Conceptos")
+Parte 2 — LAS OCHO FUNCIONES, UNA POR UNA
+Cierre
+
+Mismo esquema de archivos numerados que "Libro Skimmerlit", en esta
+misma carpeta:
+
+  00 - Introduccion.txt
+  01 - Concepto - <tema>.txt   (mismos 8 bloques temáticos que el otro
+                                 libro, mismo orden, reescritos en
+                                 primera persona)
+  10 - Funcion - Te.txt
+  11 - Funcion - Ti.txt
+  12 - Funcion - Fe.txt
+  13 - Funcion - Fi.txt
+  14 - Funcion - Se.txt
+  15 - Funcion - Si.txt
+  16 - Funcion - Ne.txt
+  17 - Funcion - Ni.txt
+  99 - Cierre.txt
+
+CAPÍTULO 0 — INTRODUCCIÓN
+------------------------------
+Me presento (sin nombre propio ni datos que me identifiquen como una
+persona real — soy, para efectos de este libro, simplemente "quien
+anotó todo esto"), cuento de dónde sale el material (Jung + Skimmerlit +
+mi propio trabajo de orden), y hago las mismas tres aclaraciones que ya
+hacía "Libro Skimmerlit" en su introducción — pero contadas como algo
+que yo fui descubriendo, no como una lista de reglas ya sabidas de
+antemano:
+  - Qué es textualmente de Jung y qué es una capa posterior (Myers,
+    Beebe, la comunidad online) — cuento cómo me sorprendió, mirando el
+    texto original por primera vez, que el modelo de 8 funciones en 4
+    posiciones no está ahí.
+  - Qué es Skimmerlit realmente (una sola persona, observaciones
+    informales, su propia "regla de tres") y por qué decidí sostener ese
+    mismo estándar acá.
+  - Qué dejé afuera a propósito (generalizaciones deshumanizantes,
+    instructivos de manipulación) y por qué.
+  - Cómo está armado el libro y por qué en primera persona esta vez.
+
+PARTE 1 — LO QUE ENTENDÍ SOBRE EL MODELO
+------------------------------------------------
+Mismos 8 bloques temáticos que "Libro Skimmerlit" (ver ese archivo de
+pauta si hace falta el detalle de qué cubre cada uno), reescritos como
+si los estuviera explicando yo, con mis propias palabras, en el orden
+en que a mí se me fueron aclarando mientras miraba el material — no
+necesariamente el orden más "lógico" de manual, sino el que a mí me
+sirvió para entender:
+
+1. Breve historia del modelo (de Jung al MBTI y a las 8 funciones).
+2. El modelo de las 4 posiciones conscientes.
+3. Las funciones "sombra" y su terminología (némesis, crítica, punto
+   ciego, demonio; "tipo fantasma"; "postureo de la función crítica").
+4. Patrones estructurales transversales (self above tribe / tribe above
+   self en la versión de Skimmerlit; Te/Fe como funciones de tribu,
+   Ti/Fi como funciones de identidad).
+5. Trabajar con la función menos desarrollada, sin forzarla.
+6. Límites y advertencias que aprendí a sostener (correlación no es
+   causación; "alto/bajo nivel" en vez de "sano/no sano"; la tipología
+   no reemplaza el trabajo personal real).
+7. El sesgo de género que noté tanto en Jung como en Skimmerlit.
+8. Qué dejé afuera y por qué.
+
+Extensión por bloque: 800-1500 palabras, igual que en "Libro
+Skimmerlit" — la diferencia es de voz y de tono, no de cuánto se cubre.
+
+PARTE 2 — LAS OCHO FUNCIONES
+---------------------------------
+Mismo orden que Jung y que "Libro Skimmerlit": Te/Ti, Fe/Fi, Se/Si,
+Ne/Ni.
+
+Para cada función, el proceso es:
+
+1. Partir del documento ya existente en
+   "../03 - Skimmerlit/03 - Funciones Cognitivas/[Función] -
+   [Nombre].txt" — ahí está todo el contenido verificado (definición,
+   las 4 posiciones con sus 5 dimensiones, ejemplos, límites, lectura de
+   Jung, narraciones). No investigar de nuevo ni cambiar ningún dato,
+   ejemplo o límite ya establecido.
+
+2. Reescribir ese contenido en primera persona, como si yo mismo
+   estuviera explicando la función después de haberla estudiado a
+   fondo: mantengo la misma estructura de 5 secciones de contenido
+   (definición, las 4 posiciones, ejemplos, límites, lectura de Jung),
+   pero elijo qué remarcar, dónde meter una duda o un comentario propio,
+   y cómo conectar las ideas — no es una traducción mecánica de "tercera
+   persona" a "primera persona" cambiando pronombres, es contarlo de
+   nuevo con mi propia voz.
+
+3. Las dos narraciones finales (poética y realista) se escriben también
+   en primera persona: no "cómo es tener esta función al mando" sino
+   "cómo me imagino que sería, para mí, tener esta función al mando" —
+   sigue basada únicamente en lo ya establecido en las secciones
+   anteriores del mismo capítulo, sin inventar datos nuevos.
+
+4. Si hay una sección "Notas adicionales" en el documento base (material
+   que no encajaba en ninguna sección fija), la integro donde tenga más
+   sentido narrativo en mi versión, o la dejo como cierre del capítulo
+   si funciona mejor así — no tiene que ser una sección aparte con ese
+   título si fluye mejor integrada.
+
+Extensión esperada por capítulo: similar a la del documento base de
+"Funciones Cognitivas" (3200-4200 palabras), puede variar un poco hacia
+abajo si la voz personal permite decir lo mismo de forma más directa.
+
+TONO Y ESTILO
+-------------
+- Primera persona del singular, todo el libro.
+- Español neutro, conversacional pero cuidado — no es un blog informal
+  ni tampoco un paper: es alguien que escribe bien y que además está
+  hablando de lo que aprendió, no dictando cátedra.
+- Puedo mostrar incertidumbre genuina ("esto todavía no lo tengo claro
+  del todo", "esta parte me generó dudas") en vez de la formulación
+  neutra de manual ("la evidencia es limitada").
+- Sin vulgaridad, sin el tono hostil de los videos ya excluidos, sin
+  humor a costa de un tipo entero.
+- Sin emojis. Sin relleno motivacional vacío.
+- Se mantiene, igual que en "Libro Skimmerlit", la separación honesta
+  entre qué es de Jung, qué es de Skimmerlit y qué es interpretación
+  propia — contada en primera persona, pero sin borrar esa distinción.
+
+QUÉ NO HACER
+------------
+- No inventar una biografía personal, nombre, género o dato identificable
+  para el narrador — la primera persona es un recurso de estilo (la voz
+  de "quien hizo los apuntes"), no un personaje con vida propia inventada.
+- No cambiar ningún hecho, ejemplo, límite o cita ya establecido en los
+  documentos base de "Funciones Cognitivas" ni en "Libro Skimmerlit":
+  esto es una reescritura de tono y de voz, no una revisión de
+  contenido.
+- No reintroducir el material ya excluido por deshumanizante o
+  manipulador, ni suavizar esa exclusión.
+- No perder rigor por sonar más personal: la incertidumbre real del
+  material tiene que seguir transmitiéndose, aunque con otras palabras.
+- No mezclar el registro de notas crudas (formato "[#N] tema / cita /
+  Fuente:") dentro de los capítulos — eso es propio de la carpeta
+  "apuntes", no de este libro.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-12: versión inicial. Nace como versión hermana de "Libro
+  Skimmerlit" (misma carpeta "03 - Skimmerlit" como fuente), a pedido
+  explícito de escribir un libro con el mismo material pero en primera
+  persona, como si lo escribiera quien hizo los apuntes originales.

@@ -1,0 +1,204 @@
+PAUTA DE APUNTES — OBJECTIVE PERSONALITY
+Versión: 1.0 — 2026-09-16
+Reemplaza a la versión anterior (plantilla genérica copiada de "02 -
+Base", pensada para el modelo junguiano estándar de 8 funciones en 4
+posiciones). Esta versión se escribió después de leer completos los 63
+resúmenes de "01 - Resumenes" y los tres documentos de la carpeta
+"Documentos" (FAQ, "OPS traducido.pdf", "checklist.pdf").
+
+POR QUÉ HACÍA FALTA UNA PAUTA DISTINTA A LAS DE OTRAS FUENTES
+------------------------------------------------------------------
+Las pautas ya usadas en este proyecto para Skimmerlit y Type Cast Heroes
+asumen el modelo estándar de tipología popular: 8 funciones cognitivas
+repartidas en 4 posiciones fijas (dominante, auxiliar, terciaria,
+inferior) según las cuatro letras del tipo de Myers-Briggs. Objective
+Personality (OPS) usa ese mismo vocabulario de base (Fi, Ti, Ni, Si, Fe,
+Te, Ne, Se) pero lo organiza con una lógica propia y bastante distinta,
+que conviene tener clara antes de clasificar nada:
+
+- No habla de "dominante/auxiliar/terciaria/inferior" sino de funciones
+  "Savior" (la que la persona usa de forma automática y de la que es
+  responsable, sin importar si le gusta o no) y funciones "Demonio" (la
+  que evita, de la que se defiende, la que genera vergüenza). Un Savior
+  puede estar en la posición 1ª o 3ª del stack según la persona (ver
+  "jumpers" más abajo), no siempre en la 1ª y 2ª como asume el modelo
+  estándar.
+- Antes de llegar a las funciones específicas, usa un nivel más general
+  de "necesidades humanas": Observer/Decider (percepción vs. juicio como
+  eje dominante) e Introvertido/Extravertido, que considera más fáciles
+  de verificar objetivamente que las funciones puntuales.
+- Agrega capas propias sin equivalente en Jung: los "Animals" (Sleep,
+  Consume, Blast, Play — combinaciones de dos funciones trabajando
+  juntas), las "Modalidades" sexuales (Tester, Visual, Audio,
+  Kinesthetic) y funciones "masculinas/femeninas", y los "Tipos
+  Sociales" (números 1 a 4, presentados por el propio canal como
+  hipótesis personal sin validar).
+- Multiplica los 16 tipos estándar hasta 512 (16 × variantes sexuales ×
+  variantes de animales), y sostiene que ese nivel de detalle es
+  necesario para lograr predictibilidad real.
+- Tiene, además, una capa completa de contenido que no es tipología en
+  sentido estricto: videos de metodología de tipado (cómo evitar
+  errores, cómo tipar a otros) y videos de crecimiento personal /
+  filosofía de vida (el "viaje del héroe", mentalidad de crecimiento,
+  etc.) que se apoyan en el vocabulario de OPS pero no describen una
+  función o un tipo en particular.
+
+Por eso esta carpeta no organiza los apuntes en 8 archivos de función
+más "Conceptos e ideas" (como en las otras fuentes), sino en las
+categorías que el propio material de OPS usa para organizarse a sí
+mismo.
+
+ARCHIVOS DE ESTA CARPETA
+----------------------------
+Ocho archivos por función (uno por cada una de las 8 funciones
+cognitivas, con el mismo criterio atómico que las otras fuentes):
+  - Apuntes Fi - ObjectivePersonality.txt
+  - Apuntes Ti - ObjectivePersonality.txt
+  - Apuntes Ni - ObjectivePersonality.txt
+  - Apuntes Si - ObjectivePersonality.txt
+  - Apuntes Fe - ObjectivePersonality.txt
+  - Apuntes Te - ObjectivePersonality.txt
+  - Apuntes Ne - ObjectivePersonality.txt
+  - Apuntes Se - ObjectivePersonality.txt
+
+Más cinco archivos temáticos, uno por cada categoría que no es una sola
+función:
+  - Apuntes Animales - ObjectivePersonality.txt (Sleep, Consume, Blast,
+    Play; Info Dominant vs Energy Dominant; el "último animal" de cada
+    persona)
+  - Apuntes Modalidades y Tipos Sociales - ObjectivePersonality.txt
+    (modalidades sexuales Tester/Visual/Audio/Kinesthetic, funciones
+    masculinas/femeninas, y los "tipos sociales" 1-4)
+  - Apuntes Tipos - ObjectivePersonality.txt (Observer/Decider,
+    Introvertido/Extravertido, Double Observers/Double Deciders, Single
+    Observers/Single Deciders, "jumpers" del patrón 1ª+3ª, Di/De — self
+    above tribe / tribe above self —, de los 16 tipos a los 512)
+  - Apuntes Metodologia de Tipado - ObjectivePersonality.txt (Saviors y
+    Demonios como concepto general, las "tidal waves", cómo tipar a
+    otros y a uno mismo, errores comunes — cold reading, peacocking,
+    estereotipos —, qué es y qué no es OPS)
+  - Apuntes Crecimiento Personal - ObjectivePersonality.txt (el "viaje
+    del héroe", mentalidad fija vs. de crecimiento, y el resto de los
+    videos de reflexión personal que no describen una función o un tipo
+    en particular)
+
+Más los archivos de control ya existentes en "01 - Resumenes"
+(_orden_procesamiento.txt, _progreso.txt), que no se duplican acá.
+
+CRITERIO DE CLASIFICACIÓN
+------------------------------
+a) Si la idea describe el mecanismo, uso o manifestación de UNA función
+   puntual (como Savior o como Demonio, en cualquier posición del
+   stack) → va al apunte de esa función. Esto incluye contenido de los
+   ocho videos del "checklist de flujo de funciones" (Fi, Ti, Se, Si,
+   Ne, Ni, Te, Fe), que tratan cada función como un paso de un proceso
+   más amplio, pero cuyo contenido específico sobre esa función sigue
+   yendo a su propio archivo.
+
+b) Si la idea compara explícitamente DOS funciones entre sí (Te vs Fe,
+   Ni vs Ne, Se vs Si, Ti vs Te) → una entrada duplicada en cada uno de
+   los dos archivos de función involucrados, aclarando que es una
+   comparación y con "Ver también" cruzado.
+
+c) Si la idea es sobre un "Animal" (Sleep, Consume, Blast, Play), sobre
+   Info/Energy Dominant, o sobre el "último animal" de una persona → va
+   a "Apuntes Animales".
+
+d) Si la idea es sobre modalidades sexuales (Tester/Visual/Audio/
+   Kinesthetic), funciones masculinas/femeninas, o tipos sociales
+   (número 1 a 4) → va a "Apuntes Modalidades y Tipos Sociales".
+
+e) Si la idea es sobre Observer/Decider, Introvertido/Extravertido,
+   Double Observers/Deciders, "jumpers", Di/De (self above tribe / tribe
+   above self), o la estructura de 16 a 512 tipos → va a "Apuntes
+   Tipos".
+
+f) Si la idea es sobre el método de tipado en sí mismo —cómo detectar
+   una función o un patrón, qué errores evitar al tipar, qué es Saviors/
+   Demons como mecanismo general (no una función puntual), las "tidal
+   waves" como fenómeno general, cold reading, peacocking, snipe
+   typing, qué es y qué no es OPS como sistema— → va a "Apuntes
+   Metodologia de Tipado".
+
+g) Si la idea es de crecimiento personal o filosofía de vida, sin
+   describir una función, un animal o un tipo en particular (el viaje
+   del héroe, mentalidad fija/de crecimiento, Maslow, llorar, Stonehenge,
+   zen vs. idealismo, "grow and give") → va a "Apuntes Crecimiento
+   Personal".
+
+h) Si una idea podría ir en más de un lugar (por ejemplo, un ejemplo de
+   Savior/Demonio que además ilustra una función puntual), agregarla en
+   ambos lugares con nota cruzada "Ver también".
+
+FORMATO DE CADA ENTRADA
+----------------------------
+Igual que en las otras fuentes de este proyecto:
+
+  [#N] Tema breve (3-8 palabras)
+  "Cita o paráfrasis cercana tomada del resumen" — o síntesis breve si
+  no hay una frase citable puntual.
+  Fuente: Resumen - <Título exacto> - ObjectivePersonality.txt
+
+- Numeración correlativa independiente por archivo.
+- La línea "Fuente" es obligatoria siempre.
+- Si es una comparación o aparece en más de un archivo, agregar "Ver
+  también: <archivo>".
+
+CÓMO TRATAR LOS RESÚMENES "STUB" (SIN CONTENIDO REAL)
+-----------------------------------------------------------
+Cinco resúmenes de esta fuente son "stub" (sin subtítulos disponibles o
+con subtítulos ininteligibles): "Demon Thinking", "Feeling: Fe vs Fi",
+"Intuition: Ne vs Ni", "Organize vs Gather", "Ti: What works for me?".
+No generan ninguna entrada de apuntes — no hay contenido real que
+extraer, y no corresponde inventar ni inferir contenido a partir del
+título o de videos similares de la serie (los propios resúmenes ya
+son explícitos sobre esta limitación; los apuntes no deben "completar"
+lo que el resumen ya se abstuvo de completar).
+
+QUÉ TENER EN CUENTA AL LEER EL MATERIAL DE ESTA FUENTE EN PARTICULAR
+-------------------------------------------------------------------------
+- OPS es explícito en que rechaza la autopercepción como método válido
+  y en que se presenta como más "objetivo" y "científico" que el resto
+  de la tipología popular (incluido Myers-Briggs y, por extensión, el
+  tono más informal de Skimmerlit o Type Cast Heroes). Registrar esta
+  postura como un rasgo real de la fuente, no como un hecho establecido:
+  el propio video "Cold Reading (Barnum, Forer Effect)" reconoce
+  abiertamente que el sistema no cumple con el método científico en
+  sentido estricto (no es falsable, no pasó revisión de pares), pese a
+  presentarse como más riguroso que sus competidores.
+- El sistema hace afirmaciones fuertes y específicas sobre correlación
+  entre tipo y rasgos físicos, salud mental, salud física y orientación
+  sexual (ver el FAQ). Estas afirmaciones se anotan como lo que dice la
+  fuente, con la misma neutralidad que cualquier otro apunte — no se
+  filtran ni se suavizan acá (ese trabajo de contextualización y de
+  señalar límites metodológicos es tarea de la Parte 1 del eventual
+  libro, no de esta etapa de apuntes crudos).
+- Varios videos son explícitamente metodológicos, dirigidos a quien
+  quiere aprender a tipar (no al público general que solo quiere
+  conocer su propio tipo). Registrar el contenido igual, sin
+  distinguir "para principiantes" de "para tipadores avanzados" dentro
+  del apunte mismo — esa distinción, si hace falta, se resuelve al
+  redactar los documentos finales.
+- El presentador principal ("Dave") habla en primera persona sobre su
+  propia vida y su propio tipo con mucha frecuencia. Cuando una
+  observación general se ilustra con un ejemplo autobiográfico
+  concreto, anotar el ejemplo (aporta valor ilustrativo real), pero sin
+  perder de vista que es una anécdota personal de una fuente, no una
+  prueba del mecanismo general que ilustra.
+
+QUÉ NO HACER
+------------
+- No interpretar ni conectar con Jung en esta etapa (eso, si corresponde,
+  es tarea de los documentos finales de "03 - Documentos", no de acá).
+- No resumir de nuevo el video entero — extraer ideas puntuales y
+  atómicas.
+- No aplicar ningún filtro de "¿esto es válido o no?" al decidir qué
+  anotar — se anota todo lo que aparezca.
+- No inventar contenido para los 5 resúmenes "stub".
+- No dejar una entrada sin su línea de "Fuente".
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16: versión 1.0, reemplaza la plantilla genérica, escrita
+  después de leer los 63 resúmenes completos y los tres documentos de
+  la carpeta "Documentos".

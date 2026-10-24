@@ -1,0 +1,90 @@
+CIERRE
+==============================================================
+
+Este capítulo no agrega contenido nuevo: reúne, en un solo lugar, los
+límites generales que ya se señalaron a lo largo del libro, para que
+quede claro de un vistazo qué tan sólido es cada tramo y dónde conviene
+leer con más cautela.
+
+QUÉ ES ESTE LIBRO Y QUÉ NO ES
+------------------------------------
+Este libro cruza el texto clínico de Jung de 1921 con el contenido de un
+canal de YouTube contemporáneo que enseña un sistema de tipología
+popular —Objective Personality— sin pretensión académica. Ni
+PersonalityTrainer ni Objective Personality son una continuación
+autorizada ni validada de la obra de Jung: son una elaboración posterior,
+informal, que toma prestado su vocabulario de base (Fi, Ti, Ni, Si, Fe,
+Te, Ne, Se) y lo organiza con una lógica propia —Saviors y Demonios,
+animales, modalidades sexuales, tipos sociales— sin equivalente directo
+en el texto original. Cada vez que este libro atribuyó algo a Jung, fue
+porque aparece efectivamente en "Descripción General de los Tipos"; todo
+lo demás es de OPS, de PersonalityTrainer en particular, o interpretación
+propia de este proyecto — la separación honesta entre esas tres fuentes
+fue un criterio sostenido de punta a punta, no solo en la Introducción.
+
+LOS HUECOS REALES DEL MATERIAL
+--------------------------------------
+De los 45 videos que forman la base de esta fuente, 6 resultaron ser
+resúmenes "stub", sin contenido real recuperable. Ninguno se inventó ni
+se rellenó. La consecuencia más concreta, desarrollada en la Parte 3 y
+la Parte 4, es que tres de las dieciséis combinaciones de animal —NF
+Play, ST Consume y ST Blast— quedan con un respaldo notablemente más
+débil que las otras trece, apoyadas casi por completo en definiciones
+generales de los "Beginner's Guide" de función en vez de en un video
+propio con ejemplos y consejos concretos. Quien use este libro como
+referencia debería tratar esas tres combinaciones con más cautela que el
+resto, no como si tuvieran el mismo nivel de desarrollo.
+
+Del lado opuesto, algunas combinaciones y funciones quedaron
+particularmente bien respaldadas gracias a que esta fuente, a diferencia
+del canal original de OPS, tiene testimonios personales extensos del
+propio presentador y dos casos de estudio reales con entrevista
+completa: SF Sleep, NF Consume y las funciones Si y Ne en particular se
+benefician de esta doble fuente (video teórico más testimonio o caso
+real) que otras combinaciones no tienen.
+
+LAS DOS TEORÍAS PERSONALES DE KENDRICK
+---------------------------------------------
+Dos ideas de esta fuente se presentan, en el propio material original,
+como teoría personal de Kendrick y no como parte validada del sistema
+OPS: la hipótesis sobre cuál sería la modalidad sexual más rara (Parte
+5) y el orden ideal en que convendría priorizar los cuatro animales
+según la etapa de la vida (Parte 4, último capítulo). Este libro las
+marcó como tales cada vez que aparecieron, y esa marca debe conservarse
+en cualquier uso posterior de este material: no son doctrina de
+Objective Personality, son especulación razonada de un solo divulgador.
+
+SOBRE EL ESTATUS DEL SISTEMA
+------------------------------------
+Igual que ya se señaló en "Libro ObjectivePersonality", OPS —y por
+herencia PersonalityTrainer— se presenta a sí mismo como más objetivo y
+cercano al método científico que el resto de la tipología popular. Este
+libro no adoptó esa autopercepción sin cuestionarla: la propia fuente
+original de OPS reconoce abiertamente, en al menos un video, no cumplir
+los requisitos mínimos que ella misma describe para hablar de ciencia en
+sentido estricto. Ese mismo criterio de honestidad se sostuvo acá, en
+particular en la Parte 1.
+
+SOBRE EL CONTENIDO NO EXCLUIDO
+--------------------------------------
+La revisión completa de los 39 resúmenes con contenido real de esta
+fuente no encontró generalizaciones deshumanizantes hacia un tipo
+completo ni instructivos de manipulación real que ameritaran una
+exclusión, a diferencia de lo que sí ocurrió con Skimmerlit en este
+mismo proyecto. Se deja esto anotado como un dato sobre la fuente, no
+como algo que debiera darse por sentado en cualquier material de
+tipología popular.
+
+QUÉ QUEDA PENDIENTE, SI ALGUIEN QUISIERA CONTINUAR
+-------------------------------------------------------------
+Este libro no agota lo que PersonalityTrainer podría ofrecer: quedan
+fuera de su alcance los videos que el canal siga publicando después del
+cierre de este proyecto, y no se intentó reconciliar en detalle cada
+pequeña diferencia de matiz entre esta fuente y el canal original de OPS
+más allá de lo ya señalado en la Introducción. Si en el futuro se
+retoma este material, el camino más razonable es (a) revisar si el
+propio canal terminó publicando el contenido real de alguno de los 6
+videos "stub", y (b) considerar, como ya se apunta en "Pauta del
+libro.txt" de esta carpeta, qué de lo que aporta esta fuente merece
+sumarse a "Libro+" más allá de lo que "Libro ObjectivePersonality" ya
+integró ahí.

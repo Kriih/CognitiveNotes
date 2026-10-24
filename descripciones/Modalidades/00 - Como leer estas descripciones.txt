@@ -1,0 +1,138 @@
+DESCRIPCIONES — MODALIDADES
+00. CÓMO LEER ESTAS DESCRIPCIONES
+==============================================================
+
+Esta subcarpeta reúne dos capas que una rama de esta tradición agrega
+por encima de las ocho funciones y de los animales: las modalidades
+sexuales y los tipos sociales. Ninguna de las dos existe en el modelo
+más difundido de cuatro posiciones, y ambas están bastante menos
+desarrolladas y verificadas que el resto del sistema. Conviene leerlas
+como lo que son: herramientas de observación todavía en construcción.
+
+PRIMERA CAPA: LAS MODALIDADES SEXUALES
+=============================================
+
+UNA ACLARACIÓN ANTES QUE NADA
+-----------------------------------
+"Masculino" y "femenino", en esta capa, NO se refieren al género de la
+persona. Hay personas "masculinas" en este sentido que no son varones, y
+personas "femeninas" que no son mujeres. Los términos se eligieron
+porque describen cómo el lenguaje cotidiano entiende ambas palabras
+aplicadas a un rasgo de carácter —firmeza o flexibilidad—, no a una
+identidad; quienes los propusieron reconocen que no son los más
+cuidadosos posibles.
+
+DE DÓNDE SALE ESTA CAPA
+-----------------------------
+Surgió de un problema práctico: dos personas que tipaban por separado a
+la misma gente llegaban a resultados muy distintos en algunos casos.
+Investigando la discrepancia, notaron que dos personas con exactamente
+la misma función podían comportarse de forma muy diferente. La
+explicación propuesta es que cada función tiene una variante masculina y
+una femenina:
+
+  - Una función MASCULINA es firme, segura de sí, difícil de mover o
+    convencer, persistente, con mejor memoria; en el extremo, inflexible
+    o impositiva.
+  - Una función FEMENINA es incierta, flexible, fácil de mover o
+    convencer, tranquila, no confrontativa, más olvidadiza.
+
+CÓMO SE REPARTE
+---------------------
+Cada persona tiene dos funciones masculinas y dos femeninas, repartidas
+en pares opuestos:
+  - Si la función sensorial (Si o Se) es masculina, la intuitiva (Ni o
+    Ne) es femenina, y viceversa.
+  - Si la función de juicio extravertida —la "tribal", Te o Fe— es
+    masculina, la de identidad (Ti o Fi) es femenina, y viceversa.
+
+Las dos piezas que deciden todo son la función sensorial y la función
+tribal. Su combinación da cuatro modalidades sexuales:
+
+  FF — sensorial femenina + tribal femenina (doble femenina)
+  FM — sensorial femenina + tribal masculina
+  MF — sensorial masculina + tribal femenina
+  MM — sensorial masculina + tribal masculina (doble masculina)
+
+LAS CUATRO MODALIDADES DE APRENDIZAJE
+-------------------------------------------
+Sobre esa base se describen cuatro formas de aprender y recordar:
+  - TESTER (gusto, olfato y vibración): conciencia de la situación,
+    sensibilidad a vibraciones, texturas, olores y sabores; le gusta
+    moverse; recuerda los eventos de forma visual.
+  - VISUAL: aprende viendo, convierte las historias en imágenes
+    mentales, sensible a la luz y al color.
+  - AUDIO: aprende escuchando, convierte lo escrito en frases y sonidos,
+    sensible a los sonidos; recuerda con facilidad música y palabras.
+  - KINESTÉSICA: conciencia del espacio, del peso y del impulso; ordena
+    los recuerdos en una línea de tiempo.
+
+Cada combinación deja dos modalidades al frente y dos relegadas:
+
+  FF: Tester y Visual al frente; Audio y Kinestésica relegadas.
+  FM: Visual y Tester al frente; Kinestésica y Audio relegadas.
+  MF: Audio y Kinestésica al frente; Tester y Visual relegadas.
+  MM: Kinestésica y Audio al frente; Visual y Tester relegadas.
+
+Y un patrón de memoria: con la función sensorial femenina (FF, FM) se
+tienden a recordar los patrones generales pero a olvidar la línea de
+tiempo de los eventos; con la sensorial masculina (MF, MM), a la
+inversa.
+
+Nota de vocabulario: en otro lugar de esta misma tradición, cada
+combinación se nombra por su par dominante ("gustativo-visual" para FF,
+"visual-gustativo" para FM, "audio-kinestésica" para MF,
+"kinestésico-audio" para MM). Es la misma estructura con otra convención
+de nombres.
+
+EL IMBALANCE EN ESTA CAPA
+-------------------------------
+La combinación opuesta de cada una es la que invierte las dos
+polaridades: FF frente a MM, FM frente a MF. Con esa inversión, los dos
+canales fuertes de una son exactamente los dos débiles de la otra, en
+orden inverso, y el patrón de memoria también se invierte.
+
+SEGUNDA CAPA: LOS TIPOS SOCIALES
+=======================================
+
+UNA ADVERTENCIA QUE HAY QUE REPETIR
+-----------------------------------------
+Los cuatro tipos sociales, numerados del 1 al 4, se presentan en su
+propio origen como una opinión personal, subjetiva y todavía en
+desarrollo, sin el nivel de comparación sistemática que respalda al
+resto del sistema. Una parte de esta tradición los esbozó en una sola
+exposición introductoria; otra los desarrolló con mucho más detalle, uno
+por uno. Estas fichas integran ambas, sin subirlas de categoría.
+
+LOS CUATRO NÚMEROS
+------------------------
+  1 — Logradores: cómodos en la cima, motivados por el estatus.
+  2 — Generalistas: independencia y responsabilidad, buenos en muchas
+  cosas.
+  3 — Especialistas: un área única, paso a paso, rutina y estabilidad.
+  4 — Amigos primero: conexión, comunidad, disfrutar el presente.
+
+Cada número tiene un "Savior secundario" (otro número del que toma
+fuerza), un "demonio menor" y un "demonio mayor" (el que más evita).
+Estos "demonios" son vocabulario propio de esta capa: no son la función
+inferior ni la función demonio de la pila sombra clásica. Los demonios
+mayores forman dos parejas opuestas, que son el imbalance de esta capa:
+
+  1 ↔ 4        2 ↔ 3
+
+Se ha propuesto, además, una correspondencia entre cada número y un
+animal (1 con Sleep, 2 con Consume, 3 con Blast, 4 con Play), que
+respeta las mismas parejas opuestas de los animales; es una propuesta de
+una sola rama, sin confirmación.
+
+CÓMO ESTÁ ORGANIZADA CADA FICHA
+-------------------------------------
+Igual que en el resto de la carpeta: PARTE A, la pieza al frente (cuatro
+lentes: descripción, manifestación, percepción, comportamiento); PARTE
+B, el imbalance con su opuesta; PARTE C, la pieza cuando es la débil; un
+resumen y una nota de alcance.
+
+Una advertencia para las fichas de modalidad: el material dice qué
+canales quedan relegados en cada combinación, pero no describe cómo se
+ven. La Parte C de esas fichas se escribe en buena medida por inversión
+directa de lo documentado, y lo dice.

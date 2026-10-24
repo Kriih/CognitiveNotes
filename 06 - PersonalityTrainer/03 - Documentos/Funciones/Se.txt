@@ -1,0 +1,90 @@
+Se (SENSACIÓN EXTRAVERTIDA) — PERSONALITY TRAINER
+Basado en "Apuntes Se - PersonalityTrainer.txt" y en las entradas
+correspondientes de "Apuntes Animales - PersonalityTrainer.txt".
+==============================================================
+
+1. DEFINICIÓN Y UBICACIÓN EN EL STACK
+-------------------------------------------
+Se es una función perceptiva (Observer): reúne y compara hechos,
+experiencias o datos concretos nuevos, orientada a interactuar con el
+mundo físico, competitiva con los datos, cómoda con el caos sensorial y
+con vivir el momento presente antes que planificarlo.
+
+Según el "Beginner's Guide" dedicado a esta función, Se es dominante en
+ESFP y ESTP; inferior (demonio) en INFJ e INTJ; y queda "del medio",
+relativamente equilibrada (~60/40) con Ni, en ISFP, ISTP, ENTJ y ENFJ.
+
+2. LA FUNCIÓN BIEN DESARROLLADA (SAVIOR)
+---------------------------------------------
+Se aparece con más detalle en "ST Play" (Se+Te, típico de INTJ, ESFP,
+ENTJ e ISFP), donde se manifiesta como interacción social de ida y
+vuelta orientada a reunir hechos de otros antes de decidir —el ejemplo
+que da la fuente es conversar con la tribu en un intercambio rápido de
+datos y opiniones antes de una decisión de compra o de negocio—, y en
+"SF Play" (Se+Fe, típico de INFJ, ENFJ, ISTP y ESTP), donde aporta la
+fluidez social y la capacidad de "vivir el momento" en la interacción.
+También es central en "SF Consume" (Se+Fi, típico de INTJ y ENTJ en
+posición demonio, ESFP e ISFP como Savior), donde reúne experiencias
+concretas de disfrute presente —tendencias, entretenimiento, hobbies—
+sin necesidad de que tengan un propósito mayor.
+
+3. LA FUNCIÓN DÉBIL (DEMONIO)
+------------------------------------
+El "Beginner's Guide" de Se advierte sobre el riesgo de sobre-usarla
+(en ESTP y ESFP): alimentar la "adicción a consumir" sin procesarla
+puede llevar a quedarse sin dinero, perder el respeto propio y ajeno, o
+sentirse insatisfecho por un "subidón sucio" de consumo descontrolado —
+la solución es procesar esos hechos y experiencias para aumentar la
+propia sabiduría de vida y transmitirla a otros, generando valor social
+real en vez de solo acumular estímulos.
+
+Sub-usar Se (en INFJ e INTJ) tiene el riesgo simétrico: "saltar a
+conclusiones" y cerrarse prematuramente sobre poca experiencia real
+limita la profundidad genuina de conocimiento, en comparación con
+quienes sí viven activamente con su Se antes de sacar conclusiones
+abstractas y cuentan con mucho más material real sobre el cual
+construir. La fuente conecta esto con el eje NT Sleep/SF Consume:
+quienes tienen NT Blast como Savior (típicamente con Se débil) corren el
+riesgo de convertirse en auténticas "máquinas de productividad" que
+nunca se detienen a disfrutar los frutos de su propio trabajo.
+
+4. POLARIDAD MASCULINA/FEMENINA
+-------------------------------------
+La versión masculina de Se es más confiada, contundente y con mejor
+memoria; la femenina es más insegura, flexible y más propensa a olvidar
+números, hechos y detalles.
+
+5. EQUILIBRIO CON SU CONTRAPARTE (Ni)
+--------------------------------------------
+El "Beginner's Guide" de Se señala a Ni como su contraparte de
+equilibrio: Se se fortalece cuando Ni organiza esa información en
+conceptos abstractos que actualizan y enriquecen el mundo interno de la
+persona, permitiéndole además enseñar a la tribu y ganar reconocimiento
+como experto. Los tipos que, según la fuente, mantienen Se relativamente
+equilibrada (~60/40) con Ni en el medio de su stack son ENFJ, ENTJ,
+ISFP e ISTP.
+
+6. LOS ANIMALES QUE FORMA
+--------------------------------
+Se se combina con otras cuatro funciones, una por cuadrante, para
+formar cuatro animales:
+  - Se+Fe (cuadrante Beta) = SF Play: interacción social de ida y
+    vuelta, reunir lo que está de moda.
+  - Se+Ti (cuadrante Beta) = ST Consume: reunir datos concretos nuevos,
+    proyectar una imagen de competencia.
+  - Se+Te (cuadrante Gamma) = ST Play: trabajo colaborativo concreto,
+    "trabajo en equipo" en acción.
+  - Se+Fi (cuadrante Gamma) = SF Consume: reunir experiencias de
+    interés personal en el presente.
+Ver "Animales/Play.txt" y "Animales/Consume.txt" para el desarrollo
+completo de cada combinación.
+
+7. LÍMITES
+--------------
+El respaldo es sólido para las cuatro combinaciones, con un video
+dedicado a cada una (ST Play, SF Play y SF Consume tienen videos
+propios y extensos; ST Consume está bien cubierto desde el lado de Ti
+en "How to Use NT Consume Last" y en la definición general del
+"Beginner's Guide"). No se identificó ningún tramo de este documento
+que dependa de una sola fuente sin al menos una segunda mención
+cruzada.

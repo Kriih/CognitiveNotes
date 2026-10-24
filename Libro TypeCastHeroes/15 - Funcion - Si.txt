@@ -1,0 +1,512 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Si — SENSACIÓN INTROVERTIDA
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Si es una función de percepción (procesa información, no la evalúa) con
+orientación introvertida: en vez de reaccionar al estímulo del momento
+por su impacto objetivo, lo procesa a través de la experiencia subjetiva
+ya acumulada, comparando lo que sucede ahora con lo que ya se vivió,
+leyó o estudió antes. En el glosario del libro de Jung, la sensación
+introvertida "aprehende el trasfondo del mundo físico más que su
+superficie": lo decisivo no es la realidad del objeto en sí, sino la
+realidad del factor subjetivo que ese objeto despierta [649]. Como en el
+resto de esta carpeta, hay que aclarar que el reparto de esta función en
+cuatro posiciones fijas dentro de una "pila" (dominante, auxiliar,
+terciaria, inferior) es un desarrollo posterior a Jung, popularizado por
+Isabel Myers y luego elaborado por John Beebe; Jung mismo no organiza
+las funciones en esa jerarquía de cuatro casilleros por tipo, aunque sí
+es suyo el antecedente directo: la distinción entre función más
+diferenciada (superior) y función más arcaica (inferior). Type Cast
+Heroes usa su propia terminología para las cuatro posiciones —Hero
+(dominante), Parent (auxiliar), Child (terciaria), Inferior
+(inferior)— que se explica la primera vez que aparece en cada sección y
+se usa luego sin traducir cuando se cita un video puntual.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+El archivo "Las 4 posiciones - que implica cada una.txt" describe, en
+general, qué cambia estructuralmente entre las cuatro posiciones de
+cualquier función: consciencia y control, momento de desarrollo,
+relación con la identidad, esfuerzo, y riesgo característico. Aplicado a
+Si —el archivo de experiencia propia acumulada contra el cual se mide
+todo lo nuevo— esas cinco dimensiones toman una forma bastante distinta
+según la posición que ocupe.
+
+a) DOMINANTE (Si Hero: ISTJ, ISFJ)
+   - Consciencia y control: como función dominante, Si no es aquí un
+     recurso ocasional sino el filtro por defecto de toda la experiencia:
+     todo lo que sucede se procesa relacionándolo con lo ya vivido antes
+     de decidir qué hacer con eso. El material de la fuente describe este
+     archivo como muy extenso y bien organizado —permite planificar,
+     verificar y detallar apoyándose en lo ya vivido, y ubicarse en el
+     tiempo y el espacio (estimar duraciones, organizar objetos físicos)
+     con más precisión que otras funciones—, lo cual da un control alto,
+     aunque ese control se ejerce sobre un proceso que funciona con
+     cierto "delay": la persona filtra primero por experiencia pasada
+     antes de reaccionar, lo que puede hacerla sentir desconectada del
+     presente inmediato. El video general de la función agrega, con
+     humor autocrítico de las propias presentadoras, una ventaja real de
+     ese mismo "delay": esta Si dominante aprende de sus propios errores
+     con una eficacia que a un usuario de Ni, dicen, le cuesta mucho más.
+   - Momento de desarrollo: al ser la función dominante, es la primera
+     en consolidarse, desde la infancia.
+   - Relación con la identidad: acá Si no es "algo que la persona hace"
+     sino, en buena medida, "quien es": la fuente insiste en que, como
+     cada persona con Si dominante filtra todo a través de su propia
+     experiencia acumulada, dos personas de este tipo pueden ser
+     "irreconociblemente distintas" entre sí pese a compartir la misma
+     función dominante —el ejemplo dado es el de dos conocidas ISFJ de
+     las presentadoras—, porque lo que las define no es un contenido fijo
+     sino el mecanismo de archivar y consultar la propia trayectoria.
+     Contra el estereotipo popular de "cerrados de mente" (y de ISFJ como
+     "felpudos" o aburridos en particular), la fuente sostiene que esta
+     Si puede ser tan abierta como cualquier otra función si la propia
+     experiencia acumulada incluye, justamente, haber aprendido que las
+     experiencias ajenas son válidas y distintas de la propia — y que ese
+     mismo criterio, ampliado con los años incorporando relatos y
+     experiencias ajenas, se vuelve una ventaja concreta en campos como
+     la economía o la escritura.
+   - Esfuerzo: bajo para acumular y consultar el archivo interno; es la
+     vía de menor resistencia. El esfuerzo aparece más bien en el
+     "delay" ya mencionado, no en el acto de recurrir a la experiencia en
+     sí.
+   - Riesgo característico: la fuente lo llama, en la observación de
+     esta carpeta, "inflación heroica": aferrarse tanto a la propia
+     rutina y marco de referencia que se termina rechazando cualquier
+     cosa que no encaje ahí. Una variante puntual de este mismo riesgo,
+     señalada para ISTJ, es proyectar una experiencia mala pasada sobre
+     una situación nueva que en realidad podría salir distinta —el
+     criterio de validación es "esto ya demostró funcionar o fallar
+     antes", no "esto podría ser diferente esta vez". El video dedicado a
+     esta posición cierra con un consejo que vale la pena conservar tal
+     cual: no postergar experiencias que genuinamente se quieren vivir
+     por miedo o por esperar "el momento correcto" — el arrepentimiento
+     de no haberlo hecho, advierten, suele pesar más que el riesgo de
+     intentarlo.
+
+b) AUXILIAR (Si Parent: ESTJ, ESFJ)
+   - Consciencia y control: acá Si ya no es el eje organizador sino que
+     trabaja al servicio de una función de juicio extravertida dominante
+     (Te en ESTJ, Fe en ESFJ). Su trabajo es equilibrar la fuerte
+     orientación a la acción de esa dominante aportando una base sólida
+     de experiencia: es, según la fuente, la fuente de los "debería"
+     internos que empujan a ser responsable, disciplinado y consistente
+     con la propia trayectoria. Es consciente y bien controlada, pero no
+     autónoma —se activa cuando la dominante la necesita, no como fin en
+     sí misma.
+   - Momento de desarrollo: se consolida después que la dominante,
+     típicamente en la adolescencia.
+   - Relación con la identidad: se vive como una herramienta confiable
+     —"lo que ya demostró funcionar", en palabras de la fuente sobre
+     ESTJ— más que como el núcleo de la propia identidad. La persona la
+     reconoce como parte de sí, pero con más distancia que la dominante:
+     lo que a veces se lee desde afuera como cerrazón es, según la
+     fuente, en realidad "conocimiento ya probado de qué no funciona".
+     Las propias presentadoras describen, con admiración explícita, a
+     personas ESTJ y ESFJ de su entorno que logran sostener una
+     estructura sólida sin dejar de ser espontáneas o sociables —algo que
+     atribuyen justamente a tener esta Si auxiliar bien desarrollada, no
+     ignorada.
+   - Esfuerzo: bajo una vez que la dominante la convoca; el esfuerzo
+     mayor no está en usarla sino en no saltearla.
+   - Riesgo característico: quedar completamente subordinada a la
+     dominante, al punto de dejar de consultarla del todo. La fuente
+     describe explícitamente este mecanismo como un "loop" o bucle:
+     ESTJ y ESFJ pueden saltar de su función de juicio dominante directo
+     a su Ne terciaria (ambas extravertidas) sin pasar por esta Si
+     auxiliar, quedando desconectados de la experiencia acumulada y de
+     la noción de consistencia en el tiempo —el ejemplo trivial que da la
+     fuente es subestimar cuánto tiempo lleva una tarea por no
+     contrastarla con la experiencia real de la última vez que se hizo
+     algo parecido. En su versión menos sana, esta Si auxiliar también
+     puede derivar en un tono sermoneador que compara desfavorablemente
+     la experiencia ajena con la propia, y genera un riesgo de proyección
+     particular: al notar Si en una figura de autoridad o alguien
+     admirado, se tiende a asumir automáticamente que esa persona es fiel
+     a sus responsabilidades y a su propia experiencia, sin verificarlo,
+     lo cual lleva a relacionarse con ella de forma menos crítica de lo
+     que convendría.
+
+c) TERCIARIA (Si Child: INTP, INFP)
+   - Consciencia y control: acá Si es mucho menos refinada y menos
+     autocrítica que en las dos posiciones anteriores. INTP e INFP,
+     siendo ambos muy introvertidos, tienden a saltar de su función de
+     juicio dominante (Ti o Fi) directo a esta Si terciaria, sin pasar
+     por su Ne auxiliar —el mismo mecanismo de "loop" que en la posición
+     auxiliar, pero saltando una función distinta—, quedando encerrados
+     en su propia experiencia acumulada de un modo que puede volverlos
+     cerrados a lo distinto.
+   - Momento de desarrollo: madura recién en la adultez temprana, mucho
+     después que la dominante y la auxiliar.
+   - Relación con la identidad: se disfruta como una faceta propia, a
+     veces con un apego algo desproporcionado. En su versión sana, aporta
+     un apego nostálgico a objetos u objetos-"tótem" personales que
+     sirven de consuelo ante lo nuevo ("ya pasó algo así antes y salió
+     bien") —el ejemplo que da la fuente es guardar cajas de DVDs ya
+     vacías por el valor sentimental de haberlas comprado—; en su versión
+     desregulada (el "loop" ya descrito), se traduce en juicios rígidos
+     basados solo en la experiencia pasada propia y una ansiedad mayor
+     ante lo que todavía no está resuelto.
+   - Esfuerzo: bajo mientras el círculo pequeño y conocido de siempre
+     siga funcionando; lo que cuesta es salir de ahí, porque estos tipos
+     suelen sentirse muy cómodos dentro de su propia cabeza y de círculos
+     ya conocidos.
+   - Riesgo característico: la sobrecompensación ingenua toma acá la
+     forma de una proyección concreta: INTP e INFP con esta Si
+     desregulada tienden a proyectarla sobre usuarios de Si dominante o
+     auxiliar, viéndolos como cerrados o inmaduros, sin registrar que la
+     mayoría de la población usa esta función de un modo bastante más
+     desarrollado que el propio. La salida que señala la fuente para este
+     loop es apoyarse deliberadamente en la Ne auxiliar para exponerse a
+     ideas y perspectivas nuevas.
+
+d) INFERIOR (Si Inferior: ENTP, ENFP)
+   - Consciencia y control: acá Si es la función menos accesible de las
+     cuatro. Para dos tipos volcados hacia afuera y hacia la novedad (Ne
+     dominante), esto se traduce en dificultad con las normas sociales,
+     con sostener rutinas, y con retener información puramente fáctica si
+     no logran conectarla con una idea más grande. Un mecanismo que la
+     fuente desarrolla en detalle: alguien con Si inferior puede convivir
+     con un malestar físico o emocional durante mucho tiempo sin
+     registrarlo, porque no está tan conectado con la experiencia
+     acumulada del propio cuerpo, y recién "descubrirlo" cuando se vuelve
+     imposible de ignorar —el ejemplo dado es el de una presentadora
+     (ENFP) que se lesionó el hombro de adolescente, la lesión sanó de
+     forma parcial, y años después, al agravarse, tuvo que ser su madre
+     (con Si dominante) quien le hiciera notar que era la misma lesión de
+     siempre.
+   - Momento de desarrollo: según la cronología general del modelo,
+     recién en la mediana edad, y de forma parcial.
+   - Relación con la identidad: no se reconoce como propia; de hecho,
+     ENTP y ENFP pueden acusar a otros de ser "demasiado normales" o
+     "aburridos" sin notar que Si es, según la fuente, una de las
+     funciones más comunes en la población —una proyección de la propia
+     inseguridad sobre esa función poco desarrollada—. Con la edad puede
+     aparecer un deseo poco reconocido de "anclarse" a algo o alguien
+     estable, a veces idealizando el pasado. Este patrón puede pasar
+     inadvertido durante años, incluso hasta los 40 o 50, antes de que la
+     persona lo reconozca en sí misma.
+   - Esfuerzo: alto si se intenta desarrollar de forma consciente y
+     deliberada —llevar un registro de trámites, sostener una rutina, o
+     prestar atención sostenida al detalle exacto—; la fuente cita a
+     Marie-Louise von Franz (colaboradora histórica de Jung) con el
+     ejemplo de alguien con Si inferior que tarda semanas en completar un
+     trámite impositivo por la ansiedad que le genera ese tipo de
+     atención sostenida. El mismo material extiende esto a una
+     recomendación general: cualquier tipo con Ne dominante necesita
+     desarrollar disciplina de forma deliberada, ya que no le sale
+     naturalmente — la forma concreta de esa disciplina puede variar de
+     persona a persona (una de las presentadoras menciona su propia fe
+     religiosa como ancla), pero el trabajo en sí, insisten, es
+     ineludible.
+   - Riesgo característico: el desborde primitivo toma acá la forma de
+     recuerdos personales que solo "despiertan" al reencontrarse con un
+     objeto físico concreto, no de forma espontánea, y una dificultad
+     genuina para "anclarse" en rutinas o plazos que se sienten
+     arbitrarios —algo que, según la fuente, a veces se confunde con
+     déficit de atención cuando en realidad es dificultad para sostener
+     el interés en algo que no conecta con los propios valores, no una
+     incapacidad real de concentrarse.
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+Las cuatro posiciones comparten el mismo tipo de información —comparar
+lo que pasa ahora contra el archivo de experiencia subjetiva ya
+acumulada—, pero difieren en las cinco dimensiones:
+- Control: alto sobre un archivo interno extenso y bien organizado, con
+  cierto "delay" de procesamiento (dominante) → alto una vez convocada
+  por la función dominante, pero no autónomo (auxiliar) → bajo, activado
+  con gusto pero sin mucha autocrítica (terciaria) → muy bajo, ni
+  siquiera registra malestares o patrones que ya se repitieron antes
+  (inferior).
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad, y
+  de forma parcial.
+- Identidad: "mi experiencia acumulada me define, y por eso cada persona
+  con esta función dominante es distinta" → "mi caja de herramientas
+  probadas, que reconozco como mía pero con distancia" → "mi rincón
+  cómodo y mis objetos con valor sentimental" → "un malestar o un patrón
+  que ni siquiera noto que se repite".
+- Esfuerzo: bajo, con el costo del "delay" de procesamiento (dominante)
+  → bajo una vez convocada (auxiliar) → bajo mientras el círculo conocido
+  siga funcionando (terciaria) → alto si se fuerza conscientemente
+  (inferior).
+- Riesgo: inflación heroica, rechazar lo que no encaja en el marco ya
+  probado (dominante) → loop hacia la terciaria saltando esta función,
+  con tono sermoneador y proyección acrítica hacia figuras de autoridad
+  (auxiliar) → loop hacia esta función saltando la auxiliar, con juicios
+  rígidos y proyección de cerrazón sobre otros (terciaria) → desborde
+  primitivo: repetir un ciclo entero, o cargar con un malestar, sin
+  registrarlo (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE TYPECASTHEROES
+------------------------------------------
+La búsqueda se hizo tanto por el nombre de la función como por los ocho
+tipos correspondientes a sus cuatro posiciones, y arrojó al menos dos
+fuentes independientes por posición, además de material general y de
+comparación:
+
+- Dominante (ISTJ/ISFJ): "ISTJ and ISFJ: Si Hero (Introverted Sensing)"
+  —el video dedicado a esta posición específica, base principal—; "The
+  16 Personality Types: ISTJ"; "The 16 Personality Types: ISFJ"; y "The
+  Cognitive Functions: Introverted Sensing (ISTJ, ISFJ, ESTJ, ESFJ)",
+  que trata la posición dentro de un repaso general de la función. Cuatro
+  fuentes independientes.
+- Auxiliar (ESTJ/ESFJ): "ESTJ and ESFJ: Si Parent (Introverted
+  Sensing)" —video dedicado, base principal—; "The 16 Personality
+  Types: ESTJ"; "The 16 Personality Types: ESFJ"; y el mismo "The
+  Cognitive Functions: Introverted Sensing". Cuatro fuentes
+  independientes.
+- Terciaria (INTP/INFP): "INTP and INFP: Si Child (Introverted
+  Sensing)" —video dedicado, base principal—, más menciones más breves
+  pero coincidentes del mismo mecanismo de "loop" en "The 16 Personality
+  Types: INFP" (loop entre Fi y Si terciaria saltando la Ne auxiliar) y
+  "The 16 Personality Types: INTP" (loop hacia la Si terciaria saltando
+  la Ne, con el mismo resultado: nostalgia y cerrazón a lo nuevo). Tres
+  fuentes independientes, aunque las dos últimas son menciones
+  tangenciales dentro de un video sobre el tipo completo, no un
+  desarrollo dedicado de Si en sí.
+- Inferior (ENTP/ENFP): "ENTP and ENFP: Si Inferior (Introverted
+  Sensing)" —video dedicado, base principal—; "The 16 Personality
+  Types: ENFP"; "The 16 Personality Types: ENTP". Tres fuentes
+  independientes.
+
+Además, tres videos de comparación directa aportan contexto sobre la
+función en general (no atados a una sola posición). "The Definitive
+Video: Ni vs Si" propone la metáfora del "álbum de fotos" de impresiones
+concretas frente al "libro de significados" abstractos de Ni: con el
+tiempo, Si construye un álbum de impresiones repetidas sobre algo (qué
+"es" la educación, en imágenes concretas), mientras Ni construye un
+libro de qué representa esa misma experiencia. Un cambio de fondo
+desestabiliza a cada una de forma distinta: a Si cuando las nuevas
+experiencias no calzan con sus imágenes ya archivadas; a Ni cuando
+cambia el significado que algo tenía para la propia identidad, no la
+forma en sí. El video hace notar, además, algo que rara vez se ve desde
+adentro: ambas se alejan un paso de la realidad concreta —Si ve su
+propia impresión acumulada de un objeto, no el objeto; Ni ve el
+significado que le asigna, no el objeto—. En el aprendizaje, Si necesita
+conectar lo nuevo con bloques ya construidos, mientras Ni necesita
+encontrarle un propósito de fondo; en el arte, Si vuelca impresiones
+concretas de experiencias vividas, Ni vuelca significados abstractos que
+espera que el espectador también perciba. El video rechaza con fuerza el
+estigma de que Si sea "aburrida" o "cerrada" —muchos usuarios de Si son,
+insisten, igual de abiertos o viajeros que un usuario de Ne, solo que
+basados en experiencia propia y no en posibilidad— y cierra pidiendo
+dejar de enfrentar a estas dos funciones entre sí, ya que ambas aportan
+una forma de estabilidad genuina, distinta pero igual de valiosa.
+
+"The Definitive Video: Si vs. Se" la distingue de la sensación
+extravertida retomando un ejemplo de Marie-Louise von Franz: dibujar un
+gusano con precisión, sin relacionarlo con nada más, sería Se pura,
+mientras Si necesita ubicar esa misma información dentro de lo que ya
+sabe antes de aceptarla del todo. Al entrar a una habitación, Si no
+escanea todo por igual sino que nota selectivamente lo que conecta con
+un recuerdo propio (el ejemplo que dan es recrear pequeños gestos de la
+propia infancia, como una nota de amor en la lonchera); ante una idea
+nueva, la evalúa contra un marco ya asentado, y si no encaja cuesta
+mucho más aceptarla que para Se; contando una historia, Si narra de
+forma lineal desde el principio, con todo el detalle necesario para
+reconstruir la situación completa. El mismo video desmonta el mito de
+que solo Ni o Ne sabrían planificar bien a largo plazo: Si de hecho
+planifica muy bien basándose en experiencia pasada real, lejos del
+estigma de estar "atascada en el pasado", y cierra reivindicando a Si
+frente al maltrato que recibe en las comunidades de tipología y a Se
+frente al estigma de "superficial" — el mundo, insisten, necesita
+ambas. Por último, "MBTI Break Down: S vs N" usa el ejemplo recurrente
+de mirar una caja para diferenciar las cuatro funciones de percepción:
+frente a esa misma caja, Si la conecta de inmediato con experiencias
+pasadas propias (por ejemplo, con las cajas usadas en una mudanza
+anterior).
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Type Cast Heroes es un canal de YouTube conducido por dos presentadoras
+(Jessie, ENFP, y Amanda, INFJ), no un estudio académico validado: sus
+observaciones son lectura psicológica popular apoyada en la propia
+experiencia de las conductoras y de su entorno, no investigación
+empírica. El canal no declara un método explícito equivalente a una
+"regla de tres"; el criterio aplicado en esta carpeta es que un rasgo
+mencionado en un solo video se marca como observación puntual, y uno que
+coincide entre el video dedicado a la posición y algún video de
+comparación o de repaso general se presenta con algo más de confianza,
+siempre como observación externa a la disciplina académica. La variación
+individual dentro de un mismo tipo puede ser grande, algo que la propia
+fuente subraya para esta función en particular (dos ISFJ "irreconocibles
+entre sí" pese a compartir tipo). De las cuatro posiciones, todas
+cuentan con un video dedicado propio, lo cual deja a Si relativamente
+bien cubierta en conjunto; la posición con el respaldo más delgado es la
+terciaria (INTP/INFP): más allá del video dedicado, las dos menciones
+adicionales en los videos de tipo completo son breves y aparecen
+subordinadas al tema del "loop" entre funciones, no a un desarrollo
+propio de cómo se vive esta Si terciaria en sí misma.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "S: Sensación
+/ Si: El Tipo Sensación Introvertido", dentro de "EL TIPO INTROVERTIDO"
+(párrafos [649] a [654]).
+
+Hacia dónde se orienta: Jung define la sensación introvertida por
+oposición a la extravertida: mientras esta última "se apodera de la
+existencia momentánea de las cosas abiertas a la luz del día", la
+introvertida "aprehende el trasfondo del mundo físico más que su
+superficie" [649]. Lo decisivo no es el objeto sino "la realidad del
+factor subjetivo, de las imágenes primordiales que, en su totalidad,
+constituyen un mundo espejo psíquico" [649]. Jung la describe como un
+tipo irracional: está "orientado en medio del flujo de eventos no por
+juicio racional sino simplemente por lo que sucede", guiado "por la
+intensidad de la sensación subjetiva excitada por el estímulo objetivo",
+sin relación proporcional previsible entre uno y otra [650]. Por eso "lo
+que hará una impresión y lo que no nunca puede verse por anticipado, y
+desde afuera" [650].
+
+Tipo de vida y rasgos prácticos: el texto no le atribuye a este tipo una
+profesión o una moralidad particular como sí hace, por ejemplo, con el
+tipo pensante. Menciona, en cambio, un rasgo de temperamento: "puede ser
+conspicuo por su calma y pasividad, o por su autocontrol racional" [650]
+—una apariencia engañosa, dice Jung, porque en realidad se debe a "su
+falta de relación con los objetos": el estímulo del objeto "es removido
+de él e inmediatamente reemplazado por una reacción subjetiva ya no
+relacionada con la realidad del objeto" [650]. La única excepción
+práctica que el texto nombra explícitamente es la aptitud artística: si
+existe, "la irracionalidad de este tipo sería extraordinariamente
+llamativa" en vez de quedar oculta [650], y es la vía que Jung reconoce
+para que esta sensación subjetiva encuentre una forma de expresión
+consciente.
+
+Relación con otros, en las dos direcciones: hacia afuera, este tipo
+tiende a neutralizar cualquier exceso ajeno —"lo demasiado bajo es
+elevado un poco, lo demasiado alto es bajado, el entusiasmo es
+amortiguado, la extravagancia restringida"— para mantener la influencia
+del objeto dentro de límites manejables [651]; si el objeto es una
+persona, esta puede sentirse "completamente devaluada" sin que el sujeto
+lo perciba de forma consciente [651]. Hacia adentro, la impresión que
+este tipo causa en los demás es paradójica: su "total inocuidad" no
+resulta del todo tranquilizadora, y "el tipo se convierte en una amenaza
+para su entorno" precisamente por esa cualidad; Jung agrega un
+malentendido relacional concreto: "fácilmente se convierte en víctima de
+la agresividad y dominación de otros. Tales hombres se permiten ser
+abusados y luego toman su venganza en las ocasiones más inadecuadas con
+obstinación y terquedad redobladas" [651]. La calma aparente, señala
+Jung, "a menudo lleva a un juicio superficial por mal camino" sobre quién
+es realmente esta persona [650].
+
+Relación con arquetipos e imágenes primordiales: a diferencia de las
+funciones extravertidas, donde lo arquetípico queda del lado de lo
+reprimido, en la sensación introvertida la conexión con las imágenes
+primordiales es explícita y estructural, no indirecta: el propio párrafo
+que la define dice que su factor subjetivo remite a "las imágenes
+primordiales que, en su totalidad, constituyen un mundo espejo psíquico"
+[649]. Cuando esta función se vuelve unilateral, esa cercanía se
+intensifica hasta volverse mitológica: la persona "en realidad vive en
+un mundo mitológico, donde hombres, animales, locomotoras, casas, ríos,
+y montañas aparecen ya sea como deidades benevolentes o como demonios
+malevolentes", sin que se le ocurra que ese es el efecto real que esas
+imágenes tienen sobre sus juicios y acciones [653].
+
+Neurosis asociada: el inconsciente de este tipo, dice Jung, "se
+distingue principalmente por la represión de la intuición, que
+consecuentemente adquiere un carácter extravertido y arcaico" [654]. Esa
+intuición reprimida tiene "un flair asombroso para todas las
+posibilidades ambiguas, sombrías, sórdidas, peligrosas que acechan en el
+trasfondo", en agudo contraste con "la inocuidad bien intencionada de la
+actitud consciente" [654]. Mientras la persona no se aleje demasiado del
+objeto, esta intuición inconsciente "tiene un efecto compensatorio
+saludable en la actitud bastante fantástica y demasiado crédula de la
+consciencia" [654] —el texto no usa aquí la fórmula de "regeneración de
+actitud sobre una base diferente" que aparece para otras funciones, pero
+sí describe esta compensación moderada como positiva mientras se
+mantenga en equilibrio—. El problema aparece cuando el inconsciente se
+vuelve antagónico: entonces "las intuiciones arcaicas llegan a la
+superficie... produciendo ideas compulsivas del tipo más perverso", y
+"el resultado es usualmente una neurosis de compulsión, en la cual las
+características histéricas están enmascaradas por síntomas de
+agotamiento" [654]. Sin capacidad de expresión artística, además, "todas
+las impresiones se hunden en las profundidades y mantienen la
+consciencia bajo un hechizo" [652], volviendo a la persona
+"extraordinariamente inaccesible al entendimiento objetivo" y, por lo
+general, tampoco muy capaz de entenderse a sí misma [652]. La dificultad
+concreta de vida que señala Jung es la alienación respecto de la
+realidad del objeto: el sujeto queda "a merced de sus percepciones
+subjetivas", y solo en casos extremos llega a notar que sus sensaciones
+son "totalmente diferentes de la realidad"; por lo general, en cambio,
+"se resigna a su aislamiento y la banalidad del mundo, que
+inconscientemente ha hecho arcaico" [653].
+
+Camino de vida / salida: el texto no ofrece, para esta función, un
+pasaje explícito sobre cómo integrar la intuición reprimida más allá de
+lo ya citado: mantener alguna relación con el objeto sin alejarse
+demasiado de él es lo que, según Jung, sostiene el "efecto compensatorio
+saludable" de esa intuición inconsciente [654]. La otra salida que el
+propio texto nombra, aunque de forma más práctica que como programa de
+individuación, es la aptitud artística: es la única vía que Jung
+describe explícitamente como capaz de dar forma consciente a las
+impresiones subjetivas en vez de dejarlas hundirse en las profundidades
+[650], [652].
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Vivir con ella al mando es llevar, bajo tierra, un sistema de raíces que
+nadie más ve: cada temporada nueva deja una marca ahí abajo, y la
+próxima primavera crece apoyada en todas las anteriores, no en el azar
+del clima de hoy. No hace falta improvisar la forma de cada rama; basta
+con seguir el trazado que el propio crecimiento ya dejó grabado, año
+tras año, capa sobre capa. Lo que llega de afuera —una tormenta, una luz
+distinta— no se recibe tal cual es, sino filtrado por todo lo que esas
+raíces ya aprendieron a soportar antes.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE (estilo TypeCastHeroes)
+-------------------------------------------------------------------------
+PROBLEMAS TÍPICOS: el archivo de experiencia que esta persona lleva
+consigo es una fuente real de estabilidad, pero también un freno de
+mano que a veces no se suelta cuando debería. Cuando algo nuevo no
+encuentra una página parecida en todo lo ya vivido, la reacción no suele
+ser curiosidad sino desconfianza sostenida, y el criterio para aceptarlo
+termina siendo "esto ya demostró funcionar antes" en vez de "esto podría
+funcionar distinto ahora". En su forma más marcada, esta persona puede
+directamente rechazar cualquier cosa que no encaje en su propio marco de
+referencia, o arrastrar durante años el peso de una mala experiencia
+puntual —una decisión que salió mal una vez, una persona que decepcionó
+en el pasado— proyectándola sobre situaciones nuevas que, en los hechos,
+tenían poco que ver con aquella.
+
+RELACIONES: hacia afuera, esta persona suele transmitir una
+confiabilidad genuina: lo que ya funcionó, lo sigue ofreciendo con
+consistencia, y eso construye vínculos duraderos con quienes valoran esa
+previsibilidad. La fricción aparece de dos formas distintas. La primera
+es el estereotipo que la propia fuente busca desmontar: se la puede leer
+como "cerrada de mente" o "aburrida" sin que eso sea necesariamente
+cierto —lo que en verdad hay ahí es un criterio ya filtrado por
+experiencia real, no una negativa automática a lo distinto—, y esa
+etiqueta injusta puede pesar más de lo que debería en cómo se vincula
+con gente nueva. La segunda es más concreta: cuando alguien cercano
+necesita que esta persona acompañe un cambio de fondo —de trabajo, de
+ciudad, de forma de hacer las cosas en pareja o en familia— y le pide
+que suelte de golpe algo que ya demostró funcionar, sin darle tiempo
+para procesarlo a su manera, es frecuente una resistencia genuina que
+otros pueden interpretar, sin razón, como simple terquedad.
+
+AUTOPERCEPCIÓN: rara vez esta persona se percibe a sí misma como
+inflexible; desde adentro, seguir con lo que ya funciona se siente como
+sentido común, no como apego rígido a una rutina. Por eso mismo cuesta
+que note en el momento cuándo está rechazando algo válido solo porque no
+calza con su archivo interno: hace falta que la evidencia de que algo
+nuevo también podría funcionar se acumule de forma sostenida y visible
+—no un solo argumento, sino una repetición— para que empiece a
+reconsiderar un criterio que, hasta ese momento, nunca le había fallado.
+Y cuando finalmente lo reconsidera, suele hacerlo con la misma seriedad
+con la que sostiene cualquier otra convicción bien probada: una vez que
+la nueva experiencia entra al archivo, entra para quedarse.
+
+8. NOTAS ADICIONALES
+-------------------------
+El video general del canal sobre esta función cierra con dos imágenes
+que vale la pena conservar. La primera: piden escuchar más a este tipo,
+porque su memoria de lo que "ya se probó y no funcionó" es una fuente de
+sabiduría práctica real — citan la frase "si no está roto, no lo
+arregles" como sentido común acumulado, no como resistencia al cambio
+por sí misma. La segunda, a modo de cierre: proponen pensar a Si como
+"un ángel en el hombro" que frena impulsos poco pensados recordando
+consecuencias pasadas — una responsabilidad silenciosa, insisten, y no
+simple aburrimiento o cerrazón.

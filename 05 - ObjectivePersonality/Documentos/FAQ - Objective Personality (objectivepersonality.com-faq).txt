@@ -1,0 +1,216 @@
+FAQ — OBJECTIVE PERSONALITY (objectivepersonality.com/faq)
+==============================================================
+Fuente: https://www.objectivepersonality.com/faq
+Nota: contenido parafraseado en español a partir de la página oficial
+de preguntas frecuentes del canal/sitio Objective Personality (no es
+una traducción literal ni una transcripción textual, por razones de
+derechos de autor — ver la pauta de este proyecto sobre no almacenar
+contenido verbatim de fuentes de terceros).
+
+ATENCIÓN / CONTACTO
+--------------------
+P: ¿Qué hacer si no se ha podido contactar a soporte por problemas de
+cuenta?
+R: La empresa detectó fallas intermitentes en su sistema de formularios
+(Wix Forms) que afectaron a algunos usuarios. Mientras se resuelve el
+problema con Wix, pasaron temporalmente a usar Google Forms. Quienes se
+vieron afectados deben reenviar un correo a través del enlace de
+contacto proporcionado en la página.
+
+PROBLEMAS DE REPRODUCCIÓN DE VIDEO
+-------------------------------------
+P: ¿Por qué tengo problemas para reproducir los videos?
+R: Tres causas principales: (1) problemas del navegador — probar
+refrescar la página, borrar caché o cambiar de navegador; (2)
+extensiones del navegador (especialmente bloqueadores de anuncios o
+herramientas de seguridad) que interfieren con la reproducción; (3) el
+proveedor de internet puede estar bloqueando Vimeo u otras plataformas
+de video similares. Si el problema persiste, contactar a soporte por el
+formulario correspondiente.
+
+PREGUNTAS DE CUENTA
+---------------------
+P: ¿Cómo cancelo mi suscripción?
+R: Enviar un correo a info@objectivepersonality.com solicitando la
+cancelación.
+
+P: ¿Cómo restablezco mi contraseña?
+R: Seguir las instrucciones paso a paso de un documento de Google Docs
+enlazado en la página.
+
+P: ¿Cómo actualizo mi método de pago?
+R: Consultar el documento de Google Docs enlazado con las instrucciones
+detalladas para actualizar la información de pago.
+
+SERVICIOS
+----------
+P: ¿Cuáles son los requisitos para acceder al servicio de "Video
+Typing" (tipado por video)?
+R: Hay que ser miembro activo de la clase durante al menos 90 días
+antes de poder solicitarlo. Por la alta demanda, solo aceptan un número
+limitado de clientes por mes; recomiendan entender bien el compromiso
+que implica el proceso antes de postular.
+
+P: ¿Están disponibles las llamadas telefónicas de tipado?
+R: El servicio de tipado por teléfono está discontinuado para el
+público en general. Dave ocasionalmente ofrece llamadas a clientes ya
+existentes de su servicio de audio, pero no es algo garantizado.
+
+P: ¿Cuál es la política de "derecho a cancelar el servicio"?
+R: La empresa se reserva el derecho de terminar una membresía o un
+proceso de tipado sin previo aviso ni explicación si consideran que el
+proceso le está generando angustia emocional al cliente. Quien reciba
+una cancelación puede apelarla enviando un correo por el formulario de
+contacto.
+
+P: ¿Cómo manejan la privacidad de los clientes?
+R: Nunca comparten los documentos, videos, audios, correos u otro
+material enviado por clientes del servicio de Video Typing. Sin
+embargo, si un cliente ya compartió públicamente su propia información
+en internet (por ejemplo en grupos públicos de Facebook o en YouTube),
+esa información sí puede usarse en las clases o compartirse con otros
+clientes con fines educativos. Para los clientes de Video Typing en
+particular, solo conservan una foto, el nombre y el video de YouTube;
+no retienen ningún otro dato personal.
+
+P: ¿Cuál es su política de "código abierto" (Open Source)?
+R: Reconocen abiertamente las limitaciones de su propio proyecto y
+alientan a otros emprendedores a usar libremente su sistema e
+información para armar sus propios equipos de investigación o negocios
+competidores, entendiendo que el crecimiento de la comunidad
+naturalmente da lugar a nuevos grupos y enfoques distintos.
+
+EL SISTEMA OP (OBJECTIVE PERSONALITY)
+----------------------------------------
+P: ¿Cómo empezó Objective Personality?
+R: Al igual que otras comunidades de tipología, al principio creían que
+la autopercepción era la forma más precisa de tipar a alguien. Cambiaron
+hacia la medición objetiva al notar cuán profundamente subjetiva es en
+realidad la autopercepción humana: la gente rara vez reconoce sus
+propios patrones psicológicos, aunque los identifica con facilidad en
+los demás.
+
+P: ¿Qué cree hoy Objective Personality sobre la personalidad?
+R: Que los miedos genéticos impulsan la conducta humana más que la
+elección consciente. Entender los miedos centrales de alguien revela
+sus verdaderas motivaciones y acciones. Su investigación sugiere que
+las personas se autoengañan de forma significativa sobre su propia
+conducta, mientras proyectan esa misma conducta en los demás.
+
+P: ¿Qué sistemas rechaza Objective Personality?
+R: Rechazan todos los enfoques subjetivos de personalidad, incluyendo
+Myers-Briggs y la astrología. Se oponen específicamente a sistemas
+basados en autotests, autoevaluaciones, perfiles que "resuenan"
+subjetivamente, modelos de certificación paga, y cualquier sistema sin
+datos medibles y falsables.
+
+P: ¿Cuál es el proceso de tipado de Objective Personality?
+R: Dave y Shan eligen a una persona para tipar, se aseguran de tener
+suficiente material de video (preferentemente donde la persona hable de
+dificultades reales de su vida), y luego la tipan de forma
+independiente en habitaciones separadas usando un checklist de nueve
+"monedas" binarias genéticas, sin influenciarse entre sí. Comparan
+resultados y refinan sus definiciones cuando hay desacuerdos.
+
+P: ¿Qué evidencia estadística respalda su sistema?
+R: Al principio no lograban ninguna consistencia; mejoraron a un 60% de
+acuerdo, y hoy alcanzan un 90% de acuerdo tras tipar a miles de
+personas. Obtener el mismo tipo exacto entre 512 posibilidades por puro
+azar tendría una probabilidad de 1 en 512; lograr entre 60% y 90% de
+consistencia en más de 5.000 personas tipadas representa, según
+argumentan, una probabilidad estadísticamente imposible si fuera pura
+subjetividad — lo cual indicaría que están detectando patrones reales.
+
+P: ¿Dónde cometen errores?
+R: Los errores ocurren típicamente en la clasificación de "tipos
+sexuales" o del orden de los "animales". Las funciones Savior y el
+primer "animal" cuentan con múltiples verificaciones cruzadas que
+reducen los errores. Algunas "monedas" genéticas son más fáciles de
+rastrear que otras, por lo que a veces logran acertar 7 de 9 monedas en
+vez de la coincidencia perfecta.
+
+P: ¿Cuál es la característica distintiva de su sistema?
+R: El método central consiste en tipar a la gente en habitaciones
+separadas de forma independiente y luego comparar resultados — esa es
+la principal diferencia respecto a otros sistemas de personalidad. La
+filosofía detrás de este resultado —rastrear miedos inconscientes—
+genera inicialmente resquemor en algunas personas, pero entender bien
+la metodología suele resolver ese escepticismo.
+
+P: ¿Qué datos están recolectando actualmente?
+R: Nombres, una fotografía facial y un video de YouTube por persona. Su
+interés está en construir perfiles estadísticos de cada tipo
+específico. Los datos de una persona individual se vuelven realmente
+útiles una vez que acumulan entre 10 y 50 personas del mismo tipo
+exacto, revelando similitudes de patrones de vida que antes se creían
+únicas de cada individuo.
+
+P: ¿Qué rasgos físicos correlacionan con los tipos?
+R: Las personas que comparten el mismo tipo exacto suelen mostrar
+características físicas similares: color de cabello, rasgos faciales,
+forma de los ojos, estructura nasal, patrones dentales, niveles
+hormonales, altura, peso, masa muscular y coordinación. Las personas
+del mismo tipo también tienden a compartir condiciones
+neurodesarrollo similares (TDAH, TOC), desafíos de salud mental
+(depresión, ansiedad) y problemas de salud física parecidos.
+
+P: ¿Cómo aborda su sistema el género y la sexualidad?
+R: Sus datos muestran patrones de agrupamiento en torno a la
+orientación sexual. Por ejemplo, tipificaron a más de 50 hombres
+heterosexuales del tipo "MF-Ne/Fi" frente a aproximadamente 20 mujeres
+de ese mismo tipo, de las cuales menos de la mitad se identifican como
+heterosexuales — lo cual sugiere, según ellos, que la orientación
+sexual correlaciona con tipos específicos dentro de su sistema.
+
+P: ¿Cuál es la importancia de los "miedos genéticos" en su sistema?
+R: Los miedos genéticos —huir del control, del caos, de los demás, o
+del odio hacia uno mismo— explicarían por qué personas desconocidas
+entre sí pero del mismo tipo muestran similitudes asombrosas de
+conducta y de gustos. Señalan que las experiencias auto-reportadas por
+la comunidad LGBTQ+ coinciden, según su lectura, con los patrones que
+observan en sus propios datos.
+
+P: ¿Cuáles son sus objetivos futuros para el sistema?
+R: Aspiran a eventualmente tipar a más de 100 personas por cada uno de
+los 512 tipos, separadas por categoría de género, para poder construir
+perfiles de personalidad estadísticos. Los futuros clientes recibirían
+evaluaciones de probabilidad detalladas (por ejemplo: "tienes 60% de
+probabilidad de tener cabello rojo, 45% de tener cierto tipo de
+tatuajes, 85% de tener posturas políticas de izquierda"), creando algo
+similar a un perfil de "genética de la personalidad", análogo a los
+servicios de ascendencia genética por ADN.
+
+P: ¿Por qué no se apuran a comercializar el sistema?
+R: Limitan deliberadamente su publicidad y crecimiento, porque
+consideran que el trabajo de base necesita años antes de poder
+escalarse. Evitan monetizar rápido o asociarse con instituciones para
+preservar la integridad del sistema a largo plazo.
+
+P: ¿Cómo responden a las críticas?
+R: Aceptan críticas como que encasillan a la gente, que exageran las
+debilidades, que cometen errores de tipado, o que deberían usar otras
+metodologías. Reconocen que este tipo de críticas aparece en cualquier
+campo y que la carga de la prueba recae sobre ellos. Dicen que seguirán
+mejorando el sistema pese a la oposición permanente de una parte de la
+gente.
+
+P: ¿Qué es el "Objective Challenge" (desafío objetivo)?
+R: Señalan que rara vez los críticos intentan aplicar objetivamente su
+propio método alternativo. Proponen a los escépticos tipar de forma
+independiente a 20 personas junto con otra persona usando el sistema
+que prefieran (Eneagrama, Myers-Briggs, Socionics), afirmando que ni
+los mejores practicantes de esos sistemas alternativos superarían un
+40% de consistencia — lo cual, según su argumento, respaldaría que el
+60-90% de consistencia de OPS refleja reconocimiento genuino de
+patrones y no simple azar.
+
+SOPORTE AL CLIENTE
+--------------------
+P: ¿Cuál es su enfoque de soporte al cliente?
+R: La empresa prioriza la precisión del tipado por sobre tranquilizar o
+dar explicaciones extensas al cliente. Reconocen que hay demanda de
+más soporte y servicios de coaching, pero actualmente no tienen
+capacidad para ofrecer más allá de su material en video. Los clientes
+usan el servicio bajo su propio riesgo y responsabilidad; las preguntas
+personales deben dirigirse a su página de preguntas del programa en
+vivo ("Live Show Questions Page"), no por correo electrónico.

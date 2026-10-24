@@ -1,0 +1,120 @@
+Ti (PENSAMIENTO INTROVERTIDO) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes Ti.txt", con apoyo en "Apuntes F vs T.txt" y
+"Apuntes Di vs De.txt". Es la función con menos material propio: su
+video del function flow ("Ti: What works for me?") es un stub con
+subtítulos ininteligibles, y no hay un video sobre Thinking como Demon
+("Demon Thinking" también es un stub).
+
+1. DEFINICIÓN
+-------------
+Ti es una función de juicio (Decider) introvertida: razona desde
+adentro, según lo que tiene sentido para uno. En OPS forma parte de las
+Di, junto con Fi: la otra forma de poner "el yo por encima de la tribu"
+(ver "Monedas/02. Di vs De.txt").
+
+La descripción oficial de "OPS traducido.pdf" dice que el Ti Savior
+descarta lo que los demás aman y quieren hacer, para poder trabajar en
+lo que sabe que es verdad para sí mismo. Lo mueve el miedo a no estar
+conectado emocionalmente con la tribu, y por eso construye algo
+increíble con la idea de que así los demás tendrán que quererlo. Cuando
+habla, no se da cuenta de cuánto incomoda a todos, porque solo habla de
+lo que está haciendo. Su mayor miedo es pasar años descubriendo la
+verdad y construyendo algo increíble, para después descubrir que a la
+tribu ni siquiera le importa.
+
+2. COMO SAVIOR
+--------------
+Como Di, el Ti Savior comparte el patrón general del documento oficial:
+tiene un camino, se siente con permiso, sabe lo que quiere y siente que
+la tribu no está a la altura. Habla de lo suyo y casi no incluye a
+otros. Con De Demon, al final del año acumula un vacío entre él y la
+tribu.
+
+El riesgo propio de Ti, según "Ni or Ne", es parecido al de Ni: invierte
+mucho en sus ideas personales, y si se alejan de la realidad, el
+problema es grande, porque todo lo construido depende de ellas.
+
+3. COMO DEMON
+-------------
+El material no tiene contenido propio sobre Ti como Demon: el video
+"Demon Thinking" es un stub. Lo que se sabe del Thinking como Demon
+viene de forma indirecta, de la letra F/T y de la descripción del
+Feeling Savior en "OPS traducido.pdf": quien tiene Feeling Savior se
+enfoca en lo que es valioso, pero tropieza al intentar que funcione (ver
+"Monedas/05. F vs T.txt"). No se agrega nada específico de Ti para no
+inventar contenido.
+
+4. EN EL FUNCTION FLOW: ¿TENGO BUENAS RAZONES?
+----------------------------------------------
+En el "function flow", Ti viene después de Fi y de Fe en la versión de
+"DECIDERS: Fi Fe Ti Te". Que uno ame algo y que la tribu lo acepte no
+alcanza: ¿es lógico? ¿Se puede armar y desarmar? ¿Funciona de verdad?
+¿Se apoya en algo comprensible? Esa es la parte de Ti.
+
+En otras versiones de la lista (por ejemplo, en "Fe: Do people actually
+like this?"), Ti aparece al principio, junto con Fi, como las funciones
+"personales": ¿lo valoro y me funciona a mí? El orden no es rígido: el
+canal aclara que la lista se puede recorrer en cualquier orden.
+
+Dos videos muestran lo que pasa cuando se salta este paso o se queda
+solo en él:
+- Saltarse Ti. Según "Fe: Do people actually like this?", quien tiene Fe
+  natural corre directo a querer gustar sin haber hecho el trabajo de
+  Ti: no investigó, no acotó, no hizo un prototipo para sí mismo, ni
+  siquiera sabe bien qué quiere. No hay nada sustancioso que pueda
+  gustar.
+- Quedarse en Ti. "DECIDERS" y "Te: Does this work for everyone?" ponen
+  el ejemplo de los aparatos con instrucciones absurdas: funcionaban
+  para quien los diseñó, en su laboratorio y según su Ti, pero no para
+  el usuario apurado y distraído. Para eso hace falta Te.
+
+"Fe: Do people actually like this?" agrega un uso de Ti como
+contrapeso: cuando la tribu elegida no aprueba lo que uno hace, hay que
+volver a Ti, la función opuesta a Fe, para ajustar. Eso significa
+simplificar, soltar algunos estándares propios y ceder algo de la propia
+identidad. Lo tentador es irse a un extremo: "todo a mi manera y que les
+guste", o "que se vayan al diablo".
+
+5. FRENTE A SU PAR Y A SUS MONEDAS
+----------------------------------
+Ti frente a Te es la comparación con más material, del video "Thinking
+Te vs Ti":
+- Contra las descripciones de internet. Suelen decir que Ti piensa por
+  dentro, es inductivo, no confronta y es desapegado, y que Te piensa en
+  voz alta, es pragmático, confrontativo y deductivo. Dave sostiene que
+  el pensamiento es el mismo en los dos. Un Ti que arregla su auto
+  también piensa en voz alta, pide pruebas y deduce, y un Te también
+  piensa por dentro, comparando las razones de la tribu, y evita el
+  conflicto porque busca validación. "Organizar ideas" es tarea de los
+  Observers, y "desapegado" depende de otras monedas.
+- La distinción real es la necesidad humana. En Ti, las razones forman
+  parte de la identidad, y la persona usa Fe para ver si a otros les
+  gustan. En Te, las razones sirven para comunicarse con la tribu y
+  buscar validación, y la identidad viene de Fi.
+- La prueba del "por qué". Si a un ENFJ o un ESFJ, muy hábil con la
+  gente, se le pregunta por qué hace algo, da razones lógicas propias:
+  ahí aparece su Ti.
+
+Otras comparaciones:
+- Ti frente a Fi: las dos son Di. Según "Typing Services", es una de las
+  monedas que más se corrigen al retipar.
+- Monedas donde participa: Di vs De (lado Di) y F vs T (lado T). Como
+  Di, forma parte de Sleep y de Consume.
+
+Según el resumen (v1) de "Website Walkthrough", hay INFJ con Ni y Ti
+como Savior (en lugar del Ni-Fe esperado) que se reconocen por
+priorizar su propia identidad sobre la validación de la tribu, y el
+video "ANIMALS: Sleep vs Play" sugiere que muchos supuestos "loopers"
+INFJ o INTJ son en realidad personas con Ni y Ti como Savior.
+
+6. LÍMITES DE LA FUENTE
+-----------------------
+Es la función con menos material directo. Sus dos videos propios ("Ti:
+What works for me?" y "Demon Thinking") son stubs. Este documento se
+apoya en la descripción oficial, en "Thinking Te vs Ti" y en las
+menciones de Ti dentro de otros videos del function flow. No se completa
+lo que falta con suposiciones.
+
+Ver también: Monedas/05. F vs T.txt; Monedas/02. Di vs De.txt; Funciones/Te.txt;
+Funciones/Fi.txt

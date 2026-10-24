@@ -1,0 +1,171 @@
+PARTE 5 — MODALIDADES Y TIPOS SOCIALES
+30. MODALIDADES SEXUALES Y FUNCIONES MASCULINAS-FEMENINAS
+==============================================================
+
+Este capítulo se apoya sobre todo en el documento de definiciones
+oficiales del sitio, ya citado varias veces a lo largo de este libro
+—la sección "Sexuales" hacia el final de ese documento— y en el video
+"Masculine & Feminine Functions".
+
+ACLARACIÓN NECESARIA ANTES DE EMPEZAR
+--------------------------------------------
+"Masculino" y "femenino", en este eje del sistema OPS, NO se refieren al
+género de la persona. El propio material lo dice de forma explícita: hay
+personas "masculinas" en este sentido que no son varones, y personas
+"femeninas" que no son mujeres. Los presentadores reconocen incluso que
+la elección de estos dos términos no es "políticamente correcta", pero la
+mantienen porque describe con precisión cómo la cultura popular entiende
+intuitivamente ambas palabras cuando se aplican a una cualidad de
+carácter antes que a una identidad. Cualquier lectura de este capítulo
+que traduzca "masculino/femenino" directamente como "hombre/mujer" está
+malinterpretando la fuente.
+
+ORIGEN DEL CONCEPTO
+------------------------
+Según cuentan los dos presentadores en "Masculine & Feminine Functions",
+la idea surgió de un problema práctico: al tipar de forma independiente a
+las mismas personas, en habitaciones separadas, llegaban a resultados
+sistemáticamente distintos. Dan un ejemplo concreto: para una misma
+persona, uno concluía ENFP y el otro ESTJ. Investigar esa discrepancia
+los llevó a notar que dos personas podían compartir exactamente la misma
+función (por ejemplo, ambas con Fe) y sin embargo comportarse de manera
+muy distinta entre sí. La explicación que proponen es que el sistema
+estándar de 16 tipos no capturaba toda la variación real, porque cada una
+de las ocho funciones cognitivas tendría en realidad una variante
+"masculina" y una "femenina".
+
+ESTRUCTURA: DOS FUNCIONES MASCULINAS, DOS FEMENINAS, EN PARES DE MONEDA
+-------------------------------------------------------------------------
+El documento de definiciones oficiales es explícito sobre la mecánica:
+cada persona tiene 2 funciones Feminine y 2 funciones Masculine, y
+funcionan en pares binarios igual que el resto del sistema (como una
+moneda con dos caras). Si la función Sensory de alguien es Masculine, su
+función Intuition será Feminine; si su función Thinking es Feminine, su
+función Feeling será Masculine. Es decir, no se asigna masculino/femenino
+función por función de manera independiente, sino que queda determinado
+en pares opuestos —el mismo mecanismo ya mencionado en cada uno de los
+ocho capítulos de la Parte 3 de este libro.
+
+De las ocho funciones, el documento señala que hay dos particularmente
+importantes para leer la "sexualidad" de alguien: su función Sensory (Si
+o Se) y su función Decisora Extrovertida (De: Fe o Te). Son estas dos las
+que determinan la combinación general (FF, FM, MF o MM) y, con ella, qué
+modalidades sensoriales quedan dominantes.
+
+El documento incluye además un ejemplo ilustrativo con el par de
+funciones Ne/Fi: muestra cómo, según la combinación (FF, FM, MF o MM),
+las mismas cuatro funciones del stack de esa persona (Ne, Fi, Te, Si) van
+cambiando cuál es masculina y cuál femenina, siempre respetando el patrón
+de pares opuestos. Esto confirma en la práctica lo que dice el video: no
+existe una única "receta" fija de qué función es masculina en abstracto
+—depende de la combinación completa de la persona.
+
+QUÉ SIGNIFICA QUE UNA FUNCIÓN SEA MASCULINA O FEMENINA
+------------------------------------------------------------
+El video y el documento coinciden en la descripción cualitativa:
+
+- Función MASCULINA: firme, segura de sí misma, difícil de mover o
+  convencer, poco dispuesta a ceder, inflexible, persistente, incluso
+  agresiva o impositiva (términos del propio documento).
+- Función FEMENINA: incierta, dudosa, flexible, fácil de mover o
+  convencer, tranquila, no confrontacional, olvidadiza (términos del
+  propio documento).
+
+Los presentadores aclaran que usan estos adjetivos siguiendo cómo el
+lenguaje y la cultura popular entienden intuitivamente "masculino" y
+"femenino" cuando se aplican a un rasgo de carácter (ponen el ejemplo de
+cómo se dibuja a un personaje de caricatura muy masculino: alguien
+insistente, firme, que no cede) —no como una afirmación sobre qué género
+"debería" tener cada rasgo.
+
+RECOMENDACIÓN METODOLÓGICA Y RELACIÓN CON OTROS EJES
+--------------------------------------------------------
+El video recomienda, como en el resto del método OPS, empezar
+identificando casos extremos o "puros" —personajes muy marcadamente
+masculinos o femeninos en películas o medios— antes de intentar
+distinguir la variable en personas del medio del espectro, donde es mucho
+más difícil de precisar.
+
+También mencionan, sin desarrollarlo, dos conexiones: (1) cierta
+superposición con la dimensión de "amabilidad" (agreeableness) del
+modelo Big Five, y (2) una relación con la identidad sexual, la atracción
+y la orientación de cada persona, que dicen profundizar en un curso
+aparte ("Sora") no cubierto por este proyecto. Como hipótesis
+informal —y los propios presentadores insisten en que es informal, sin
+desarrollo matemático— sugieren que cuando las dos funciones Savior de
+una persona son ambas masculinas, esa persona tenderá a percibirse como
+más "masculina" en su personalidad global en general, sobre todo si la
+función masculina en juego es una función sensorial.
+
+LAS CUATRO MODALIDADES SENSORIALES
+----------------------------------------
+Más allá del eje masculino/femenino de las ocho funciones, el documento
+describe un sistema paralelo de cuatro "modalidades" sensoriales, cada
+una con su propio perfil de aprendizaje y memoria:
+
+- TESTER: conciencia situacional, sensible a vibraciones y olores, le
+  gusta moverse, recuerda los eventos de forma visual.
+- VISUAL: prefiere ver para aprender, convierte las historias en
+  imágenes mentales, sensible a la luz y al color.
+- AUDIO: prefiere escuchar para aprender, convierte el material escrito
+  en frases, sensible a los sonidos.
+- KINESTHETIC: conciencia espacial, del peso y del impulso, recuerda los
+  eventos ordenados en una línea de tiempo.
+
+Estas cuatro modalidades no se combinan al azar en cada persona: quedan
+determinadas por la combinación FF/FM/MF/MM de la función Sensory y la
+función Decisora Extrovertida, con dos modalidades dominantes y dos
+inferiores por combinación.
+
+LAS CUATRO COMBINACIONES: FF, FM, MF, MM
+---------------------------------------------
+Double Feminine (FF) — Sensory femenina + Decisor Extrovertido femenino.
+Modalidades dominantes: Tester y Visual; inferiores: Audio y Kinesthetic.
+El documento describe a este grupo como muy sensible a vibraciones,
+texturas y cambios en el entorno, con una concentración observada de
+bailarines y de personas que usan perfumes/olores de forma marcada. Los
+describe, en términos evolutivos especulativos del propio documento, como
+quienes primero detectarían vibraciones en el suelo, cambios de atmósfera
+o el olor del peligro en un contexto ancestral. Al tener Intuición
+masculina, tienden a recordar patrones pero olvidan la línea de tiempo de
+los eventos.
+
+Visual (FM) — Sensory femenina + Decisor Extrovertido masculino.
+Modalidades dominantes: Visual y Tester; inferiores: Kinesthetic y Audio.
+Les preocupa especialmente cómo se ve algo; el documento señala una
+concentración de maquilladores y diseñadores visuales en este grupo, y
+los ubica especulativamente como quienes notarían primero algo fuera de
+lugar o diseñarían pinturas de guerra para intimidar a otros grupos.
+Igual que el FF, con Intuición masculina tienden a recordar patrones
+pero olvidan la línea de tiempo.
+
+Audio (MF) — Sensory masculina + Decisor Extrovertido femenino.
+Modalidades dominantes: Audio y Kinesthetic; inferiores: Tester y
+Visual. Captan y recuerdan sonidos y palabras con facilidad; el documento
+menciona una concentración de músicos y comediantes, y los describe
+especulativamente como los más sensibles a sonidos en el entorno (el
+ejemplo dado es "sonidos en los arbustos"). Al tener Sensory masculina,
+tienden a recordar la línea de tiempo de los eventos pero olvidan los
+patrones —el patrón de memoria inverso al de los dos grupos anteriores.
+
+Double Masculine (MM) — Sensory masculina + Decisor Extrovertido
+masculino. Modalidades dominantes: Kinesthetic y Audio; inferiores:
+Visual y Tester. Aprenden mejor con conciencia espacial, peso e impulso;
+el documento señala una concentración de atletas de deportes extremos, y
+los describe especulativamente como quienes podrían lanzar con precisión
+un arma pesada hacia un objetivo en movimiento. Igual que el grupo Audio,
+recuerdan la línea de tiempo de los eventos pero olvidan los patrones.
+
+LÍMITES DE ESTE MATERIAL
+-----------------------------
+Todo el detalle de modalidades y combinaciones FF/FM/MF/MM proviene de un
+único documento de referencia (las definiciones oficiales del sitio), no
+de un video con desarrollo propio —salvo el marco general de
+"masculino/femenino", que sí tiene su propio video. Las asociaciones con
+profesiones (bailarines, maquilladores, músicos, atletas) y los ejemplos
+"evolutivos" (detectar peligro, lanzar una lanza) se presentan en el
+documento como observaciones descriptivas del propio material, sin ningún
+respaldo metodológico adicional citado ahí mismo; este capítulo las
+reporta como las presenta la fuente, sin adoptarlas como validadas. La
+relación con identidad sexual/orientación y con el modelo Big Five queda
+mencionada pero no desarrollada en ninguna de las dos fuentes usadas acá.

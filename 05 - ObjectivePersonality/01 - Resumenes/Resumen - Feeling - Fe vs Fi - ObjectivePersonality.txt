@@ -1,0 +1,23 @@
+RESUMEN: Feeling: Fe vs Fi
+Fuente: Objective Personality — https://www.youtube.com/watch?v=GX-2EZnUCII
+==============================================================
+
+NOTA METODOLÓGICA: este video no tiene subtítulos automáticos ni
+manuales disponibles en YouTube al momento de procesar esta fuente
+(verificado con "yt-dlp --list-subs"), por lo que no fue posible generar
+un resumen detallado de su contenido real siguiendo el método habitual
+de esta serie (lectura de subtítulos + parafraseo extenso en palabras
+propias). No se inventa contenido para rellenar este archivo.
+
+Por su título y su posición en la playlist (junto a otros videos
+comparativos del canal como "Thinking: Te vs Ti", ya procesado en esta
+misma serie), es razonable esperar que trate sobre las diferencias
+prácticas entre Fe y Fi en situaciones cotidianas (decisiones, valores,
+relaciones), siguiendo una estructura similar a la de "The Definitive
+Video: Ti vs. Te" del canal Type Cast Heroes ya resumido en otra fuente
+de este proyecto. Esto es solo una expectativa razonable basada en el
+patrón general del género, NO un resumen del contenido real de este
+video específico, que permanece desconocido.
+
+Pendiente de revisión manual si se necesita el contenido exacto — ver
+la URL arriba.

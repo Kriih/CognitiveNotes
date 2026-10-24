@@ -1,0 +1,88 @@
+PARTE 1 — CONCEPTOS
+Historia del modelo y crítica a los tests
+==============================================================
+
+Carl Gustav Jung, psiquiatra, escribió "Tipos Psicológicos" en 1921. En
+ese texto documentó patrones repetidos en cómo la gente percibe la
+realidad y toma decisiones —patrones que había notado tanto en sus
+pacientes como en mitos y relatos populares, a los que llamó
+arquetipos—. El término "funciones cognitivas", que hoy se usa para
+nombrar esos mismos patrones, no es de Jung: se popularizó recién en la
+década de 1990, casi setenta años después.
+
+Entre medio, unas dos décadas después de la publicación de Jung,
+Katharine Briggs y su hija Isabel Briggs Myers crearon, a partir de sus
+ideas, el test que hoy se conoce como MBTI (Myers-Briggs Type Indicator).
+El propio canal Type Cast Heroes marca una distancia crítica con una de
+las premisas originales de ese test: la idea, según explican, de que el
+tipo psicológico de una persona podría predecir cuál sería su carrera
+ideal. Las presentadoras rechazan explícitamente esa promesa —el video
+"Why MBTI tests are tricky, inaccurate and all-around bad...but why you
+should still take one anyway" dedica buena parte de su desarrollo a
+este punto—, aunque el título mismo del video ya deja ver que no
+proponen descartar el test, sino usarlo con más cautela de la que suele
+tener el público general.
+
+La advertencia central del canal sobre los tests tiene que ver con la
+distancia que separa hoy al MBTI del texto original de Jung. Al haber
+pasado un siglo, y al existir plataformas de test muy populares —el
+video menciona puntualmente a "16 personalities", sin recomendarla ni
+condenarla del todo— cuyas descripciones de cada tipo se alejaron
+todavía más del marco junguiano original, tomar un test y quedarse solo
+con la etiqueta de cuatro letras, sin investigar más, puede terminar
+alejando a alguien de un autoconocimiento genuino: si la persona no se
+reconoce en los estereotipos superficiales que describe esa plataforma,
+puede concluir erróneamente que "el tipo no le sirve", cuando el
+problema real está en la calidad de la fuente que consultó, no en el
+sistema en sí. El mismo video compara esta situación con la del
+eneagrama, donde sí sería costumbre, dentro de esa comunidad, investigar
+bastante más allá del resultado inicial de un test corto.
+
+De ahí salen las recomendaciones prácticas que ofrece el canal para
+quien quiera tomar un test de tipo con más criterio: hacerlo estando en
+el propio "estado por defecto" y no durante una crisis emocional o una
+etapa atípica de la vida, porque un momento puntual de estrés puede
+distorsionar bastante las respuestas; y preferir, si es posible, un test
+que muestre el porcentaje de uso de cada función por separado (mencionan
+"human metrics" como una opción, sin garantizar que sea perfecta) en vez
+de uno que solo entregue cuatro letras sin matices, porque esas cuatro
+letras solas no alcanzan para reconstruir con precisión la jerarquía
+real de funciones de una persona. Sobre esto último, un video aparte del
+mismo canal (que se retoma con más detalle en el bloque "Qué significa
+cada letra del MBTI" de este libro) explica un caso concreto de por qué
+importa este matiz: la letra J/P, tal como la diseñó originalmente Myers,
+describe específicamente cómo una persona interactúa con el mundo
+externo —con una función de juicio o una de percepción—, no
+necesariamente cuál es su función dominante en términos absolutos; leer
+mal esa letra puede cambiar por completo la jerarquía de funciones que
+se le atribuye a alguien, más que cualquier otra letra del código de
+cuatro letras.
+
+Por encima de cualquier recomendación puntual, la idea de fondo que
+repite el canal es que un test —cualquier test— debería ser un punto de
+partida para seguir investigando, no un punto de llegada. El mismo video
+sobre los límites de los tests cierra anunciando el propio proyecto de
+entrevistas de las presentadoras (retomado en detalle en el bloque sobre
+tipología y educación de este libro): un intento declarado de identificar
+el tipo real de una persona a partir de sus respuestas completas, no
+solo del resultado crudo de un test de cuatro letras.
+
+Por último, vale la pena aclarar una distinción de vocabulario que
+aparece de forma recurrente en el propio canal y que este libro también
+va a repetir varias veces: el modelo de las "cuatro posiciones
+conscientes" (dominante, auxiliar, terciaria, inferior) que estructura
+la mayor parte de este libro tampoco es de Jung ni de Myers, sino una
+elaboración posterior del analista junguiano John Beebe, con un
+antecedente importante en las observaciones de Marie-Louise von Franz
+sobre la función menos desarrollada de una persona. El propio canal es
+transparente sobre este punto —lo explica en su serie introductoria para
+principiantes— y aclara que otras escuelas de tipología usan nombres
+distintos para esas mismas cuatro posiciones; Type Cast Heroes eligió la
+terminología de Beebe ("hero", "parent", "child", "inferior") por
+preferencia propia, no porque sea la única posible. Ese modelo de las
+cuatro posiciones, y la terminología concreta que usa este canal para
+nombrarlas, es el tema del siguiente bloque de este libro.
+
+Fuentes: "Why MBTI tests are tricky, inaccurate and all-around bad...but
+why you should still take one anyway", "What is the Cognitive Stack
+(MBTI for Beginners)", "MBTI Break Down - J vs P".

@@ -1,0 +1,85 @@
+PARTE 1 — LO QUE ENTENDÍ SOBRE EL MODELO
+1. BREVE HISTORIA DEL MODELO: DE JUNG AL MBTI Y A LAS "OCHO FUNCIONES"
+==============================================================
+
+Una de las primeras cosas que tuve que ordenar en mi cabeza, antes de
+poder escribir nada de lo que sigue, fue entender que del consultorio de
+Jung a los videos de un canal de YouTube hay tres eslabones bien
+distintos. Me costó un poco al principio porque todo llega mezclado
+cuando uno se mete en tipología por internet — nadie te avisa dónde
+termina uno y empieza el siguiente. Así que me pareció importante
+separarlos acá, porque cada uno agregó algo que el anterior no tenía, y
+en el camino también fue perdiendo precisión clínica a cambio de
+volverse más accesible.
+
+EL PRIMER ESLABÓN: JUNG
+----------------------------
+En 1921 Jung publica "Tipos Psicológicos", del cual tomé como base
+"Descripción General de los Tipos". Ahí describe dos actitudes generales
+de la consciencia —extravertida, orientada por el objeto externo, e
+introvertida, orientada por el factor subjetivo— y cuatro funciones
+básicas que pueden combinarse con cualquiera de las dos: pensamiento,
+sentimiento, sensación e intuición. Es un texto clínico, nacido de años
+de observación de pacientes reales, no una teoría armada primero en el
+escritorio y aplicada después. Y acá viene lo que más me sorprendió
+cuando lo leí por primera vez: Jung nunca organiza estas ocho
+combinaciones en una jerarquía fija dentro de una misma persona.
+Describe ocho "tipos" relativamente completos, cada uno con su propia
+función dominante y su propio riesgo de desequilibrio si esa función se
+usa sin el contrapeso de su opuesta. Nada de dominante-auxiliar-
+terciaria-inferior. Eso vino después.
+
+EL SEGUNDO ESLABÓN: BRIGGS Y MYERS
+---------------------------------------
+La traducción práctica de esa teoría llega una generación después, de la
+mano de dos mujeres sin formación clínica formal: Katharine Cook Briggs
+y su hija Isabel Briggs Myers. Briggs había desarrollado por su cuenta
+un sistema propio de observación de personalidad antes de encontrarse
+con la obra de Jung; al leerlo, reconoció en su modelo una estructura
+mucho más sólida que la suya y dedicó buena parte de su vida a
+estudiarlo y difundirlo. Myers continuó ese trabajo y, durante la
+Segunda Guerra Mundial, desarrolló el instrumento que hoy lleva su
+nombre —el Indicador de Tipos Myers-Briggs (MBTI)— con un objetivo
+bien práctico: ayudar a que las personas, y en particular las mujeres
+que entraban por primera vez en masa al mundo laboral industrial,
+pudieran identificar qué tipo de trabajo se ajustaba mejor a su forma
+natural de funcionar. De ahí vienen las cuatro letras (E/I, S/N, T/F,
+J/P) que cualquiera reconoce hoy, aunque no haya leído una sola línea de
+Jung.
+
+EL TERCER ESLABÓN: LA COMUNIDAD DE TIPOLOGÍA
+-------------------------------------------------
+El paso que más me interesa para este libro es el más reciente y el
+menos formal de los tres: la elaboración, ya en el terreno de foros,
+blogs y finalmente canales de YouTube, del modelo de "ocho funciones
+cognitivas" ordenadas en una jerarquía fija dentro de cada tipo —
+dominante, auxiliar, terciaria e inferior, más cuatro funciones "de
+sombra" (de esto hablo en el próximo capítulo)—. Ese modelo, asociado
+sobre todo al psiquiatra junguiano John Beebe pero desarrollado y
+popularizado después por una comunidad mucho más amplia y anónima, es el
+que usa Skimmerlit y el que estructura, a su vez, la segunda parte de
+este libro. Me parece importante remarcarlo otra vez: cuando de acá en
+adelante use palabras como "función terciaria", "función crítica" o
+"punto ciego", esas son piezas de este tercer eslabón, no del texto
+original de Jung.
+
+POR QUÉ ME PARECE QUE IMPORTA LA CADENA COMPLETA
+------------------------------------------------------
+Skimmerlit mismo es, en cierto sentido, un ejemplo vivo de este tercer
+eslabón todavía en construcción. Su autor cuenta en un video de
+actualización que decidió reorientar su canal hacia la tipología después
+de comprobar, en su propia vida, que el marco le sirvió para mejorar
+amistades y relaciones de un modo que otro contenido no había logrado —
+y reconoce, sin demasiado rodeo, que también pesó una razón más
+pragmática: la tipología ya tenía una audiencia numerosa y activa en
+internet, en particular entre personas que se identifican como INFJ o
+INTP. Me gustó que lo dijera así de directo. Esa doble motivación —una
+genuina, otra de conveniencia— no invalida lo que el canal terminó
+produciendo, pero es un buen recordatorio, para mí, de que este tercer
+eslabón no es un cuerpo de conocimiento cerrado y validado: es una
+tradición todavía en obra, sostenida por entusiastas individuales que
+van agregando piezas, a veces con rigor y a veces sin él. Yo también
+heredo esa misma condición al escribir esto: uso el andamiaje que la
+comunidad de tipología construyó porque me resultó útil y porque
+organiza bien la experiencia, pero en ningún momento pretendo que tenga
+el mismo estatus que la observación clínica original de Jung.

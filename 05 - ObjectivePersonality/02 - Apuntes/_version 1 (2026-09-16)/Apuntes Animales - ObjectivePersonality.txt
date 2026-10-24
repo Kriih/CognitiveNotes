@@ -1,0 +1,248 @@
+APUNTES ANIMALES (Sleep, Consume, Blast, Play) — OBJECTIVE PERSONALITY
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado. Incluye Sleep/Consume/Blast/Play,
+Info Dominant vs Energy Dominant, y el "último animal" de cada persona.
+==============================================================
+
+[#1] Consume y Blast como "moneda" con dos caras opuestas
+"Consume y Blast son una 'moneda' con dos caras que no pueden coexistir en equilibrio perfecto: si una persona tiene mucho de uno, necesariamente le está 'robando' al otro."
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#2] Definición de Consume: Observer extravertido + Decider introvertido Savior
+Consume es la combinación de un Observer extravertido (Se o Ne) con un Decider introvertido (Ti o Fi) en cualquier orden, correspondiente a los tipos IP/EP estándar de Myers-Briggs.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#3] Advertencia: dominante+auxiliar como Saviors solo en la mitad de los casos
+Según su propio trabajo de tipado, la correspondencia automática entre "dominante y auxiliar" como las dos funciones Savior de un tipo IP/EP o IJ/EJ solo se cumple para aproximadamente la mitad de la población de esos tipos; la otra mitad tendría dominante y terciaria como sus dos Savior.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+Ver también: Apuntes Tipos - ObjectivePersonality.txt
+
+[#4] Definición de Blast: Decider extravertido + Observer introvertido Savior
+Blast es la combinación de un Decider extravertido Savior (Te o Fe) con un Observer introvertido Savior (Si o Ni), correspondiente a los tipos IJ/EJ estándar.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#5] Mecanismo de Consume: sobre-respetar información para uno mismo
+Consumir es la sensación de acumular, procesar y disfrutar información o experiencias nuevas en privado sin necesariamente compartirlas — ejemplo: quedar absorto en un libro o película y no querer contarlo todavía porque no se terminó de "consumir".
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#6] Ejemplo autobiográfico: grabar videos es un acto de Blast
+El presentador comenta, de forma auto-irónica, que grabar sus propios videos (compartir información ya conocida con la tribu) es en realidad un acto de Blast, no de Consume.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#7] Mecanismo de Blast: urgencia de transmitir información sin pulir
+Blast es tomar información ya conocida y sentir la urgencia de transmitirla rápidamente a la tribu, incluso de forma poco pulida, antes de terminar de "consumirla" para uno mismo — como leer pocas páginas de un libro y salir corriendo a contarlo con entusiasmo desbordado.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#8] Patrones de caricatura por desequilibrio crónico de Consume/Blast
+Exceso de Blast: investigar cinco minutos un tema y ya querer dar una clase de una hora sobre él. Exceso de Consume: aprender y perfeccionar en exceso sin nunca terminar de comunicarlo a nadie.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#9] Utilidad práctica de Consume/Blast como verificación cruzada
+Una vez sospechadas las funciones 1 y 2 del stack de alguien, observar si tiende a "consumir" o a "blastear" ese tipo de información sirve como verificación cruzada adicional del tipo.
+Fuente: Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+
+[#10] Hipótesis: estereotipo de INFJ/INTJ "loopers" podría ser patrón dominante+terciaria
+El estereotipo popular de INFJ/INTJ como tipos "misteriosos e introvertidos" atrapados en un ciclo depresivo ("loopers") podría explicarse, en parte, porque esas personas tienen Ni y Ti (ambas introvertidas) como sus dos funciones dominantes en vez de Ni+Fe — "freír un cable" entre las dos introvertidas en vez de pasar por la auxiliar extravertida. Aclaran que no niegan que puedan estar genuinamente deprimidas.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+Ver también: Apuntes Tipos - ObjectivePersonality.txt
+
+[#11] Sleep: ambas funciones dominantes introvertidas
+Sleep ocurre cuando las dos funciones dominantes de una persona son ambas introvertidas: patrón de preservar y procesar energía primero, y gastarla después.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#12] Play: ambas funciones dominantes extravertidas
+Play ocurre cuando las dos funciones dominantes son ambas extravertidas: gastar grandes cantidades de energía primero, y procesar/decidir qué hacer solo después de haberla gastado.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#13] Ejemplos de perfil Sleep dominante: Musk y Jobs
+Elon Musk y Steve Jobs como ejemplos de "Sleep dominante": introspectivos, orientados a procesar internamente antes de actuar, obsesionados con simplificar (autos, proyectos espaciales) en vez de probar mil cosas nuevas.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#14] Ejemplo de perfil Play dominante: Tony Robbins
+Tony Robbins como ejemplo de "Play dominante": capaz de dar un seminario de 50 horas gastando energía masiva de entrada, decidiendo qué hacer con lo vivido recién después.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#15] Todos pueden hacer las cuatro cosas; importa cuál se antepone crónicamente
+Nadie carece por completo de dormir/procesar, gastar energía, consumir o compartir; la pregunta relevante es cuál se antepone crónica e inconscientemente a costa de la otra.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#16] Gráfico propio: 16 tipos cruzados con Sleep/Play dan "32 tipos"
+El sitio web del canal tiene un gráfico que cruza los 16 tipos de Myers-Briggs con la variante Sleep/Play, generando un total de "32 tipos" resultantes.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+Ver también: Apuntes Tipos - ObjectivePersonality.txt
+
+[#17] No patologizar el patrón Sleep/Play de la mitad de la población
+Para la mitad de la población cuyas dos funciones Savior son ambas introvertidas o ambas extravertidas, el patrón Sleep/Play es simplemente su forma natural de ser; no hay que patologizarlo ni forzarlos al patrón mixto estándar.
+Fuente: Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+
+[#18] Importancia de identificar el "último animal": define los vacíos que deja
+El "último animal" (menos desarrollado) de una persona define los "voids" que deja en su entorno; con los años (en el orden de una década) esos vacíos se acumulan y generan una "tidal wave" de consecuencias visibles.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#19] Regla general: falta de Consume/Sleep = extravertido, patrón "hacer demasiado"
+Si a alguien le falta Consume o Sleep como último animal es extravertido, y su "crash" al final del ciclo se manifiesta como necesidad repentina de parar y tomarse tiempo para sí mismo.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#20] Regla general: falta de Blast/Play = introvertido, "ola" de activación
+Si a alguien le falta Blast o Play es introvertido, y su "ola" se manifiesta como necesidad repentina de activarse, salir, comunicar y ejecutar.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#21] Consume Last: nunca sentir que ya hay "suficiente" información nueva
+Consume Last implica no lograr sentir nunca que ya se tiene "suficiente" información o experiencia nueva, por más que objetivamente ya la haya — comparado con aferrarse a lo conocido ("Green Eggs and Ham": "no quiero probar nada nuevo, no quiero arriesgar lo que ya me funciona").
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#22] El problema real es el animal Savior sobre-activado, no el ausente
+El problema central no está en el animal "demonio" (el menos desarrollado) sino en el animal Savior cuando está sobre-activado: la sensación adictiva y casi compulsiva de "salvar el mundo" haciendo más de lo que ya se domina es lo que empuja a descuidar el polo opuesto.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#23] Blast Last: acumula información pero no logra coordinar a la tribu
+Las personas con Blast Last sí acumulan suficiente información, pero tienen dificultad genuina para lograr que esa información coordine a otros — no logran "poner a la tribu en la misma página" sin importar cuánto hablen (metáfora del plan militar repetido paso a paso).
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#24] Comparación fisiológica: Consume Last vs Blast Last
+Consume Last: el cuerpo transmite constantemente "todavía no alcanza, hay que seguir juntando" aunque objetivamente ya sea suficiente. Blast Last: la persona ya está lista para actuar pero el cuerpo no envía la señal de "avísales ahora" — como tener el estómago lleno sin que el cerebro registre la saciedad.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#25] Estándar mínimo de 40-60% de esfuerzo por animal
+El "universo" solo exige un estándar mínimo razonable (40-60% de esfuerzo) en cada animal; el problema real del "último animal" es un intento casi nulo por debajo de ese mínimo, no un simple desequilibrio relativo.
+Fuente: Resumen - Blast Last - ObjectivePersonality.txt
+
+[#26] Triangulación: deducir I/E por el tipo de "crash" al final de un ciclo
+Se puede deducir si alguien es introvertido o extravertido observando el tipo de colapso que sufre al final de un ciclo largo (año o década): último-animal Consume/Sleep = extravertido; último-animal Blast/Play = introvertido.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+
+[#27] Reacción de la tribu ante el ciclo del extravertido con último animal Consume/Sleep
+Durante el ciclo la tribu se preocupa ("van demasiado rápido, me preocupan"), y siente alivio genuino cuando la persona finalmente se detiene a descansar.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+
+[#28] Reacción de la tribu ante el ciclo del introvertido con último animal Blast/Play
+La tribu se queja de que "ojalá hicieran más" hasta que una crisis los obliga a activarse, y ahí siente alivio al verlos ponerse en marcha.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+
+[#29] Ejemplo autobiográfico: Dave descarta Sleep/Blast/Play Last y concluye Consume Last
+Dave aplica la triangulación a su propio caso: descarta Sleep Last porque lleva "20 años de videos" repitiendo lo mismo (Sleep presente); descarta Blast Last porque comparte activamente; descarta Play Last porque no es introvertido (se describe corriendo sin parar) — concluye que su animal ausente es Consume.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+
+[#30] Generalización: frase recurrente del entorno de alguien con Consume Last
+Cualquier persona con Consume Last, sin importar sus funciones cognitivas, recibirá el mismo comentario de su entorno cercano ("siempre están corriendo de un lado a otro haciendo lo mismo") sin que se hayan puesto de acuerdo — funciona como verificación cruzada.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+
+[#31] Método: descarte progresivo en vez de adivinar directamente
+El método consiste en observar el patrón desde varios ángulos (I/E primero, luego por descarte cuál animal está ausente) en vez de intentar adivinar directamente, lo cual habilita mayor predictibilidad.
+Fuente: Resumen - Consume Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#32] Técnica avanzada: diferenciar cuál "moneda" del medio es Savior cuando están equilibradas
+Cuando Consume y Blast (o Sleep y Play) aparecen relativamente equilibrados en el medio del perfil de una persona (en vez de un desequilibrio claro), hace falta una técnica más avanzada para determinar cuál es realmente el Savior.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#33] Señal de "sube o baja al final": entonación al cerrar una idea revela el Savior
+Si alguien tiene Blast como Savior, tenderá a "subir" ligeramente el tono/energía al cerrar una idea (agregando un comentario final extra) en vez de detenerse; si tiene Consume como Savior, tenderá a "bajar" el tono al cerrar, sin ese agregado — no depende del contenido literal sino del patrón de entonación, comparando a la persona consigo misma y con el patrón general de otros.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+
+[#34] Caso de aplicación: detectar el patrón en una entrevista real (Tim Ferriss)
+Un invitado de perfil marcadamente introvertido y calmado ("Sleep" evidente) fue "atrapado" al notar que su forma de hablar tendía a subir de tono justo al final de sus intervenciones en una entrevista con Tim Ferriss.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+
+[#35] La misma lógica de "sube o baja al final" aplicada a Sleep/Play: ejemplo Theo Von y Mike Rowe
+Aplicando la lógica a Sleep/Play cuando aparecen equilibrados, identificó a Theo Von y Mike Rowe como comparables en el patrón "Consume Play, Sleep Blast last": ante un comentario "Play" (broma, ocurrencia lúdica), tienden a "engancharlo" y devolverlo con energía más de una vez.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+
+[#36] Ejemplo autoirónico: Dave repite un punto ya dicho porque su Savior es Blast
+Comenta, en tono autoirónico, que está repitiendo un punto ya dicho antes en el video precisamente porque su propia función dominante es Blast, ilustrando en tiempo real el concepto que explica.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+
+[#37] Esta técnica es un "movimiento avanzado", útil solo para casos ambiguos del medio
+A diferencia de variables más "fáciles" como introvertido/extravertido u observador/decisor, esta técnica es útil específicamente para los casos donde las dos monedas de información o de energía de una persona aparecen relativamente equilibradas entre sí.
+Fuente: Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#38] Info/Energy Dominant no debe usarse como punto de partida al tipar
+Es una variable difícil de ver o probar directamente; se recomienda usarla solo al final del proceso como verificación cruzada para intentar invalidar una hipótesis de tipo ya construida. El orden recomendado para empezar es Observer/Decider e Introvertido/Extravertido, con base matemática más clara.
+Fuente: Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+Ver también: Apuntes Tipos - ObjectivePersonality.txt, Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#39] Info Dominant: Consume y Blast equilibrados (~60/40) en el medio
+Permite absorber información nueva con facilidad y también compartirla sin dificultad, generando conversaciones fluidas en ambos sentidos (ejemplo: formato podcast de horas sin necesidad de levantarse o escapar).
+Fuente: Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+
+[#40] Energy Dominant: Sleep y Play equilibrados en el medio, Consume/Blast en los extremos
+Ejemplo Elon Musk: tiene más información que el "Info Dominant" promedio pero necesita "romper el estado" constantemente (broma, siesta, resolver algo) porque sostener una conversación puramente informativa activa su cuarta función/animal (Blast), lo cual se vuelve insostenible. Shaquille O'Neal mencionado como otro ejemplo de perfil Energy Dominant.
+Fuente: Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+
+[#41] Ejemplo anecdótico (no probatorio): Sleep Savior descansa antes de la tarea, Play Savior descansa después
+Perfiles Energy Dominant con Sleep como Savior en el medio prefieren descansar/procesar antes de una tarea agotadora (ej. siesta antes de ir al supermercado); los que tienen Play como Savior en el medio prefieren hacer la tarea primero y descansar después.
+Fuente: Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+
+[#42] Método personal: usar Info/Energy Dominant al final para invalidar la propia hipótesis, no confirmarla
+Primero determina I/E, luego el "último animal" por descarte progresivo, y solo al final usa Info/Energy Dominant como intento deliberado de invalidar esa conclusión, buscando activamente contraejemplos — adoptado conscientemente porque, estadísticamente, cualquier persona tiene alta probabilidad de estar convencida de la moneda equivocada la mitad de las veces.
+Fuente: Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#43] Play Last: perfil "que parece normal", con Sleep y Consume dominantes (Sleep doblemente activado)
+Personas muy conscientes de su propio mundo interno — saben bien qué quieren, qué les gusta, y tienen siempre un plan personal en mente.
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+
+[#44] Mecanismo de Play ausente: interrupciones externas se sienten como intrusión negativa
+Comparado con el estado de concentración profunda interrumpido bruscamente por algo externo molesto (el teléfono, alguien tocando la puerta); quien tiene Play como último animal vive mayormente en ese estado interno concentrado y percibe la energía "de juego" de la tribu como intrusión la mayor parte del tiempo, aunque existe también la versión positiva (cuando la propuesta externa sí mejora su vida).
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+
+[#45] Esta reacción es predisposición "casi química", no un juicio moral ni una elección consciente
+Lo que a una persona le resulta molesto puede resultarle maravilloso a otra; no hay que interpretarlo como un juicio de valor sobre la interacción en sí.
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+
+[#46] Consejo metodológico: hace falta ~un mes de observación para detectar Play Last
+No se puede identificar en una sola interacción; ejemplo: la persona acepta con naturalidad buscar a alguien al aeropuerto, y luego simplemente no se presenta porque "se le pasó" o "se perdió pensando en otra cosa", sin mala intención — distinto del patrón de Blast Last, que directamente "desaparece" sin avisar cuando no quiere hacer algo.
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#47] Principio metodológico: no tipar por un incidente puntual, mantenerse "fuera de la historia"
+No hay que tipar a alguien basándose en un incidente puntual ("me plantó en el aeropuerto, por lo tanto es tal cosa"), sino observar el patrón completo a lo largo del tiempo como un investigador — "como un científico que estudia ranas sin ser él mismo una rana atrapada en el drama emocional del momento".
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#48] Los cuatro patrones típicos de "último animal" resumidos
+Blast Last: nunca se siente listo para compartir información conocida, rechazo casi genético a compartir lo que sabe. Consume Last: comparte todo compulsivamente sin poder priorizar, resultando abrumador escucharlo. Sleep Last: hace muchas preguntas repetitivas en energía extravertida sin llegar a "descargar" su información conocida. Play Last: se pierde en su concentración interna y falla en comprometerse con actividades externas de energía compartida.
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+
+[#49] Recomendación de aprendizaje: conocer el propio tipo primero, luego meses de práctica con casos reales
+No basta con mirar videos de YouTube; hace falta conocer con certeza el propio tipo, y luego pasar meses revisando casos reales (amigos, familiares, el archivo de celebridades del canal) hasta que los patrones "encajen" de forma intuitiva.
+Fuente: Resumen - Play Last - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#50] Sleep Last: desconexión interna, aunque la función introvertida sea Savior
+Incluso con una función introvertida (di/oi) como Savior, las funciones "sleep" no logran comunicarse bien entre sí internamente — desconexión con el propio "yo interno" y su información ya conocida sobre sí misma.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+
+[#51] Distinción: Consume Last y "doble blast/consume last" sí tienen Sleep presente; Sleep Last no
+Alguien "consume last" (perfeccionista, nunca listo) o el patrón opuesto ("doble blast/consume", siempre listo, salta a la acción) sí tienen Sleep presente y accesible; lo distinto de Sleep Last es que falta directamente la capacidad de "descargar" internamente su propia información conocida, identidad y camino personal.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+
+[#52] Ejemplo distintivo: preguntas repetidas indefinidamente aunque ya se respondieron
+Alguien con Sleep Last hace las mismas preguntas una y otra vez, incluso tras recibir respuesta clara, porque esa respuesta nunca termina de "descargarse" o asentarse internamente — incluso preguntas que solo la propia persona podría responder (qué auto comprar, si ir a una cita), como forma de "hablar con su mundo interno" preguntando a otros en voz alta.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+
+[#53] Ejemplo autobiográfico: Consume Last como "rueda mecánica" que gira 10.000 veces afuera por 1 adentro
+El proceso de un extravertido con Consume Last: necesita girar "diez mil veces" hacia afuera (hablando, compartiendo, jugando) para lograr que el mundo interno gire apenas "una vez" — proporción brutal y agotadora pero necesaria; no se puede saltar abruptamente al extremo opuesto, hace falta permanecer un tiempo en el medio del proceso.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+
+[#54] Patrón de colapso de Sleep Last: necesidad extrema de dormir cada mes o dos
+Suele manifestarse como necesidad extrema de dormir (varios días seguidos tras privación de sueño); observación personal (no estadística rigurosa) de que quienes funcionan bien con muy pocas horas de sueño (4-5) suelen coincidir con este patrón.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+
+[#55] Consejo práctico: es legítimo "procesar en voz alta" con otros, no forzar introspección silenciosa
+Aislarse en silencio para conectar con el mundo interno no funciona bien en la práctica; es legítimo que la persona "procese en voz alta" hablando con otros, aunque desgaste al entorno con preguntas repetidas, porque sí genera avances graduales reales. Si solo logra sostener 2-5 minutos de introspección silenciosa, no forzarse a más — aprovechar esas ventanas pequeñas cuando aparecen.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+Ver también: Apuntes Crecimiento Personal - ObjectivePersonality.txt
+
+[#56] Este tipo de crecimiento exige décadas, conectado con el "viaje del héroe"
+Cierra relacionando el proceso de maduración de Sleep Last con el proceso general de maduración descrito en la serie del viaje del héroe.
+Fuente: Resumen - Sleep Last - ObjectivePersonality.txt
+Ver también: Apuntes Crecimiento Personal - ObjectivePersonality.txt
+
+[#57] Los "animales" resultan más fáciles de rastrear en la práctica que las funciones puras
+Introducidos como la capa siguiente de complejidad tras Saviors/Demons, resultante de combinar las funciones Savior de cada persona.
+Fuente: Resumen - Website Walkthrough - ObjectivePersonality.txt

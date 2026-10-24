@@ -1,0 +1,134 @@
+PAUTA DE APUNTES — PLANTILLA GENÉRICA
+Proyecto: apuntes crudos extraídos de los resúmenes de [CANAL],
+organizados por función cognitiva (más un archivo de conceptos generales)
+Versión: 1.0 — 2026-09-11
+
+CÓMO USAR ESTA PLANTILLA
+----------------------------
+Este archivo es la versión genérica de la pauta ya usada para Skimmerlit
+(ver "../03 - Skimmerlit/02 - Apuntes/Pauta de apuntes.txt" para un
+ejemplo ya completado). Para una fuente nueva: copiar este archivo a
+"0N - [CANAL]/02 - Apuntes/Pauta de apuntes.txt", reemplazar cada
+"[CANAL]" por el nombre real de la fuente, ajustar la cantidad de
+resúmenes si se conoce de antemano, y borrar esta sección de "cómo usar".
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Esta carpeta ("02 - Apuntes") es distinta de "03 - Funciones Cognitivas":
+ahí se escriben documentos ya elaborados y redactados (con narración,
+contraste de posiciones, cita de Jung, etc.). Acá, en cambio, se guardan
+APUNTES CRUDOS: extractos puntuales de cada resumen de [CANAL], casi sin
+elaborar, organizados por función, para que sirvan de materia prima
+consultable más adelante (para escribir, revisar, ampliar los documentos
+de la otra carpeta, o cualquier otro uso). Un apunte no interpreta ni
+conecta con Jung — solo registra qué dice el resumen y de dónde salió.
+
+QUÉ ARCHIVOS HAY EN ESTA CARPETA
+-------------------------------------
+- "Apuntes Ti - [CANAL].txt", "Apuntes Te - [CANAL].txt", "Apuntes Fi -
+  [CANAL].txt", "Apuntes Fe - [CANAL].txt", "Apuntes Si - [CANAL].txt",
+  "Apuntes Se - [CANAL].txt", "Apuntes Ni - [CANAL].txt", "Apuntes Ne -
+  [CANAL].txt": un archivo por función.
+- "Conceptos e ideas - [CANAL].txt": todo lo que no corresponde a una
+  sola función (ver criterio de clasificación más abajo).
+- "_orden_procesamiento.txt": lista fija (orden alfabético, o el que
+  convenga a la fuente) de los resúmenes de la carpeta "../01 -
+  Resumenes", usada para saber qué ya se procesó y qué falta. No es un
+  apunte, es control de avance.
+- "_progreso.txt": registro de hasta qué archivo de la lista se llegó,
+  para poder retomar el trabajo en cualquier momento sin repetir ni
+  saltear resúmenes.
+
+PROCESO, PASO A PASO
+-------------------------
+1. Ir a "_orden_procesamiento.txt" y tomar el siguiente bloque de
+   resúmenes sin procesar (de a 5, salvo que el usuario pida otra
+   cantidad).
+2. Leer cada resumen completo.
+3. Por cada idea, observación o patrón puntual que el resumen atribuya a
+   una función cognitiva específica (Ti, Te, Fi, Fe, Si, Se, Ni o Ne),
+   agregar una entrada nueva al final del archivo de apuntes de esa
+   función, siguiendo el formato de la sección "FORMATO DE CADA ENTRADA".
+4. Un mismo resumen puede generar varias entradas (una por cada idea
+   separable), y puede repartirse entre varios archivos si toca varias
+   funciones.
+5. Al terminar el bloque, actualizar "_progreso.txt" con el nombre del
+   último resumen procesado.
+6. Avisar al usuario qué se procesó y preguntar si continuar con el
+   siguiente bloque (salvo que ya haya pedido seguir de forma automática).
+
+CRITERIO DE CLASIFICACIÓN (a qué archivo va cada idea)
+-----------------------------------------------------------
+a) Si la idea describe el mecanismo, uso, o manifestación de UNA sola
+   función (aunque se ilustre con un tipo concreto, p. ej. "así se ve Ti
+   en un INTP") → va al apunte de esa función.
+
+b) Si la idea compara o relaciona explícitamente DOS funciones entre sí
+   (p. ej. "a diferencia de Ti, Fi busca..."; "Se y Ni funcionan juntas
+   así en el ISTP") → se agrega UNA entrada en cada uno de los dos
+   archivos de función involucrados (duplicada), aclarando en la propia
+   entrada que es una comparación y contra qué función se compara.
+
+c) Si la idea es sobre la RELACIÓN ENTRE DOS TIPOS (mistypes, parejas de
+   tipo/sombra, cómo se llevan dos tipos, quién concuerda con quién) sin
+   que el foco esté en una función puntual → va a "Conceptos e ideas -
+   [CANAL].txt".
+
+d) Si la idea es un patrón GENERAL del sistema (metodología de la fuente,
+   crítica al MBTI o a un test, historia del MBTI, terminología propia
+   de la fuente como "función crítica"/"tipo fantasma"/"tipo sombra", o
+   cualquier observación que no se reduzca limpiamente a una función) →
+   también va a "Conceptos e ideas - [CANAL].txt".
+
+e) Si una idea podría ir tanto a una función como a "Conceptos e ideas"
+   (por ejemplo, describe un mecanismo de una función PERO el punto
+   central del resumen es la relación entre dos tipos), agregarla en
+   AMBOS lugares, con una nota cruzada (ver formato).
+
+FORMATO DE CADA ENTRADA
+----------------------------
+Cada entrada sigue esta estructura mínima:
+
+  [#N] Tema breve (3-8 palabras)
+  "Cita o paráfrasis cercana tomada directamente del resumen de [CANAL]"
+  — o, si no hay una frase citable puntual, una síntesis muy breve de la
+  idea en una o dos líneas.
+  Fuente: Resumen - <Título exacto> - [CANAL].txt
+
+- El número [#N] es correlativo DENTRO de cada archivo (Apuntes Ti
+  empieza en #1, Apuntes Te empieza en #1, etc. — son numeraciones
+  independientes por archivo).
+- "Tema breve" ayuda a escanear el archivo rápido sin leer cada entrada.
+- La cita puede ser textual (entre comillas, tomada del resumen) o una
+  paráfrasis muy breve si el resumen no tiene una frase suelta que se
+  pueda citar limpiamente — en ambos casos debe quedar claro que es lo
+  que DICE EL RESUMEN, no una interpretación nueva.
+- La línea "Fuente" es obligatoria siempre, con el nombre exacto del
+  archivo de resumen tal como aparece en la carpeta "../01 - Resumenes".
+- Si la entrada es una comparación entre dos funciones (criterio b) o
+  aparece duplicada en "Conceptos e ideas" (criterio e), agregar una
+  línea extra: "Ver también: Apuntes <Función> - [CANAL].txt" o "Ver
+  también: Conceptos e ideas - [CANAL].txt", según corresponda.
+
+QUÉ NO HACER
+------------
+- No interpretar ni conectar con Jung en esta carpeta — eso es trabajo de
+  la carpeta "03 - Funciones Cognitivas", no de esta.
+- No resumir el video/artículo entero de nuevo (eso ya existe en "01 -
+  Resumenes"): acá se extraen ideas puntuales y atómicas, no el resumen
+  completo.
+- No aplicar la "regla de tres" (o el criterio equivalente de la fuente
+  para distinguir un patrón validado de una observación aislada) para
+  filtrar qué se anota: en esta etapa se anota TODO lo que aparezca, sin
+  evaluar si es un patrón validado — ese filtro se aplica después, al
+  usar estos apuntes para escribir algo más elaborado, no acá.
+- No adoptar el tono hostil o deshumanizante de material marcado con
+  AVISO DE CONTENIDO en su resumen original: se puede anotar el mecanismo
+  funcional descrito, pero sin el encuadre moralizante (igual que en la
+  pauta de la otra carpeta).
+- No dejar una entrada sin su línea de "Fuente".
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-11: versión inicial (plantilla genérica, derivada de la pauta
+  ya usada para Skimmerlit).

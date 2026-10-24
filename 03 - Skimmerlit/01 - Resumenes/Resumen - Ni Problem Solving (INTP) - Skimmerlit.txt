@@ -1,0 +1,92 @@
+RESUMEN DE VIDEO (no es transcripción literal)
+================================================
+Título: "Ni Problem Solving (INTP)"
+Canal: Skimmerlit
+Duración: ~32 min 53 s (1973 s)
+Playlist: posición #54 de la serie sobre funciones cognitivas
+
+NOTA METODOLÓGICA
+-----------------
+Resumen/paráfrasis, no transcripción palabra por palabra. Sin contenido
+hostil relevante; es uno de los videos más técnicos y extensos de la serie
+sobre la diferencia entre Si y Ni.
+
+CONTEXTO / TONO
+----------------
+Banter de canal habitual. El autor atribuye el disparador del video a la
+explicación de un espectador que finalmente le hizo "hacer clic" la
+diferencia entre ambas funciones.
+
+IDEA CENTRAL DEL VIDEO
+------------------------
+Si (Sensación Introvertida) resuelve problemas nuevos aplicándoles
+soluciones que ya funcionaron en el pasado (una especie de "promedio"
+estadístico de lo que suele funcionar); Ni (Intuición Introvertida) trata
+cada problema nuevo como genuinamente nuevo, dedicando más tiempo a
+encontrar una solución específica para ese caso puntual —lo que la vuelve
+más lenta, pero con mucho mayor margen de acierto o de error extremo.
+
+DESARROLLO DE LA IDEA
+------------------------
+1. Corrige la imagen de Si como algo "estático": la describe en cambio
+   como una función siempre en movimiento, pero que avanza aplicando
+   defensas ya probadas a problemas nuevos, en vez de diseñar una solución
+   original para cada uno. Da el ejemplo (hipotético, de ciencia ficción)
+   de responder a una amenaza completamente nueva con más de la misma
+   solución que funcionó antes, en vez de diseñar algo distinto.
+
+2. Explica por qué eso no es necesariamente malo: durante la mayor parte de
+   la historia humana, según el autor, ese enfoque "promedio" habría sido
+   más eficiente que inventar soluciones nuevas todo el tiempo, lo cual
+   explicaría por qué Si sería, según su experiencia, la función más común
+   estadísticamente.
+
+3. Corrige el ejemplo popular de "la flor" para explicar Si vs. Ni
+   (Si mira las partes, Ni mira el todo): lo considera parcialmente
+   incorrecto, y propone en cambio que Si va de lo específico a lo general
+   (cataloga detalles hasta poder generalizar y dejar de pensar en el
+   tema), mientras que Ni va de lo general a lo específico (percibe el
+   conjunto primero y luego entra en detalle sobre ese caso puntual).
+
+4. Da un ejemplo comparativo (piezas de un auto desarmadas en un garaje):
+   un tipo Si concluiría correctamente pero de forma genérica ("son partes
+   de un auto"); un tipo Ni tardaría más pero llegaría a una conclusión más
+   específica y útil en ciertos contextos ("son partes de un auto
+   preparado para ir muy rápido").
+
+5. Argumenta que Ni no es "magia": funciona de forma tan automática e
+   inconsciente como Si, solo que con más demora, porque cada solución se
+   arma desde cero en vez de recuperarse de un patrón ya guardado — la
+   sensación de "genialidad repentina" sería solo un efecto de esa demora,
+   no evidencia de un proceso distinto.
+
+6. Extiende la comparación a los resultados: Si tendería a acertar de forma
+   consistente pero moderada (rara vez falla del todo, rara vez acierta de
+   forma extraordinaria); Ni tendería a resultados más extremos en ambas
+   direcciones (aciertos excepcionales o errores muy grandes), porque no
+   tiene el "colchón" de una solución promedio a la cual recurrir si la
+   solución específica falla.
+
+7. Aplica la misma lógica a la memoria: en Si, la información se archiva
+   dentro de un patrón general y deja de requerir atención consciente una
+   vez integrada; en Ni, algo permanece "activo" en la memoria
+   específicamente mientras el problema que representa siga sin resolverse,
+   y se "suelta" recién cuando se llega a una solución o conclusión sobre
+   ese caso puntual.
+
+CIERRE DEL VIDEO
+------------------
+Cierra reconociendo que esto no es un análisis completo ni definitivo, y
+proponiendo revisar el tema de la memoria con más profundidad en otro
+momento. Cierra con el pedido habitual de like/suscripción.
+
+RELACIÓN CON TU MATERIAL DE JUNG
+-----------------------------------
+La descripción de Ni como una función que percibe "el trasfondo" de una
+situación y arma una imagen nueva y específica en vez de aplicar un patrón
+ya conocido conecta con la Parte 2 del libro que armamos: Jung describe la
+intuición introvertida como un proceso activo que "percibe la imagen
+interior" detrás de un fenómeno, no una simple observación pasiva, y señala
+que esta función, cuando funciona bien, puede tener un poder casi
+"profético" para anticipar posibilidades —coherente con la idea del video
+de que Ni, cuando acierta, acierta de forma extraordinaria—.

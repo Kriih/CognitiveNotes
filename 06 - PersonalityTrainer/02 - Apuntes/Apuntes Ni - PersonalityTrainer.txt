@@ -1,0 +1,30 @@
+APUNTES Ni (Intuición Introvertida) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Ni definida en el contexto de "NT Sleep"
+"Ni (función organizadora de ideas y conceptos personales, memoria de patrones, orientada a planificar el futuro construyendo sobre ideas ya existentes, sistemas abstractos, foco de interés acotado)."
+Fuente: Resumen - INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep - PersonalityTrainer.txt
+
+[#2] Ni definida en el contexto de "NF Sleep"
+"Ni (organizar ideas y conceptos personales, memoria de patrones, planificación a futuro, rechazo de lo nuevo en favor de lo ya conocido, construcción de sistemas abstractos, foco de interés acotado)."
+Fuente: Resumen - INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep - PersonalityTrainer.txt
+
+[#3] Ni: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en INJ (INTJ/INFJ); inferior (demonio) en ESTP y ESFP; función "del medio" en ISFP, ISTP, ENTJ y ENFJ. Definida como función perceptiva (Observer) que organiza patrones y conceptos abstractos ya conocidos, usada para planificación singular a largo plazo.
+Fuente: Resumen - Introverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#4] Polaridad masculina/femenina de Ni
+La masculina es más sólida, confiada y con mejor memoria de patrones, pero más rígida al planificar a largo plazo; la femenina es más insegura y olvidadiza en cuanto a memoria de patrones, pero más flexible.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Comparación Ni/Se: sobre-usar Ni puede generar más caos, no menos
+(Comparación explícita con Se.) Sobre-usar Ni (INFJ, INTJ), en un intento de prevenir el caos futuro, puede terminar generando más caos, porque el foco excesivo en un solo plan ignora pequeños detalles sensoriales que pueden hacerlo fallar. Da dos ejemplos hipotéticos extendidos: ignorar noticias de un conflicto bélico inminente por estar absorto en un plan de negocio; y descuidar tareas domésticas básicas por estar absorto en avanzar el propio plan. Sub-usar Ni (ESTP, ESFP) lleva a cometer los mismos errores repetidamente sin darse cuenta de que ya se vivieron antes.
+Ver también: Apuntes Se - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Tipos que mantienen Ni relativamente equilibrada con Se
+ENFJ, ENTJ, ISFP e ISTP mantienen Ni relativamente equilibrada (~60/40) con Se en el medio de su stack, revisando constantemente sus planes contra la realidad sensorial.
+Fuente: Resumen - Introverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt

@@ -1,0 +1,306 @@
+PAUTA DE REDACCIÓN — PLANTILLA GENÉRICA
+Proyecto: las 8 funciones cognitivas en sus 4 posiciones, a partir de
+TypeCastHeroes
+Fuente primaria: carpeta "../01 - Resumenes" (resúmenes de TypeCastHeroes, ya
+resumidos y no transcritos literalmente)
+Fuente secundaria: el libro-PDF de Jung armado en
+"../../01 - Edicion Comentada de Jung/" ("Los Tipos Psicológicos de Jung
+- Edición comentada.pdf" y su pauta)
+Versión: 1.0 — 2026-09-11
+
+CÓMO USAR ESTA PLANTILLA
+----------------------------
+Este archivo es la versión genérica de la pauta ya usada para Skimmerlit
+(ver "../03 - Skimmerlit/03 - Funciones Cognitivas/Pauta de
+redaccion.txt" para un ejemplo ya completado, incluido su historial de
+ocho revisiones). Para una fuente nueva: copiar este archivo a
+"0N - TypeCastHeroes/03 - Funciones Cognitivas/Pauta de redaccion.txt",
+reemplazar cada "TypeCastHeroes" por el nombre real de la fuente, ajustar la
+sección "ACLARACIÓN IMPORTANTE SOBRE LAS FUENTES" con el método y las
+limitaciones propias de esa fuente (no todas las fuentes van a tener,
+por ejemplo, una "regla de tres" propia — describir la que corresponda,
+o su ausencia), y borrar esta sección de "cómo usar".
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Este documento define el criterio para escribir, de forma acertada y
+honesta sobre sus límites, un documento por cada una de las 8 funciones
+cognitivas (Te, Ti, Fe, Fi, Se, Si, Ne, Ni), mostrando cómo cambia cada
+función según la posición que ocupa en la estructura de un tipo
+(dominante, auxiliar, terciaria, inferior) y contrastando esas cuatro
+versiones entre sí. Es editable: si conviene cambiar el enfoque, el
+orden, el tono, o agregar/quitar un eje de análisis, editar este archivo
+y regenerar los documentos con la nueva pauta.
+
+ACLARACIÓN IMPORTANTE SOBRE LAS FUENTES
+------------------------------------------
+Antes de todo, hay que ser honesto sobre qué es cada fuente:
+
+1. El texto de Jung ("Descripción General de los Tipos") describe la
+   actitud general (extraversión/introversión) y, de forma más breve, los
+   tipos función por función, pero NO usa el modelo de "8 funciones en 4
+   posiciones conscientes" tal como se popularizó después. Ese modelo de
+   pila de funciones (dominante-auxiliar-terciaria-inferior, más las 4
+   funciones "sombra") es una elaboración posterior de Isabel Myers y,
+   sobre todo, de teóricos como John Beebe — no aparece así en el Jung
+   original. Cuando algo venga de Jung, se debe decir explícitamente.
+
+2. Type Cast Heroes (https://www.youtube.com/@TypeCastHeroes) está
+   llevado por dos presentadoras, Jessie (ENFP) y Amanda (INFJ), no por
+   una sola persona como Skimmerlit. Es un canal mucho más planificado y
+   sistemático: cada posición de cada función tiene su propio video
+   dedicado, cubriendo siempre a los dos tipos que la comparten en esa
+   posición (además de videos "Hero/Parent/Child/Inferior" por
+   posición, hay videos de función en general y videos de comparación
+   directa entre dos funciones, "The Definitive Video"). El canal usa su
+   propia terminología para las 4 posiciones: Hero = dominante, Parent =
+   auxiliar, Child = terciaria, Inferior = inferior.
+   El canal NO declara un método propio equivalente a la "regla de tres"
+   de Skimmerlit (un umbral explícito para distinguir patrón de
+   anécdota). El estándar de honestidad que aplica este documento en su
+   lugar: si un rasgo aparece en un solo video, se marca como
+   observación de ese video puntual, no como "así es esta función"; si
+   coincide entre varios videos independientes (por ejemplo, el mismo
+   mecanismo en el video de posición "Hero" y en el video de "Comparing
+   the Functions" o "The Definitive Video" correspondiente), se puede
+   presentar con algo más de confianza, siempre como observación externa
+   a la disciplina académica, no como estudio validado.
+
+3. Si la fuente incluye material que encuadra a un tipo entero como
+   manipulador, deshumanizante, etc. (usar un criterio equivalente al
+   "AVISO DE CONTENIDO" ya usado para Skimmerlit), extraer únicamente el
+   mecanismo funcional que pueda tener valor descriptivo y descartar el
+   marco moralizante o el encuadre de "este tipo es así". Ninguna función
+   ni ningún tipo se describe aquí como inherentemente bueno, malo,
+   manipulador o defectuoso.
+
+ESTRUCTURA DE CADA DOCUMENTO DE FUNCIÓN
+-------------------------------------------
+Se escribe un documento por cada una de las 8 funciones. Cada uno sigue
+esta estructura fija:
+
+1. DEFINICIÓN DE LA FUNCIÓN
+   Qué tipo de información procesa (percepción o juicio), su orientación
+   (extravertida o introvertida) y una definición breve tomada del
+   glosario del libro de Jung cuando exista equivalencia razonable
+   (aclarando siempre que la nomenclatura de 8 funciones es posterior a
+   Jung).
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+   Este es el eje central del documento. Antes de escribir esta sección
+   para cualquier función, leer "Las 4 posiciones - que implica cada
+   una.txt" (en esta misma carpeta): ahí se define, en general, qué
+   significa que UNA función cualquiera sea dominante, auxiliar,
+   terciaria o inferior. Esta sección del documento de función debe
+   APLICAR ese marco al caso concreto de la función que se está
+   describiendo, no solo repetir "qué tipos la tienen ahí + un ejemplo".
+   Para cada una de las 4 posiciones, desarrollar explícitamente las
+   cinco dimensiones del archivo base:
+     1) grado de consciencia y control,
+     2) momento de desarrollo en la vida,
+     3) relación con la identidad del sujeto,
+     4) cómo se siente usarla (esfuerzo vs. naturalidad),
+     5) riesgo característico de esa posición,
+   y recién después sumar qué tipos la tienen ahí y los ejemplos
+   concretos de TypeCastHeroes (ver punto 3 sobre cómo buscarlos: varios por
+   posición, no uno solo). Es decir, cada una de las 4 sub-secciones
+   (dominante, auxiliar, terciaria, inferior) debe explicar primero QUÉ
+   IMPLICA ESTRUCTURALMENTE tener la función ahí, y luego ilustrarlo con
+   el tipo y las fuentes — no al revés.
+   Se cierra esta sección con un contraste explícito, uno al lado del
+   otro, de las 4 versiones: qué tienen en común (siguen siendo "la
+   misma función": mismo tipo de información) y qué las diferencia en
+   cada una de las cinco dimensiones (no solo en general).
+
+3. EJEMPLOS DEL MATERIAL DE TypeCastHeroes
+   No alcanza con un solo ejemplo por función. Antes de escribir el
+   documento, buscar en la carpeta "../01 - Resumenes" TODOS los
+   resúmenes relevantes para esa función (no solo los que tienen "Te",
+   "Fi", etc. en el nombre — también buscar por los tipos correspondientes
+   a cada posición, ej. para Ne: ENFP, ENTP, INFP, INTP, ESTJ, ESFJ, ISTJ,
+   ISFJ, y por palabras clave del mecanismo como "posibilidad",
+   "posibilidades"). De esa búsqueda, seleccionar varios videos/artículos
+   por función (idealmente 2 o más por posición cuando existan, no uno
+   solo), priorizando así:
+     1) el más directamente dedicado a esa función o posición específica
+        (si existe uno, va primero y es la base principal),
+     2) luego los que tratan el tipo correspondiente y mencionan el
+        mecanismo de forma clara aunque no sea el tema central,
+     3) recién si no hay más opciones, uno donde el patrón aparece solo
+        de forma tangencial (marcarlo como tal).
+   Esto es así para las 4 posiciones, no solo para la dominante: cuantas
+   más fuentes independientes respalden una posición, con más confianza
+   se puede describir. Si después de una búsqueda real solo aparece una
+   fuente o ninguna para una posición, se declara así explícitamente en
+   la sección 4 (Límites) — pero primero hay que buscar de verdad, no
+   conformarse con el primer resultado.
+
+4. LÍMITES DE ESTE MATERIAL
+   Recordatorio breve (2-3 frases) de qué tipo de fuente es TypeCastHeroes (ver
+   punto 2 de "Aclaración importante sobre las fuentes" arriba) y de que
+   la variación individual dentro de un mismo tipo puede ser grande.
+   Incluir aquí, explícitamente, qué posiciones quedaron con poco o
+   ningún respaldo directo pese a la búsqueda ampliada del punto 3.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+   Esta sección va directo a la fuente: abrir el archivo "Jung -
+   Descripcion general de los tipos (texto original).txt" (carpeta
+   "../../00 - Fuente Original de Jung/") y localizar el apartado
+   correspondiente a esa función. El índice del propio texto ya divide el
+   material exactamente en 8 apartados con esta estructura:
+     Bajo "EL TIPO EXTRAVERTIDO": Te, Fe, Se, Ne
+     Bajo "EL TIPO INTROVERTIDO": Ti, Fi, Si, Ni
+   cada uno bajo un encabezado del estilo "El Tipo de Pensamiento
+   Extravertido", "El Tipo Intuitivo Introvertido", etc. Buscar ese
+   encabezado y citar/parafrasear el contenido real de esos párrafos
+   (identificados por su número entre corchetes, p. ej. [612]-[615]),
+   cubriendo estos siete ejes (no todos van a tener el mismo desarrollo
+   según lo que el texto ofrezca para esa función en particular, pero los
+   siete deben considerarse):
+     1) Hacia dónde se orienta: qué busca esta función, cuál es su
+        objetivo de fondo según Jung.
+     2) Tipo de vida y rasgos prácticos: profesión, hábitos, moralidad, y
+        en general qué forma de vida cotidiana le atribuye Jung (cuando
+        el texto lo menciona).
+     3) Relación con otros, en las dos direcciones: (a) cómo ve esta
+        persona a los demás (qué lugar le da Jung al objeto/a la gente
+        en su psicología) y (b) cómo la ven los demás a ella (qué
+        impresión causa hacia afuera, incluyendo malentendidos que Jung
+        señale explícitamente).
+     4) Relación con arquetipos / imágenes primordiales: Jung conecta
+        esto explícitamente con varias funciones (sobre todo Ti, Fi, Si y
+        Ni, y de forma más breve con Fe); cuando el texto no lo menciona
+        para una función extravertida en particular (suele ser el caso de
+        Te, Se y Ne, donde Jung ubica lo arquetípico del lado de la
+        función reprimida, no de la consciente), decirlo explícitamente
+        y explicar esa conexión indirecta: el material arcaico/arquetípico
+        aparece ahí a través de lo que la función deja reprimido, no de
+        la función misma.
+     5) Neurosis asociada — desarrollar en varias partes: qué forma de
+        neurosis o patología nombra Jung para esta función (histeria,
+        psicastenia, neurosis compulsiva, neurastenia, etc., según
+        corresponda); para qué "sirve" dentro de la economía psíquica
+        cuando aparece (Jung a veces la describe como compensación que
+        puede abrir paso a "una regeneración de actitud sobre una base
+        diferente" — señalar esto si el texto lo sugiere para esa
+        función); qué la vuelve dañina cuando la función se usa de forma
+        unilateral; qué dificultades concretas de vida genera.
+     6) Camino de vida / salida que sugiere Jung: si el texto ofrece
+        alguna pista sobre qué permitiría a esta función salir de su
+        unilateralidad (integrar la función reprimida, moderar la
+        fórmula consciente, etc.), mencionarla; si no la ofrece
+        explícitamente para esa función, decirlo en vez de inventarla.
+   IMPORTANTE — esta sección es una interpretación AUTÓNOMA del texto de
+   Jung, no una comparación: no se debe nombrar, citar ni establecer
+   paralelismos con ningún video o resumen de TypeCastHeroes (eso ya se hizo,
+   del lado de TypeCastHeroes, en las secciones 2 y 3). Se interpreta el
+   párrafo de Jung usando el mismo criterio analítico de esta pauta —qué
+   busca la función, qué rasgo práctico le atribuye, qué riesgo describe
+   ante la unilateralidad— pero como lectura independiente del texto
+   original, que se sostiene por sí sola. Se puede citar textualmente
+   (entre comillas, con su número de párrafo) cuando la frase es
+   especialmente clara, y parafrasear el resto. Esta sección es sobre la
+   función en general tal como Jung la describe (un tipo completo), no
+   está dividida en las 4 posiciones — eso ya se cubrió en la sección 2.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+   Después del análisis estructural (sección 2) y de la lectura de Jung
+   (sección 5), esta sección ofrece una síntesis narrativa breve y
+   evocadora. A DIFERENCIA de las secciones 2, 3 y 5 (que sí cubren las 4
+   posiciones), esta sección y la sección 7 NO se escriben para las 4
+   posiciones — se limitan exclusivamente a la posición DOMINANTE. La
+   razón: solo en la posición dominante la función funciona como
+   sinónimo de identidad (ver "Las 4 posiciones - que implica cada
+   una.txt"), así que solo ahí tiene sentido narrar "la vida de un
+   individuo" en torno a esa función — narrar del mismo modo una función
+   auxiliar, terciaria o inferior implicaría describir a una persona
+   distinta (de otro tipo) y no aportaría nada que la sección 2 no cubra
+   ya de forma más precisa. Auxiliar, terciaria e inferior NO llevan
+   narración (ni acá ni en la sección 7): quedan cubiertas solo por las
+   secciones 2, 3 y 5.
+
+   Esta sección es SOLO la apertura evocadora: 4-6 frases con la imagen o
+   metáfora central del documento (Jung mismo hace esto: la intuición
+   como "una habitación cerrada que hay que abrir"). Registro cercano a
+   Jung y a la prosa poética: se puede idealizar, usar una imagen bella,
+   quedarse en lo conceptual. Acá SÍ es correcto que sea una visión más
+   romantizada — para el contrapeso realista está la sección 7. Elegir
+   una sola imagen/metáfora central por documento de función.
+   Reglas específicas: extensión 80-140 palabras; segunda o tercera
+   persona, a elección; no introduce tipos, datos, citas ni afirmaciones
+   nuevas — se basa únicamente en la sección 2 (parte dominante).
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE (estilo TypeCastHeroes)
+   Esta sección es el contrapeso deliberado de la sección 6: mismo
+   individuo (alguien para quien esta función es dominante), pero sin
+   metáfora ni idealización — prosa directa y contemporánea, en un
+   registro cercano al de TypeCastHeroes (sin vulgaridad si la fuente la usa),
+   que muestre el lado menos favorecedor de vivir con esta función al
+   mando. Debe cubrir, con al menos un párrafo o unas líneas para cada
+   uno:
+     - PROBLEMAS TÍPICOS: qué le cuesta a esta persona, en qué se
+       tropieza una y otra vez, qué patrón autodestructivo o improductivo
+       tiende a repetir (apoyado en el "riesgo característico" ya descrito
+       en la sección 2 y en los ejemplos de la sección 3).
+     - RELACIONES: cómo esto afecta sus vínculos concretos — amistades,
+       pareja, familia o trabajo — incluyendo fricciones reales, cómo la
+       perciben los demás (a veces de forma injusta, a veces con razón), y
+       qué le exige a otros sin registrarlo conscientemente.
+     - AUTOPERCEPCIÓN: qué tan consciente es esta persona de sus propios
+       patrones — qué nota de sí misma, qué le cuesta reconocer, y si hay
+       alguna tensión entre cómo se ve a sí misma y cómo la ven los demás.
+   Reglas específicas: extensión 300-450 palabras; misma persona
+   gramatical que la sección 6; basada únicamente en lo ya desarrollado en
+   las secciones 2 y 3 de ese mismo documento (parte dominante) — no
+   introduce tipos, datos, citas ni afirmaciones nuevas.
+
+   Qué no hacer en las secciones 6 y 7:
+     - No escribir estas secciones para auxiliar, terciaria ni inferior.
+     - No mezclar los dos registros: la 6 es la imagen bella y conceptual,
+       la 7 es el desarrollo concreto, problemático y sin adornos — si la
+       sección 7 todavía suena poética o si la 6 ya incluye los problemas
+       y fricciones, están mal separadas.
+     - No repetir literalmente frases ya usadas en la sección 2, 3 o 5: es
+       una reescritura en otro registro, no un collage de citas.
+     - No inventar ejemplos, tipos o citas nuevas que no estén ya en el
+       resto del documento.
+     - No usar humor vulgar, insultos, ni jerga de internet, aunque la
+       fuente original los use.
+
+TONO Y ESTILO
+-------------
+- Español neutro, directo, sin tecnicismos innecesarios ni jerga de
+  internet salvo cuando se cita un término propio de la fuente, que se
+  explica la primera vez que aparece.
+- Sin determinismo ("las personas Fi dominante siempre..."): usar
+  formulaciones como "tienden a", "suele describirse", "en la
+  observación de la fuente".
+- Sin emojis. Sin relleno motivacional vacío.
+- Extensión orientativa por documento: 3200-4200 palabras, ajustable
+  según cuánto material aporte esa fuente para esa función en particular
+  (algunas funciones van a tener mucha más cobertura que otras — eso es
+  normal y debe reflejarse en la sección 4, no forzarse a parejo).
+
+QUÉ NO HACER
+------------
+- No presentar ninguna observación de TypeCastHeroes como si fuera parte del
+  texto de Jung, ni al revés.
+- No reproducir juicios de valor deshumanizantes o generalizaciones
+  hostiles hacia un tipo, aunque estén en el material fuente.
+- No inventar ejemplos o citas que no estén respaldados por al menos un
+  resumen real de la carpeta "../01 - Resumenes".
+- No tratar una observación de una sola fuente puntual como si aplicara
+  a "todas las personas" de un tipo.
+- No comparar ni conectar la sección 5 (qué dice Jung) con videos o
+  resúmenes de TypeCastHeroes: es una lectura independiente del texto original,
+  no un puente entre ambas fuentes.
+- No conformarse con un solo ejemplo como fuente de una posición sin
+  antes buscar activamente si hay más (ver punto 3).
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-11: versión inicial (plantilla genérica, derivada de la pauta
+  ya usada para Skimmerlit tras 8 revisiones — ver el historial completo
+  de esa versión en "../03 - Skimmerlit/03 - Funciones Cognitivas/Pauta
+  de redaccion.txt" si hace falta reconstruir por qué la estructura
+  quedó así).

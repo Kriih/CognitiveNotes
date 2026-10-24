@@ -1,0 +1,347 @@
+PAUTA DEL LIBRO
+Proyecto: libro integrador — Jung + funciones cognitivas + Objective Personality (OPS)
+Versión: 1.0 — 2026-09-16
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Esta carpeta ("Libro ObjectivePersonality") reúne, en un solo texto legible
+de punta a punta, todo lo trabajado en las otras carpetas del proyecto
+para esta fuente:
+  1. "../00 - Fuente Original de Jung/": el texto original de
+     "Descripción General de los Tipos" y (en
+     "../01 - Edicion Comentada de Jung/") el libro-PDF ya armado sobre
+     él.
+  2. "../05 - ObjectivePersonality/03 - Documentos/": 21 documentos ya
+     redactados, organizados en seis categorías (Funciones, Animales,
+     Modalidades y Tipos Sociales, Tipos, Conceptos y Metodologia,
+     Crecimiento Personal) — ver "Pauta de documentos.txt" de esa carpeta
+     para el detalle de por qué esta fuente no sigue el molde de
+     "Conceptos + 8 Funciones" que usaron Skimmerlit y Type Cast Heroes.
+  3. "../05 - ObjectivePersonality/02 - Apuntes/": notas crudas, resumen
+     por resumen, organizadas en 13 archivos (uno por función más
+     Animales, Modalidades y Tipos Sociales, Tipos, Metodologia de Tipado
+     y Crecimiento Personal).
+  4. "../05 - ObjectivePersonality/Documentos/": material de referencia
+     que no viene de un video puntual (FAQ oficial, "OPS traducido.pdf",
+     "checklist.pdf").
+Este archivo es la adaptación de "../02 - Base (plantilla para nuevas
+fuentes)/Pauta del libro (plantilla).txt" a esta fuente en particular —
+adaptación más profunda que la ya hecha para Type Cast Heroes, porque acá
+también cambia la ESTRUCTURA del libro, no solo su contenido. Es
+editable: si conviene cambiar el orden, agregar o sacar un capítulo,
+editar este archivo.
+
+QUÉ ES OBJECTIVE PERSONALITY Y EN QUÉ SE DIFERENCIA DE LAS OTRAS DOS FUENTES
+-----------------------------------------------------------------------------------
+Vale la pena dejar esto anotado acá porque cambia cómo se lee el libro:
+- Objective Personality (objectivepersonality.com) está llevado por dos
+  tipadores, Dave y Shan, que tipan de forma independiente en habitaciones
+  separadas y después comparan resultados — un formato de "equipo" más
+  parecido al de Type Cast Heroes que al de Skimmerlit (una sola persona).
+- OPS se presenta a sí mismo como más "objetivo" y cercano al método
+  científico que el resto de la tipología: usa un vocabulario deliberado
+  de "monedas" binarias genéticas, checklists, muestras de referencia de
+  cien personas, porcentajes de consistencia entre tipadores, y hasta un
+  "Objective Challenge" público a sistemas rivales (Eneagrama, MBTI
+  estándar, Socionics). Ese lenguaje es real y está documentado en el
+  material, y se reporta con el mismo detalle que el resto — pero el
+  propio material (el video "Cold Reading") reconoce abiertamente que no
+  cumple los tres requisitos que él mismo describe como mínimos para
+  hablar de ciencia. Este libro no adopta la autopercepción de OPS sin
+  cuestionarla (ver "01 - Concepto - Que es y que no es OPS.txt").
+- OPS NO organiza su contenido alrededor del modelo estándar de "cuatro
+  posiciones conscientes" (dominante/auxiliar/terciaria/inferior) que
+  vertebra los libros de Skimmerlit y Type Cast Heroes. En su lugar usa
+  capas propias: Saviors y Demons (qué función se prioriza y cuál se
+  evita, sin importar en qué posición del stack caigan), "necesidades
+  humanas" (Observer/Decider, Introvertido/Extravertido), "animales"
+  (Sleep/Play/Consume/Blast), variantes sexuales/sociales, y un
+  "checklist de flujo de funciones" de ocho pasos (Fi→Ti→Se→Si→Ne→Ni→
+  Te→Fe) en vez de una jerarquía fija de cuatro posiciones. Por eso este
+  libro NO tiene una Parte "Conceptos" seguida de una Parte "Funciones"
+  como los otros dos: tiene seis partes, una por cada categoría que ya
+  definió "Pauta de documentos.txt" de esta fuente (ver estructura más
+  abajo).
+- A diferencia de Skimmerlit, y en línea con lo ya observado en Type Cast
+  Heroes, la revisión de los 58 resúmenes con contenido real de esta
+  fuente no encontró generalizaciones deshumanizantes hacia un tipo ni
+  instructivos de manipulación real que ameritaran una exclusión — se
+  aclara esto en la Introducción como dato honesto sobre la fuente, no
+  asumido en silencio. Sí hay, en cambio, cinco resúmenes "stub" (sin
+  contenido real: "Demon Thinking", "Feeling: Fe vs Fi", "Intuition: Ne
+  vs Ni", "Organize vs Gather", "Ti: What works for me") que no se
+  inventan ni se rellenan en ningún capítulo — donde falten, el libro lo
+  dice explícitamente en vez de fingir cobertura pareja.
+
+DECISIONES YA TOMADAS (no volver a preguntar)
+--------------------------------------------------
+- Los capítulos de este libro PARTEN de los 21 documentos ya escritos en
+  "03 - Documentos/" (no se rehacen desde cero). A diferencia del proceso
+  usado para la Parte 1 de Skimmerlit y Type Cast Heroes —que armaba la
+  prosa de cero a partir de notas crudas sueltas, porque esas fuentes no
+  tenían un documento de "conceptos" ya elaborado—, acá SÍ existe ya un
+  documento elaborado por cada tema (ver "Pauta de documentos.txt"), así
+  que el proceso de este libro es, para las seis partes, el mismo que el
+  que las otras dos fuentes solo pudieron aplicar a su Parte 2 (Funciones):
+  copiar el documento base y completarlo con lo que los apuntes hayan
+  sumado y ese documento todavía no refleje.
+- El libro se guarda en esta carpeta ("Libro ObjectivePersonality"), en
+  formato .txt (sin PDF por ahora).
+- Orden general de las seis partes: Conceptos y Metodología → Tipos →
+  Funciones → Animales → Modalidades y Tipos Sociales → Crecimiento
+  Personal. La lógica de este orden: primero el marco general y el
+  método (qué es OPS, Saviors/Demons, tidal waves, errores a evitar);
+  después las dos "necesidades humanas" que el propio material insiste
+  en resolver primero (Observer/Decider, Introvertido/Extravertido) y sus
+  variantes estructurales (double/single, jumpers, la escalada de 16 a
+  512 tipos); recién ahí las ocho funciones cognitivas en sí (que ya
+  presuponen Saviors/Demons y el checklist para tener sentido); después
+  los animales (que combinan pares de funciones Savior ya explicadas);
+  y por último las capas más "avanzadas" y menos centrales según el
+  propio material (modalidades sexuales/sociales, crecimiento personal),
+  que la fuente misma recomienda dejar para el final del proceso de
+  tipado.
+- ESTADO ACTUAL DE ESTE LIBRO: COMPLETO. Escritos el capítulo 0
+  (Introducción), las seis partes completas (01-04, 06-08, 10-17, 20-24,
+  30-31, 40-41) y el Cierre (99). Versión 1.0 del libro terminada el
+  2026-09-16.
+
+ESTRUCTURA GENERAL DEL LIBRO
+---------------------------------
+Portada / Introducción (capítulo 0)
+Parte 1 — CONCEPTOS Y METODOLOGÍA
+Parte 2 — TIPOS
+Parte 3 — LAS OCHO FUNCIONES
+Parte 4 — ANIMALES
+Parte 5 — MODALIDADES Y TIPOS SOCIALES
+Parte 6 — CRECIMIENTO PERSONAL
+Cierre (límites generales del libro, no un capítulo de contenido nuevo)
+
+Cada parte y cada capítulo va en su propio archivo .txt dentro de esta
+carpeta, numerado por decenas según la parte para que el orden de lectura
+sea obvio con solo mirar el listado de archivos (mismo estilo de
+numeración con huecos ya usado en "Libro TypeCastHeroes"):
+
+  00 - Introduccion.txt
+
+  Parte 1 — Conceptos y Metodología (base: "03 - Documentos/Conceptos y
+  Metodologia/")
+    01 - Concepto - Que es y que no es OPS.txt
+    02 - Concepto - Saviors y Demonios.txt
+    03 - Concepto - Tidal waves y dark tidal waves.txt
+    04 - Concepto - Como tipar sin caer en errores comunes.txt
+
+  Parte 2 — Tipos (base: "03 - Documentos/Tipos/")
+    06 - Tipo - Observer vs Decider e Introvertido vs Extravertido.txt
+    07 - Tipo - Double y Single Observers-Deciders, y los jumpers.txt
+    08 - Tipo - De los 16 a los 512 tipos.txt
+
+  Parte 3 — Las ocho funciones (base: "03 - Documentos/Funciones/")
+    10 - Funcion - Te.txt
+    11 - Funcion - Ti.txt
+    12 - Funcion - Fe.txt
+    13 - Funcion - Fi.txt
+    14 - Funcion - Se.txt
+    15 - Funcion - Si.txt
+    16 - Funcion - Ne.txt
+    17 - Funcion - Ni.txt
+
+  Parte 4 — Animales (base: "03 - Documentos/Animales/")
+    20 - Animal - Info Dominante vs Energy Dominante.txt
+    21 - Animal - Sleep.txt
+    22 - Animal - Play.txt
+    23 - Animal - Consume.txt
+    24 - Animal - Blast.txt
+
+  Parte 5 — Modalidades y Tipos Sociales (base: "03 - Documentos/
+  Modalidades y Tipos Sociales/")
+    30 - Modalidad - Modalidades sexuales y funciones masculinas-
+         femeninas.txt
+    31 - Modalidad - Tipos sociales (numero 1 a 4).txt
+
+  Parte 6 — Crecimiento Personal (base: "03 - Documentos/Crecimiento
+  Personal/")
+    40 - Crecimiento - El viaje del heroe y la mentalidad de crecimiento
+         en OPS.txt
+    41 - Crecimiento - Crecer y sostener el proceso.txt
+
+  99 - Cierre.txt
+
+(Los números 05, 09, 18-19, 25-29, 32-39, 42-98 quedan deliberadamente
+libres, igual que en "Libro TypeCastHeroes", por si al escribir una parte
+conviene sumar un capítulo intermedio sin tener que renumerar todo.)
+
+CAPÍTULO 0 — INTRODUCCIÓN
+------------------------------
+Ya escrito (ver "00 - Introduccion.txt"). Explica, para un lector que
+abre el libro sin haber visto las otras carpetas del proyecto:
+  - Qué es este libro y de dónde sale (Jung + OPS + el trabajo de
+    organización propio de este proyecto).
+  - La aclaración de fuentes: el texto de Jung es una obra clínica de
+    1921 que describe la actitud extra/introvertida y las funciones
+    básicas, SIN el modelo de 8 funciones en 4 posiciones ni el
+    vocabulario propio de OPS (Saviors/Demons, necesidades humanas,
+    animales, tidal waves); esas capas son un desarrollo posterior del
+    propio equipo de OPS, no de Jung.
+  - Quiénes son Dave y Shan y cómo se diferencia el formato de esta
+    fuente del de Skimmerlit y Type Cast Heroes.
+  - Por qué este libro tiene una estructura de seis partes en vez de
+    "Conceptos + Funciones", remitiendo a "Pauta de documentos.txt" de
+    la fuente para el detalle completo.
+  - La nota de honestidad sobre el estatus científico que el propio OPS
+    reclama para sí mismo, y sobre la ausencia de contenido excluido por
+    generalizaciones deshumanizantes (a diferencia de Skimmerlit).
+  - Cómo está organizado el libro y por qué en ese orden.
+
+PARTE 1 — CONCEPTOS Y METODOLOGÍA
+---------------------------------------
+Ya escrita completa (capítulos 01-04). Base: los cuatro documentos de
+"03 - Documentos/Conceptos y Metodologia/", ya elaborados en el Paso 3 del
+pipeline con desarrollo propio completo (ninguno depende de un resumen
+"stub" en un punto central). El proceso seguido para cada capítulo:
+
+1. Copiar el documento existente como base — ya tiene una estructura de
+   prosa continua y legible, con citas de fuente incorporadas de forma
+   narrativa. No reescribir lo que ya funciona.
+2. Adaptar el formato de encabezado al de un capítulo de libro (título +
+   subtítulo de bloque temático, sin la línea "Fuentes:" de apertura
+   propia del formato de "03 - Documentos"; esa cita se conserva pero
+   integrada a la prosa de apertura del capítulo).
+3. Revisar "Apuntes Metodologia de Tipado - ObjectivePersonality.txt"
+   (136 entradas) en busca de información nueva no reflejada todavía en
+   el documento base; donde apareció algo verificable y no forzado, se
+   integró (ejemplo: el detalle de que el equipo entrena a sus nuevos
+   integrantes a avanzar de a una "moneda" por vez, en el capítulo sobre
+   errores comunes). Donde el detalle era color anecdótico menor sin
+   valor añadido real, se dejó afuera para no inflar el capítulo.
+4. Mantener, en todos los capítulos, la separación honesta entre lo que
+   dice el propio material de OPS y lo que es interpretación propia de
+   este proyecto — en particular en el capítulo sobre el estatus
+   científico del sistema.
+
+PARTE 2 — TIPOS (ya escrita completa: capítulos 06-08)
+------------------------------------------------------------
+Base: los tres documentos de "03 - Documentos/Tipos/". Se verificaron las
+55 entradas de "Apuntes Tipos - ObjectivePersonality.txt" contra los tres
+documentos base; no había información nueva relevante sin reflejar. Se
+mantuvo la advertencia ya señalada por "Pauta de documentos.txt" de la
+fuente sobre la terminología de "Double Observers" entre los tres videos
+que la usan (no es una contradicción de fondo, pero el título "Double
+Observers: IxxP & ExxJ" invita a una lectura equivocada de a qué grupo se
+refiere si se lee aislado del resto de la serie).
+
+PARTE 3 — LAS OCHO FUNCIONES (ya escrita completa: capítulos 10-17)
+--------------------------------------------------------------------------
+Base: los ocho documentos de "03 - Documentos/Funciones/". A diferencia
+de Skimmerlit y Type Cast Heroes, estos documentos NO desarrollan las
+cuatro posiciones del stack, sino la estructura de 7 puntos propia de
+esta fuente (definición, Savior, demonio, variante masculina/femenina,
+lugar en el checklist de flujo, comparación con su par, límites). Se
+verificaron los 8 apuntes de función contra los documentos base: no había
+información nueva relevante sin reflejar. Se sumó a cada capítulo, como
+material nuevo no presente en los documentos base, el ángulo del "miedo
+más grande" de cada función según el documento de definiciones oficiales
+("OPS traducido.pdf") — una hipótesis del propio equipo sobre el motor
+emocional de cada Savior, citada como tal, no como hecho verificado. Se
+respetó con cuidado la honestidad ya aplicada en los documentos base sobre
+las limitaciones reales de esta parte: Ti depende en gran medida de
+contenido indirecto (su propio video del checklist y "Demon Thinking" son
+stubs), y las comparaciones Fe/Fi y Ne/Ni no tienen desarrollo directo
+(ambos videos "vs" son stubs), aunque en ambos casos existe contenido
+comparativo sustituto útil ("Te or Fe", "Ni or Ne") que sí se cita.
+
+PARTE 4 — ANIMALES (ya escrita completa: capítulos 20-24)
+------------------------------------------------------------
+Base: los cinco documentos de "03 - Documentos/Animales/". Se verificaron
+las 57 entradas de "Apuntes Animales - ObjectivePersonality.txt" contra
+los documentos base; no había información nueva relevante sin reflejar.
+Se sumaron a cada capítulo las citas de habla características de cada
+animal ("Puedo ayudar con eso, hagámoslo juntos" para Play, etc.) tomadas
+del documento de definiciones oficiales ("OPS traducido.pdf"), que no
+estaban en los documentos base. Orden: el capítulo general (Info Dominante
+vs Energy Dominante) primero, como introducción a la lógica de los
+animales antes de entrar en cada uno por separado — después Sleep, Play,
+Consume, Blast (orden ya usado en "Pauta de documentos.txt" de la
+fuente).
+
+PARTE 5 — MODALIDADES Y TIPOS SOCIALES (ya escrita completa: capítulos
+30-31)
+--------------------------------------------------------------------
+Base: los dos documentos de "03 - Documentos/Modalidades y Tipos
+Sociales/". Se verificaron las 14 entradas de "Apuntes Modalidades y
+Tipos Sociales - ObjectivePersonality.txt" contra los documentos base: no
+había información nueva relevante sin reflejar. Se mantuvo, en el
+capítulo de tipos sociales, la misma aclaración insistente que hace el
+propio presentador de que se trata de una opinión personal en desarrollo,
+no de una parte validada del sistema con el mismo estatus que las
+funciones o los animales.
+
+PARTE 6 — CRECIMIENTO PERSONAL (ya escrita completa: capítulos 40-41)
+--------------------------------------------------------------------------
+Base: los dos documentos de "03 - Documentos/Crecimiento Personal/". Se
+verificaron las 58 entradas de "Apuntes Crecimiento Personal -
+ObjectivePersonality.txt" (la categoría con más material crudo de toda la
+fuente) contra los documentos base: no había información nueva relevante
+sin reflejar. Se confirmó que los dos documentos ya existentes cubrían
+bien sus respectivos hilos (el del "viaje del héroe" con sus tres piezas;
+el de testimonios y herramientas más sueltas con sus cinco piezas), así
+que se mantuvieron como dos capítulos separados en vez de fusionarlos.
+
+TONO Y ESTILO DEL LIBRO
+----------------------------
+- Español neutro, directo, sin tecnicismos innecesarios — mismo registro
+  ya usado en "03 - Documentos".
+- Prosa continua y legible en las seis partes — es la diferencia con
+  "02 - Apuntes", que sigue siendo la fuente, no el texto final.
+- Se mantiene, en todo el libro, la separación honesta entre qué es de
+  Jung, qué es de OPS, y qué es interpretación propia de este proyecto —
+  nunca presentar una cosa como la otra.
+- OPS se presenta a sí mismo como más objetivo/científico que el resto de
+  la tipología; este libro no adopta esa autopercepción sin cuestionarla
+  (ver capítulo 01 y "Que es y que no es OPS.txt" de la fuente).
+- Sin emojis. Sin relleno motivacional vacío.
+
+QUÉ NO HACER
+------------
+- No forzar el contenido de OPS dentro del molde de "cuatro posiciones"
+  que usan Skimmerlit y Type Cast Heroes — ya se decidió explícitamente
+  no usar ese molde acá, siguiendo el mismo criterio de
+  "Pauta de documentos.txt" de la fuente.
+- No inventar ni sumar un aviso de contenido excluido que no exista en el
+  material de origen: esta fuente, igual que Type Cast Heroes, no arrojó
+  contenido que ameritara exclusión.
+- No inventar contenido para los cinco resúmenes "stub" de esta fuente,
+  ni fingir que un capítulo cubre parejo un tema donde el material real
+  es desigual (el propio "Pauta de documentos.txt" de la fuente ya
+  señala, por ejemplo, que Fe vs Fi y Ne vs Ni no tienen desarrollo
+  comparativo real).
+- No mezclar el registro de notas crudas (formato "[#N] tema / cita /
+  Fuente:") dentro de los capítulos del libro — ese formato es propio de
+  "02 - Apuntes" y no debe aparecer en el texto final, aunque las fuentes
+  se sigan citando de forma narrativa.
+- No inventar contenido nuevo que no esté respaldado por alguna de las
+  fuentes reales del proyecto (Jung, OPS, o los documentos/apuntes ya
+  existentes).
+
+SOBRE "LIBRO+"
+--------------------
+Ya existen tres fuentes procesadas (Skimmerlit, Type Cast Heroes,
+Objective Personality) al momento de escribir esta versión. Considerar,
+una vez completo este libro, si conviene integrar lo que aporta OPS a
+"../Libro+/" — ver "../Libro+/Pauta del libro+.txt" para el criterio de
+esa carpeta.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16 (primera pasada): versión inicial, adaptada de "../02 - Base
+  (plantilla para nuevas fuentes)/Pauta del libro (plantilla).txt" para
+  la fuente Objective Personality, con la estructura de seis partes
+  propia de esta fuente en vez del esquema "Conceptos + Funciones"
+  genérico. Escritos en esa pasada: capítulo 0 y Parte 1 completa
+  (01-04).
+- 2026-09-16 (segunda pasada, mismo día): completado el resto del libro
+  siguiendo el proceso ya descrito arriba para cada parte — Parte 2
+  (Tipos, 06-08), Parte 3 (Las ocho funciones, 10-17), Parte 4 (Animales,
+  20-24), Parte 5 (Modalidades y Tipos Sociales, 30-31), Parte 6
+  (Crecimiento Personal, 40-41) y el Cierre (99). Libro completo, versión
+  1.0.

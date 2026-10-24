@@ -1,0 +1,93 @@
+APUNTES MONEDA Di/De (Decider introvertido / extravertido) — OBJECTIVE PERSONALITY
+Notas crudas extraídas de los resúmenes (Revisión 2) y de "Documentos/OPS traducido.pdf".
+Ver "Pauta de apuntes.txt" (versión 2.1) para el criterio de armado.
+==============================================================
+
+[#1] ¿Quién es esta persona en la tribu?
+Si viviera contigo una semana, ¿sería realmente el De? Ejemplo: alguien callado y abatido que se cree EJ Sleep Last. Pregunta clave: ¿te da miedo "animal" que te imponga orden un sábado a la mañana? Si no, no es EJ.
+Fuente: Resumen - Dave's non-fake Typing Tips - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia.txt
+
+[#2] Primero las necesidades humanas, que son excluyentes
+Las "necesidades humanas" (Oi/Oe, Di/De) sí son excluyentes: por ejemplo, quien es Di no puede hablar de los demás con gran detalle. Por eso hay que resolverlas primero; son las que sostienen la tipificación.
+Fuente: Resumen - Intuition vs Sensory (when everyone can do both) - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia.txt
+
+[#3] El IP: la identidad crece de más
+Ti o Fi es su "músculo" dominante: vive en sus ideas, razones y gustos. El precio llega en los momentos de calma: se pregunta si descuidó a alguien y por qué la tribu no valora lo que hace.
+Fuente: Resumen - IxxP, ExxJ - Single Deciders-Double Observers - ObjectivePersonality.txt
+Ver también: Apuntes O vs D.txt
+
+[#4] El EJ: mártir que se vacía
+Con Te o Fe arriba se dedica a complacer y busca validarse a través de los demás. A solas aparece el derrumbe: quién soy, por qué alguien me querría. El EJ se compara desde la tribu hacia sí; el IP desde sí hacia la tribu.
+Fuente: Resumen - IxxP, ExxJ - Single Deciders-Double Observers - ObjectivePersonality.txt
+Ver también: Apuntes O vs D.txt
+
+[#5] Después de Decider: ¿IP o EJ?
+Si es Decider, la siguiente moneda es: ¿su identidad pesa de más y descuida a la tribu, o cuida de más a la tribu y se descuida? Verificación: debería verse calma en las observaciones.
+Fuente: Resumen - IxxP, ExxJ - Single Deciders-Double Observers - ObjectivePersonality.txt
+Ver también: Apuntes O vs D.txt
+
+[#6] Temores típicos por grupo
+IJ: el caos (conspiraciones, fin del mundo, pánico). EP: el control (la policía, "el sistema", que les impongan reglas). EJ: se agotan sin identidad propia y se odian. IP: cuesta verlos por callados, pero están muy desconectados de la realidad respecto de su identidad en la tribu.
+Fuente: Resumen - Saviors & Demons = Tidal Waves - ObjectivePersonality.txt
+Ver también: Apuntes O vs D.txt; Apuntes Oi vs Oe.txt
+
+[#7] Di y De: definición
+Di = Fi o Ti Savior, "yo por encima de la tribu". De = Te o Fe Savior, "la tribu por encima de mí". Aproximadamente mitad y mitad de la población.
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+
+[#8] No se deduce de las letras
+Por los jumpers hay EJ con Di Savior y EP con De Savior. Hay que verificarlo, y ayuda saber primero cuál es uno.
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+Ver también: Apuntes Tipos.txt
+
+[#9] No es egoísmo o generosidad puntual
+A gran escala el egoísmo o el martirio se agrupan por tipo, pero en un individuo un acto egoísta no prueba nada (puede ser un EJ en una oscilación egoísta).
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+
+[#10] La regla 10 a 1 del De
+El De consulta a otros antes que a sí mismo nueve de cada diez veces. Ejemplo del auto: ya sabe cuál quiere, pero no se permite elegirlo sin preguntar, y pregunta a diez esperando que le recomienden justo ese. Por eso pide consejo sin parar.
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+
+[#11] El Di: diez personas para sacarle la decisión
+El típico IP ya sabe lo que quiere y no le importa la opinión ajena. Hace falta que diez personas se le planten para hacerlo dudar. Su problema: decide automáticamente y no entiende por qué la tribu no lo acompaña.
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+
+[#12] La solución: latitud y longitud
+Primero reconocer con honestidad qué quiere uno, después buscar la perspectiva de la tribu, y equilibrar ambas. En decisiones poco personales todos ya lo hacen; se complica cuando el tema es íntimo.
+Fuente: Resumen - Self vs Tribe - ObjectivePersonality.txt
+
+[#13] Cómo distinguir Te de Fe
+1) Confirmar que es "tribu antes que yo" (ayuda a todos hasta quedarse sin tiempo propio). 2) Ver qué está en Savior: ¿soluciones lógicas sin saber qué hacer con las emociones (Te), o responsable del clima emocional y no de las razones (Fe)?
+Fuente: Resumen - Te or Fe (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes F vs T.txt
+
+[#14] La distinción real: la necesidad humana
+Ti: las razones forman parte de la identidad, y usa Fe para ver si a otros les gustan. Te: usa las razones para comunicarse con la tribu y buscar validación, y su identidad viene de Fi.
+Fuente: Resumen - Thinking Te vs Ti - ObjectivePersonality.txt
+Ver también: Apuntes Ti.txt; Apuntes Te.txt
+
+[#15] Los animales son más fáciles que las funciones
+Los animales resultan más fáciles de rastrear que las funciones puras, y llevan el sistema de 16 a 32, 64 y 128. Ejemplo: un INFJ "estándar" (Ni-Fe, Blast/Sleep) frente a uno Ni-Ti, que prioriza su identidad sobre la validación de la tribu.
+Fuente: Resumen - Website Walkthrough - ObjectivePersonality.txt [resumen v1, no verificado]
+Ver también: Apuntes Animals.txt
+
+[#16] Definición oficial de Di/De
+Di: historia en primera persona ("Me-story"), lo que quiero, se siente con permiso y deja atrás a la tribu. De: historia en plural ("We-story"), involucra a otros, tiene un vacío en lo que quiere y no se da permiso.
+Fuente: Documentos/OPS traducido.pdf (página 1)
+
+[#17] Ejemplo: el Di que se cree generoso
+Un Di Savior se ve muy cariñoso y generoso con la tribu (aunque no lo sea), no entiende por qué todos están en su contra y se refugia en su camino, alejándose.
+Fuente: Documentos/OPS traducido.pdf (página 2)
+Ver también: Apuntes Metodologia.txt
+
+[#18] Di (Fi, Ti) según el documento
+Tiene un camino y se siente con permiso, por encima de los demás; sabe lo que quiere y la tribu no está a su altura. Al escucharlo, habla de lo que quiere y casi no incluye a otros, y cuando lo hace es con desdén. Con De Demon, al final del año acumula un vacío entre sí y la tribu.
+Fuente: Documentos/OPS traducido.pdf (página 2)
+Ver también: Apuntes Fi.txt; Apuntes Ti.txt
+
+[#19] De (Fe, Te) según el documento
+Tiene un camino pero no se lo permite; se siente por debajo, incluye a otros y ve a la tribu mejor que él. Con Di Demon, primero pide permiso y consulta. En el fondo todos tienen Di, pero el De agrega ese paso previo. Su historia incluye siempre a otros (no parece egoísta), pero culpa a todos cuando algo sale mal. Al final del año acumula un vacío en su mundo interno.
+Fuente: Documentos/OPS traducido.pdf (página 2)
+Ver también: Apuntes Fe.txt; Apuntes Te.txt

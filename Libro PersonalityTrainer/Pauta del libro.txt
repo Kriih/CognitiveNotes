@@ -1,0 +1,351 @@
+PAUTA DEL LIBRO
+Proyecto: libro integrador — Jung + funciones cognitivas + PersonalityTrainer
+Versión: 1.0 — 2026-09-16
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Esta carpeta ("Libro PersonalityTrainer") va a reunir, en un solo texto
+legible de punta a punta, todo lo trabajado en las otras carpetas del
+proyecto para esta fuente:
+  1. "../00 - Fuente Original de Jung/": el texto original de
+     "Descripción General de los Tipos" y (en
+     "../01 - Edicion Comentada de Jung/") el libro-PDF ya armado sobre
+     él.
+  2. "../06 - PersonalityTrainer/03 - Documentos/": 20 documentos ya
+     redactados, organizados en seis categorías (Funciones, Animales,
+     Modalidades y Tipos Sociales, Tipos, Metodologia de Tipado,
+     Crecimiento Personal) — ver "Pauta de documentos.txt" de esa
+     carpeta para el detalle de por qué esta fuente no sigue el molde de
+     "Conceptos + 8 Funciones" que usaron Skimmerlit y Type Cast Heroes.
+  3. "../06 - PersonalityTrainer/02 - Apuntes/": notas crudas, resumen
+     por resumen, organizadas en 13 archivos (uno por función más
+     Animales, Modalidades y Tipos Sociales, Tipos, Metodologia de
+     Tipado y Crecimiento Personal) — 292 entradas en total.
+Este archivo es la adaptación de "../02 - Base (plantilla para nuevas
+fuentes)/Pauta del libro (plantilla).txt" a esta fuente en particular,
+calcada muy de cerca de "../Libro ObjectivePersonality/Pauta del
+libro.txt" porque ambas fuentes comparten el mismo sistema de base
+(Objective Personality) y por lo tanto la misma razón para apartarse del
+esquema genérico "Conceptos + Funciones". Es editable: si conviene
+cambiar el orden, agregar o sacar un capítulo, editar este archivo.
+
+ESTADO ACTUAL DE ESTE LIBRO: COMPLETO
+--------------------------------------------------------
+Escritos el capítulo 0 (Introducción), las seis partes completas
+(01-02, 06, 10-17, 20-25, 30-31, 40) y el Cierre (99). Versión 1.0 del
+libro terminada el 2026-09-16.
+
+QUÉ ES PERSONALITYTRAINER Y EN QUÉ SE DIFERENCIA DE "OBJECTIVEPERSONALITY"
+(LA OTRA FUENTE HERMANA DE ESTE MISMO SISTEMA)
+-----------------------------------------------------------------------------------
+Vale la pena dejar esto anotado acá porque cambia cómo se lee el libro:
+- PersonalityTrainer no es una fuente independiente de tipología: es un
+  canal presentado por Kendrick, tipado por el propio equipo de
+  Objective Personality (Dave y Shannon/"Shan"), que enseña y aplica ese
+  mismo sistema (ya cubierto en "05 - ObjectivePersonality" y en "Libro
+  ObjectivePersonality" de este proyecto) usando su vocabulario técnico
+  completo — Savior/Demonio, Animals, jumpers, doble decisor/observador,
+  modalidades sexuales, tipos sociales. Por eso este libro comparte con
+  "Libro ObjectivePersonality" la misma razón para tener una estructura
+  de seis partes en vez de "Conceptos + Funciones": ninguna de las dos
+  fuentes organiza su contenido alrededor del modelo estándar de "cuatro
+  posiciones conscientes" (dominante/auxiliar/terciaria/inferior).
+- A diferencia del canal original de OPS, PersonalityTrainer no tiene un
+  "checklist de flujo de funciones" propio ni documentos de referencia
+  externos (FAQ, PDF traducido, checklist): su única fuente son los 45
+  resúmenes de video de "01 - Resumenes" y los apuntes derivados de
+  ellos. En cambio, tiene mucho más desarrollo propio en dos frentes que
+  el canal original de OPS no cubre con la misma extensión: la serie
+  "How to Use [Animal] (Función+Función)" (~18 videos, con ejemplos de
+  figuras públicas y consejos prácticos concretos para cada una de las
+  16 combinaciones posibles) y los cuatro videos completos —uno por
+  tipo— de "Tipos Sociales", además de dos videos de estudio de caso
+  real (John, INFP; Jessica, INTP) con perfil técnico completo,
+  entrevista y recomendaciones de vida.
+- Kendrick habla en primera persona sobre su propia vida con mucha más
+  frecuencia que Dave en el canal original de OPS: su tipo (ENFP
+  "jumper", stack Play-Blast-Consume-Sleep), su biografía, su salud, sus
+  viajes y su negocio aparecen en casi todos los videos, incluyendo dos
+  testimonios extensos de progreso personal trabajando su propio animal
+  más débil. El libro conserva estos ejemplos autobiográficos con el
+  mismo criterio ya aplicado en los documentos base: aportan valor
+  ilustrativo real, pero son anécdotas de una sola persona, no prueba
+  del mecanismo general que ilustran.
+- 6 de los 45 resúmenes de esta fuente son "stub" (sin contenido real);
+  ninguno se inventa ni se rellena en ningún capítulo. Como consecuencia
+  directa, tres combinaciones de animal (NF Play, ST Consume, ST Blast)
+  quedan con respaldo notablemente más débil que las otras trece — cada
+  documento base de "03 - Documentos/Animales/" ya señala esto en su
+  sección de límites, y el libro hereda esa misma honestidad en vez de
+  emparejar artificialmente la cobertura.
+- Igual que en "Libro ObjectivePersonality", PersonalityTrainer hereda
+  de OPS la autopercepción de ser más objetivo/científico que el resto
+  de la tipología popular; este libro no adopta esa autopercepción sin
+  cuestionarla (ver el capítulo correspondiente de Metodología). A
+  diferencia de OPS, Kendrick además presenta explícitamente como teoría
+  personal no confirmada al menos dos ideas propias (la modalidad
+  sexual más rara; el orden ideal de animales según la edad) — el libro
+  las marca como tales cada vez que aparecen, tal como ya lo hacen los
+  documentos base.
+- La revisión de los 39 resúmenes con contenido real de esta fuente no
+  encontró generalizaciones deshumanizantes hacia un tipo ni instructivos
+  de manipulación real que ameritaran una exclusión — se aclara esto en
+  la Introducción como dato honesto sobre la fuente, igual que ya se hizo
+  para Type Cast Heroes y para Objective Personality.
+
+DECISIONES YA TOMADAS (no volver a preguntar)
+--------------------------------------------------
+- Los capítulos de este libro van a PARTIR de los 20 documentos ya
+  escritos en "03 - Documentos/" (no se rehacen desde cero). El proceso
+  para cada capítulo es el mismo ya aplicado en "Libro
+  ObjectivePersonality": copiar el documento base y completarlo con lo
+  que los apuntes de "02 - Apuntes" hayan sumado y ese documento
+  todavía no refleje.
+- El libro se guarda en esta carpeta ("Libro PersonalityTrainer"), en
+  formato .txt (sin PDF por ahora).
+- Orden general de las seis partes, calcado del ya usado en "Libro
+  ObjectivePersonality" por la misma lógica de fondo (primero el marco
+  general y el método; después las variantes estructurales de tipo; recién
+  ahí las funciones, que ya presuponen Saviors/Demonios para tener
+  sentido; después los animales, que combinan pares de funciones ya
+  explicadas; por último las capas más "avanzadas" y menos centrales
+  según el propio material): Metodología de Tipado → Tipos → Funciones →
+  Animales → Modalidades y Tipos Sociales → Crecimiento Personal.
+
+ESTRUCTURA GENERAL DEL LIBRO
+---------------------------------
+Portada / Introducción (capítulo 0)
+Parte 1 — METODOLOGÍA DE TIPADO
+Parte 2 — TIPOS
+Parte 3 — LAS OCHO FUNCIONES
+Parte 4 — ANIMALES
+Parte 5 — MODALIDADES Y TIPOS SOCIALES
+Parte 6 — CRECIMIENTO PERSONAL
+Cierre (límites generales del libro, no un capítulo de contenido nuevo)
+
+Cada parte y cada capítulo va a ir en su propio archivo .txt dentro de
+esta carpeta, numerado por decenas según la parte, con huecos
+deliberados para poder sumar un capítulo intermedio más adelante sin
+tener que renumerar todo (mismo estilo ya usado en "Libro
+ObjectivePersonality" y "Libro TypeCastHeroes"):
+
+  00 - Introduccion.txt
+
+  Parte 1 — Metodología de Tipado (base: "03 - Documentos/Metodologia de
+  Tipado/")
+    01 - Metodologia - Por que la gente se autotipa mal y como
+         verificar un tipo.txt
+    02 - Metodologia - El sistema OPS explicado por PersonalityTrainer,
+         origen, Saviors, Demonios y tidal waves.txt
+
+  Parte 2 — Tipos (base: "03 - Documentos/Tipos/")
+    06 - Tipo - Jumpers, self above tribe y la multiplicacion de
+         configuraciones.txt
+
+  Parte 3 — Las ocho funciones (base: "03 - Documentos/Funciones/")
+    10 - Funcion - Te.txt
+    11 - Funcion - Ti.txt
+    12 - Funcion - Fe.txt
+    13 - Funcion - Fi.txt
+    14 - Funcion - Se.txt
+    15 - Funcion - Si.txt
+    16 - Funcion - Ne.txt
+    17 - Funcion - Ni.txt
+
+  Parte 4 — Animales (base: "03 - Documentos/Animales/")
+    20 - Animal - Info Dominante vs Energy Dominante.txt
+    21 - Animal - Sleep.txt
+    22 - Animal - Play.txt
+    23 - Animal - Consume.txt
+    24 - Animal - Blast.txt
+    25 - Animal - Conflicto, armonia y cambio con la edad.txt
+
+  Parte 5 — Modalidades y Tipos Sociales (base: "03 - Documentos/
+  Modalidades y Tipos Sociales/")
+    30 - Modalidad - Modalidades sexuales y polaridad masculina-
+         femenina.txt
+    31 - Modalidad - Tipos sociales (numero 1 a 4).txt
+
+  Parte 6 — Crecimiento Personal (base: "03 - Documentos/Crecimiento
+  Personal/")
+    40 - Crecimiento - Recomendaciones de crecimiento segun el
+         cuadrante y cierre de un caso.txt
+
+  99 - Cierre.txt
+
+(Los números 03-05, 07-09, 18-19, 26-29, 32-39 y 41-98 quedan
+deliberadamente libres. Nótese que la Parte 4 acá llega hasta el
+capítulo 25 —un capítulo más que en "Libro ObjectivePersonality", que
+solo llegó al 24— porque esta fuente tiene un sexto documento de animal
+("Conflicto, armonía y cambio con la edad") sin equivalente en la fuente
+hermana.)
+
+CAPÍTULO 0 — INTRODUCCIÓN
+------------------------------
+Por escribir. Debe explicar, para un lector que abre el libro sin haber
+visto las otras carpetas del proyecto:
+  - Qué es este libro y de dónde sale (Jung + PersonalityTrainer + el
+    trabajo de organización propio de este proyecto).
+  - La aclaración de fuentes: el texto de Jung es una obra clínica de
+    1921 que describe la actitud extra/introvertida y las funciones
+    básicas, SIN el modelo de 8 funciones en 4 posiciones ni el
+    vocabulario propio de Objective Personality (Saviors/Demonios,
+    necesidades humanas, animales, tidal waves); esas capas son un
+    desarrollo posterior del equipo de OPS, no de Jung — y
+    PersonalityTrainer las hereda de OPS, no las inventa.
+  - Quién es Kendrick y cómo se relaciona su canal con el de Dave y Shan
+    (Objective Personality): no es una fuente independiente, es una
+    aplicación y enseñanza del mismo sistema, con acento propio en
+    testimonios personales y en la serie extensa de combinaciones de
+    animales.
+  - Por qué este libro tiene una estructura de seis partes en vez de
+    "Conceptos + Funciones", remitiendo a "Pauta de documentos.txt" de
+    la fuente para el detalle completo — la misma razón que ya explica
+    "Libro ObjectivePersonality".
+  - La nota de honestidad sobre los 6 resúmenes "stub" y las tres
+    combinaciones de animal con respaldo más débil (NF Play, ST
+    Consume, ST Blast), y sobre la ausencia de contenido excluido por
+    generalizaciones deshumanizantes.
+  - Cómo está organizado el libro y por qué en ese orden.
+
+PARTE 1 — METODOLOGÍA DE TIPADO
+--------------------------------------
+Por escribir. Base: los dos documentos de "03 - Documentos/Metodologia
+de Tipado/". Proceso para cada capítulo:
+  1. Copiar el documento existente como base — ya tiene una estructura
+     de prosa continua y legible, con citas de fuente incorporadas de
+     forma narrativa. No reescribir lo que ya funciona.
+  2. Adaptar el formato de encabezado al de un capítulo de libro (título
+     + subtítulo de bloque temático, sin la línea "Basado en..." de
+     apertura propia del formato de "03 - Documentos"; esa referencia se
+     conserva pero integrada a la prosa de apertura del capítulo).
+  3. Revisar "Apuntes Metodologia de Tipado - PersonalityTrainer.txt"
+     (22 entradas) en busca de información nueva no reflejada todavía en
+     el documento base; integrar solo lo que sea verificable y no
+     forzado.
+  4. Mantener la separación honesta entre lo que dice el propio material
+     de PersonalityTrainer (y, a través de él, de OPS) y lo que es
+     interpretación propia de este proyecto.
+
+PARTE 2 — TIPOS
+--------------------
+Por escribir. Base: el único documento de "03 - Documentos/Tipos/".
+Verificar las 9 entradas de "Apuntes Tipos - PersonalityTrainer.txt"
+contra ese documento antes de dar el capítulo por cerrado — es la
+categoría con menos material crudo de toda la fuente después de
+Crecimiento Personal, así que es poco probable que aparezca contenido
+nuevo relevante, pero hay que revisarlo igual.
+
+PARTE 3 — LAS OCHO FUNCIONES
+----------------------------------
+Por escribir. Base: los ocho documentos de "03 - Documentos/Funciones/".
+Igual que en "Libro ObjectivePersonality", estos documentos NO
+desarrollan las cuatro posiciones del stack, sino la estructura de 7
+puntos propia de esta fuente (definición y ubicación en el stack,
+Savior, demonio, polaridad masculina/femenina, equilibrio con su
+contraparte, los animales que forma, límites). Verificar los ocho
+apuntes de función contra los documentos base. Prestar atención
+especial, al escribir, a las asimetrías ya señaladas en las secciones de
+límites de cada documento: Fe y Ne dependen de un video "stub" para su
+combinación NF Play; Ti y Se comparten esa misma debilidad para ST
+Consume; Si y Te para ST Blast — no emparejar artificialmente la
+extensión de estos tramos con el resto del capítulo.
+
+PARTE 4 — ANIMALES
+------------------------
+Por escribir. Base: los seis documentos de "03 - Documentos/Animales/".
+Verificar las 158 entradas de "Apuntes Animales - PersonalityTrainer.txt"
+(la categoría más extensa de toda la fuente, con margen) contra los
+documentos base. Orden dentro de la parte: Info Dominante vs Energy
+Dominante primero (como introducción a la lógica general de los
+animales), luego Sleep, Play, Consume y Blast (mismo orden ya usado en
+"Pauta de documentos.txt" de la fuente), y por último el capítulo de
+Conflicto/armonía/cambio con la edad, que agrupa contenido transversal
+a los cuatro animales en vez de describir uno en particular — motivo
+por el cual queda al final de la parte y no intercalado entre los
+demás.
+
+PARTE 5 — MODALIDADES Y TIPOS SOCIALES
+---------------------------------------------
+Por escribir. Base: los dos documentos de "03 - Documentos/Modalidades y
+Tipos Sociales/". Verificar las 34 entradas de "Apuntes Modalidades y
+Tipos Sociales - PersonalityTrainer.txt" contra los documentos base.
+Mantener, en el capítulo de tipos sociales, la estructura de las cuatro
+secciones (una por tipo social) más la síntesis del ciclo entre los
+cuatro ya desarrollada en el documento base; mantener, en el capítulo de
+modalidades, la marca explícita de teoría personal no confirmada sobre
+cuál sería la modalidad más rara.
+
+PARTE 6 — CRECIMIENTO PERSONAL
+-------------------------------------
+Por escribir. Base: el único documento de "03 - Documentos/Crecimiento
+Personal/". Es, por diseño, el capítulo más breve del libro: la propia
+Pauta de documentos ya anticipó que esta categoría quedaría con muy poco
+material crudo propio (2 entradas) porque casi todo el contenido de
+crecimiento personal de esta fuente vive incrustado dentro de un animal
+o una función específica — no expandir este capítulo de forma artificial
+para igualar la extensión de los demás.
+
+TONO Y ESTILO DEL LIBRO
+----------------------------
+- Español neutro, directo, sin tecnicismos innecesarios — mismo registro
+  ya usado en "03 - Documentos".
+- Prosa continua y legible en las seis partes — es la diferencia con
+  "02 - Apuntes", que sigue siendo la fuente, no el texto final.
+- Se mantiene, en todo el libro, la separación honesta entre qué es de
+  Jung, qué es de PersonalityTrainer (y de OPS a través de él), y qué es
+  interpretación propia de este proyecto — nunca presentar una cosa
+  como la otra.
+- Marcar explícitamente como teoría personal de Kendrick (no como parte
+  establecida del sistema OPS) el orden de animales por edad y la
+  modalidad sexual más rara, cada vez que aparezcan.
+- Sin emojis. Sin relleno motivacional vacío.
+
+QUÉ NO HACER
+------------
+- No forzar el contenido de esta fuente dentro del molde de "cuatro
+  posiciones" que usan Skimmerlit y Type Cast Heroes.
+- No inventar ni sumar un aviso de contenido excluido que no exista en
+  el material de origen: esta fuente, igual que Type Cast Heroes y
+  Objective Personality, no arrojó contenido que ameritara exclusión.
+- No inventar contenido para los 6 resúmenes "stub" de esta fuente, ni
+  fingir que un capítulo cubre parejo un tema donde el material real es
+  desigual (NF Play, ST Consume y ST Blast quedan, por diseño, con menos
+  desarrollo que las otras trece combinaciones de animal).
+- No mezclar el registro de notas crudas (formato "[#N] tema / cita /
+  Fuente:") dentro de los capítulos del libro — ese formato es propio de
+  "02 - Apuntes" y no debe aparecer en el texto final, aunque las
+  fuentes se sigan citando de forma narrativa.
+- No inventar contenido nuevo que no esté respaldado por alguna de las
+  fuentes reales del proyecto (Jung, PersonalityTrainer, o los
+  documentos/apuntes ya existentes).
+
+SOBRE "LIBRO+"
+--------------------
+Al momento de escribir esta pauta ya existen cuatro fuentes procesadas
+hasta el Paso 3 (Skimmerlit, Type Cast Heroes, Objective Personality,
+PersonalityTrainer). Considerar, una vez completo este libro, si
+conviene integrar lo que aporta PersonalityTrainer a "../Libro+/" — dado
+que gran parte de su contenido se superpone con lo que "Libro
+ObjectivePersonality" ya aportó a esa carpeta, el criterio a aplicar en
+ese momento debería enfocarse en qué agrega PersonalityTrainer que OPS
+no tenía (la serie extensa de combinaciones de animales con ejemplos
+propios, los cuatro tipos sociales desarrollados en profundidad, los dos
+casos de estudio reales) más que en duplicar contenido ya integrado
+desde la fuente hermana. Ver "../Libro+/Pauta del libro+.txt" para el
+criterio general de esa carpeta.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16 (primera pasada): versión inicial, adaptada de "../02 -
+  Base (plantilla para nuevas fuentes)/Pauta del libro (plantilla).txt"
+  y de "../Libro ObjectivePersonality/Pauta del libro.txt" para la
+  fuente PersonalityTrainer, con la misma estructura de seis partes que
+  su fuente hermana. Define la estructura y el proceso; ningún capítulo
+  escrito todavía.
+- 2026-09-16 (segunda pasada, mismo día): completado el libro entero
+  siguiendo el proceso ya descrito arriba para cada parte — capítulo 0,
+  Parte 1 (Metodología de Tipado, 01-02), Parte 2 (Tipos, 06), Parte 3
+  (Las ocho funciones, 10-17), Parte 4 (Animales, 20-25), Parte 5
+  (Modalidades y Tipos Sociales, 30-31), Parte 6 (Crecimiento Personal,
+  40) y el Cierre (99). Libro completo, versión 1.0.

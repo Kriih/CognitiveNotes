@@ -1,0 +1,127 @@
+PARTE 1 — HISTORIA Y MARCO GENERAL
+5. PATRONES ESTRUCTURALES QUE ATRAVIESAN VARIAS FUNCIONES A LA VEZ
+==============================================================
+
+No todo lo valioso de esta tradición corresponde a una sola función
+aislada. Varios de los patrones más útiles describen, en cambio, cómo se
+relacionan varias funciones entre sí, o cómo cambia el comportamiento de
+un grupo entero de tipos según una misma variable estructural. Se reúnen
+acá para no repetirlos función por función en la Parte 2.
+
+FUNCIONES DE IDENTIDAD FRENTE A FUNCIONES DE TRIBU: LA MISMA IDEA DESDE
+DOS RAMAS DISTINTAS
+-------------------------------------------------------------------------------
+Dos ramas de esta tradición, por caminos independientes, llegaron a
+prácticamente la misma distinción con dos vocabularios distintos —un
+buen ejemplo de que esta tradición, pese a estar fragmentada en
+canales y sistemas que no siempre se leen entre sí, converge a veces en
+el mismo lugar.
+
+La primera rama compara el pensamiento y el sentimiento introvertidos
+(Ti, Fi) con el pensamiento y el sentimiento extravertidos (Te, Fe), y
+concluye que la comparación más reveladora no es Ti contra Te —aunque
+ambas compartan el mismo "polo" de pensamiento—, sino Ti emparejado con
+Fi por un lado, y Te emparejado con Fe por otro. Ti y Fi serían las
+funciones que resuelven un problema puertas adentro y le dan a la
+persona su sentido de identidad —una en términos lógicos ("¿esto es
+válido?"), la otra en términos morales ("¿esto está bien?")—, mientras
+que Te y Fe serían las que ejecutan esa resolución hacia afuera, en el
+mundo y frente a otros.
+
+La segunda rama, sin usar ese mismo vocabulario, distingue entre
+priorizar la propia identidad por sobre la tribu o la tribu por sobre la
+propia identidad, según si la función dominante de una persona es de
+identidad (Ti/Fi) o tribal (Te/Fe): quien prioriza su identidad ya sabe
+lo que quiere y actúa sin pedir demasiada opinión externa —hacen falta
+varias personas de su entorno juntándose activamente para intentar
+hacerla cambiar de decisión—; quien prioriza a la tribu tiende, en una
+proporción que esta rama estima de nueve a uno, a consultar la opinión
+de otros antes de permitirse tomar una decisión propia, aunque
+internamente ya tenga preferencias formadas. Los tipos con juicio
+perceptivo (EP e IP) quedan balanceados en el medio de este eje.
+
+Son, en los hechos, la misma observación de fondo contada con dos
+vocabularios distintos: sobre esa base, dónde vive la función
+identitaria en la jerarquía de un tipo determina qué le falta a cada
+uno. En los tipos con percepción dominante y juicio extravertido en
+posición auxiliar (EP), la función identitaria está cerca del frente de
+la jerarquía: eso da una identidad sólida, pero no necesariamente
+claridad sobre qué hacer con ella a largo plazo. En los tipos con juicio
+extravertido dominante (EJ), esa misma función queda relegada al
+fondo, lo que da mucha capacidad de acción concreta pero poca claridad
+sobre quiénes son en realidad. Dicho de forma breve: un EP sabe bien
+"qué es" pero no "dónde ubicarse"; un EJ sabe bien "dónde ubicarse" pero
+no "qué es". Hay además una asimetría adicional: los EJ pueden usar su
+función de juicio extravertida, siempre al frente, como escudo ante
+cualquier cosa que amenace con exponer esa falta de autoconocimiento,
+mientras que en los tipos con juicio introvertido en posición terciaria
+esa misma función identitaria queda mucho más expuesta y es más fácil de
+"tocar" desde afuera.
+
+LAS FUNCIONES DE JUICIO EXTRAVERTIDAS "CONVERGEN"; LAS INTROVERTIDAS
+"DIVERGEN"
+---------------------------------------------------------------------------
+Otro patrón, más una herramienta práctica de observación que una teoría
+elaborada: frente al mismo problema o al mismo grupo de personas,
+distintas personas con la misma función de juicio extravertida (Te o Fe)
+tienden a coincidir en el diagnóstico de la situación, aunque después
+discrepen sobre las causas o sobre qué hacer al respecto. Distintas
+personas con la misma función de juicio introvertida (Ti o Fi), en
+cambio, tienden a llegar a conclusiones y líneas de razonamiento propias
+y distintas entre sí, aunque compartan la misma función. La utilidad
+práctica: si varias personas de un grupo coinciden exactamente en una
+observación o en un enfoque de solución, es más probable que compartan
+una función de juicio extravertida; si dentro del mismo grupo aparecen
+lecturas muy distintas para el mismo problema, es más probable que se
+trate de una función de juicio introvertida. Es, en esencia, la misma
+distinción que hace Jung entre un criterio orientado por "datos
+objetivos transmitidos" (más uniforme entre personas distintas) y un
+criterio orientado por el factor subjetivo de cada quien (necesariamente
+más variable).
+
+EL "MODO EJECUTIVO" Y LA IDEA DE QUE NO HAY UN "YO" FIJO
+-------------------------------------------------------------
+Un último patrón no es sobre pares de funciones sino sobre la propia
+idea de identidad que sostiene todo el modelo. A partir de notar que,
+bajo una presión puntual, es posible resolver una situación difícil con
+una soltura que no se reconoce como propia, se ha planteado la idea de
+que no existiría un "yo" o ego único que usa las funciones como
+herramientas intercambiables. En cambio, habría una especie de mando
+rotativo: en cada momento, una función —no necesariamente la dominante,
+y no necesariamente una de sombra— puede "tomar el control" y dirigir a
+las demás, sin que se lo viva como algo extraño. Lo que se experimenta
+como "yo" en un instante dado sería, en ese instante, la función que
+está al mando; cuando esa función está muy cerca de la dominante en la
+jerarquía, el cambio pasa casi desapercibido.
+
+Esta idea, aunque llega por un camino distinto al de cualquier
+argumento teórico formal —una anécdota personal, no una elaboración
+conceptual—, converge de forma notable con algo que Jung sí desarrolla
+explícitamente en el texto original: la distinción entre el ego, el
+centro limitado de la consciencia, y el sí-mismo, mucho más amplio, del
+cual el ego es apenas una porción. Confundir ambos, advierte Jung, es un
+error tan tentador como empobrecedor —y la idea de que no hay un mando
+fijo por encima de las funciones es, dicho con otro vocabulario, una
+forma de tomarse en serio esa misma advertencia. Se retoma esta
+distinción, con foco en sus consecuencias prácticas, en el capítulo 8.
+
+UNA ESPECULACIÓN DE CIERRE
+--------------------------------
+Vale la pena mencionar, aunque sea a título de curiosidad, una pregunta
+que esta tradición se hace en voz alta sin pretender resolverla: si las
+funciones cognitivas describen solo a la mente humana, o si tienen
+versiones más básicas presentes también en otras especies —se ha
+especulado, por ejemplo, con estructuras jerárquicas complejas en
+primates comparables a un pensamiento extravertido combinado con
+sentimiento introvertido, o con la selección de perros por rasgos
+compatibles con un sentimiento extravertido muy marcado que les
+permitiría "leer" a los humanos sin lenguaje—. La pregunta de fondo
+—si las funciones reflejan patrones más básicos de la naturaleza misma,
+de los que la mente humana sería solo la expresión más compleja, o si
+son un producto puramente humano que no puede evitar proyectarse sobre
+todo lo que observa— no se resuelve en ningún lado, pero tiene un eco
+directo en la propia obra de Jung, en un capítulo posterior al que se
+usa como base en este libro: la idea de arquetipos e inconsciente
+colectivo como patrones heredados y universales que preceden a la
+experiencia individual y organizan, de antemano, la forma en que
+cualquier persona interpreta la realidad.

@@ -1,0 +1,72 @@
+RESUMEN DE VIDEO (no es transcripción literal)
+================================================
+Título: "Interpreting Sakinorva Results"
+Canal: Skimmerlit
+Duración: ~15 min 50 s (950 s)
+Playlist: posición #140 de la serie sobre funciones cognitivas
+
+NOTA METODOLÓGICA
+-----------------
+Resumen/paráfrasis, no transcripción palabra por palabra. Video
+técnico/metodológico, sin contenido hostil relevante.
+
+CONTEXTO / TONO
+----------------
+Sin banter de canal. Video práctico dirigido a interpretar los resultados
+del test de funciones cognitivas Sakinorva, con las salvedades explícitas
+del autor sobre sus propios límites como no-experto.
+
+IDEA CENTRAL DEL VIDEO
+------------------------
+El test Sakinorva no mide directamente qué funciones usa una persona, sino
+en qué funciones está poniendo más "actividad" o "conflicto" en ese
+momento —lo cual puede distorsionar los resultados de forma predecible
+según ciertos patrones que el autor ha observado al leer resultados
+ajenos.
+
+DESARROLLO DE LA IDEA
+------------------------
+1. La función inferior casi siempre puntúa más baja de lo esperado, porque
+   la persona la reprime activamente en vez de estar "en conflicto" con
+   ella como ocurre con las funciones sombra.
+
+2. Si la función dominante es una función de juicio (especialmente
+   extravertida), suele puntuar más alto de forma bastante confiable; si
+   es una función de percepción, en cambio, la función "crítica" (segunda
+   función sombra) tiende a sobre-representarse —explica, con ejemplos por
+   tipo, por qué ciertos tipos parecen "discutidores" según el estereotipo
+   popular, pero atribuye esto al conflicto con esa función crítica y no a
+   un rasgo esencial del tipo.
+
+3. Explica por qué alguien puede testear como el tipo "vecino" de su
+   propio tipo (ENTP en vez de INTP, por ejemplo) cuando está trabajando
+   activamente en desarrollar su función inferior o atravesando una fase
+   de esa función más marcada; da su propio caso como ejemplo.
+
+4. Señala, con cautela, que los usuarios de sentimiento introvertido
+   (especialmente INFP e INTJ, según su experiencia) tenderían a distorsionar
+   más los resultados, por la dificultad de distinguir introspectivamente
+   entre pensamiento y sentimiento introvertidos, y por representar más
+   una imagen aspiracional de sí mismos que su funcionamiento real.
+
+5. Da su recomendación sobre qué resultado del test priorizar (el "tipo de
+   función Grant" en la mayoría de los casos, salvo que la persona esté en
+   una fase de desarrollo activo de su función inferior), aclarando que
+   ninguno de los tres resultados que ofrece el test debería tomarse como
+   definitivo por sí solo.
+
+CIERRE DEL VIDEO
+------------------
+Cierra invitando a la audiencia a compartir su experiencia con tests de
+funciones cognitivas. Cierra con el pedido habitual de like/suscripción.
+
+RELACIÓN CON TU MATERIAL DE JUNG
+-----------------------------------
+Esto conecta con el glosario y la Parte 3 del libro que armamos: Jung es
+explícito en advertir que ningún tipo se presenta jamás en su forma "pura"
+en la práctica clínica, y que el diagnóstico tipológico siempre debe
+hacerse con cautela, prestando atención a qué función está siendo forzada
+o reprimida en un momento dado. La advertencia del video sobre que un test
+mide "actividad y conflicto" antes que "uso real" es, en esencia, una
+versión moderna y automatizada de la misma cautela metodológica que Jung
+pide al lector de su tipología.

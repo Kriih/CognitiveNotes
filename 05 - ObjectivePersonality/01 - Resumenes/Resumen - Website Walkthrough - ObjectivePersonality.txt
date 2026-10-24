@@ -1,0 +1,88 @@
+RESUMEN DETALLADO: Website Walkthrough
+Fuente: Objective Personality — https://www.youtube.com/watch?v=YR_O2eXWSzo
+==============================================================
+
+Video introductorio de tipo "recorrido" por la página web del canal,
+usado como resumen general de toda la arquitectura conceptual del
+sistema OPS de principio a fin — funciona como un buen mapa general de
+cómo encajan entre sí los distintos conceptos tratados en videos
+sueltos de esta misma fuente.
+
+Explica el punto de partida metodológico del proyecto: la observación
+de que, al tipar de forma independiente a la misma persona en
+habitaciones separadas, dos tipadores del equipo llegaban
+consistentemente al mismo resultado exacto trabajando con 512 tipos
+posibles (no solo los 16 básicos), y que las personas con el mismo tipo
+exacto dentro de esos 512 (o incluso 128) terminaban pareciéndose entre
+sí de forma notable: preferencias sexuales similares, problemas de
+salud parecidos, rasgos físicos y genéticos compartidos — aclara
+explícitamente que no usan ningún tipo de lectura facial para tipar, y
+que de hecho muchas veces tipan solo por audio.
+
+Repasa el origen conceptual de las ocho funciones a partir de las
+cuatro letras clásicas de Jung: parte de los cuatro "rincones" básicos
+de la mente (Thinking, Feeling, Sensing — usa la letra S junto a T y F
+al explicar el origen, sin desarrollar N por separado en este punto),
+más la variable Decider/Observer, y explica la fórmula simple con la que
+se generan las ocho funciones al agregarle a cada letra la "carga"
+introvertida o extravertida (da el ejemplo explícito: "F + extrovertido
+= Fe"). A partir de esas ocho funciones surgen las 16 combinaciones
+posibles del Myers-Briggs estándar.
+
+A partir de ahí, introduce la capa siguiente de complejidad propia de
+OPS: la observación de que la "necesidad humana" de recolectar
+información está ligada tanto a Se como a Ne, y la de organizarla está
+ligada tanto a Si como a Ni — lo cual permite, según explica, verificar
+con mayor objetividad si alguien está "recolectando" u "organizando"
+antes incluso de entrar en el detalle de qué función específica tiene.
+Señala que las "necesidades humanas" (Observer/Decider,
+recolectar/organizar) son mucho más fáciles de observar y verificar que
+las funciones específicas del stack completo, y que el concepto de
+"human needs" en particular fue tomado de terminología usada por Tony
+Robbins.
+
+Explica el siguiente paso: el concepto de Saviors y Demons (todo el
+mundo puede hacer cualquier función, la pregunta es cuál respeta y
+prioriza más), lo cual finalmente permite construir los 16 tipos
+completos combinando función Savior perceptiva y función Savior de
+juicio (ejemplo: Fi + Se = ISFP). Aclara la corrección clave que
+distingue a OPS del Myers-Briggs estándar: el sistema estándar asume
+que las dos primeras funciones del stack (dominante y auxiliar) son
+siempre las Savior, pero su investigación objetiva mostró que esto es
+cierto solo para la mitad de la población — la otra mitad tiene su
+patrón Savior en la primera y tercera posición en vez de primera y
+segunda, generando personas "double introvertidas" o "double
+extravertidas" en sus dos funciones dominantes (menciona a su propia
+madre como ejemplo de una ESFJ real con Fe-Se en vez del patrón
+esperable Fe-Ni, y a Elon Musk como ejemplo de un perfil doblemente
+introvertido —orientado a la auto-preservación de información y
+energía— en contraste con el patrón "doblemente extravertido" más
+cercano al estereotipo estándar de IJ/EJ que "predican" su información
+conocida hacia la tribu, como el propio presentador dice hacer en sus
+videos).
+
+Introduce brevemente los "animales" (Consume, Blast, Sleep, Play) como
+la capa siguiente de complejidad, resultante de combinar las funciones
+Savior de cada persona, y explica que esta capa resulta incluso más
+fácil de rastrear en la práctica que las funciones puras — lo cual hace
+que el sistema completo escale de 16 a 32, 64 y 128 variantes
+reconocibles con el tiempo y la práctica. Da el ejemplo de un patrón de
+INFJ "estándar" (con Ni-Fe, patrón Blast/Sleep) frente a un patrón
+alternativo de INFJ real con Ni-Ti (patrón "self above tribe" en vez
+del Fe esperado), señalando que estos últimos se identifican, más que
+por el aspecto exterior, por priorizar fuertemente su propia identidad
+por sobre la validación de la tribu.
+
+Cierra mencionando brevemente la existencia de variantes adicionales
+("masculino/femenino") tratadas en las clases del canal sin
+desarrollarlas aquí, y vuelve al concepto de "olas" (tidal waves) como
+la herramienta de verificación definitiva del sistema: en vez de fijarse
+en anécdotas, letras o funciones sueltas, hay que rastrear cuál es el
+problema recurrente y sin resolver en la vida de la persona (miedo a la
+tribu, a sí misma, al control, al caos, a consumir, a compartir, a
+descansar) porque eso es, según el video, lo único que la gente
+realmente no puede ocultar de forma consistente en el tiempo. Cierra
+recomendando a los nuevos visitantes de la web enfocarse primero en
+dominar bien las letras, las funciones y sobre todo las "necesidades
+humanas" antes de avanzar hacia el resto del sistema (saviors/demons,
+animales y las variantes más avanzadas).

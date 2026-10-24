@@ -1,0 +1,353 @@
+Ni — INTUICIÓN INTROVERTIDA
+Las 4 posiciones de una misma función, contrastadas
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Ni es una función de percepción orientada hacia adentro: sintetiza datos
+dispersos (externos e internos) en una única imagen o conclusión interna,
+a menudo antes de poder justificarla del todo con palabras o evidencia
+explícita. Como en el resto de esta carpeta, la distribución de esta
+función en cuatro posiciones fijas es un aporte posterior a Jung (Myers,
+Beebe); la lectura independiente del texto original se desarrolla en la
+sección 5.
+
+Los apuntes ampliados agregan una precisión importante sobre cómo se
+arma esa síntesis. Vista desde afuera —para un tipo Si, que necesita un
+marco de referencia acumulado para sacar una conclusión—, Ni no parece
+tener "falta de memoria": directamente no necesita ese marco acumulado,
+porque construye la conclusión entera a partir de un fragmento mínimo,
+lo cual puede resultar en aciertos sorprendentes o en errores muy graves,
+sin término medio ("How Ni Looks"; ver también Apuntes Si). El desarrollo
+completo de esta comparación —Ni arma cada solución desde cero, de lo
+general a lo específico, más lenta que Si pero con resultados más
+extremos— se encuentra en el capítulo de Si de este libro, para no
+duplicar contenido acá ("Ni Problem Solving"; ver también Apuntes Si).
+El mismo video que describe esta construcción "desde un fragmento
+mínimo" señala, además, que el riesgo real de esta función cambia según
+la función de juicio con la que se combine: en tipos con juicio
+introvertido (INFJ), las conclusiones extrañas de Ni suelen quedarse
+como pensamiento interno, sin traducirse en acción directa hacia otros;
+en tipos con juicio extravertido (ENTJ, o incluso ENTP en el modelo
+propuesto por este video en particular), esas mismas conclusiones sí se
+convierten en acciones concretas, lo cual vuelve mucho más grave el
+problema cuando la conclusión de base está equivocada ("How Ni Looks").
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (INFJ, INTJ)
+   - Consciencia y control: "Sorts of INFJs" y "Meeting INFJs" describen
+     esta posición como el eje organizador central de la personalidad: una
+     síntesis interna muy fuerte que se percibe desde afuera como una
+     "mirada" particular, una sensación de estar "presente y ausente a la
+     vez", con un control total sobre el propio proceso interno de
+     síntesis, aunque poco dispuesto a compartirlo abiertamente. "Meeting
+     INFJs" detalla varias de estas señales externas con más precisión:
+     una mirada sostenida y algo ausente ("presente y desconectado a la
+     vez"); una cualidad de atracción o "energía" magnética perceptible
+     incluso en silencio, descrita como "gravedad"; y una preferencia
+     marcada por la comunicación verbal y cara a cara por sobre el texto
+     escrito, que se sentiría frío o poco conectado aun cuando sea la
+     propia persona quien lo envía. Sobre el INTJ en particular,
+     "Observations on INTJs" describe una frontera muy marcada y
+     perceptible desde afuera entre el trato "impersonal" y el
+     "personal" —cruzarla sin permiso se sentiría como activar una
+     alarma—, a diferencia de un tipo Ti, donde esa transición sería más
+     gradual; combinado con una Fe muy poco desarrollada, esto generaría
+     a la vez gran lealtad hacia el círculo cercano y ceguera notable
+     hacia el efecto social de las propias convicciones (ver también
+     Apuntes Fe). Un análisis de dos personajes de ficción, en "The
+     Godfather INFJ and INTJ", ilustra un contraste de estilo entre
+     ambos tipos: el perfil "INFJ" (Ni dominante, Fe auxiliar) ejercería
+     control social mediante una mezcla de cuidado genuino y cálculo
+     implícito, mientras que el perfil "INTJ" (también Ni dominante,
+     pero con Te auxiliar) impondría autoridad de forma más explícita y
+     directa, apoyada en proyectar temor más que en cultivar cooperación
+     genuina (el video en cuestión describe la Ni del INTJ como
+     "auxiliar", una imprecisión frente al modelo estándar que usa esta
+     carpeta, donde el INTJ tiene Ni dominante igual que el INFJ; se
+     registra la idea igual, corrigiendo la etiqueta, por el valor del
+     contraste de estilo que describe. Ver también Apuntes Fe, Apuntes
+     Te).
+   - Momento de desarrollo: primera función en consolidarse, desde la
+     infancia.
+   - Relación con la identidad: "Meeting INFJs" describe un estilo
+     conversacional "fascinante pero poco orientado a una conclusión
+     concreta" que refleja cómo esta función organiza la experiencia: no
+     busca cerrar un tema, busca profundizar la propia síntesis interna
+     sobre él.
+   - Esfuerzo: mínimo para generar la síntesis; el esfuerzo real aparece
+     al intentar verbalizarla de forma clara para otros. "INTJs and
+     Teamwork" agrega un matiz sobre el costo de esta función cuando se
+     activa con toda su intensidad: los INTJ funcionarían de forma
+     equilibrada sin un objetivo activo, pero al activarse un objetivo
+     concreto dejarían de lado casi todo lo demás para perseguirlo,
+     requiriendo protección externa (un grupo pequeño que los tolere)
+     mientras dura ese estado, porque su capacidad de manejar el resto
+     de su vida se reduce mucho durante ese período.
+   - Riesgo característico (unilateralidad): "Sorts of INFJs" señala el
+     riesgo central de esta posición: sostener una síntesis interna
+     incluso cuando los datos concretos del entorno la contradicen (ver
+     Se inferior en el documento correspondiente), generando el patrón
+     que ese mismo video llama "profecía autocumplida". El mismo video
+     —del que aquí se extrae solo el mecanismo funcional, no el encuadre
+     hostil hacia el tipo ya señalado en su resumen original— describe
+     una variante social de este riesgo: un grupo de personas que "mira
+     por encima del hombro" a alguien con Ni dominante puede terminar sin
+     poder funcionar sin esa persona, que se queda en el grupo porque "le
+     da" sentirse necesitada; el control se ejercería entonces como un
+     "juego de póker", donde nadie sabe cuánto control tiene realmente
+     nadie, y funciona mientras el farol no se descubra — al ser "ciega a
+     la posibilidad" (ver el capítulo de Se de este libro), la persona
+     puede sobreestimar su propio control hasta que ese farol se revela
+     de golpe (ver también Apuntes Se, Apuntes Fe). Una fragilidad
+     distinta, de largo plazo, aparece al comparar esta posición con la
+     combinación Ni+Fe frente a un tipo Te dominante: el desarrollo
+     completo de esa comparación —sistemas que dependen de que un Te
+     dominante siga presente, frente a ideas que un Ni+Fe puede dejar
+     capaces de sostenerse solas— se encuentra en el capítulo de Te de
+     este libro, para no duplicar contenido acá ("ENTJ vs INFJ Course
+     Correctors"; ver también Apuntes Te).
+
+b) AUXILIAR (ENFJ, ENTJ)
+   - Consciencia y control: al servicio de una función de juicio
+     extravertida dominante (Fe o Te), sigue siendo poderosa pero no es
+     el centro de la personalidad. "ENTJ Self-Perception", "ENTJs are
+     Delicate" y "Meeting ENTJs" describen una capacidad de predicción
+     "eeriemente certera" en el ENTJ, apoyada en la Ni junto con la Se
+     terciaria.
+   - Momento de desarrollo: adolescencia.
+   - Relación con la identidad: se vive como una herramienta de
+     anticipación puesta al servicio de la acción (Te), no como un fin
+     contemplativo en sí mismo.
+   - Esfuerzo: bajo como apoyo a la acción; "ENTJs are Delicate" sostiene
+     que, al tener más datos concretos disponibles (por la Se terciaria)
+     para alimentar esta síntesis, el ENTJ resultaría algo menos
+     paranoico que los tipos con Ni dominante.
+   - Riesgo característico (subordinación completa): "ENTJs Aren't
+     Planners" (citado también en el documento de Te) sugiere un matiz
+     relevante: la síntesis anticipatoria de esta Ni auxiliar puede
+     confundirse, incluso para la propia persona, con una planificación
+     sostenida real, cuando en realidad genera más impulso y dirección
+     puntual que estructura de largo plazo. "ENTJs are Delicate" describe
+     además cómo esta Ni auxiliar, combinada con una Si poco desarrollada
+     y una Fi inferior, puede derivar en profecías autocumplidas: el
+     desarrollo completo de este mecanismo se encuentra en los capítulos
+     de Fi y de Si de este libro, para no duplicar contenido acá (ver
+     también Apuntes Fi, Apuntes Si).
+
+c) TERCIARIA (ISTP, ISFP)
+   - Consciencia y control: "ISTPs are Interesting" ofrece una cita
+     directa: describe al "ISTP soldado" como alguien "particularmente
+     atento a la línea de tiempo" histórica y a los grandes patrones que
+     atraviesan generaciones, con un deseo de "tejerse" dentro de esa
+     narrativa más amplia — y señala que esta variante suele coincidir
+     con el eneatipo Seis del Eneagrama.
+   - Momento de desarrollo: adultez temprana.
+   - Relación con la identidad: es una fascinación genuina por el
+     panorama histórico y los patrones de largo plazo, sin ser el eje
+     organizador consciente de la personalidad (ese lugar lo ocupan Ti y
+     Se).
+   - Esfuerzo: bajo pero infrecuente. "Te and Visual Calculus + Se
+     Observations" agrega, para los tipos Se (ISTP y ESTP), que sus
+     corazonadas o intuiciones serían "menos frecuentes que las de un
+     tipo Ni dominante, pero más certeras cuando ocurren" — una especie
+     de "profecía" puntual en vez de una predicción generada con
+     frecuencia y menos precisión.
+   - Riesgo característico (sobrecompensación ingenua): al ser
+     infrecuente pero certera, puede llevar a sobrevalorar cada
+     corazonada puntual como si fuera infalible, sin el ejercicio
+     constante de contraste que sí tiene un tipo con Ni dominante o
+     auxiliar.
+
+d) INFERIOR (ESTP, ESFP)
+   - Consciencia y control: "ESTPs Are Cool" ofrece la cita más directa
+     para esta posición: describe la función inferior de este tipo (Ni)
+     actuando como una especie de "red de contención" — no genera picos
+     de felicidad tan altos como se le atribuye popularmente al tipo,
+     pero tampoco permite caídas emocionales catastróficas, a diferencia
+     de los tipos con intuición introvertida inferior que sí tendrían,
+     según el mismo video, "sin límite inferior real para su malestar" en
+     otros casos (una comparación que en rigor describería mejor a un
+     tipo con Ni en posición distinta, y que el propio video no termina
+     de precisar del todo).
+   - Momento de desarrollo: según la cronología general del modelo,
+     recién en la mediana edad, y de forma parcial.
+   - Relación con la identidad: "Te and Visual Calculus + Se
+     Observations" coincide en que estos tipos tendrían intuiciones
+     infrecuentes pero certeras cuando aparecen, consistente con una
+     función inferior que existe pero rara vez se activa de forma
+     voluntaria.
+   - Esfuerzo: alto si se intenta desarrollar de forma consciente y
+     sostenida.
+   - Riesgo característico (desborde primitivo): sin un ejemplo directo
+     adicional en el material disponible más allá de la "red de
+     contención" ya descrita; ver "Límites de este material".
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+- Control: total sobre la propia síntesis interna, aunque poco
+  verbalizable (dominante, "Meeting INFJs") → alto pero al servicio de la
+  acción (auxiliar, "ENTJs are Delicate") → infrecuente pero certero
+  (terciaria, "Te and Visual Calculus + Se Observations") → mínimo, actúa
+  más como amortiguador que como guía activa (inferior, "ESTPs Are
+  Cool").
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad.
+- Identidad: "mi síntesis interna es quien soy" → "mi radar al servicio
+  de mis metas" → "una corazonada ocasional que rara vez falla" → "un
+  amortiguador silencioso que ni noto que está ahí".
+- Esfuerzo: mínimo (dominante) → bajo (auxiliar) → bajo pero poco
+  frecuente (terciaria) → alto si se fuerza (inferior).
+- Riesgo: profecías autocumplidas que ignoran evidencia contraria, o un
+  control social sostenido en un equilibrio de "farol" que puede
+  revelarse de golpe (dominante) → confundir impulso puntual con
+  planificación sostenida, o las mismas profecías autocumplidas por
+  falta de balance con Si y Fi (auxiliar) → sobrevalorar cada corazonada
+  aislada (terciaria) → sin ejemplo directo adicional (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE SKIMMERLIT
+------------------------------------------
+- Dominante (INFJ/INTJ): "Sorts of INFJs" (usado con las salvedades de
+  contenido ya señaladas en su resumen original), "Meeting INFJs",
+  "Observations on INTJs", "INTJs and Teamwork", "The Godfather INFJ and
+  INTJ" (análisis de ficción, con una imprecisión técnica señalada).
+- Auxiliar (ENFJ/ENTJ): "ENTJ Self-Perception", "ENTJs are Delicate",
+  "Meeting ENTJs", "ENTJs Aren't Planners".
+- Terciaria (ISTP/ISFP): "ISTPs are Interesting", "Te and Visual
+  Calculus + Se Observations".
+- Inferior (ESTP/ESFP): "ESTPs Are Cool", "Te and Visual Calculus + Se
+  Observations".
+- Conceptos transversales sobre Ni en general (no ligados a una sola
+  posición): "Cognitive Functions Explained", "How Ni Looks", "Ni
+  Problem Solving", "Critic Posturing", "Cognitive Functions Are Magic",
+  "Ni Mind Powers" (explícitamente presentado como especulación no
+  científica).
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. No hay
+un video dedicado a ENFJ ni a ISFP ni a ESFP como tema central; sus
+posiciones respectivas se apoyan en menciones dentro de videos centrados
+en otro tipo (ENTJ, ISTP, ESTP). Como en el capítulo de Fi, aparece acá
+una inconsistencia técnica propia de la fuente: "The Godfather INFJ and
+INTJ" describe la Ni del INTJ como función "auxiliar", cuando el modelo
+estándar usado en esta carpeta —y en el resto de este libro— la ubica
+como dominante en ambos tipos (INFJ e INTJ), con Fe y Te ocupando cada
+una el lugar auxiliar respectivo. Algunas observaciones puntuales,
+además, están marcadas por su propia fuente como especulación no
+científica (ver sección 8).
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "N: Intuición
+/ Ni: El Tipo Intuitivo Introvertido", dentro de "EL TIPO INTROVERTIDO"
+(párrafos [655] a [660] aproximadamente).
+
+Hacia dónde se orienta: Jung dice que esta intuición "está dirigida al
+objeto interior, un término que justamente podría ser aplicado a los
+contenidos del inconsciente" [655], percibiendo "imágenes subjetivas de
+cosas que, aunque no se encuentran en el mundo exterior, constituyen los
+contenidos del inconsciente" [655]. Ilustra el mecanismo con un ejemplo
+clínico: ante un ataque de vértigo psicógeno, mientras la sensación
+registra solo el síntoma físico, "la intuición... se asoma detrás de las
+escenas, percibiendo rápidamente la imagen interior que dio lugar a esta
+forma particular de expresión" — en el ejemplo de Jung, "la imagen de un
+hombre tambaleante perforado a través del corazón por una flecha" [656].
+
+Rasgos de carácter: Jung nota una desconexión curiosa entre la imagen
+percibida y el propio sujeto: "el intuitivo introvertido, si es atacado
+por vértigo, nunca imaginaría que la imagen que percibió podría de alguna
+manera referirse a sí mismo" [657]. Comparte con el intuitivo
+extravertido una "indiferencia notable" hacia los objetos —en este caso,
+interiores—, moviéndose "de imagen a imagen... sin establecer ninguna
+conexión entre ellas y él mismo" [658]. Jung defiende explícitamente el
+valor cultural de este tipo, pese a su aparente desconexión práctica:
+"si este tipo no hubiera existido, no habría habido profetas en Israel"
+[658].
+
+Riesgo o patología, y su valor: a diferencia de otras funciones, Jung
+enfatiza aquí más el valor potencial que la patología: esta intuición "a
+través de su percepción de estos procesos internos, puede suministrar
+ciertos datos que pueden ser de la máxima importancia para entender lo
+que está pasando en el mundo. Incluso puede prever nuevas posibilidades
+en contorno más o menos claro, así como eventos que más tarde realmente
+suceden" [660], una "previsión profética" que Jung explica por su
+relación con los arquetipos [660]. El riesgo de unilateralidad para este
+tipo se describe en términos generales en la sección sobre la actitud
+introvertida: la psicastenia y el aislamiento progresivo del objeto
+externo que afecta a los cuatro tipos introvertidos por igual.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es mirar una escena y ver, superpuesta sobre ella, la
+imagen completa de hacia dónde se dirige — no como un cálculo consciente,
+sino como una fotografía que ya reveló sola, en algún cuarto oscuro
+interior, mucho antes de que el resto de la escena termine de ocurrir.
+La certeza de esa imagen no necesita esperar a los hechos para
+sostenerse: para quien la tiene, los hechos son apenas la confirmación
+tardía de algo que ya se sabía.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: la mayor dificultad de esta función no es equivocarse
+—de hecho, acierta con una frecuencia notable— sino no poder distinguir,
+desde adentro, cuándo esa certeza está bien fundada y cuándo es una
+lectura que se sostiene más por convicción interna que por evidencia
+real. Esto puede llevar a sostener una interpretación de una persona o
+una situación mucho después de que la realidad concreta empezó a
+contradecirla, simplemente porque la síntesis interna ya se cerró y
+cuesta mucho reabrirla sin un motivo igual de fuerte que el que la generó.
+
+RELACIONES: hacia afuera, esta capacidad de síntesis puede generar una
+sensación real de ser comprendido de una forma poco común: esta persona
+a veces nombra lo que otro está sintiendo antes de que esa persona
+misma lo termine de procesar. El costo aparece cuando esa lectura interna
+sobre alguien se vuelve difícil de modificar: una vez formada una
+impresión sobre una persona o una situación, cambiarla —aunque los
+hechos lo justifiquen— exige un esfuerzo desproporcionado, lo cual puede
+generar la sensación, en el otro, de estar siendo juzgado por una versión
+fija de sí mismo que ya no representa quién es.
+
+AUTOPERCEPCIÓN: esta persona rara vez distingue con claridad, en el
+momento, entre una intuición bien fundada y una proyección propia
+disfrazada de certeza. Ambas se sienten exactamente igual desde adentro:
+una convicción sólida, difícil de cuestionar, que no siempre viene
+acompañada de la evidencia que la sostenga. Reconocer que una lectura
+propia estuvo equivocada suele requerir una acumulación de contradicción
+externa mucho mayor de la que necesitaría cualquier otra función para
+ceder terreno.
+
+8. NOTAS ADICIONALES
+-------------------------
+Dos observaciones de los apuntes describen a Ni en un lugar de la
+jerarquía distinto a sus cuatro posiciones conscientes, y una tercera es
+especulación explícitamente presentada como tal por su propia fuente.
+
+NI COMO FUNCIÓN "CRÍTICA" EN EL INTP: así como Ti ocupa el lugar de
+función "crítica" en el INTJ (ver el capítulo de Ti de este libro), Ni
+ocuparía ese mismo lugar en el INTP —fuera de sus cuatro posiciones
+conscientes (Ti dominante, Ne auxiliar, Si terciaria, Fe inferior)—.
+"Critic Posturing" describe el patrón esperable: los INTP atacarían esta
+función en otros, pero se presentarían a sí mismos, sin proponérselo,
+como personas de "visión de conjunto" — un rol que, según ese mismo
+video, en realidad no les correspondería según su propia jerarquía de
+funciones (ver también Conceptos e ideas). Una entrada distinta,
+"Cognitive Functions Are Magic", conecta este mismo hecho con la imagen
+personal que ese autor usa para pensar Ti (una figura indestructible que
+"todo lo sabe", descrita en la sección 1 del capítulo de Ti de este
+libro): el autor especula que esa imagen sería, en parte, una respuesta
+inconsciente a la incomodidad que le genera observar Ni —su propia
+función "crítica"— en otras personas (ver también Apuntes Ti).
+
+ESPECULACIÓN EXPLÍCITAMENTE NO CIENTÍFICA SOBRE "INTUICIÓN PROFUNDA":
+"Ni Mind Powers" —presentado por el propio canal como especulación
+informal, no como una afirmación seria— describe instintos de "amenaza"
+en ENTJ que a veces aciertan sin base racional aparente, corazonadas muy
+precisas sobre intenciones ajenas en ISTP que no se comparten hasta estar
+seguros, y, como caso más extremo y "sin explicación" para el propio
+autor, una sincronía marcada entre INFJ y personas cercanas (mensajes de
+apoyo que llegarían justo cuando hacen falta). Se registra acá únicamente
+para dejar constancia de que existe, con el mismo nivel de cautela que
+pide la propia fuente.

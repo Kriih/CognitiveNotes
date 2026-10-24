@@ -1,0 +1,208 @@
+PAUTA DE DOCUMENTOS — OBJECTIVE PERSONALITY
+Versión: 1.0 — 2026-09-16
+
+PROPÓSITO Y POR QUÉ ESTA CARPETA SE LLAMA "03 - Documentos" Y NO
+"03 - Funciones Cognitivas"
+--------------------------------------------------------------------
+En Skimmerlit y Type Cast Heroes, el Paso 3 del proceso produce ocho
+documentos —uno por función cognitiva— porque esas fuentes organizan
+prácticamente todo su contenido alrededor del modelo estándar de 8
+funciones en 4 posiciones. Objective Personality (OPS) no se organiza
+así: además de las funciones, tiene capas propias igual de centrales
+(Animales, Modalidades, Tipos, más una capa metodológica y otra de
+crecimiento personal) que no encajan en una carpeta llamada "Funciones
+Cognitivas". Por eso esta carpeta se llama "03 - Documentos" y se divide
+en seis subcarpetas, una por categoría:
+
+  03 - Documentos/
+    Funciones/
+    Animales/
+    Modalidades y Tipos Sociales/
+    Tipos/
+    Conceptos y Metodologia/
+    Crecimiento Personal/
+
+Cada documento parte de los apuntes crudos de "02 - Apuntes" (ver
+"Pauta de apuntes.txt" de esa carpeta para el criterio de clasificación
+ya aplicado) y, cuando corresponde, de los tres archivos de la carpeta
+"Documentos" de esta misma fuente (FAQ, "OPS traducido.pdf",
+"checklist.pdf"), que contienen material de referencia que no viene de
+un video puntual y por lo tanto no tiene apunte propio en "02 -
+Apuntes" — hay que releerlos directamente al escribir el documento
+correspondiente.
+
+FUNCIONES/ — OCHO DOCUMENTOS (Fi, Ti, Ni, Si, Fe, Te, Ne, Se)
+------------------------------------------------------------------
+A diferencia de la pauta usada para otras fuentes, acá NO se desarrollan
+las "cuatro posiciones" (dominante/auxiliar/terciaria/inferior) porque
+OPS no piensa las funciones en esos términos. Cada documento de función
+sigue esta estructura:
+
+  1. DEFINICIÓN: qué tipo de información procesa (percepción o juicio),
+     su orientación, y la definición que da el propio material de OPS
+     (citar el "checklist de flujo de funciones" cuando esa función
+     tuvo su propio video ahí: Fi, Ti, Se, Si, Ne, Ni, Te, Fe lo
+     tuvieron las ocho).
+  2. COMO FUNCIÓN "SAVIOR": qué implica que esta función sea la
+     dominante/responsable de alguien — cómo se manifiesta, qué la
+     activa, ejemplos concretos de los resúmenes. Aclarar que en OPS el
+     Savior no siempre es la 1ª función del stack estándar: puede ser
+     la 1ª+2ª (patrón esperado) o la 1ª+3ª (patrón "jumper"), según se
+     desarrolla en "Tipos/Observer, Decider y jumpers.txt".
+  3. COMO FUNCIÓN "DEMONIO": qué implica que esta función sea la
+     evitada/temida de alguien, con ejemplos concretos. Incluir el
+     consejo práctico que da el material (los cuatro videos "Demon
+     Feelings/iNtuition/Sensing/Thinking" son la fuente principal
+     cuando existen — recordar que "Demon Thinking" es un resumen
+     "stub" sin contenido real, así que ese documento de función se
+     apoya en los otros tres videos de la subserie más lo que aporten
+     otros videos que la mencionen de forma cruzada).
+  4. VARIANTE MASCULINA/FEMENINA: si el material de "Modalidades y
+     Tipos Sociales" tiene algo específico sobre esta función en
+     particular, resumirlo acá con referencia cruzada; si no, decirlo
+     explícitamente en vez de omitirlo en silencio.
+  5. SU LUGAR EN EL "CHECKLIST DE FLUJO DE FUNCIONES": qué pregunta
+     responde esta función dentro de la secuencia completa que
+     desarrolla la serie (Fi: ¿qué me importa? → Ti: ¿funciona para mí?
+     → Se: ¿qué dicen los hechos? → Si: ¿cómo se organiza eso? → Ne:
+     ¿qué patrones conectan esos hechos? → Ni: ¿en qué patrón me
+     enfoco? → Te: ¿funciona para el mundo? → Fe: ¿le gusta a la
+     tribu?), y qué pasa cuando se salta ese paso sin haberlo resuelto
+     (varios videos de la serie insisten en esto explícitamente).
+  6. COMPARACIÓN CON SU PAR: si existe contenido comparativo real (Ti
+     vs Te sí tiene resumen completo; Fe vs Fi, Ne vs Ni son "stub" sin
+     contenido; Se vs Si e iNtuition vs Sensing sí tienen contenido),
+     resumirlo citando la fuente; si el video comparativo es un "stub",
+     decirlo explícitamente en vez de inventar el contraste.
+  7. LÍMITES: qué tan sólido es el respaldo (cuántos videos tocan esta
+     función), y si depende de un resumen "stub" en algún punto
+     importante.
+
+  Extensión orientativa: 1200-1800 palabras por función (más corto que
+  los documentos de función de otras fuentes de este proyecto, porque
+  OPS no multiplica el contenido por cuatro posiciones).
+
+ANIMALES/ — CINCO DOCUMENTOS
+---------------------------------
+Un documento por cada animal (Sleep.txt, Play.txt, Consume.txt,
+Blast.txt) más uno general (Info Dominante vs Energy Dominante.txt).
+Cada documento de animal cubre: qué combinación de dos funciones lo
+forma (ej. Sleep = Di+Oi), cómo se manifiesta en la conversación y en
+la vida cotidiana, qué implica tenerlo como uno de los dos animales
+principales, y qué implica tenerlo como "último animal" (ausente) —
+usando el contenido específico de "Consume Last", "Blast Last", "Sleep
+Last" y "Play Last" para ese último punto. El documento de Info/Energy
+Dominante explica esa distinción de nivel avanzado y por qué el propio
+material recomienda usarla solo al final del proceso de tipado, nunca
+al principio.
+
+MODALIDADES Y TIPOS SOCIALES/ — DOS DOCUMENTOS
+---------------------------------------------------
+"Modalidades sexuales y funciones masculinas-femeninas.txt": basado
+sobre todo en "OPS traducido.pdf" (la única fuente con el detalle
+completo de Tester/Visual/Audio/Kinesthetic y las combinaciones
+FF/FM/MF/MM) más el video "Masculine & Feminine Functions". Aclarar
+explícitamente, como hace el propio material, que "masculino" y
+"femenino" acá no se refieren al género de la persona.
+
+"Tipos sociales (numero 1 a 4).txt": basado en el único video que trata
+el tema ("Social Types Intro"). Debe abrir aclarando, con la misma
+insistencia que hace el propio presentador, que esto se presenta como
+opinión personal en desarrollo, no como parte validada del sistema con
+el mismo estatus que las funciones o los animales.
+
+TIPOS/ — TRES DOCUMENTOS
+-----------------------------
+"Observer vs Decider e Introvertido vs Extravertido.txt": las dos
+"necesidades humanas" que OPS trata como punto de partida obligatorio
+del tipado, con el método de detección que proponen (patrón de "queja
+recurrente" del entorno, la "tidal wave" de fin de año) y sus
+respectivas variantes Di/De (self above tribe / tribe above self) y
+Oi/Oe (organizar/recolectar).
+
+"Double y Single Observers-Deciders, y los jumpers.txt": el hallazgo de
+que la mitad de la población tiene sus dos funciones Savior en 1ª+3ª
+posición en vez de 1ª+2ª (rompiendo la expectativa estándar de
+dominante+auxiliar), y la distinción entre tener las dos funciones
+perceptivas equilibradas en el medio (Double Observer) o las dos de
+juicio equilibradas en el medio (Double Decider/Double Observer, según
+la terminología del video correspondiente — cuidado de no confundir
+los nombres, ya que el video "Double Observers: IxxP & ExxJ" y el video
+"IxxP, ExxJ: Single Deciders/Double Observers" usan la etiqueta "Double
+Observers" para el mismo grupo de tipos IP/EJ, pese a los títulos
+aparentemente distintos entre ambos videos — verificar esto releyendo
+ambos resúmenes antes de escribir el documento, para no introducir una
+inconsistencia que no está clara ni siquiera en el material de origen).
+
+"De los 16 a los 512 tipos.txt": cómo se construyen los 512 tipos a
+partir de los 16 estándar (multiplicados por variantes sexuales y de
+animales), apoyado sobre todo en "Website Walkthrough" y el FAQ.
+
+CONCEPTOS Y METODOLOGIA/ — CUATRO O CINCO DOCUMENTOS
+---------------------------------------------------------
+"Saviors y Demonios.txt": el concepto general (más allá de una función
+puntual), con la aclaración de que no se identifican por gusto/disgusto
+sino por responsabilidad observada en comparación con una muestra
+amplia.
+"Las tidal waves (olas) y las dark tidal waves.txt": el mecanismo de
+acumulación de desequilibrio y crisis periódica, incluyendo la variante
+"oscura" de crisis tardía en el lado "doble" de una persona.
+"Como tipar sin caer en errores comunes.txt": cold reading (Barnum/
+Forer), peacocking, snipe typing, los consejos prácticos de "Dave's
+non-fake Typing Tips", y los estereotipos que el propio material pide
+evitar (S vs N).
+"Que es y que no es OPS.txt": basado en el FAQ y en "What is OPS?" /
+"Website Walkthrough" — incluir, con honestidad, tanto las afirmaciones
+fuertes del sistema (correlación con rasgos físicos, salud, orientación
+sexual) como el propio reconocimiento del material de no cumplir con
+el método científico estricto (video "Cold Reading").
+Opcional, si el volumen lo justifica al escribir: un quinto documento
+separando el servicio comercial de tipado (Typing Services) del resto
+de la metodología, ya que tiene un carácter más promocional que
+metodológico.
+
+CRECIMIENTO PERSONAL/ — LOS DOCUMENTOS QUE HAGAN FALTA SEGÚN EL VOLUMEN
+----------------------------------------------------------------------------
+Esta categoría reúne contenido de reflexión personal / filosofía de
+vida que usa el vocabulario de OPS pero no describe una función, animal
+o tipo puntual: "Becoming the Villain", "Hero's Journey (becoming the
+Alpha)", "GROWTH vs FIXED Mindset", "Grow and Give", "Feeling
+Overwhelmed: Maslow's Hierarchy of Needs", "CRYING: Do you have a
+routine?", "STONEHENGE: One inch at a time", "ZEN vs Idealism". Dado
+que varios de estos videos comparten un mismo hilo narrativo (el "viaje
+del héroe" como marco general, con las otras piezas como variaciones o
+aplicaciones concretas de esa misma idea), se puede optar por: (a) un
+documento único "El viaje del héroe y el crecimiento personal en OPS"
+que integre todo el hilo narrativo con sus piezas, o (b) varios
+documentos más cortos. Decidir esto al momento de escribir, según cuánto
+contenido real termine teniendo cada pieza por separado — no está
+decidido de antemano en esta pauta.
+
+TONO Y ESTILO (para todos los documentos de esta carpeta)
+----------------------------------------------------------------
+- Español neutro, directo.
+- Mantener siempre la separación honesta entre qué dice el material de
+  OPS y qué es interpretación propia de este proyecto.
+- OPS se presenta a sí mismo como más objetivo/científico que el resto
+  de la tipología; este proyecto no adopta esa autopercepción sin
+  cuestionarla — cuando corresponda (sobre todo en "Que es y que no es
+  OPS.txt"), señalar con la misma honestidad ya aplicada a otras
+  fuentes de este proyecto que se trata de una fuente informal, no de
+  un estudio validado, aunque la propia fuente use un lenguaje más
+  parecido al científico que Skimmerlit o Type Cast Heroes.
+- Nunca inventar contenido para los 5 resúmenes "stub" de esta fuente.
+- Sin emojis, sin relleno motivacional vacío.
+
+QUÉ NO HACER
+------------
+- No forzar el contenido de OPS dentro del molde de "4 posiciones" que
+  usan las pautas de otras fuentes — ya se decidió explícitamente no
+  usar ese molde acá.
+- No mezclar el registro de notas crudas de "02 - Apuntes" dentro de
+  estos documentos.
+- No inventar contenido no respaldado por los resúmenes o por los tres
+  documentos de referencia de esta fuente.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16: versión 1.0.

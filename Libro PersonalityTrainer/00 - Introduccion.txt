@@ -1,0 +1,163 @@
+INTRODUCCIÓN
+==============================================================
+
+Este libro cruza dos fuentes que no se escribieron para dialogar entre
+sí. La primera es "Descripción General de los Tipos" (1921), la obra en
+la que Carl Gustav Jung describe por primera vez la actitud extravertida
+y la introvertida, y los rasgos de ocho tipos psicológicos derivados de
+combinar esa actitud con cuatro funciones básicas: pensamiento,
+sentimiento, sensación e intuición. La segunda es PersonalityTrainer, un
+canal de YouTube presentado por Kendrick que enseña y aplica el sistema
+Objective Personality (OPS) — un desarrollo de tipología popular
+contemporáneo, apoyado en video, entrevistas y ejemplos de la cultura
+pop, sin ninguna pretensión de continuar la obra clínica de Jung de
+forma directa.
+
+QUÉ ES Y QUÉ NO ES ESTE LIBRO
+-----------------------------------
+Antes de entrar en materia, conviene ser honesto sobre qué mezcla este
+libro y qué no. Jung no organiza las funciones en una jerarquía de
+cuatro posiciones fijas por tipo, ni usa el vocabulario de "Saviors" y
+"Demonios", "animales" (Sleep, Play, Consume, Blast), "necesidades
+humanas" (Observer/Decider, doble decisor/doble observador), modalidades
+sexuales o tipos sociales. Todo ese aparato conceptual es un desarrollo
+posterior del equipo de Objective Personality (Dave y Shannon "Shan"
+Renee) — no de Jung, y tampoco de Kendrick, que lo hereda y lo aplica,
+no lo inventa. Cuando algo venga del texto original de Jung, este libro
+lo va a decir explícitamente; cuando algo sea de OPS o específicamente
+de PersonalityTrainer, también.
+
+Esto no es una crítica al valor del material de PersonalityTrainer, sino
+una precisión necesaria sobre su naturaleza: es una fuente informal de
+tipología popular, no un estudio académico ni una continuación
+autorizada de la obra de Jung. Su valor está en otro lugar — en la
+cantidad de ejemplos concretos, testimonios personales y consejos
+prácticos que ofrece sobre cómo se vive, día a día, cada patrón de
+personalidad que describe.
+
+QUIÉN ES KENDRICK Y CÓMO SE RELACIONA CON OBJECTIVE PERSONALITY
+-------------------------------------------------------------------------
+PersonalityTrainer no es una fuente independiente de tipología: es un
+canal presentado por Kendrick, quien se identifica a sí mismo como
+tipado por el propio equipo de Objective Personality y que enseña y
+aplica ese mismo sistema en sus propios videos. En ese sentido, este
+libro es hermano directo de "Libro ObjectivePersonality" —ya escrito en
+este mismo proyecto a partir del canal original de OPS— y comparte con
+él buena parte del vocabulario técnico y de la estructura general.
+
+Pero PersonalityTrainer no es una simple repetición de ese material.
+Tiene un acento propio, marcado sobre todo por dos rasgos. El primero es
+una serie extensa —alrededor de dieciocho videos— dedicada a explicar,
+uno por uno, cómo se manifiesta cada una de las dieciséis combinaciones
+posibles entre los cuatro "animales" del sistema (Sleep, Play, Consume,
+Blast) y los cuatro pares de funciones (NT, NF, ST, SF), con ejemplos de
+figuras públicas y consejos prácticos concretos para cada una. El
+segundo es un formato de testimonio personal mucho más desarrollado que
+el del canal original: dos videos donde el propio Kendrick repasa, con
+un detalle biográfico considerable, su progreso de varios años
+trabajando su propio animal más débil, y dos videos de estudio de caso
+real —John, un INFP, y Jessica, una INTP— con perfil técnico completo,
+fragmentos de entrevista, y recomendaciones de vida concretas. Kendrick
+habla en primera persona sobre su propia vida (su tipo, ENFP "jumper";
+su biografía, nacido en Filipinas y criado en Canadá; su salud; sus
+viajes; su negocio) con mucha más frecuencia que Dave en el canal
+original, y este libro conserva esos ejemplos con el mismo criterio ya
+aplicado en los documentos de trabajo: aportan valor ilustrativo real,
+pero siguen siendo anécdotas de una sola persona, no prueba de que el
+mecanismo general que ilustran se cumpla siempre.
+
+POR QUÉ ESTE LIBRO TIENE SEIS PARTES Y NO "CONCEPTOS + FUNCIONES"
+-------------------------------------------------------------------------
+Los otros libros ya armados en este proyecto (Skimmerlit, Type Cast
+Heroes) organizan su contenido en dos partes: una de conceptos generales
+y otra con un capítulo por cada una de las ocho funciones cognitivas,
+porque esas fuentes piensan la personalidad casi exclusivamente en
+términos del modelo estándar de "cuatro posiciones conscientes"
+(dominante, auxiliar, terciaria, inferior). Objective Personality —y,
+por herencia directa, PersonalityTrainer— no se organiza así: usa el
+vocabulario de funciones Savior (la que se prioriza automáticamente) y
+Demonio (la que se evita), que puede ocupar más de una posición del
+stack según el patrón de cada persona; además, agrega capas propias sin
+equivalente en el modelo estándar (los animales, las modalidades
+sexuales, los tipos sociales) que resultarían forzadas dentro de una
+carpeta llamada "Funciones Cognitivas". Por eso, igual que ya se decidió
+para "Libro ObjectivePersonality", este libro tiene seis partes en vez
+de dos: Metodología de Tipado, Tipos, las Ocho Funciones, Animales,
+Modalidades y Tipos Sociales, y Crecimiento Personal — el detalle
+completo de por qué esta división está en "Pauta de documentos.txt" de
+"06 - PersonalityTrainer/03 - Documentos/".
+
+UNA NOTA DE HONESTIDAD SOBRE LOS LÍMITES DEL MATERIAL
+-------------------------------------------------------------
+De los 45 videos que forman la base de esta fuente, 6 resultaron ser
+resúmenes "stub": sin subtítulos disponibles en YouTube, o con
+subtítulos descargados pero completamente ininteligibles. Ninguno de
+esos seis se inventó ni se rellenó en ningún capítulo de este libro —
+donde falta contenido real, el libro lo dice de forma explícita en vez
+de fingir una cobertura pareja. La consecuencia más concreta de estos
+huecos es que tres de las dieciséis combinaciones de animal (NF Play, ST
+Consume y ST Blast) quedan con un respaldo notablemente más débil que
+las otras trece, apoyadas casi por completo en definiciones generales en
+vez de en un video propio con ejemplos y consejos concretos — se señala
+así, sin disimulo, cada vez que corresponde.
+
+Por otro lado, la revisión completa de los 39 resúmenes con contenido
+real de esta fuente no encontró generalizaciones deshumanizantes hacia
+un tipo entero ni instructivos de manipulación real que ameritaran una
+exclusión, tal como tampoco se encontraron en Type Cast Heroes ni en
+Objective Personality (a diferencia de Skimmerlit, cuyo libro sí tuvo
+que excluir contenido de ese tipo). Este es un dato sobre la fuente, no
+un mérito propio del proyecto ni algo que deba darse por sentado sin
+decirlo.
+
+Por último, dos ideas de esta fuente se presentan explícitamente, en el
+propio material original, como teoría personal de Kendrick y no como
+parte validada del sistema OPS: la hipótesis sobre cuál sería la
+modalidad sexual más rara, y el orden ideal en que convendría priorizar
+los cuatro animales según la etapa de la vida. Este libro conserva esa
+misma marca cada vez que esas ideas aparecen.
+
+CÓMO ESTÁ ORGANIZADO EL LIBRO
+------------------------------------
+La Parte 1 (Metodología de Tipado) explica primero por qué la gente se
+autotipa mal y cómo verificar un tipo con rigor, y después el
+funcionamiento general del sistema OPS tal como lo resume la propia
+fuente: su origen en el método "doble ciego" de Dave y Shan, el
+concepto de Saviors y Demonios, y las "tidal waves" o crisis periódicas
+de reequilibrio. Se empieza por acá porque el resto del libro presupone
+este marco general.
+
+La Parte 2 (Tipos) cubre las variantes estructurales de tipo que no son
+ni una función ni un animal puntual: los "jumpers" (personas cuyo orden
+real de funciones dominantes no coincide con el patrón esperado para su
+tipo de cuatro letras), la distinción entre priorizar la propia
+identidad o la tribu, y la multiplicación de los 16 tipos estándar hasta
+miles de configuraciones posibles.
+
+La Parte 3 (Las Ocho Funciones) desarrolla cada función cognitiva
+—Te, Ti, Fe, Fi, Se, Si, Ne, Ni— ya en términos de Savior y Demonio, con
+su polaridad masculina/femenina y las combinaciones de animal que
+forma con cada una de sus dos parejas posibles.
+
+La Parte 4 (Animales) toma esas combinaciones y las desarrolla en
+detalle, animal por animal, con sus cuatro variantes cada uno; cierra
+con un capítulo sobre cómo la fricción o la armonía entre los stacks de
+dos personas distintas, y sobre cómo debería evolucionar el propio stack
+de animales a lo largo de la vida (esto último, de nuevo, presentado
+como ejercicio especulativo del propio Kendrick).
+
+La Parte 5 (Modalidades y Tipos Sociales) cubre las dos capas más
+específicas del sistema: la polaridad masculina/femenina en su versión
+más técnica (las cuatro modalidades sexuales) y los cuatro tipos
+sociales, cada uno desarrollado en un video propio y extenso.
+
+La Parte 6 (Crecimiento Personal), la más breve del libro, reúne lo poco
+que en esta fuente no queda ya incrustado dentro de una función o un
+animal específico: recomendaciones de crecimiento organizadas por
+"cuadrante" de tipo, y el cierre de uno de los dos casos de estudio con
+una cita sobre la persistencia frente al fracaso.
+
+El libro cierra con un capítulo de límites generales (no un capítulo de
+contenido nuevo) que resume, en un solo lugar, todo lo que este libro no
+puede afirmar con la misma confianza que el resto — una práctica ya
+aplicada a los otros libros de este proyecto.

@@ -1,0 +1,416 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Te — PENSAMIENTO EXTRAVERTIDO
+==============================================================
+
+1. QUÉ ENTIENDO POR ESTA FUNCIÓN
+----------------------------------
+Te es una función de juicio orientada hacia afuera: organiza el mundo
+externo (personas, tareas, sistemas) según criterios objetivos,
+verificables y orientados a un resultado concreto. Le importa que algo
+funcione y sea eficiente en el mundo real, no que sea internamente
+elegante. Como ya dije en la primera parte, la distribución de esta
+función en cuatro posiciones fijas es un aporte posterior a Jung (Myers,
+Beebe); mi lectura independiente del texto original la desarrollo en la
+sección 5.
+
+Mis apuntes ampliados sobre esta función me hicieron matizar esa idea
+de "eficiencia": antes que optimizar, lo que Te hace primero es reducir
+un problema complejo a pocas preguntas binarias para volverlo manejable,
+aceptando que esa simplificación deja fuera variables reales a cambio de
+llegar rápido a una conclusión operativa. El resultado no es
+necesariamente el sistema más eficiente posible, sino uno que crece "a
+lo ancho": acumula, explora y colecciona estructura externa (comités,
+calendarios, colecciones de información), a veces útil y a veces
+convertida en un fin en sí misma — mientras que Ti, la función que
+resuelve el mismo tipo de problema pero hacia adentro, crece "a lo
+alto", optimizando un territorio acotado hasta el detalle. Y el criterio
+objetivo al que apela Te no siempre es tan universal como se presenta:
+buena parte de lo que un tipo Te reconoce como "lo que la gente debería
+valorar" proviene de arquetipos culturales específicos (qué rol da
+prestigio o recursos en una sociedad dada), de un modo estructuralmente
+parecido a como Fe se ajusta al grupo social inmediato — solo que la
+unidad de referencia es la cultura en general, no el entorno cercano.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (ESTJ, ENTJ)
+   Lo que más me quedó grabado de esta posición es cuánto se organiza
+   toda la vida en torno a metas, productividad y resultados medibles,
+   con un grado de control muy alto sobre la propia acción. Uno de los
+   videos describe cómo, mientras el ENTJ mantenga una autopercepción de
+   capacidad, "puede hacer cualquier cosa"; la acción no espera a
+   sentirse lista, se activa directamente. En la práctica cotidiana esto
+   se traduce en que las palabras y los gestos tienen un peso literal y
+   deliberado —"todo tiene significancia", a diferencia del estilo
+   tentativo de un tipo que no compromete del todo lo dicho—, y en que
+   la evaluación de otros se apoya más en acciones concretas que en el
+   tono del discurso: alguien puede sostener un discurso cálido y aun
+   así tomar decisiones desconsideradas en la práctica, y sería juzgado
+   por lo segundo.
+
+   Se consolida desde la infancia, como todas las dominantes. Se vive
+   como la vía natural de estar en el mundo — "cuando quiere algo, lo
+   consigue". Pero hay una cara menos visible de esto que me pareció
+   interesante: los tipos Te, según un video que los compara con Fi,
+   dependen de tener claro "su lugar" dentro de una estructura más
+   amplia para orientarse —la imagen que usa es la de ubicarse dentro de
+   una constelación de estrellas—, y "no tener un lugar" resulta
+   particularmente difícil de sobrellevar; pero una vez que ese lugar
+   está claro, un tipo Te puede pasar mucho tiempo sin necesitar que se
+   lo reafirmen emocionalmente. Esa búsqueda de un lugar reconocible se
+   refleja incluso en la vestimenta: un video describe cómo el ENTJ la
+   usa como herramienta social calculada para "maximizar impacto" en
+   cualquier contexto (incluso mezclando referencias culturales de forma
+   deliberada), mientras que el ESTJ la usa para encajar estrictamente
+   dentro de las normas de su propio grupo — muy uniforme dentro del
+   grupo, muy variable entre grupos distintos. Frente a los patrones más
+   críticos que describen otros videos, uno ofrece un contrapeso que me
+   parece justo mencionar: un ENTJ puede romper expectativas de forma
+   genuina y cálida, recordar información aparentemente menor justo
+   cuando hace falta, reconocer gestos de cuidado pequeños y no dichos,
+   y generar lealtad en otros sin proponérselo — lo cual, según ese
+   mismo video, vuelve esa lealtad más difícil de fabricar de forma
+   manipuladora, al costo simétrico de una ruptura igual de intensa
+   cuando se rompe la confianza.
+
+   El esfuerzo para actuar y generar impulso es mínimo, pero uno de los
+   videos señala un matiz que me pareció importante: ese impulso puede
+   confundirse con planificación sostenida cuando en realidad es más un
+   talento para "abrir camino" y generar movimiento, distinto de
+   sostener una estructura ya construida en el tiempo (tarea que ese
+   mismo video le atribuye más al ESTJ, orientado a "defender lo ya
+   establecido"). Otro video agrega algo que no esperaba: los tipos con
+   juicio extravertido dominante (Te o Fe) tienden a hablar mucho, pero
+   no siempre de lo que refleja sus convicciones más profundas —a menudo
+   repiten opiniones populares o socialmente aceptadas—, porque su
+   función identitaria (Ti o Fi) está poco desarrollada y prefieren no
+   exponerla; cuando notan que pierden el interés de alguien, la
+   respuesta típica es hablar de más temas en lugar de profundizar en
+   uno. En la misma línea, otro video describe cómo Te puede ser
+   socialmente hábil y persuasivo de un modo distinto a Fe: usa la
+   interacción como herramienta calculada para un objetivo concreto —
+   reencuadrar una situación, por ejemplo mediante humor— sin necesidad
+   de sentir realmente lo que transmite, lo cual puede leerse desde
+   afuera como falta de autenticidad aunque el resultado sea efectivo;
+   la limitación es que, al no apoyarse en una lectura emocional
+   genuina, no puede corregir el rumbo cuando la estrategia deja de
+   funcionar, a diferencia de un Fe entrenado.
+
+   El riesgo característico de esta posición —lo que llamo la
+   unilateralidad— me quedó bastante claro con un video que describe el
+   uso de herramientas de organización (calendarios, notas) más como
+   gesto simbólico para sentirse organizado que como organización real —
+   una base frágil que queda expuesta recién cuando el impulso inicial
+   se detiene o es sometida a escrutinio sostenido en el tiempo. A esa
+   base frágil se suman otros riesgos que fui encontrando en mis
+   apuntes. Un patrón observado en varios ENTJ es tomar todo lo que se
+   pueda mientras se da lo mínimo posible —no necesariamente por mala
+   intención sino por falta de cálculo social— y, en el extremo opuesto,
+   sobrecompensar de forma desproporcionada cuando la persona sí les cae
+   bien. Ese mismo cálculo social limitado dificulta anticipar cuándo la
+   opinión de otros sobre ellos está por cambiar para peor, y puede
+   combinarse con una lectura pobre de las motivaciones emocionales
+   ajenas: el ENTJ entendería parcialmente la lógica de leer capacidades
+   y vulnerabilidades en otros, pero fallaría en anticipar cuándo una
+   acción cruza la línea hacia el odio genuino, confiando en que "todo
+   se puede gestionar con los estímulos correctos" — algo que no
+   aplicaría al odio real. Ese mismo video conecta este punto con una
+   función de percepción introvertida poco desarrollada (Si): al llegar
+   a una posición de poder, un ENTJ típico tendería a cambiar de
+   inmediato lo que considera necesario sin medir bien el costo social
+   de esos cambios. Otro video agrega que esta persona suele organizar
+   sus relaciones e ideas según guiones tomados de la cultura popular y
+   de su propio origen sin reconocerlo como tal —incluso mientras
+   rechaza conscientemente esas mismas normas—, dándole en la práctica
+   mucho peso al estatus o la autoridad externa que dice no debería
+   importar. Un riesgo social más amplio, de naturaleza distinta a los
+   anteriores, aparece en otro video: la combinación de estar "de
+   afuera" (una forma de pensar y actuar que distancia de las normas del
+   grupo) y "de adentro" (el grupo depende de esta persona para
+   resolver problemas) puede generar un resentimiento acumulado que la
+   vuelve un blanco fácil cuando ese resentimiento necesita descargarse,
+   sin que medie ninguna intención discriminatoria — basta con
+   relacionarse según utilidad y no según categorías sociales
+   habituales. Por último, un video que compara a ENTJ con INFJ señala
+   algo que me pareció una fragilidad estructural real: los sistemas
+   concretos (organizaciones, estructuras) que arma un Te dominante de
+   alto nivel tienden a depender de que la persona siga presente y al
+   mando, y a fragmentarse cuando desaparece — a diferencia de un patrón
+   Ni+Fe que dejaría ideas capaces de sostenerse solas.
+
+b) AUXILIAR (ISTJ, INTJ)
+   Acá Te está al servicio de una percepción introvertida dominante (Si
+   en ISTJ, Ni en INTJ): ejecuta lo que esa percepción interna ya
+   determinó como válido, en vez de generar la meta por sí misma. Madura
+   en la adolescencia, después de la función dominante, y opera de
+   forma más discreta que en la posición dominante — un video sobre
+   INFJ menciona, de pasada, que el INTJ en conflicto con un INFJ
+   termina "usando esa Te" de forma más brusca y directa que en su
+   funcionamiento cotidiano, algo consistente con una función auxiliar
+   que se activa con más fuerza bajo presión puntual pero que
+   normalmente pasa desapercibida. El esfuerzo es bajo mientras acompaña
+   a la dominante. El mismo video sobre vestimenta que mencioné antes
+   aporta, de forma indirecta, un dato sobre esta posición en el INTJ: a
+   diferencia del ENTJ (que la usa para maximizar impacto) y del ESTJ
+   (que la usa para encajar), el INTJ la usaría de forma más variable
+   según el estado de ánimo, alternando entre buscar impacto, expresar
+   identidad personal, o uniformarse con el entorno — un patrón menos
+   consistente, coherente con una función que aquí no es el eje
+   organizador de la personalidad. El riesgo característico —la
+   subordinación completa— es que, al no ser el eje de la personalidad,
+   la capacidad organizativa de estos tipos puede pasar inadvertida
+   frente a la fuerza más visible de su función dominante introvertida,
+   incluso cuando es real y considerable.
+
+c) TERCIARIA (ESFP, ENFP)
+   El video más claro que encontré para esta posición describe cómo el
+   ENFP necesita sentir que una idea está "respaldada por un movimiento
+   colectivo real" para sentirla como válida, a diferencia de sostener
+   una convicción completamente propia y aislada — un uso de Te
+   disfrutado pero dependiente de un marco externo, no autogenerado con
+   el rigor de un Te dominante o auxiliar. Madura en la adultez
+   temprana, y se vive como una faceta que da sentido y dirección a un
+   entusiasmo, no como el centro organizador de la personalidad (ese
+   lugar lo ocupan Ne y Fi). El esfuerzo es bajo mientras exista ese
+   respaldo colectivo; sin él, la convicción pierde fuerza con
+   facilidad. El riesgo, que llamo sobrecompensación ingenua, es que al
+   necesitar validación de un movimiento externo para sentir que algo
+   vale la pena, el ENFP terciario puede sobreestimar cuán sólida y
+   propia es una convicción que en realidad depende en buena medida de
+   que otros sigan compartiéndola.
+
+d) INFERIOR (ISFP, INFP)
+   Un video sobre INFP dice algo que me hizo sonreír al leerlo: "la Te
+   inferior les da el gusanito organizativo" — incluso alguien
+   desordenado en su vida personal puede volverse notablemente
+   organizado cuando el contexto lo exige puntualmente (una entrevista,
+   un evento formal), pero la capacidad existe solo bajo necesidad
+   concreta, no como hábito. Otro video, hablando en general sobre cómo
+   acompañar a un introvertido en crisis, da como ejemplo hipotético
+   cómo se viviría el quiebre de esta función inferior en un INFP: como
+   frustración concreta por "no tener control sobre esto" en algún
+   aspecto puntual y muy práctico de la propia vida — no una crisis
+   abstracta, sino anclada en un problema específico y manejable en
+   principio. Según la cronología general del modelo, maduraría recién
+   en la mediana edad, y de forma parcial; no se vive como parte central
+   de quién es la persona, sino como un recurso de último momento. El
+   esfuerzo es alto y consciente: otro video que analiza resultados de
+   tests confirma este patrón desde otro ángulo — muchos INFP
+   sobre-representan su Te en tests de funciones justo cuando están
+   trabajando de forma activa y deliberada en desarrollarla, un
+   comportamiento típico de una función inferior en desarrollo forzado,
+   no de un rasgo natural. El riesgo, el desborde primitivo, es que
+   cuando se fuerza esta función sin la práctica suficiente, el
+   resultado puede ser una organización rígida y desproporcionada para
+   la situación, más que una gestión eficiente y calibrada.
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+Lo que a mí me sirvió, después de escribir las cuatro por separado, fue
+ponerlas una al lado de la otra. En control: total sobre la acción
+inmediata, aunque no siempre sobre la estructura sostenida (dominante) →
+discreto, se intensifica solo bajo presión (auxiliar) → dependiente de
+un respaldo colectivo externo (terciaria) → esporádico y solo ante
+necesidad puntual (inferior). En desarrollo: niñez → adolescencia →
+adultez temprana → mediana edad. En identidad: "actúo, luego existo" →
+"ejecuto lo que ya decidí por dentro" → "esto vale porque otros también
+lo creen" → "esto es un recurso de emergencia, no quién soy". En
+esfuerzo: mínimo para arrancar, alto para sostener en el tiempo
+(dominante) → bajo (auxiliar) → bajo mientras dure el respaldo externo
+(terciaria) → alto y consciente (inferior). Y en riesgo: base frágil que
+se expone al detenerse (dominante) → capacidad real que pasa inadvertida
+(auxiliar) → sobreestimar una convicción prestada (terciaria) →
+organización rígida y forzada (inferior).
+
+3. EJEMPLOS QUE ENCONTRÉ EN EL MATERIAL DE SKIMMERLIT
+------------------------------------------------------------
+Para la posición dominante (ESTJ/ENTJ) tengo una lista larga: "ENTJ
+Self-Perception", "ENTJs are Delicate", "Meeting ENTJs", "ENTJs Aren't
+Planners", "ENTJ Fashion Sense", "ENTJ Introversion", "ENTJs and
+Leadership", "ENTJs and Scapegoating", "ENTJs and Territorialization",
+"ENTJs are Cool", "ENTJs Are Not Machiavellian", "ENTJ vs INFJ Course
+Correctors", "MBTI Types and Their Yapping", "Te Concept Skeletons", "Te
+not Action", "Te Socialization", "Women ESFJ or ENTJ" (comparación con
+ESFJ), "Te and Visual Calculus + Se Observations". Para la auxiliar
+(ISTJ/INTJ) tengo bastante menos: "Sorts of INFJs" (mención tangencial)
+y "ENTJ Fashion Sense" (un segundo dato, también indirecto, sobre el
+INTJ). Para la terciaria (ESFP/ENFP), un solo video: "Are ENFPs Fake?".
+Para la inferior (ISFP/INFP): "Meeting INFPs", "Interpreting Sakinorva
+Results", y "Consoling Introverts" (aunque este último es un ejemplo
+hipotético dentro de una explicación más general, no un caso
+documentado). Y para ideas transversales sobre Te en general, sin atarse
+a una sola posición: "Differentiating Ti and Te", "ASPD Heightens MBTI",
+"Clingy Fe", "Cognitive Functions Explained", "Te-Fe Convergence and
+Ti-Fi Divergence", "Te vs Ti in Elden Ring".
+
+4. LOS LÍMITES QUE LE VEO A ESTE MATERIAL
+-------------------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. La
+posición auxiliar (ISTJ/INTJ) sigue siendo, para mí, la más débilmente
+respaldada de las cuatro: no hay ningún video dedicado a ISTJ, y el
+INTJ solo aparece de forma tangencial en dos fuentes independientes —dos
+menciones parciales no alcanzan la "regla de tres" que el propio canal
+propone como estándar antes de tratar algo como un patrón confiable, así
+que trato esto con la cautela correspondiente. Vale además una
+advertencia general que me parece importante repetir acá, aplicable a
+toda la posición dominante: que un tipo Te dominante piense y planifique
+con detalle no garantiza que actúe en consecuencia, del mismo modo que
+un tipo con Te inferior puede quejarse de la desorganización ajena sin
+moverse — las funciones cognitivas describen cómo se percibe y procesa
+el mundo, no cuánto se actúa a partir de eso; la tipología, en este
+sentido, me sirve mejor para anticipar qué es poco probable que alguien
+haga, no qué hará activamente. Algunas observaciones puntuales están,
+además, explícitamente marcadas por su propia fuente como especulativas
+y no verificadas: la idea de un Te "sin atenuar" en personas con TAP se
+apoya en un grupo pequeño y autodescrito, y la comparación entre mujeres
+ENTJ y ESFJ se presenta también como una impresión no confirmada del
+propio autor (vuelvo sobre ambas en la sección 8).
+
+5. QUÉ ENCONTRÉ EN JUNG SOBRE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "T:
+Pensamiento / Te: El Tipo de Pensamiento Extravertido", dentro de "EL
+TIPO EXTRAVERTIDO" (párrafos [585] a [594] aproximadamente).
+
+Hacia dónde se orienta: Jung describe a este tipo como alguien que
+"eleva la realidad objetiva, o una fórmula intelectual objetivamente
+orientada, al principio rector no solo para sí mismo sino para todo su
+ambiente. Por esta fórmula se miden el bien y el mal" [585]. Cuando la
+fórmula es amplia, "puede jugar un papel muy útil en la vida social
+como reformador o fiscal público... o como propagador de innovaciones
+importantes"; pero "mientras más rígida la fórmula, más se desarrolla
+en un ordenancista, un sofista, y un mojigato" [585].
+
+Rasgos de carácter y de vida práctica: Jung nota que "su mejor aspecto
+debe encontrarse en la periferia de su esfera de influencia", mientras
+que "mientras más profundo penetramos en su propia provincia de poder,
+más sentimos los efectos desfavorables de su tiranía", siendo "los
+parientes más cercanos quienes tienen que probar las consecuencias
+desagradables" [586]. También describe el pensamiento de este tipo como
+"positivo, es decir, productivo": "lleva al descubrimiento de nuevos
+hechos... nunca es absolutamente depreciativo o destructivo, ya que
+siempre sustituye un valor fresco por el destruido" [592] — mientras
+mantenga el lugar principal en la consciencia; si lo pierde, "pierde la
+cualidad de una actividad positiva, vital" y se vuelve "epimeteico,
+plagado de ideas tardías" [592]. Esta última frase me pareció
+particularmente lúcida, casi cruel de lo precisa que es.
+
+Riesgo o patología cuando se vuelve unilateral: Jung dedica varios
+párrafos al sentimiento reprimido de este tipo, que se vuelve
+"extremadamente personal y sobre-sensible", generando "una
+disposición... a malinterpretar cualquier oposición a su fórmula como
+mala voluntad personal" [589]. La fórmula misma "se vuelve rígidamente
+dogmática": "ya no se permite que la verdad hable por sí misma; se
+identifica con el sujeto" [590], y en casos extremos "la fórmula se
+convierte en una religión" y "una superstición intelectual" [591],
+generando fanatismo como sobrecompensación de la duda reprimida.
+
+6. CÓMO ME IMAGINO QUE SE SENTIRÍA TENERLA AL MANDO
+-------------------------------------------------------
+Tenerla al mando sería caminar sosteniendo una regla que mide todo lo
+que se cruza en el camino: esto sirve, esto no; esto avanza el
+proyecto, esto sobra. El mundo se ordenaría en tareas y resultados con
+una claridad que no necesita pausas para dudar de sí misma, y cada
+obstáculo se convertiría, casi de inmediato, en el siguiente paso a
+ejecutar. No habría tiempo para preguntarme si la regla es la correcta
+mientras haya algo enfrente que todavía no encaja en su medida.
+
+7. CÓMO ME IMAGINO QUE SE VIVIRÍA, SIN IDEALIZARLO
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: me imagino que el problema de fondo no sería la
+falta de impulso —eso me sobraría— sino la confusión entre generar
+movimiento y sostener una estructura real en el tiempo. Podría lanzar un
+proyecto, un hábito o una relación con una energía y una convicción
+genuinas, y sostenerlos con solidez mientras haya algo nuevo que
+construir; pero en cuanto la etapa de arranque terminara y lo que
+quedara fuera simplemente mantener lo ya logrado, esa misma energía
+podría no encontrar dónde apoyarse, dejando expuesta una base más frágil
+de lo que parecía desde afuera durante el impulso inicial.
+
+RELACIONES: hacia el exterior, imagino que contagiaría una seguridad que
+atrae colaboradores y genera confianza rápida — la gente se subiría al
+proyecto porque el impulso es real y convincente. El costo aparecería
+con el tiempo y de cerca: quienes están más próximos —pareja, familia,
+colaboradores directos— serían quienes más sienten el peso de sostener
+lo que esa energía inicial dejó a medio construir, o de convivir con
+una exigencia de resultados que no siempre se aplica primero a mí
+mismo. Cuando alguien señalara con calma y de forma sostenida en el
+tiempo una inconsistencia entre lo que digo sostener y lo que en
+realidad sostengo, sospecho que mi reacción inmediata rara vez sería una
+revisión tranquila.
+
+AUTOPERCEPCIÓN: me imagino que la brecha entre "sentirme organizado" y
+"estar organizado de verdad" pasaría inadvertida durante mucho tiempo,
+en parte porque usar herramientas de organización (agendas, planillas,
+sistemas) podría confundirse, incluso para mí mismo, con estar
+efectivamente organizado. La confrontación directa probablemente no me
+ayudaría a notarlo; lo que sí parece funcionar, según el propio patrón
+que describe esta posición, es la exposición gradual y sostenida a
+resultados concretos a lo largo del tiempo — ahí es donde la diferencia
+entre impulso y estructura real se vuelve imposible de seguir ignorando.
+
+8. LO QUE ME QUEDÓ SUELTO
+------------------------------
+Un puñado de cosas de mis apuntes no encajaba limpiamente en ninguna
+posición concreta, porque hablan de Te en general, en comparación con
+otras funciones, o son explícitamente especulativas. Las dejo acá para
+no perderlas.
+
+Sobre conceptos transversales: un video hace una corrección sobre el
+propio esquema de comparaciones habitual que me pareció útil — Te suele
+compararse con Fe (ambas funciones "que ejecutan" hacia afuera para su
+tipo), pero el paralelismo más revelador sería Ti-Fi (ambas "resuelven"
+un problema puertas adentro), con Te y Fe compartiendo más bien el rol
+de "ejecutoras" de esa resolución. Sobre la relación específica entre Te
+y Fi, otro video agrega que, al no tener Fi cerca del frente de su
+jerarquía, un tipo Te expresaría sus valores internos casi siempre a
+través de roles tomados de afuera —el arquetipo cultural disponible— y
+no de una identidad que reconozca y declare como propia, lo cual puede
+hacer que un tipo Te parezca "sin identidad propia" visto desde afuera;
+un cambio abrupto de rol ocurriría, según esta idea, porque la Fi de
+fondo finalmente "toma el mando", aunque el Te consciente lo siga
+expresando a través de un nuevo rol cultural. Otro video más ofrece una
+herramienta práctica de diagnóstico que ya usé en la primera parte:
+distintas personas con la misma función de juicio extravertida (Te o
+Fe) tienden a coincidir en el diagnóstico de una misma situación (aunque
+no siempre en las razones), mientras que distintas personas con la
+misma función de juicio introvertida (Ti o Fi) llegan a rutas de
+razonamiento propias y distintas entre sí. Vale también aclarar, contra
+una confusión frecuente, que la extraversión de la que habla esta
+tipología es cognitiva —una función dominante orientada hacia afuera— y
+no sinónimo de sociabilidad: un ENTJ puede tener Te dominante y aun así
+comportarse de forma reservada y con pocos vínculos, sin que eso
+contradiga su tipo. Una última combinación que me pareció que vale la
+pena anotar: buena parte de lo que se atribuye popularmente a Se
+(atención a lo físico y material) pertenecería en realidad a un aspecto
+de Te cuando se combina con una función de percepción (Se o Ne) — una
+especie de "cálculo visual" que arma imágenes y conceptos concretos a
+partir de fragmentos sensoriales con un objetivo claro en mente; Te se
+acercaría a lo material buscando algo específico y útil, mientras que
+Se se acerca a lo material por el placer de la experiencia en sí misma,
+sin necesidad de un fin.
+
+Sobre Te y el polo antisocial, con toda la cautela del mundo porque es
+una observación explícitamente especulativa de su propio autor: a
+propósito de una discusión sobre el trastorno antisocial de la
+personalidad, un video plantea que todos los tipos acumulan impulsos
+antisociales que necesitan gestionar de algún modo, y que los tipos con
+juicio extravertido dominante (Te o Fe) tenderían a gestionarlos
+activamente hacia afuera, a diferencia de los tipos con percepción
+dominante; en ese mismo marco, un Te "sin atenuar" por la socialización
+normal se describe clasificando personas y situaciones muy rápido. Con
+el mismo nivel de cautela, otro video señala, de forma breve, que Te
+tiende a defender el orden ya aceptado frente a una anomalía.
+
+Y sobre una comparación de género que tampoco está verificada: un video
+plantea que Te y Fe, por ser ambas "funciones de tribu" orientadas a la
+cohesión grupal (a diferencia de Ti/Fi), harían que mujeres ENTJ y ESFJ
+resulten más difíciles de distinguir entre sí que los hombres con esas
+mismas funciones — ambas terminarían usando su función dominante para
+el mismo objetivo socialmente esperado y "tomando prestadas" técnicas
+mutuamente con el tiempo. El propio video presenta esto como una
+observación no verificada, y el criterio que ofrece para diferenciarlas
+en la práctica es sacarlas de su entorno social habitual o exponerlas a
+un problema atípico, donde cada una revertiría a su función real.

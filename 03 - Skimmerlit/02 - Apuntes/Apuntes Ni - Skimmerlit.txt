@@ -1,0 +1,132 @@
+APUNTES Ni (Intuición Introvertida) — SKIMMERLIT
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Definición resumida de Ni (video introductorio)
+"un proceso de fondo que junta piezas dispares y las convierte en una
+imagen concreta y específica, con aciertos y errores igual de
+contundentes."
+Fuente: Resumen - Cognitive Functions Explained (INTP) - Skimmerlit.txt
+
+[#2] INTP "posturea" a Ni como imagen de sí mismo, pese a ser su función
+crítica
+"los INTP atacan la función Ni (Intuición Introvertida) en otros, pero se
+presentan a sí mismos como personas de 'visión de conjunto', un rol que
+—según el autor— en realidad no les corresponde según su propia jerarquía
+de funciones." (Terminología de "función crítica" es propia del sistema
+del canal, no de Jung.)
+Fuente: Resumen - Critic Posturing (INTP) - Skimmerlit.txt
+Ver también: Conceptos e ideas - Skimmerlit.txt
+
+[#3] Ni como función "crítica" que genera incomodidad (auto-observación
+del autor)
+El autor conecta su propia imagen mental de Ti (una figura indestructible
+que "todo lo sabe") con el hecho de que Ni ocupa su función "crítica"
+—la que más le genera incomodidad observar en otros— especulando que esa
+imagen sería una respuesta inconsciente a esa incomodidad.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt
+
+[#4] Ni auxiliar en ENTJ y profecías autocumplidas por falta de balance
+con Si (ver Apuntes Fi)
+Ver también: Apuntes Fi - Skimmerlit.txt; Apuntes Si - Skimmerlit.txt
+(cita completa ahí)
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+
+[#5] Ni construye conclusiones completas a partir de un solo dato, sin
+marco de referencia
+Vista desde afuera (para un tipo Si), Ni no parece tener "falta de
+memoria" sino que directamente no necesita un marco de referencia
+acumulado para sacar una conclusión: construye la conclusión entera a
+partir de un fragmento mínimo, lo cual puede resultar en aciertos
+sorprendentes o errores muy graves, sin término medio.
+Fuente: Resumen - How Ni Looks (INTP) - Skimmerlit.txt
+Ver también: Apuntes Si - Skimmerlit.txt
+
+[#6] El riesgo de Ni cambia según esté combinada con juicio introvertido
+o extravertido
+En tipos con juicio introvertido (INFJ), las conclusiones extrañas de Ni
+suelen quedarse como pensamiento interno, sin traducirse en acción
+directa hacia otros; en tipos con juicio extravertido (ENTJ/ENTP en el
+modelo del autor), esas mismas conclusiones sí se convierten en acciones
+concretas, lo cual vuelve mucho más grave el problema cuando la
+conclusión de base está equivocada.
+Fuente: Resumen - How Ni Looks (INTP) - Skimmerlit.txt
+
+[#6b] Ni dominante entra en períodos de enfoque extremo que requieren
+sostén externo (INTJ)
+Los INTJ funcionarían de forma equilibrada sin un objetivo activo, pero
+al activarse un objetivo concreto dejarían de lado casi todo lo demás
+para perseguirlo, requiriendo protección externa (un grupo pequeño que
+los tolere) mientras dura ese estado, porque su capacidad de manejar el
+resto de su vida se reduce mucho durante ese período.
+Fuente: Resumen - INTJs and Teamwork (INTP) - Skimmerlit.txt
+
+[#6c] Ni no es "magia": arma cada solución desde cero, más lenta que Si
+pero con resultados más extremos (ver Apuntes Si para la cita completa)
+Ver también: Apuntes Si - Skimmerlit.txt
+Fuente: Resumen - Ni Problem Solving (INTP) - Skimmerlit.txt
+
+[#6d] Especulación informal: "intuición profunda" y sincronías inexplicadas
+por tipo
+Video explícitamente presentado como no científico: instintos de
+"amenaza" en ENTJ que a veces aciertan sin base racional aparente;
+corazonadas muy precisas sobre intenciones ajenas en ISTP que no se
+comparten hasta estar seguros; y, como caso más extremo y "sin
+explicación" para el propio autor, una sincronía marcada entre INFJ y
+personas cercanas (mensajes de apoyo que llegan justo cuando hacen
+falta).
+Fuente: Resumen - Ni Mind Powers (INTP) - Skimmerlit.txt
+
+[#6g] Ni dominante dejando control social vía Fe genuino (INFJ) vs. Ni
+auxiliar imponiendo autoridad directa (INTJ)
+En un análisis de dos personajes de ficción: el perfil "INFJ" (Ni
+dominante, Fe auxiliar) ejercería control social mediante una mezcla de
+cuidado genuino y cálculo implícito; el perfil "INTJ" (Ni dominante, Te
+auxiliar) impondría autoridad de forma más explícita y directa, apoyada
+en proyectar temor más que en cultivar cooperación genuina.
+Fuente: Resumen - The Godfather INFJ and INTJ (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt; Apuntes Te - Skimmerlit.txt
+
+[#6h] Ni dominante y el control social como "juego de póker" (ego
+necesita sentirse imprescindible)
+Mecanismo descrito en un video con encuadre hostil hacia un tipo
+específico (se extrae aquí solo el mecanismo funcional, no el marco
+moralizante): un patrón recurrente sería que un grupo de personas que
+"miran por encima del hombro" a alguien con Ni dominante no puede
+funcionar sin esa persona, que se queda en el grupo porque "le da"
+sentirse necesitada. El control se ejercería como un "juego de póker":
+nadie sabe cuánto control tiene realmente nadie, y funciona mientras el
+farol no se descubra; al ser "ciega a la posibilidad" (ver documento de
+Se), la persona puede sobreestimar su propio control hasta que "el
+farol" se revela de golpe.
+Fuente: Resumen - Sorts of INFJs (INTP) - Skimmerlit.txt
+Ver también: Apuntes Se - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt
+
+[#6e] Ni dominante (INFJ): la "mirada", la "gravedad", preferencia por lo
+verbal sobre lo escrito
+Señales de Ni dominante: una mirada sostenida y algo ausente ("presente y
+desconectado a la vez"); una cualidad de atracción o "energía" magnética
+perceptible incluso en silencio ("gravedad"); conversación fascinante
+pero poco orientada a una conclusión concreta; y preferencia marcada por
+la comunicación verbal y cara a cara por sobre el texto escrito, que se
+sentiría frío o poco conectado aunque sea la propia persona quien lo
+envía.
+Fuente: Resumen - Meeting INFJs (INTP) - Skimmerlit.txt
+
+[#6f] Ni dominante (INTJ): frontera rígida entre trato impersonal y
+personal
+El INTJ tendría una frontera muy marcada y perceptible desde afuera entre
+el trato "impersonal" y el "personal" (cruzarla sin permiso se sentiría
+como activar una alarma), a diferencia de un tipo Ti, donde esa
+transición sería más gradual. Combinado con Fe muy poco desarrollada,
+generaría a la vez gran lealtad hacia el círculo cercano y ceguera
+notable hacia el efecto social de las propias convicciones.
+Fuente: Resumen - Observations on INTJs (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#7] Ni+Fe deja ideas que perduran más allá de la persona (comparación
+con Te; ver Apuntes Te para la cita completa)
+Ver también: Apuntes Te - Skimmerlit.txt
+Fuente: Resumen - ENTJ vs INFJ Course Correctors (INTP) - Skimmerlit.txt

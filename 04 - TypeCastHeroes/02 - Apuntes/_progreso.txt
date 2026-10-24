@@ -1,0 +1,100 @@
+PROGRESO — APUNTES CRUDOS POR FUNCIÓN (PASO 2), TYPE CAST HEROES
+==================================================================
+
+Estado: 77 / 77 resúmenes de "../01 - Resumenes" procesados. COMPLETO.
+
+Proceso hecho de corrido (sin tandas interactivas), siguiendo el orden
+fijo de "_orden_procesamiento.txt" (idéntico al de
+"../01 - Resumenes/_orden_procesamiento.txt"). Cada resumen fue leído
+completo y se extrajo cada idea/observación/mecanismo atómico según el
+criterio de clasificación de "Pauta de apuntes.txt": a una sola función
+si describe su mecanismo; a dos funciones (duplicada, con "Ver también")
+si el resumen compara o relaciona explícitamente dos funciones (caso muy
+frecuente acá: la serie "The Cognitive Functions" —una función en sus 4
+posiciones, con su eje opuesto mencionado todo el tiempo— y sobre todo
+la serie "The Definitive Video" —8 videos íntegramente comparativos,
+cada uno volcado por completo a los dos archivos de función
+involucrados); a "Conceptos e ideas" si es terminología propia del
+canal, metodología, crítica al MBTI, o relación entre tipos sin foco en
+una función puntual; y a ambos lugares cuando correspondía por el
+criterio (e) de la pauta.
+
+No se aplicó ningún filtro de "patrón validado" — se registró todo lo
+que aparecía en cada resumen, tal como indica la pauta para esta etapa.
+
+ARCHIVOS GENERADOS Y CANTIDAD DE ENTRADAS
+------------------------------------------
+- Apuntes Ti - TypeCastHeroes.txt: 58 entradas
+- Apuntes Te - TypeCastHeroes.txt: 57 entradas
+- Apuntes Fi - TypeCastHeroes.txt: 69 entradas
+- Apuntes Fe - TypeCastHeroes.txt: 60 entradas
+- Apuntes Si - TypeCastHeroes.txt: 49 entradas
+- Apuntes Se - TypeCastHeroes.txt: 58 entradas
+- Apuntes Ni - TypeCastHeroes.txt: 69 entradas
+- Apuntes Ne - TypeCastHeroes.txt: 59 entradas
+- Conceptos e ideas - TypeCastHeroes.txt: 61 entradas
+
+Total: 540 entradas (incluye las duplicadas por comparación entre dos
+funciones, contadas una vez en cada archivo). Numeración correlativa e
+independiente por archivo, verificada automáticamente al cerrar el
+proceso (sin huecos ni saltos).
+
+VERIFICACIÓN DE INTEGRIDAD REALIZADA
+-------------------------------------
+- Se comprobó que las 77 líneas "Fuente:" únicas citadas en los 9
+  archivos de apuntes coinciden, una por una y con el nombre exacto, con
+  los 77 archivos reales de "../01 - Resumenes" (ningún nombre
+  inventado ni desactualizado, ningún resumen sin citar al menos una
+  vez).
+- Se corrigió durante el proceso un bug de armado (una duplicación
+  accidental "Fuente: Resumen - Resumen - ..." en las entradas
+  generadas a partir de los 8 videos de "The Definitive Video"); ya
+  verificado que no quedan casos así en ningún archivo.
+
+CASOS PARTICULARES Y DECISIONES DE CRITERIO
+--------------------------------------------
+- Terminología de posiciones (Hero=dominante, Parent=auxiliar,
+  Child=terciaria, Inferior=inferior) aplicada según el título de cada
+  video, tal como indica el encargo (ej. "ENTJ and ESTJ: Te Hero" -> Te
+  en posición dominante para ambos tipos).
+- Los 4 videos "MBTI Break Down" (F vs T, I vs E, J vs P, S vs N) y los
+  3 restantes de "For Beginners" (What Are Cognitive Functions?, What is
+  the Cognitive Stack?, Why MBTI tests are tricky) fueron casi enteramente
+  a "Conceptos e ideas", salvo un puñado de definiciones de función
+  (ej. el ejemplo de "la caja" para S/N) que también se sumaron al
+  archivo de la función correspondiente.
+- Los 7 videos de "<Tipo> and Education: The Final Results" se
+  repartieron: los datos de encuesta, metodología y recomendaciones
+  generales fueron a "Conceptos e ideas"; los mecanismos de función
+  puntuales que mencionaban de paso (ej. Te terciaria y la necesidad de
+  "rendir" en el ENFP, la combinación Se+Ni sin "puente" en el ESTP)
+  fueron también al archivo de función correspondiente, con cruce en
+  ambos sentidos (criterio "e" de la pauta).
+- Boilerplate repetido en casi todos los videos de la serie de
+  posiciones (intro estándar sobre "foco en la motivación, no en la
+  conducta", cita al "tipo promedio ideal" de Jung, "el tipo no cambia
+  pero evoluciona", definición de "inflación heroica") se registró una
+  vez de forma completa en "Conceptos e ideas" la primera vez que
+  aparece, y no se repitió mecánicamente entrada por entrada en cada uno
+  de los ~50 videos siguientes que la repiten sin variación — esto no es
+  un filtro de "patrón válido" (la pauta prohíbe ese filtro), sino una
+  decisión para no transcribir 50 veces el mismo texto introductorio
+  idéntico; si se necesita ver en qué videos aparece esa intro, están
+  listados en "_orden_procesamiento.txt" y son prácticamente todos los
+  de la serie "<Tipo> and <Tipo>: <Función> <Posición>".
+- Contenido marcado como comparación explícita entre dos funciones
+  (series "The Cognitive Functions" y, sobre todo, "The Definitive
+  Video") se duplicó en ambos archivos de función con la nota "Ver
+  también", tal como pide el criterio (b) de la pauta — esta es la
+  fuente principal de la alta cantidad de entradas en Fi, Ni, Fe y Se.
+- No se detectó, en los 77 resúmenes, ningún AVISO DE CONTENIDO por
+  lenguaje deshumanizante (a diferencia de lo que sí ocurre en algún
+  resumen de Skimmerlit); no fue necesario aplicar el filtro de tono
+  hostil de la pauta.
+
+PRÓXIMO PASO
+------------
+Con estos 9 archivos de apuntes crudos ya completos, el siguiente paso
+del pipeline del proyecto es escribir los documentos elaborados de
+"../03 - Funciones Cognitivas" (con narración, contraste de posiciones y
+conexión con el texto de Jung), usando estos apuntes como materia prima.

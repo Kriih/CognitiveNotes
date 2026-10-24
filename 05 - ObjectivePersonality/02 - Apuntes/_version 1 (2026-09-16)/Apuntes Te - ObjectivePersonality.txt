@@ -1,0 +1,64 @@
+APUNTES Te (Pensamiento Extravertido) — OBJECTIVE PERSONALITY
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Te en el checklist de decisión: que funcione en la práctica para cualquiera
+Paso final: asegurarse de que la idea o decisión funcione de forma simple y práctica para cualquier persona en cualquier contexto, no solo para quien la diseñó — "pregunta personal de Te": "¿podría mi abuela, mandando mensajes de texto borracha mientras maneja, usar esto?"
+Fuente: Resumen - DECIDERS - Fi Fe Ti Te - ObjectivePersonality.txt
+
+[#2] Ejemplo de buen Ti pero mal Te: productos con instrucciones absurdamente complicadas
+Productos o aparatos con instrucciones muy complicadas funcionaron perfectamente para quien los diseñó en su laboratorio (buen Ti interno) pero no fueron pensados para alguien apurado, estresado o sin experiencia previa (mal Te).
+Fuente: Resumen - DECIDERS - Fi Fe Ti Te - ObjectivePersonality.txt
+
+[#3] Te en el checklist: ¿funciona en la práctica para un espectro amplio de gente?
+Tras Fi, Ti, Se, Si, Ne, Ni, entra Te: la pregunta de si lo construido funciona en la práctica para otras personas, no solo para uno mismo — imaginar que cien personas evalúan el propio trabajo y preguntarse si le pondrían una nota alta de practicidad.
+Fuente: Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+
+[#4] Diferencia clave Ti/Te: "¿funciona para mí?" vs "¿funcionaría para un espectro amplio de gente externa?"
+(Comparación explícita con Ti.)
+Fuente: Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+Ver también: Apuntes Ti - ObjectivePersonality.txt
+
+[#5] Ejemplo: productos que funcionan en el laboratorio pero fallan con usuarios reales
+Empresas de tecnología diseñan productos que funcionan perfectamente con la persona experta que los diseñó, pero fallan con usuarios comunes distraídos o apurados en condiciones no ideales — evidencia visible en reseñas negativas de "funciona pero no sirve en la práctica".
+Fuente: Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+
+[#6] La única forma confiable de medir Te: salir a preguntar activamente, no asumir
+No hay que asumir que "la gente debería apreciarlo si fuera inteligente"; hay que hacer encuestas y pedir feedback real, exponiéndose a crítica negativa — un Te sano es un proceso de descubrimiento iterativo (probar prototipos, ajustar, rediseñar).
+Fuente: Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+
+[#7] Límite de Te en el proceso: que funcione bien prácticamente no es el final del recorrido
+Falta el último paso: verificar si a la gente además le gusta y lo valora emocionalmente (Fe).
+Fuente: Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+Ver también: Apuntes Fe - ObjectivePersonality.txt
+
+[#8] Te y Fe son "90% iguales" en la práctica: ambas buscan validación de la tribu
+(Comparación explícita con Fe.) Muchas personas con Te Savior creen erróneamente tener Fe Savior. Ejemplo: ayudar con las compras del supermercado — ambas obtienen validación de ser agradecidas y consideradas "útiles"; la diferencia está en qué parte del proceso asume cada una como propia responsabilidad.
+Fuente: Resumen - Te or Fe (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes Fe - ObjectivePersonality.txt
+
+[#9] Te Savior: ayuda asumiendo que el resultado práctico ya genera el bienestar emocional del otro
+No se siente responsable de gestionar activamente la parte emocional (la trata como "cosa de otro", su función demonio Fi).
+Fuente: Resumen - Te or Fe (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes Fe - ObjectivePersonality.txt, Apuntes Fi - ObjectivePersonality.txt
+
+[#10] Método para diferenciar Te/Fe: confirmar primero el patrón "tribu por sobre sí mismo"
+Luego identificar cuál función está en Savior y cuál en demonio: si ayuda desde la lógica pero le cuesta procesar conscientemente las emociones ajenas, Savior=Te/demonio=Fi; si ayuda ocupándose del estado emocional pero le cuesta la lógica o eficiencia, Savior=Fe/demonio=Ti.
+Fuente: Resumen - Te or Fe (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes Fe - ObjectivePersonality.txt, Apuntes Ti - ObjectivePersonality.txt
+
+[#11] Ti y Te son "exactamente lo mismo" en su núcleo; la diferencia real está en el foco
+(Comparación explícita con Ti.) No hay diferencia real entre lógica deductiva/inductiva como distinción válida; Ti se concentra en la propia identidad personal, Te mira un espectro más amplio orientado a la validación de la tribu.
+Fuente: Resumen - Thinking Te vs Ti - ObjectivePersonality.txt
+Ver también: Apuntes Ti - ObjectivePersonality.txt
+
+[#12] Ejemplo: reparar el propio auto (típico de Ti) también usa aspectos extravertidos
+Esa persona también necesita comunicarse con otros, aprender de otros mecánicos, mirar cómo otros autos funcionan — usa aspectos "extravertidos" del pensamiento aunque su enfoque central sea interno.
+Fuente: Resumen - Thinking Te vs Ti - ObjectivePersonality.txt
+Ver también: Apuntes Ti - ObjectivePersonality.txt
+
+[#13] Consejo metodológico: diferenciar Ti/Te por "necesidades humanas", no por rasgos superficiales
+Patrón Ti: preguntarse si las razones tienen sentido para la propia identidad, y solo después consultar si le gustan a otros vía Fe. Patrón Te: usar las razones activamente para buscar validación de la tribu ("¿tengo razones buenas, la tribu las aprueba?"). Evitar guiarse por si la persona "parece" más confrontacional u orientada a la prueba objetiva.
+Fuente: Resumen - Thinking Te vs Ti - ObjectivePersonality.txt
+Ver también: Apuntes Ti - ObjectivePersonality.txt

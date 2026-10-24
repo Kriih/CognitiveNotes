@@ -1,0 +1,38 @@
+APUNTES Ne (Intuición Extravertida) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Ne definida en el contexto de "NT Play"
+"Ne como función que reúne ideas y patrones, enfocada en lo nuevo por sobre lo conocido, conectando conceptos, haciendo lluvia de ideas de forma impersonal y orientada al futuro."
+Fuente: Resumen - ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play - PersonalityTrainer.txt
+
+[#2] Ne: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en ENFP y ENTP; inferior (demonio) en ISTJ e ISFJ; función "del medio" en INFP, INTP, ESTJ y ESFJ. Definida como función perceptiva (Observer) que reúne nuevos patrones, conceptos o experiencias abstractas, usada para ver las distintas posibilidades futuras.
+Fuente: Resumen - Extroverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#3] Polaridad masculina/femenina de Ne
+La versión masculina es más confiada, con mejor memoria de patrones y conceptos, pero con riesgo de generar proyecciones falsas si no se valida con Si; la versión femenina es más insegura y olvidadiza, pero más flexible.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#4] Comparación Ne/Si: sub-usar Ne compromete el camino de vida sin explorar
+(Comparación explícita con Si.) Sub-usar Ne (ISTJ, ISFJ) implica "saltar a conclusiones" y comprometerse prematuramente con un camino de vida sin explorar antes otras posibilidades ("escalar la escalera equivocada" con Si sin haber comprobado antes si es el edificio correcto). Sobre-usar Ne (ENFP, ENTP) sin organizarlo con Si genera sensación de no haber construido nada concreto y puede hacer perder credibilidad por parecer poco realista o "solo un soñador".
+Ver también: Apuntes Si - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Ejemplos prácticos para "asegurar la caja Si" y organizar lo imaginado
+Armar un álbum de recuerdos tras un viaje, crear una rutina organizada de ejercicio, o comprar una casa propia, como forma de demostrarse a uno mismo (y a los demás) que también se puede materializar lo imaginado.
+Fuente: Resumen - Extroverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Tipos que mantienen Ne relativamente equilibrada con Si
+INFP, INTP, ESTJ y ESFJ mantienen Ne relativamente equilibrada (~60/40) con Si en el medio de su stack, permitiéndoles observar posibilidades futuras con Ne y luego elegir el camino más práctico y satisfactorio con Si.
+Fuente: Resumen - Extroverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#7] Ne definida en el contexto de "NT Consume"
+"Ne (reunir ideas y patrones, enfocada en lo nuevo, conectar conceptos, generar ansiedad en quienes la tienen dominante al anticipar caos futuro)."
+Fuente: Resumen - ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last - PersonalityTrainer.txt
+
+[#8] Ne definida en el contexto de "NF Consume"
+"Ne (reunir ideas y patrones, enfocada en lo nuevo, conectar ideas lejanas entre sí, brainstorming, memoria conceptual, orientada al futuro)."
+Fuente: Resumen - ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last - PersonalityTrainer.txt

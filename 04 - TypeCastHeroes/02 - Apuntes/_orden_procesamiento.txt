@@ -1,0 +1,77 @@
+1	Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+2	Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+3	Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+4	Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+5	Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+6	Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+7	Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+8	Resumen - ENTJ and ENFJ - Se Child (Extroverted Sensing) - TypeCastHeroes.txt
+9	Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+10	Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+11	Resumen - ENTP and ENFP - Si Inferior (Introverted Sensing) - TypeCastHeroes.txt
+12	Resumen - ENTP and ESTP - Fe Child (Extroverted Feeling) - TypeCastHeroes.txt
+13	Resumen - ENTP and ESTP - Ti Parent (Introverted Thinking) - TypeCastHeroes.txt
+14	Resumen - ESFJ and ENFJ - Ti Inferior (Introverted Thinking) - TypeCastHeroes.txt
+15	Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+16	Resumen - ESTJ and ESFJ - Si Parent (Introverted Sensing) - TypeCastHeroes.txt
+17	Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+18	Resumen - ESTP and ESFP - Se Hero (Extroverted Sensing) - TypeCastHeroes.txt
+19	Resumen - ESTPs and Education - The Final Results - TypeCastHeroes.txt
+20	Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+21	Resumen - INFJ and ISFJ - Fe Parent (Extroverted Feeling) - TypeCastHeroes.txt
+22	Resumen - INFJ and ISFJ - Ti Child (Introverted Thinking) - TypeCastHeroes.txt
+23	Resumen - INFP and INTP - Ne Parent (Extroverted Intuition) - TypeCastHeroes.txt
+24	Resumen - INFP and ISFP - Fi Hero (Introverted Feeling) - TypeCastHeroes.txt
+25	Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+26	Resumen - INFPs and Education - The Final Results - TypeCastHeroes.txt
+27	Resumen - INTJ and INFJ - Se Inferior (Extroverted Sensing) - TypeCastHeroes.txt
+28	Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+29	Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+30	Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+31	Resumen - INTP and INFP - Si Child (Introverted Sensing) - TypeCastHeroes.txt
+32	Resumen - INTP and ISTP - Fe Inferior (Extroverted Feeling) - TypeCastHeroes.txt
+33	Resumen - INTP and ISTP - Ti Hero (Introverted Thinking) - TypeCastHeroes.txt
+34	Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+35	Resumen - ISFP and ISTP - Se Parent (Extroverted Sensing) - TypeCastHeroes.txt
+36	Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+37	Resumen - ISTJ and ISFJ - Si Hero (Introverted Sensing) - TypeCastHeroes.txt
+38	Resumen - ISTP and Education - The Final Results - TypeCastHeroes.txt
+39	Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+40	Resumen - MBTI Break Down - I vs E - TypeCastHeroes.txt
+41	Resumen - MBTI Break Down - J vs P - TypeCastHeroes.txt
+42	Resumen - MBTI Break Down - S vs N - TypeCastHeroes.txt
+43	Resumen - The 16 Personality Types - ENFJ - TypeCastHeroes.txt
+44	Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+45	Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+46	Resumen - The 16 Personality Types - ENTP - TypeCastHeroes.txt
+47	Resumen - The 16 Personality Types - ESFJ - TypeCastHeroes.txt
+48	Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+49	Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+50	Resumen - The 16 Personality Types - ESTP - TypeCastHeroes.txt
+51	Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+52	Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+53	Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+54	Resumen - The 16 Personality Types - INTP - TypeCastHeroes.txt
+55	Resumen - The 16 Personality Types - ISFJ - TypeCastHeroes.txt
+56	Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+57	Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+58	Resumen - The 16 Personality Types - ISTP - TypeCastHeroes.txt
+59	Resumen - The Cognitive Functions - Extroverted Feeling (ENFJ, ESFJ, INFJ, ISFJ) - TypeCastHeroes.txt
+60	Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+61	Resumen - The Cognitive Functions - Extroverted Sensing (ESTP, ESFP, ISTP, ISFP) - TypeCastHeroes.txt
+62	Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+63	Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+64	Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+65	Resumen - The Cognitive Functions - Introverted Sensing (ISTJ, ISFJ, ESTJ, ESFJ) - TypeCastHeroes.txt
+66	Resumen - The Cognitive Functions - Introverted Thinking (INTP, ISTP, ENTP, ESTP) - TypeCastHeroes.txt
+67	Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+68	Resumen - The Definitive Video - Fi vs. Fe (Introverted Feeling vs. Extroverted Feeling) - TypeCastHeroes.txt
+69	Resumen - The Definitive Video - Fi vs Ti (Introverted Feeling vs Introverted Thinking) - TypeCastHeroes.txt
+70	Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+71	Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+72	Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+73	Resumen - The Definitive Video - Si vs. Se (Introverted Sensing vs. Extroverted Sensing) - TypeCastHeroes.txt
+74	Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+75	Resumen - What Are Cognitive Functions - Personality Types for Beginners - TypeCastHeroes.txt
+76	Resumen - What is the Cognitive Stack (MBTI for Beginners) - TypeCastHeroes.txt
+77	Resumen - Why MBTI tests are tricky, inaccurate and all-around bad...but why you should still take one anyway - TypeCastHeroes.txt

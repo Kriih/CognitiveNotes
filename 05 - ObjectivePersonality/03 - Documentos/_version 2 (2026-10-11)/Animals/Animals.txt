@@ -1,0 +1,185 @@
+ANIMALS — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes Animals.txt", con apoyo en "Apuntes Sleep vs
+Play.txt", "Apuntes Consume vs Blast.txt", "Apuntes Info vs
+Energy.txt" e "Apuntes I vs E.txt". El detalle de cada animal está en
+los documentos de moneda Sleep vs Play y Consume vs Blast.
+
+1. QUÉ ES UN ANIMAL
+-------------------
+Los "Animals" son una capa propia de OPS, sin origen en Jung. El video
+"ANIMALS: Consume vs Blast" los define con una sencillez deliberada: un
+animal es un Observer y un Decider trabajando juntos, y no hay nada más
+detrás de la idea. Como cada uno de esos dos puede ser introvertido o
+extravertido, salen cuatro animales:
+
+  - Sleep:   Decider introvertido + Observer introvertido (Di + Oi)
+  - Consume: Decider introvertido + Observer extravertido (Di + Oe)
+  - Blast:   Decider extravertido + Observer introvertido (De + Oi)
+  - Play:    Decider extravertido + Observer extravertido (De + Oe)
+
+Los videos usan los nombres de forma muy literal. Sleep es la energía
+de los momentos tranquilos, repasando lo que uno ya sabe. Play es
+moverse y aprender con otros. Consume es absorber lo nuevo para uno
+mismo. Blast es salir a enseñarle a la tribu lo que uno ya sabe.
+
+2. DOS MONEDAS: INFORMACIÓN Y ENERGÍA
+-------------------------------------
+Los cuatro animales se agrupan en dos monedas ("ANIMALS: Sleep vs
+Play"):
+- Consume/Blast es la moneda de la información: absorberla para uno
+  mismo o enseñarla a la tribu.
+- Sleep/Play es la moneda de la energía: conservarla primero y gastarla
+  después, o gastarla primero y procesar después.
+
+Como en toda moneda de OPS, los dos lados no pueden tenerse en igual
+medida: lo que se le da a uno se le quita al otro. El detalle de cada
+lado, con sus ejemplos y su caricatura, está en "Monedas/07. Consume vs Blast.txt" y "Monedas/06. Sleep vs Play.txt".
+
+3. LOS ANIMALES Y EL TIPO
+-------------------------
+Si se asume, como en Myers-Briggs, que las dos funciones de arriba son
+las Savior, cada grupo de tipos tendría un animal principal: Consume
+para los IP y EP, Blast para los IJ y EJ. Pero OPS insiste en que eso
+solo vale para la mitad de cada grupo, porque la otra mitad son
+"jumpers", con sus Savior en 1ª y 3ª posición (ver "Tipos/Estructura
+del tipo.txt"). Los jumpers son justamente los que quedan con dos
+Savior introvertidas (Sleep) o dos extravertidas (Play). Para esa mitad
+de la población, Sleep o Play es su par Savior real, y el video pide
+aceptarlo como su forma de ser y no como una falla.
+
+Según el resumen (v1) de "Website Walkthrough", los animales son más
+fáciles de rastrear en la práctica que las funciones puras. Son ellos
+los que llevan el sistema de 16 a 32, 64 y 128 variantes. El ejemplo
+del video es un INFJ "estándar" (Ni-Fe, con Blast y Sleep) frente a un
+INFJ con Ni y Ti como Savior, que prioriza su propia identidad sobre la
+validación de la tribu.
+
+4. EL ORDEN DE LOS CUATRO
+-------------------------
+Todos tienen los cuatro animales y todos pueden hacer Sleep, Play,
+Consume y Blast. Lo que distingue a una persona es el orden: cuál va
+antes que cuál, y a cuál le quita recursos para darle prioridad a otro.
+Ese orden se escribe de primero a último, por ejemplo Consume, Play,
+Sleep, Blast (el orden que OPS atribuye a Lewis Howes en "The Math of
+Introverts vs Extroverts").
+
+En ese orden importan tres cosas:
+- El animal doblemente activado. Es el que aparece en las dos funciones
+  Savior: un Blast doblemente activado, por ejemplo, es alguien cuyas
+  dos Savior forman Blast. Ese animal es el más difícil de apagar.
+- El animal del medio. En el 2º y 3º lugar suele haber dos animales
+  bastante parejos, y decidir cuál de ellos es Savior es una de las
+  distinciones más difíciles del sistema.
+- El último animal, el que la persona casi no ejerce.
+
+El 3º lugar a veces se llama "hobby animal". Dave dice tener Play en
+ese lugar.
+
+5. EL ÚLTIMO ANIMAL
+-------------------
+El último animal es, para el material, la herramienta más útil de esta
+capa. Según "Blast Last", indica los vacíos que la persona les deja a
+los demás. Puede no provocar reacciones tan fuertes como la última
+función, pero al cabo de unos diez años se acumula una "ola" de lo que
+no se hizo o se hizo de más. "Consume Last" agrega que conocerlo da una
+capacidad de predicción enorme sobre una persona, y sobre uno mismo.
+
+Dos ideas del material ayudan a entenderlo:
+- El aprobado del universo. En todas las monedas, el universo solo pide
+  una nota aceptable, un 60/40, y hasta un 40% alcanza. El último animal
+  es estar por debajo del 10%: el dolor ligado a esa área hace que la
+  persona evite incluso lo mínimo, y eso se acumula con los años.
+- No es odio, es adicción. Dave, que se tipa como Consume Last, aclara
+  que no odia consumir: lo que no puede es apagar su Blast doblemente
+  activado. El Blast Last, del mismo modo, no odia comunicar: no puede
+  apagar Consume y siempre necesita conseguir más. El problema vuelve a
+  estar en las Savior (ver "Metodologia/Saviors y Demons.txt").
+
+Cada último animal tiene su caricatura en los videos dedicados a cada
+uno, desarrollada en los documentos de moneda. En resumen: el Blast
+Last nunca se siente listo para comunicar. El Consume Last comparte
+todo el tiempo lo mismo y no incorpora nada nuevo. El Sleep Last hace
+las mismas preguntas una y otra vez, porque no termina de procesar lo
+que oye. El Play Last vive cualquier interrupción como un saldo
+negativo y desaparece de golpe.
+
+El video "Play Last" pide, antes de juzgar a alguien por una falla,
+tener presentes esas cuatro historias y salir de la situación, "como
+una rana estudiando ranas", en lugar de tipar en caliente justo cuando
+la persona nos falló.
+
+6. EL ÚLTIMO ANIMAL Y LA INTROVERSIÓN
+-------------------------------------
+El último animal se cruza con la moneda introvertido/extravertido
+("Blast Last", "Consume Last", "The Math of Introverts vs Extroverts"):
+- Consume Last o Sleep Last implica extravertido. Play y Blast están
+  entre sus tres primeros animales, hace de más, y su caída le exige
+  parar y tomarse tiempo.
+- Blast Last o Play Last implica introvertido. Su ola le exige moverse,
+  salir, comunicar y ejecutar.
+
+Por eso el último animal sirve como verificación cruzada de I/E, y al
+revés. "Consume Last" muestra cómo llegar a él por eliminación con el
+propio Dave. Con veinte años de videos repitiendo lo mismo, no es Sleep
+Last (maneja su información conocida) ni Blast Last (comparte todo el
+tiempo). Play Last lo haría introvertido, y no lo es. Queda Consume
+Last.
+
+Una advertencia: no todo Blast Last parece introvertido. Muchos, sobre
+todo los que tienen Play como Savior, parecen muy extravertidos, pero la
+caída aparece igual, especialmente en la comunicación. El detalle está
+en "Monedas/09. I vs E.txt".
+
+7. LOS ANIMALES DEL MEDIO E INFO/ENERGY
+---------------------------------------
+Las dos monedas de animales también dicen qué par queda en el medio,
+equilibrado, y cuál queda en los polos, desequilibrado. Si Consume y
+Blast están en el medio, la persona es Info Dominant; si están Sleep y
+Play, es Energy Dominant. Es una moneda propia, con su documento ("Monedas/08. Info vs Energy.txt"), y el material la recomienda solo como verificación final
+del tipado.
+
+Para el caso difícil de decidir cuál de los dos animales del medio es
+Savior, "How to tell which Middle Animal is a Savior" propone mirar
+cómo termina la persona su turno al hablar. Con Blast Savior la energía
+sube al final y agrega una lección más. Con Consume Savior la energía se
+apaga. Lo mismo se aplica a Sleep y Play: ¿devuelve la broma con un
+golpe extra? El detalle está en los documentos de cada moneda.
+
+8. CÓMO SE USAN AL TIPAR
+------------------------
+Los animales aparecen en la "Elimination Tool" de "OPS traducido.pdf"
+después de las monedas de funciones (Sleep/Play, Consume/Blast,
+Info/Energy) y antes de introvertido/extravertido. El documento incluye
+una tabla que cruza los cuatro animales, los 16 órdenes posibles y los
+pares de funciones Savior, separada por IxxP, IxxJ, ExxP y ExxJ, por
+introvertido/extravertido y por Info/Energy.
+
+En la práctica, el procedimiento que describe "Info Dominant vs Energy
+Dominant" encadena los animales con otras monedas, siempre buscando
+refutar la propia hipótesis:
+  1. Decidir introvertido o extravertido.
+  2. Llegar al último animal por eliminación (por ejemplo: es
+     extravertido y no es Sleep Last, entonces es Consume Last).
+  3. Verificar: si es Consume Last, debería verse Blast doblemente
+     activado.
+  4. Verificar de nuevo: entonces debería ser Energy Dominant, con Sleep
+     y Play equilibrados en el medio.
+
+En los retipados, los animales del medio están entre las monedas que
+más suelen corregirse ("Typing Services").
+
+9. LÍMITES DE LA FUENTE
+-----------------------
+Los animales tienen bastante material: dos videos introductorios,
+cuatro videos de "último animal", uno sobre animales del medio, uno
+sobre Info/Energy y una página de "OPS traducido.pdf". El sistema es
+propio de OPS y no tiene equivalente en Jung. Los órdenes atribuidos a
+famosos son tipificaciones de OPS. Los videos "Website Walkthrough"
+(parte de la sección 3) e "Introverts vs Extroverts" están en su
+versión 1. Las proporciones (60/40, 10%) son estimaciones del
+presentador.
+
+Ver también: Monedas/06. Sleep vs Play.txt; Monedas/07. Consume vs Blast.txt;
+Monedas/08. Info vs Energy.txt; Monedas/09. I vs E.txt; Tipos/Estructura del
+tipo.txt

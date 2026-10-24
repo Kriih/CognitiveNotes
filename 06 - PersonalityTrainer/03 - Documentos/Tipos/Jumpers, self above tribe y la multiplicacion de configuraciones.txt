@@ -1,0 +1,99 @@
+JUMPERS, SELF ABOVE TRIBE Y LA MULTIPLICACIÓN DE CONFIGURACIONES
+PERSONALITY TRAINER
+Basado en "Apuntes Tipos - PersonalityTrainer.txt" y en las entradas
+correspondientes de "Apuntes Metodologia de Tipado - PersonalityTrainer.txt".
+==============================================================
+
+JUMPERS: MISMO RESULTADO DE CUATRO LETRAS, DISTINTO ORDEN REAL
+-------------------------------------------------------------------------
+Un "jumper" es alguien cuyo tipo de cuatro letras (el resultado
+estándar de Myers-Briggs) coincide con el patrón esperado, pero cuyo
+orden real de funciones dominantes no: por ejemplo, un ENFP estándar
+tiene Ne-Fi como sus dos primeras funciones, mientras que un ENFP
+"jumper" tiene Ne-Te (la primera y la TERCERA función del stack
+estándar, en vez de la primera y la segunda). El propio Kendrick es un
+caso extenso de esto: cuando el equipo de Objective Personality lo tipó
+por primera vez como ENFP "jumper", rechazó esa conclusión durante un
+año entero, precisamente por tener Fi masculina (una identidad muy
+"inamovible", ver "Modalidades y Tipos Sociales/"). Al repetir el
+proceso de tipado de forma independiente ("doble ciego") al año
+siguiente, el equipo llegó de nuevo a la misma conclusión; esta vez
+Kendrick decidió darse un año completo para "dejarlo macerar" antes de
+aceptarlo o rechazarlo, y terminó aceptándolo plenamente, usándolo como
+base de su propio proceso de crecimiento personal. La fuente extrae de
+este caso una conclusión general: el trabajo consciente en la función
+"débil" real de una persona puede, con esfuerzo sostenido, volverla más
+fuerte que la dominante técnica que arroja el patrón estándar — motivo
+de más para no aferrarse a un resultado de tipado solo porque coincide
+con lo que la persona esperaba o deseaba de sí misma.
+
+Los dos casos de estudio reales de esta fuente ilustran también este
+concepto: Jessica es tipada como INTP "jumper" (con Si-Ti dominantes en
+vez del patrón esperado Ti-Ne), y el video sobre SF Blast menciona que
+esa combinación también puede darse por patrón "jumper" en ISFJ/ESFJ.
+
+SELF ABOVE TRIBE VS. TRIBE ABOVE SELF
+--------------------------------------------
+Esta distinción está determinada por si la función dominante de la
+persona es de identidad (Ti/Fi) o tribal (Te/Fe): quien tiene Ti o Fi
+dominante prioriza estructuralmente lo que le importa a sí mismo por
+sobre lo que espera el grupo ("self above tribe"); quien tiene Te o Fe
+dominante hace lo inverso ("tribe above self"). Los EP e IJ quedan
+balanceados en el medio de este eje, y también pueden variar según cuál
+de sus dos funciones dominantes tengan como primera.
+
+DOBLE DECISOR VS. DOBLE OBSERVADOR
+------------------------------------------
+Otra distinción de la misma naturaleza: "doble decisor" (los tipos
+EP/IJ) tiene sus problemas centrados en "cosas", mientras que "doble
+observador" (los tipos EJ/IP) los tiene centrados en "personas". El
+caso de estudio de John (INFP, doble observador) ilustra esto con
+claridad: su patrón de dificultad gira en torno al miedo al juicio
+ajeno y a la falta de conexión a través del trabajo, es decir, en torno
+a las personas, no a la ejecución de tareas concretas — lo mismo se
+repite en el caso de Jessica (INTP, también doble observador), cuyo
+problema central es también el miedo al abandono y la dificultad para
+iniciar amistades nuevas.
+
+RECOLECTAR (Ne/Se) VS. ORGANIZAR (Ni/Si)
+------------------------------------------------
+Los EP son descritos como "recolectores extremos" (casi adictos a lo
+nuevo), los IJ como "organizadores extremos" (casi obsesivos con el
+control), mientras que EJ e IP quedan más equilibrados entre ambos
+polos. Los dos casos de estudio de esta fuente son, no por casualidad,
+ambos de tipo IP (John, INFP; Jessica, INTP) y la fuente señala
+explícitamente que ambos están "relativamente equilibrados (60/40) entre
+recolectar y organizar" por esa condición de tipo.
+
+LA MULTIPLICACIÓN DE 16 A 128/512/2.048 CONFIGURACIONES
+-------------------------------------------------------------------
+A partir de los 16 tipos estándar de Myers-Briggs, el sistema construye
+128 variaciones de cada uno considerando el patrón "jumper", el stack
+específico de animales, y los 4 tipos sociales; sumando las 4
+modalidades sexuales, el total llega a 2.048 configuraciones distintas
+(ver "Modalidades y Tipos Sociales/" para el desarrollo completo de esa
+última capa). El video introductorio al sistema completo repasa además
+algunas reglas técnicas de construcción del stack de animales: el
+primer animal debe corresponder a la primera y tercera función de la
+persona, y el segundo animal no puede ser el opuesto directo del
+primero.
+
+Un video posterior usa esta misma multiplicación para argumentar contra
+la idea popular de que ciertos tipos (como INFJ o INTJ) son
+particularmente "raros": los 16 tipos están, según los datos del propio
+equipo de OPS, distribuidos de forma relativamente pareja en la
+población, y la percepción de rareza surge de mirar solo una variación
+de cada tipo quedándose ciego a las 128 versiones distintas que existen
+de cada uno.
+
+LÍMITES
+-----------
+El contenido de este documento depende, en su mayor parte, de un solo
+video general ("The Beginner's Guide to the Objective Personality
+System") más los dos casos de estudio como ilustración — no hay, dentro
+de esta fuente, un video dedicado exclusivamente a "jumpers" o a "self
+above tribe" con el mismo nivel de detalle que reciben en el canal
+original de OPS. El volumen total de apuntes de esta categoría (9
+entradas) es sensiblemente menor al de las demás categorías temáticas de
+esta carpeta, lo cual ya se anticipó en la Pauta de documentos como
+razón para no forzar una división en varios archivos.

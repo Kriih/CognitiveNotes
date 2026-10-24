@@ -1,0 +1,202 @@
+CÓMO TIPAR — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes Metodologia.txt" (entradas sobre el proceso de
+tipado), con apoyo en los apuntes de cada moneda. Los errores típicos
+están en "Metodologia/Errores al tipar.txt".
+
+1. EL PUNTO DE PARTIDA: TIPAR DESDE EL DESEQUILIBRIO
+----------------------------------------------------
+La idea que más repite el material es que en OPS no se tipa por lo que
+la persona hace bien. "Dave's non-fake Typing Tips" lo dice al principio
+y al final del video: el tipado parte en gran medida del dolor que la
+persona les causa a los demás. "Soy muy bueno en esto, así que soy de tal
+tipo" es la lógica de Myers-Briggs o de la astrología. La pregunta de OPS
+es otra: ¿dónde es esta persona la desequilibrada en su vida, dónde
+perjudica a otros en su tribu, dónde tiene un "trastorno"? Eso marca su
+tipo.
+
+La segunda idea de base es que todos pueden hacer todo. Tras tipar a
+miles de personas, Dave y Shannon tuvieron que abandonar la idea de que
+ciertos tipos "pueden" ciertas cosas y otros no. Ven sensoriales con
+mejor intuición que la de Dave y personas con Ti primero más afectuosas
+que muchos Fe ("Double Observers"). La actitud que adoptaron es asumir
+que la persona tiene habilidades de primer nivel en todas las funciones,
+y mirar qué respeta y en qué termina cuando importa.
+
+"What is OPS" lo resume: todos piensan y sienten, todos controlan y
+generan caos, todos son a veces amables y a veces no. Somos 99% iguales.
+Lo que se busca es qué lado de cada moneda tiene una asociación química
+positiva y cuál una negativa.
+
+2. UNA MONEDA POR VEZ
+---------------------
+Nadie puede tener en la cabeza 512 tipos, ni siquiera 16. "IxxJ, ExxP"
+explica que se piensa siempre en dos opciones: se responde una moneda y
+recién entonces se pasa a la siguiente. Basta con acertar un poco más de
+la mitad de las veces en cada paso. A los aprendices del equipo se les
+pide ganarse cada moneda de a una, y al principio solo se les permite
+decidir tres ("Dave's non-fake Typing Tips").
+
+La herramienta que usa OPS, según "OPS traducido.pdf", es la "Elimination
+Tool": recorre las monedas en orden (Observer/Decider, Di/De, Oi/Oe, N/S,
+F/T, Sleep/Play, Consume/Blast, Info/Energy e introvertido/
+extravertido), con un tiempo orientativo de observación para cada una,
+unos 33 minutos en total.
+
+En la práctica, el orden no es rígido:
+- Dave recomienda empezar por las tres monedas con mejor "matemática":
+  Observer/Decider, Di/De e introvertido/extravertido ("Intuition vs
+  Sensory"). Info/Energy, en cambio, se deja para el final, como
+  verificación.
+- Las necesidades humanas (Oi/Oe, Di/De) van antes que las letras,
+  porque son excluyentes y más fáciles de ver. Las letras y las funciones
+  concretas van al final ("IxxJ, ExxP").
+- Hay que ir primero por la moneda que "pega en la cara", la que en esa
+  persona está en un extremo. En algunos es I/E; en otros, otra
+  ("Dave's non-fake Typing Tips").
+- Con un cliente, conviene partir de la moneda que la persona ya
+  entiende bien de sí misma (siempre hay alguna) y aplicar la misma
+  lógica a las otras, que suelen estar al revés ("Play Last").
+
+Acertar Observer/Decider, según "Snipe Typing", hace que el resto del
+tipo caiga rápido.
+
+3. VERIFICAR, Y TRATAR DE REFUTARSE
+-----------------------------------
+Cada moneda es 50/50. "Info Dominant vs Energy Dominant" insiste en lo
+que eso implica: uno se equivoca la mitad de las veces y se siente igual
+de convencido con la opción errónea. Por eso Dave usa la "matemática" de
+las monedas, que se verifican entre sí, y trata de refutar su propia
+hipótesis con gusto. Intenta probar un lado y después el otro. Prefiere
+el esfuerzo al principio a la vergüenza de que un cliente vuelva un año
+después y descubrir que se equivocó en una moneda.
+
+Algunos ejemplos de verificación cruzada:
+- La de cuatro cuadrantes ("IxxJ, ExxP"). Si alguien parece INTP,
+  deberían verse a la vez la calma consigo mismo y con la tribu, un
+  desequilibrio fuerte en la información, Ne arriba y el vacío del Si
+  Demon abajo.
+- La de los animales ("Info Dominant vs Energy Dominant"). Si es
+  extravertido y no es Sleep Last, es Consume Last. Entonces debería
+  verse Blast doblemente activado, y entonces debería ser Energy
+  Dominant.
+- La de Consume/Blast. Si se cree ver ciertas funciones 1 y 2, se puede
+  comprobar si la persona se comporta como alguien que consume o como
+  alguien que hace Blast ("ANIMALS: Consume vs Blast").
+Según el resumen (v1) de "Introverts vs Extroverts", estas
+verificaciones son como los trucos escolares para comprobar una cuenta
+antes de entregar la tarea: cuantas más capas, mayor consistencia.
+
+El resultado buscado es la predictibilidad. "Dave's non-fake Typing
+Tips" lo describe como jugar a predecir una y otra vez hasta que el tipo
+encaja. Por ejemplo, anticipar que el problema que la persona va a
+nombrar es "el otro", una figura de autoridad. No se predicen los
+detalles (si culpará a la madre o al padre), pero sí la dirección. Al
+final debería armarse el rompecabezas: esta persona tiene problemas
+porque no hace X e Y y hace demasiado de Z.
+
+4. CÓMO OBSERVAR A LA PERSONA
+-----------------------------
+- Absorber, no diseccionar. Primero hay que identificar qué tipo de
+  historia cuenta la persona: ¿siempre lo mismo, desde su punto de vista
+  (una "historia tipo Dave")? ¿Cosas sueltas sobre otros, fuera de
+  contexto (una "historia tipo Shannon")? ¿Una historia de Play? Eso no
+  se saca de palabras sueltas. Hay que poner el video a 1,5x y
+  simplemente conocer a la persona, como si hubiera venido de visita
+  ("Dave's non-fake Typing Tips").
+- Ir despacio. Dave dice ser el más rápido del equipo porque es el más
+  lento: los demás se apuran y se equivocan. Tipar bien agota, porque
+  obliga a usar los propios Demons, y solo se puede hacer bien unos 20
+  minutos seguidos.
+- Escuchar la energía. Sin atender al tema, seguir los picos: el alto y
+  entusiasta suele ser la Savior; el bajo, el Demon, que aparece cuando
+  la charla se pone seria ("Saviors & Demons = Tidal Waves").
+- Fijar una línea de base. Según el resumen (v1) de "Saviors & Demons",
+  como en la detección de mentiras: primero temas aburridos, después
+  preguntas difíciles, para ver el cambio.
+- Buscar las filtraciones. Lo valioso aparece justo cuando uno deja de
+  tomar notas. El que asegura tener rutina dice "ya veremos" mientras lo
+  cuenta.
+- Mirar a la persona en la tribu. ¿Quién es en su grupo? Si viviera con
+  uno una semana, ¿sería realmente el De? ¿Da miedo, de forma casi
+  animal, que imponga orden un sábado a la mañana?
+- Buscar el miedo central: ¿la mueve el miedo a las cosas o a la gente?
+  Se ve en sus videos, títulos, habitación, aspecto e historia de vida.
+- Mirar años, no momentos. YouTube sirve porque ofrece años de videos de
+  una misma persona, sobre todo de quienes no editan sus malos momentos.
+- Escuchar las quejas del entorno. Si diez personas se quejan de lo
+  mismo, ahí aparecen el último animal y la ola ("Blast Last").
+- No tipar en caliente. Cuando alguien acaba de fallarnos, hay que salir
+  de la historia, "como una rana estudiando ranas", y repasar los
+  patrones posibles ("Play Last").
+
+5. SNIPE TYPING: TIPAR A DISTANCIA
+----------------------------------
+"Snipe Typing" es la técnica para acotar el tipo de personas cercanas
+(padres, pareja, amigos) que no van a pasar por un tipado formal. Es
+aproximada, no definitiva:
+- El propio tipo es la línea de base. Lo que se mide es cómo te afecta
+  la otra persona: dónde te dispara, si te altera o te aburre. Sabiendo
+  tu lugar en la tabla, puedes ubicar a los demás como más o menos
+  extravertidos que tú.
+- Mirar la historia larga. ¿En qué te ha desgastado esa persona durante
+  años, sin darse cuenta? Resumir en dos líneas su queja interminable:
+  el tema que otros tienen que ayudarle a ordenar cada semana, y que
+  vuelve a empezar.
+- Comparar Observer/Decider con uno mismo. Si es del mismo lado, sus
+  descargas te contagian; si es del lado opuesto, te aburren.
+
+6. EL TIPADO POR VIDEO
+----------------------
+Según "Typing Services" y "What is OPS", el servicio de OPS funciona así.
+La persona completa un documento y envía lo que pueda y quiera: fotos,
+audio, video (habitualmente una o dos horas), textos, redes sociales.
+Cada tipador lo analiza por separado, con términos definidos. Algunas
+monedas se ven enseguida y otras no, así que piden más material (una
+historia concreta, por escrito o en audio). En un par de semanas de ida y
+vuelta resuelven todas las monedas.
+
+Según "What is OPS", trabajan con una pareja de tipado y, más
+recientemente, con IA, y el criterio de que algo funciona es que lleguen
+por separado al mismo resultado. Según el resumen (v1) de "Thinking vs
+Feeling", entrenaron a la IA con descripciones claras de qué buscar,
+decenas de ejemplos ya tipados y después casos nuevos.
+
+7. CÓMO APRENDER A TIPAR
+------------------------
+"Play Last" es explícito: los videos son solo una introducción. El
+camino que propone Dave, que es como aprendió él hace unos 20 años:
+  1. Conocer primero el propio tipo con seguridad, como línea de base.
+  2. Ver casos durante meses, hasta que las historias empiecen a cobrar
+     sentido.
+  3. Pasar a familia y amigos (con snipe typing).
+  4. Usar el archivo de famosos de OPS. Dave estudia una moneda por vez:
+     por ejemplo, un tiempo solo casos de Play Last.
+"The Math of Introverts vs Extroverts" recomienda lo mismo: estudiar una
+moneda por vez durante semanas, con una base de casos conocidos para
+comparar. Y "IxxJ, ExxP" advierte que acumular teoría no sirve: lo útil
+es absorber definiciones simples ("¿habla de cosas o de personas?") y
+aplicarlas mirando gente. Según el resumen (v1) de "Sensing: Se vs Si",
+al principio hay que conformarse con entender una pequeña parte.
+
+8. LO QUE SE PUEDE DECIR Y LO QUE NO
+------------------------------------
+Al final del proceso, según "Dave's non-fake Typing Tips", casi nunca se
+le puede decir el resultado directamente a la persona, porque responde
+"no me conoces". Por eso Dave prefiere hablar con quienes ya pasaron esa
+etapa. Y según "What is OPS", el tipado no mejora las cosas de
+inmediato, y a veces al principio las empeora, pero permite ver el
+bucle de ansiedad en el que uno está.
+
+9. LÍMITES DE LA FUENTE
+-----------------------
+El método se reconstruye a partir de muchos videos, sobre todo "Dave's
+non-fake Typing Tips", "Snipe Typing", "Info Dominant vs Energy
+Dominant" y los de Observer/Decider, más la "Elimination Tool" del
+documento oficial. Varios detalles (la línea de base, las verificaciones
+como trucos escolares, el entrenamiento de la IA) vienen de resúmenes en
+versión 1. Las cifras de tiempo (20 minutos, 33 minutos, una o dos
+horas) son orientativas.
+
+Ver también: Metodologia/Errores al tipar.txt; Metodologia/Saviors y
+Demons.txt; Tipos/Estructura del tipo.txt; Monedas/01. O vs D.txt

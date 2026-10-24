@@ -1,0 +1,48 @@
+APUNTES TIPOS — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado. Incluye jumpers, self above
+tribe/tribe above self, doble decisor/doble observador, recolectar vs.
+organizar, y la multiplicación de 16 a 128/512/2048 configuraciones.
+==============================================================
+
+[#1] Perfil técnico de un INFP "doblemente extravertido" (caso John)
+John es un INFP con Te doblemente activada ("doblemente extravertido"), stack de animales Consume-Play-Blast-Sleep, doblemente femenino en general, relativamente equilibrado (60/40) entre recolectar y organizar por ser tipo IP.
+Ver también: Apuntes Animales - PersonalityTrainer.txt, Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS - PersonalityTrainer.txt
+
+[#2] "Doble observador" y temor al juicio ajeno (caso John)
+John, como IP, es descrito como "doble observador" temeroso del juicio ajeno, lo cual limita su disposición a apoyarse en otros para resolver sus problemas y a exponer su trabajo al mundo.
+Fuente: Resumen - I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS - PersonalityTrainer.txt
+
+[#3] Perfil técnico de una INTP "jumper" (caso Jessica)
+Jessica es una INTP "jumper" (Si-Ti dominantes en vez del patrón esperado), stack de animales Sleep-Consume-Play-Blast, doblemente femenina, relativamente equilibrada (60/40) entre control y caos por ser tipo IP.
+Ver también: Apuntes Animales - PersonalityTrainer.txt
+Fuente: Resumen - I Analyze the INTP Weakness And Found An Unexpected Solution - PersonalityTrainer.txt
+
+[#4] "Jumpers": mismo resultado de cuatro letras, distinto orden real de funciones
+Tipos con el mismo resultado de cuatro letras pero distinto orden real de funciones dominantes (ej. ENFP estándar Ne-Fi vs. ENFP "jumper" Ne-Te). Kendrick relata que rechazó inicialmente ser tipado como "jumper" porque sentía que invalidaba años de trabajo en su Fi, pero terminó aceptándolo, aclarando que el trabajo consciente en la función "débil" real puede, con esfuerzo, volverla más fuerte que la dominante técnica.
+Ver también: Apuntes Metodologia de Tipado - PersonalityTrainer.txt (entrada #6, mismo caso)
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#5] "Self above tribe" vs. "tribe above self"
+Determinado por si la función dominante de la persona es de identidad (Ti/Fi) o tribal (Te/Fe); los EP e IJ están balanceados en el medio, y también pueden variar según qué función tengan como dominante.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#6] Recolectar (Ne/Se) vs. organizar (Ni/Si)
+Los EP son "recolectores extremos" (casi adictos a lo nuevo), los IJ son "organizadores extremos" (casi obsesivos con el control), mientras EJ e IP están más equilibrados entre ambos polos.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#7] Distinción entre "doble decisor" y "doble observador"
+"Doble decisor" (EP/IJ, con problemas centrados en "cosas") y "doble observador" (EJ/IP, con problemas centrados en "personas").
+Ver también: Apuntes Metodologia de Tipado - PersonalityTrainer.txt
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#8] Sistema de modalidades sexuales como capa final: hasta 512 configuraciones
+Ya visto con más detalle en otro video de esta fuente; resulta en un total de 512 configuraciones de tipo posibles, llegando incluso a sugerir, como reflexión personal, multiplicar aún más considerando diferencias de género.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#9] La verdadera rareza está en las modalidades sexuales, no en el tipo de 4 letras
+Los 16 tipos tradicionales de Myers-Briggs están distribuidos de forma relativamente pareja en la población; la percepción de que ciertos tipos son "raros" surge de mirar solo una variación de cada tipo, cuando existen 128 versiones distintas de cada uno de los 16 tipos dentro de OPS.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - What is ACTUALLY the RAREST Personality Type - PersonalityTrainer.txt

@@ -1,0 +1,479 @@
+CONCEPTOS E IDEAS GENERALES — SKIMMERLIT
+Ideas y patrones que no corresponden a una sola función cognitiva:
+relaciones entre tipos, metodología del canal, crítica al sistema, etc.
+Ver "Pauta de apuntes.txt" en esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Rol práctico de cada uno de los 16 tipos en la vida del autor
+Repaso personal, tipo por tipo, de qué papel cumple cada uno en la red de
+relaciones del autor (a quién recurre para qué tipo de ayuda o
+compañía), presentado explícitamente como experiencia personal y no como
+regla general. Algunos ejemplos: INTJ como compañía para procesar el
+propio malestar; ISTP para soluciones prácticas rápidas o una opinión
+directa; INFP asociado a pertenencia comunitaria y calidez física; ENFP
+como el tipo con el que puede sentirse "normal"; ESFP asociado a una
+habilidad inusual para el manejo del dinero y los negocios.
+Fuente: Resumen - 16 Personalities in My Life (INTP) - Skimmerlit.txt
+
+[#2] Escala de 4 pasos para estudiar cualquier disciplina (incl. tipología)
+"fundamentos → teorías históricas relevantes → discusión contemporánea →
+investigación propia" — quedarse estancado en el paso de "discusión
+contemporánea" (el equivalente, en tipología, a las comunidades online)
+impediría desarrollar una comprensión propia y útil.
+Fuente: Resumen - Advanced Typology and the Typology Community (INTP) -
+Skimmerlit.txt
+
+[#3] Definición propia de "tipología avanzada"
+No sería un cuerpo fijo de conocimiento, sino el punto en el que alguien
+deja de depender de sistemas ya hechos y empieza a desarrollar (y
+probar) su propio método, ajustado a lo que a esa persona específicamente
+le da resultados.
+Fuente: Resumen - Advanced Typology and the Typology Community (INTP) -
+Skimmerlit.txt
+
+[#4] Criterio para evaluar si un método de tipología "funciona"
+Si permite predecir con más precisión la conducta de otras personas y,
+sobre todo, si acompaña un crecimiento real en el autoconocimiento de
+quien lo usa — no si coincide con lo que otros dicen que es "correcto".
+Fuente: Resumen - Advanced Typology and the Typology Community (INTP) -
+Skimmerlit.txt
+
+[#5] Usar la tipología para pertenecer a un grupo vs. como herramienta de
+análisis
+Usarla principalmente para sentirse identificado o para pertenecer a un
+grupo (en vez de como herramienta de análisis) sería, según el autor, la
+razón por la que la mayoría de la gente "no es buena" en tipología
+—incluyéndose a sí mismo en el pasado—. El verdadero valor estaría en su
+aplicación más incómoda: usarla para identificar y confrontar aspectos de
+uno mismo que preferiría no ver.
+Fuente: Resumen - Advanced Typology and the Typology Community (INTP) -
+Skimmerlit.txt
+
+[#6] Valor de discutir tipología en grupo pequeño vs. comunidad masiva
+El autor sí ve valor en discutir tipología con un grupo pequeño de
+personas que comparten un nivel de rigor similar (lo compara con colegas
+de un mismo oficio intercambiando ideas), a diferencia de discutir con
+una comunidad masiva sin ese filtro.
+Fuente: Resumen - Advanced Typology and the Typology Community (INTP) -
+Skimmerlit.txt
+
+[#7] TAP/sociopatía como "versión sin domesticar" de las mismas funciones
+Metáfora de lobo vs. perro: mismas funciones de base, pero una versión
+sin domesticar (TAP) y otra adaptada a la vida social (población
+general). La socialización sería como una sustancia que "emborracha" y
+suaviza los bordes filosos de cada función —facilita la convivencia
+social pero implica cierta pérdida de intensidad—, mientras que la falta
+de esa "amortiguación" deja los bordes más afilados pero más difíciles de
+sobrellevar día a día. Observación especulativa e informal, basada en
+conversaciones con un grupo pequeño de personas autodescritas con
+TAP/ASPD; no es contenido clínico.
+Fuente: Resumen - ASPD Heightens MBTI (INTP) - Skimmerlit.txt
+
+[#8] Tipos juicio vs. tipos percepción y el manejo de impulsos antisociales
+Todos los "tipos" (con o sin TAP) acumularían impulsos antisociales que
+necesitan gestionar de algún modo; los tipos juicio (Te/Fe dominante)
+tenderían a gestionarlos activamente hacia afuera, mientras los tipos
+percepción los gestionarían de forma distinta (no se detalla cómo en
+este resumen).
+Fuente: Resumen - ASPD Heightens MBTI (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt
+
+[#9] Tipología comparada con sistemas esotéricos (astrología)
+El autor compara el estudio de la tipología con la práctica de sistemas
+esotéricos como la astrología: en ambos casos la mayoría la usa de forma
+superficial para sentirse especial, pero existe una minoría que extrae
+información genuinamente útil; sostiene que la tipología sería más
+"accesible" que otros sistemas esotéricos porque no depende de un
+lenguaje deliberadamente oscuro.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+
+[#10] Las funciones cognitivas "hacen sentido" en conjunto, no aisladas
+El autor sostiene que las funciones cognitivas solo "hacen sentido"
+cuando se aprenden en conjunto (como pares y como sistema completo), no
+aisladas una por una, y que prestar atención a esa interacción completa
+le permitió, según dice, hacer lecturas más precisas de las personas.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+
+[#11] Estructura general de la "pila" de 8 funciones (4 conscientes + 4
+de sombra)
+Función dominante (la que más trabajo hace), auxiliar (apoya a la
+dominante, ayuda a "pensar fuera de la caja" cuando la dominante se
+estanca), terciaria (función de "consuelo" o alivio, más cómoda aunque no
+más desarrollada) e inferior (la más reprimida, la que más se rechaza
+pero termina definiendo a la persona igual). Las 4 funciones "sombra"
+(invertidas en actitud respecto a las conscientes): "némesis" (se admira
+pero nunca se logra dominar), "crítica" (aquella cuyo mal uso en otros
+más molesta), "punto ciego" (una carencia que ni siquiera se percibe
+como tal) y "demonio" (la más odiada y la más propensa a causar la propia
+caída si no se la comprende). La terminología "función terciaria",
+"sombra", "némesis", "crítica", "punto ciego" y "demonio" es de sistemas
+posteriores a Jung (MBTI + comunidad de tipología), no del texto
+original.
+Fuente: Resumen - Cognitive Functions Explained (INTP) - Skimmerlit.txt
+
+[#12] Consolar introvertidos: la función dominante introvertida no
+resuelve el problema por sí sola
+Patrón general, no específico de una sola función: como la función
+dominante de cualquier introvertido es una función interna, su primer
+instinto ante el malestar es procesarlo puertas adentro; por eso, ante
+alguien que ya agotó esa vía sin éxito, ayuda más validar primero y
+recién después ofrecer soluciones, y "estar disponible sin estar
+presente" (dar espacio pero seguir accesible si hace falta).
+Fuente: Resumen - Consoling Introverts (INTP) - Skimmerlit.txt
+
+[#13] Eneagrama Seis contrafóbico (marco distinto al de las funciones
+cognitivas)
+Reflexión personal del autor identificándose como eneatipo Seis con ala
+Cinco, contrafóbico: ante una amenaza grande, se lanza a enfrentarla
+directamente (no por valentía sino porque la incertidumbre sin resolver
+resulta más insoportable que el riesgo), y esa misma ansiedad de fondo,
+cuando encuentra un vínculo de confianza genuino, se convierte en
+lealtad prácticamente incondicional. Nota: el Eneagrama es un marco
+distinto al de las funciones cognitivas/MBTI que usa el resto del canal.
+Fuente: Resumen - Counterphobic Sixes (INTP) - Skimmerlit.txt
+
+[#14] Concepto "postureo de la función crítica"
+Idea propuesta por el autor: la "función crítica" (segunda función de la
+sombra, la que cada persona más rechaza) no sería solo lo que uno odia
+ver en el mundo, sino también algo que uno mismo "posturea" o simula
+tener, sin darse cuenta, aunque en la práctica lo desprecie. En
+introvertidos, ese "disfraz" se sostendría con la propia función
+dominante (más "seria"); en extravertidos, con la función terciaria (con
+un estilo más ligero o jactancioso). Concepto y terminología propios del
+sistema del canal, sin equivalente en el texto de Jung.
+Fuente: Resumen - Critic Posturing (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt; Apuntes Ni - Skimmerlit.txt
+
+[#15] Distinción entre "funciones que resuelven" (Ti/Fi) y "funciones que
+ejecutan" (Te/Fe)
+Corrección metodológica del propio autor: la comparación más útil no es
+Ti vs Te (aunque comparten el mismo "polo" pensamiento), sino Ti-Fi por
+un lado (funciones que resuelven un problema puertas adentro, dan
+identidad) y Te-Fe por otro (funciones que ejecutan esa resolución hacia
+afuera). Ver Apuntes Ti/Fi/Te/Fe para la cita completa.
+Fuente: Resumen - Differentiating Ti and Te (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt; Apuntes Fi - Skimmerlit.txt;
+Apuntes Te - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt
+
+[#16] EJ vs EP: dónde está la función "identitaria" determina qué le
+falta a cada uno
+Un extravertido P (percepción dominante) sabe bien "qué es" (su función
+Ti/Fi auxiliar le da identidad sólida) pero no sabe "dónde ubicarse" a
+largo plazo; un extravertido J (juicio dominante) sabe bien "dónde
+ubicarse" (su función de juicio extravertida al frente le da capacidad
+de acción) pero no sabe bien "qué es" (su identidad, relegada, queda
+poco desarrollada). Extensión especulativa a percepción introvertida vs
+extravertida: los tipos con percepción introvertida (Si/Ni) sabrían
+"dónde encajan" pero no "qué significa" estar ahí; los tipos con
+percepción extravertida (Se/Ne), lo inverso. Anécdota no estadística:
+en trabajo de organizaciones sin fines de lucro, quienes se quedan a
+largo plazo tienden a ser personas mayores con juicio extravertido,
+mientras la gente joven con percepción dominante rota con más
+frecuencia.
+Fuente: Resumen - EJ vs. EP (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt; Apuntes Fi - Skimmerlit.txt
+
+[#17] Método de 3 pasos para reconocer contenido reprimido (trabajo con
+la sombra)
+Identificar una reacción emocional desproporcionada → investigar si
+viene de una negación de algo incómodo sobre uno mismo → aceptar esa
+verdad aunque sea dolorosa. Negarse a hacer este proceso dejaría a la
+persona más manipulable, porque quien detecta esa negación puede usarla
+para desestabilizarla. NOTA: el mismo video extiende esto a una defensa
+personal y discutible de "pequeños actos de crueldad deliberada" como
+forma de descarga, que NO es parte del concepto junguiano de sombra ni
+un consenso psicológico — se registra la distinción, sin adoptar esa
+segunda parte como válida.
+Fuente: Resumen - Embracing Your Shadow and Overcoming Repression
+(INTP) - Skimmerlit.txt
+
+[#18] Eneagrama tipo 3 (motivado por éxito/imagen) — marco distinto al
+de funciones cognitivas
+Reflexión personal del autor identificando en sí mismo un patrón "tipo
+3" superpuesto a su tipo dominante "5": autoestima que depende de logros
+materiales y reconocimiento social simultáneos (ninguno de los dos solo
+alcanza), y que no se resuelve con "aceptarse a uno mismo" porque la
+comparación social real no desaparece por decidir ignorarla. Distinción
+con un patrón "tipo 8": el ocho busca poder/autonomía como fin en sí
+mismo; el tres los usa como medio para conseguir aprobación social.
+Fuente: Resumen - Enneagram 3 Discussion (INTP) - Skimmerlit.txt
+
+[#19] Extraversión cognitiva ≠ sociabilidad (aclaración general)
+La extraversión de la que habla la tipología es cognitiva (qué determina
+las decisiones de una persona: el objeto, lo externo), no sinónimo de
+hablar mucho o socializar. Un tipo con función dominante extravertida
+puede comportarse de forma reservada y con pocos vínculos sin que eso
+contradiga su tipo.
+Fuente: Resumen - ENTJ Introversion (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#20] Concepto de "chivo expiatorio" aplicado a un tipo psicológico
+El concepto antropológico de chivo expiatorio (alguien que, por no
+encajar del todo en las categorías sociales establecidas, termina
+absorbiendo las tensiones acumuladas de un grupo) no depende de que la
+persona sea responsable de lo que se le imputa, sino de que funcione
+como símbolo de una amenaza al orden habitual del grupo.
+Fuente: Resumen - ENTJs and Scapegoating (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#21] Concepto "función demonio": la más reprimida, revela un marco de
+mundo irreconciliable
+La función "demonio" (la más reprimida y opuesta a la dominante) casi
+nunca se hace sentir de forma directa, pero cuando ocurre genera una
+crisis genuina: revela que existe una forma de ver el mundo tan válida
+como la propia pero completamente incompatible con ella. No es lo mismo
+que un choque habitual entre una función dominante y su opuesta (dos
+funciones compitiendo en su terreno habitual) — vivir permanentemente
+"conectado" a la función demonio sería inviable, por eso solo se accede
+a ella brevemente y de forma perturbadora.
+Fuente: Resumen - Experiencing Demon Functions (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt; Apuntes Fi - Skimmerlit.txt
+
+[#22] Teoría de "resistencia" y "aceleración" para el desarrollo de
+funciones con la edad
+Propuesta especulativa del autor: pensar la posición de una función en
+la propia jerarquía no como un techo fijo de habilidad, sino en términos
+de "resistencia" (cuánto tiempo se puede sostener su uso sin agotarse) y
+"aceleración" (qué tan rápido se puede mejorar en ella). La función
+dominante se desarrollaría rápido de forma natural; la función inferior
+tendría un tope de "aceleración" que se relajaría notablemente recién en
+la adultez tardía (el autor menciona su propia experiencia hacia el
+final de la treintena).
+Fuente: Resumen - Fe Bullshitting (INTP) - Skimmerlit.txt
+
+[#23] "Saludable/no saludable" vs. "alto nivel/bajo nivel" como
+vocabulario más honesto
+Los términos "saludable" y "no saludable" en la comunidad de tipología
+no miden nada objetivo sobre el uso de las funciones: funcionan como
+sinónimos de "conducta que me gusta/no me gusta". Propuesta alternativa:
+"alto nivel" (uso sofisticado, deliberado y efectivo de las propias
+funciones) y "bajo nivel" (funciones subdesarrolladas que controlan a la
+persona en vez de que la persona las controle). Aclaración importante:
+"alto nivel" no es sinónimo de "buena persona" — es sinónimo de "domina
+bien sus herramientas", nada más; alguien puede usar ese dominio para
+hacer daño real.
+Fuente: Resumen - Healthy vs Unhealthy Types (INTP) - Skimmerlit.txt
+
+[#24] Aviso: videos con contenido extremo sobre INFJ, extracción mínima
+deliberada
+Tres resúmenes de esta tanda ("How INFJs Control Minds", "INFJ Priming",
+"INFJs: Sex and Persona") están marcados en su propio resumen original
+con avisos de contenido fuerte: generalizan sobre un tipo de
+personalidad completo en términos deshumanizantes, y en el caso de "Sex
+and Persona" el propio resumen ya optó por no reconstruir el argumento
+en detalle. Siguiendo el mismo criterio, en estos apuntes NO se
+registran los "pasos" o "técnicas" de manipulación que describen esos
+videos (aunque estén enmarcados como advertencia o defensa personal):
+catalogar ese contenido en detalle, aunque sea con lenguaje neutro, no
+aporta valor de estudio real y se acerca demasiado a un manual operativo
+dirigido contra un grupo de personas. Se opta por omitir esta fuente de
+los apuntes de función, salvo por esta nota general.
+Fuente: Resumen - How INFJs Control Minds (INTP) - Skimmerlit.txt;
+Resumen - INFJ Priming (INTP) - Skimmerlit.txt; Resumen - INFJs Sex and
+Persona (INTP) - Skimmerlit.txt
+
+[#25] Identidad de un tipo Ni+Fe sostenida por un grupo seleccionado
+(ver Apuntes Fe) + recomendación de trabajo con la sombra
+Incluye una recomendación práctica basada explícitamente en el concepto
+junguiano de trabajo con la sombra: escribir o compartir aquello de uno
+mismo que más se teme o avergüenza, aceptarlo como parte de quien se es,
+y a partir de esa aceptación empezar a integrarlo, en vez de reprimirlo.
+Fuente: Resumen - INFJ Matrix (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt; Apuntes Ni - Skimmerlit.txt
+
+[#26] La tipología no sustituye el procesamiento de heridas personales
+profundas
+Advertencia del autor: la tipología es una herramienta de comunicación,
+no un sustituto de procesar heridas personales profundas (da el ejemplo
+de personas que buscan explicarse la ausencia de una figura paterna a
+partir de su tipo psicológico). Recomendación: desconfiar de cualquiera
+que presente la tipología como una solución completa a ese tipo de
+problemas.
+Fuente: Resumen - INFJ Relationship Problems (INTP) - Skimmerlit.txt
+
+[#27] Opinión sobre un tipo depende de qué faceta se vio y en qué orden
+La opinión de una persona sobre un tipo (muy positiva, muy negativa, o
+distante/pragmática) dependería de qué faceta de ese tipo alcanzó a ver
+y en qué orden, más que de cómo "es" ese tipo en general — la mayoría
+pasaría, con exposición suficiente, de una etapa de admiración a una de
+rechazo o de distancia pragmática.
+Fuente: Resumen - INFJs Why So Divisive (INTP) - Skimmerlit.txt
+
+[#28] No es posible "usar" la función más reprimida; sí se puede
+dialogar con ella
+No sería posible usar conscientemente la función más reprimida de una
+persona (su "función demonio"), pero sí entrar en una especie de diálogo
+interno con ella: reconocer que existe, dejar de negarla, y en momentos
+puntuales dejarse guiar por ella aunque contradiga al resto de las
+funciones conscientes. Vivir permanentemente conectado a ella sería
+inviable. Concepto ampliado en "Romance Your Shadow": progresión en tres
+etapas (reconocer que se evita, "conversar" saliendo de la zona de
+confort de forma acotada, buscar activamente formas de actuar que
+"agraden" a la función reprimida) — actuar de un modo que la satisface
+genera una validación interna parecida a la aprobación social pero que
+fortalece la independencia en vez de la dependencia de otros.
+Fuente: Resumen - Interfacing with Demon Functions (INTP) - Skimmerlit.txt;
+Resumen - Romance Your Shadow (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt; Apuntes Ni - Skimmerlit.txt
+
+[#29] Tres auto-tipados erróneos populares: INTJ, ENTP, INFJ (imagen
+cultural atractiva)
+La gente que recién conoce la tipología tendería a auto-tiparse mal como
+INTJ ("genio frío y misterioso"), ENTP ("debatiente ingenioso e
+implacable") o INFJ ("sensible pero no ingenuo, misterioso") por la
+imagen cultural atractiva de esas etiquetas, no por error genuino de
+análisis — lo cual reforzaría los estereotipos negativos de esos tres
+tipos, porque la imagen pública que la gente ve de ellos suele venir de
+alguien que no lo es realmente.
+Fuente: Resumen - MBTI Mistypes The Big Three (INTP) - Skimmerlit.txt
+
+[#30] Distancia entre función que genera ideas y función que las
+comunica determina cuán "sin filtro" habla un tipo
+Lo insistente, combativo, evasivo o abrumador que resulta un tipo al
+hablar dependería de qué tan cerca están, en su jerarquía, la función
+que genera ideas (juicio introvertido, Ti/Fi) y la que las comunica
+(juicio extravertido, Te/Fe): EP hablan mucho y sin filtro pero se
+aferran poco a lo dicho; IJ hablan de pocos temas con mucha intensidad
+defensiva (identidad más protegida); EJ hablan mucho pero de cosas que no
+siempre reflejan convicciones profundas (ver Apuntes Te); IP generan
+mucho puertas adentro pero comunican con dificultad, ya sea forzando la
+comunicación de forma torpe o acumulando ideas hasta soltarlas de golpe.
+Fuente: Resumen - MBTI Types and Their Yapping (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#31] Por qué la gente reacciona mal a contenido de tipología sobre su
+propio tipo
+La mayoría busca en la tipología una identidad o sentirse especial, no
+autoconocimiento real, por eso reacciona con hostilidad ante información
+que contradice la imagen que quiere tener de sí misma. Cuatro razones
+posibles de esa reacción: hay algo de verdad que se siente como ataque a
+una identidad ya construida; describe una versión pasada de uno mismo;
+teme que otros crean que esa descripción lo define por completo; o,
+genuinamente, la información es incorrecta (en cuyo caso vale la pena
+usar la reacción como punto de partida para pensar por qué, no para
+enojarse sin más). Los términos "saludable/no saludable" en la
+comunidad, en la práctica, describirían qué tan bien alguien se ajusta a
+la moral y expectativas sociales mayoritarias, no un uso objetivamente
+bueno o malo de las funciones.
+Fuente: Resumen - Negative MBTI Reactions (INTP) - Skimmerlit.txt
+
+[#32] Letras J/P y E/I como atajos útiles (qué tan rápido y visible
+reacciona alguien)
+De las cuatro letras del MBTI, J/P y E/I servirían como atajos para
+estimar qué tan rápido y visible reacciona una persona ante una
+situación (no para predecir qué hará exactamente): un tipo J tiene
+"algo en marcha" constante de organización/evaluación aunque no se note;
+un tipo extravertido actúa con menos demora y de forma más visible ante
+un estímulo; un introvertido reacciona con más demora y menos
+visibilidad, exigiendo atención sostenida para no ser tomado por
+sorpresa.
+Fuente: Resumen - Letter Dichotomies (INTP) - Skimmerlit.txt
+
+[#33] Aviso: dos videos adicionales con contenido de manipulación
+operativa, extracción mínima
+"Loving and Unraveling ENTJs" es un instructivo paso a paso para
+acercarse a una persona ENTJ bajo pretexto fabricado y luego usar esa
+confianza para dañarla psicológicamente; "MBTI Defensive Strategy"
+propone identificar la función inferior y la función "demonio" de un
+oponente en un conflicto para usarlas como palanca en su contra. Siguiendo
+el mismo criterio que con los videos hostiles hacia INFJ, no se
+registran acá los pasos concretos de ninguno de los dos: catalogar esas
+técnicas, aunque sea en lenguaje neutro, no aporta valor de estudio y se
+acerca a un manual operativo para dañar a otra persona real. También:
+"Psychopath and High-Level INFJs" acusa por nombre a una persona pública
+real de "psicópata" sin respaldo clínico; se omite esa acusación por
+completo, conservando solo la idea teórica general (dos variantes de un
+mismo patrón —identidad sólida + lectura fría del otro— distinguidas
+por intención: beneficio propio/daño vs. protección de un grupo).
+Fuente: Resumen - Loving and Unraveling ENTJs (INTP) - Skimmerlit.txt;
+Resumen - MBTI Defensive Strategy (INTP) - Skimmerlit.txt; Resumen -
+Psychopath and High-Level INFJs (INTP) - Skimmerlit.txt
+
+[#34] Advertencia metodológica: correlación no es causación en tipología
+Que un rasgo se vea seguido de una función no significa que esa función
+lo cause, ni que tener la función garantice ese rasgo — advertencia
+general que el autor usa como marco para toda la serie de videos sobre
+funciones.
+Fuente: Resumen - Te Concept Skeletons (INTP) - Skimmerlit.txt
+
+[#35] Te/Fe convergen, Ti/Fi divergen (ver Apuntes Te para la cita
+completa) — herramienta práctica para "tipar" grupos
+Ver también: Apuntes Te - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt;
+Apuntes Ti - Skimmerlit.txt; Apuntes Fi - Skimmerlit.txt
+Fuente: Resumen - Te-Fe Convergence and Ti-Fi Divergence (INTP) -
+Skimmerlit.txt
+
+[#36] Las funciones cognitivas podrían tener formas básicas no humanas
+(animales, y especulativamente objetos/fenómenos)
+Se podría "tipar" no solo a personas sino a animales (gorilas con
+estructuras jerárquicas comparadas a Te+Fi; perros seleccionados por
+rasgos compatibles con Fe fuerte, que les permite "leer" humanos sin
+lenguaje). De forma más especulativa: dos hipótesis sobre por qué
+patrones similares aparecerían fuera de la mente — (a) las funciones
+reflejan patrones básicos de la naturaleza misma, o (b) son un producto
+de la mente humana que no puede evitar proyectarlos sobre todo lo que
+observa, similar a cómo el ojo no "ve" el mundo tal cual es sino a
+través de su propio mecanismo de percepción.
+Fuente: Resumen - Typing Animals and Objects (INTP) - Skimmerlit.txt
+
+[#37] Límites de la tipología como respuesta a "quién soy" o al
+sufrimiento existencial
+La tipología es una herramienta real pero acotada; tratarla como
+respuesta definitiva a "quién soy" o "cómo entender a la gente" sería un
+error que termina generando más sufrimiento que resolución. Para
+autoconocimiento básico: identificar el propio tipo y jerarquía de
+funciones, sin profundizar demasiado en el concepto de "sombra" (de
+utilidad acotada). Para tratar con la gente en la práctica: priorizar
+recursos de comunicación interpersonal "clásicos" por sobre seguir
+profundizando en tipología. Idea filosófica de fondo: ningún sistema
+(tipología, meditación, filosofía, autoayuda) ofrece una "cura"
+definitiva a la insatisfacción existencial.
+Fuente: Resumen - Typology Isn't the Answer (INTP) - Skimmerlit.txt
+
+[#38] Aviso: video con lenguaje deshumanizante hacia INFJ, extracción
+mínima
+"Why INFJs Like Losers" generaliza con lenguaje muy hostil ("parásitos")
+sobre un tipo completo. Se registra solo el mecanismo psicológico general
+(ver Apuntes Fe), sin reproducir el lenguaje ni las acusaciones
+específicas hacia personas o situaciones concretas que describe el
+video.
+Fuente: Resumen - Why INFJs Like Losers (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#39] Jung ya advertía sesgo de género en su propia observación clínica
+(comparación con especulación moderna sobre género y funciones)
+Jung menciona explícitamente que "el pensamiento tiende más a menudo a
+ser una función dominante en hombres que en mujeres" según su
+experiencia clínica de 1921, aclarando que refleja su propia observación
+situada, no una ley universal. Un video del canal hace un ejercicio
+parecido un siglo después pero en sentido inverso (cómo la presión de
+género distorsiona qué tan "visible" es una función real en mujeres
+ENTJ/ESFJ), sin el mismo cuidado metodológico que Jung al señalar el
+sesgo de su propia observación.
+Fuente: Resumen - Women ESFJ or ENTJ (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt
+
+[#40] No habría un "yo"/ego fijo usando las funciones: serían las
+funciones, por turnos, las que toman el mando
+A partir de una experiencia personal, se propone que no existe un ego
+único que controla y usa las funciones como herramientas: en cada
+momento, una función (no necesariamente la dominante, y no
+necesariamente una función "sombra") puede "tomar el mando" y dirigir a
+las demás, sin que la persona lo perciba como algo extraño — lo que se
+experimenta como "yo" en un momento dado sería, en ese instante, la
+función que está al mando. Cuando la función que toma el mando está muy
+cerca de la dominante en la jerarquía, el cambio pasa casi
+desapercibido.
+Fuente: Resumen - You Don't Use Your Functions (INTP) - Skimmerlit.txt
+
+[#41] Origen histórico del MBTI: Jung → Briggs → Myers; motivos del giro
+del canal hacia tipología
+El MBTI se presenta como la traducción práctica de Jung hecha por
+Katharine Briggs (tipada por el autor como INFJ) y su hija Isabel Myers
+(tipada como INFP), para volver accesible una teoría que el propio autor
+describe como valiosa pero difícil de aplicar directamente. El canal
+explica su pivote hacia contenido de tipología por motivos personales
+(la tipología sí le ayudó a mejorar amistades y relaciones, a diferencia
+de su contenido previo) y pragmáticos (audiencia ya establecida en
+internet, sobre todo INFJ e INTP).
+Fuente: Resumen - What is MBTI (Channel Update) (INTP) - Skimmerlit.txt

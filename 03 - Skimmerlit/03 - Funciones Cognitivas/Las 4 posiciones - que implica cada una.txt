@@ -1,0 +1,166 @@
+LAS 4 POSICIONES DE UNA FUNCIÓN COGNITIVA
+Qué implica estructuralmente que una función sea dominante, auxiliar,
+terciaria o inferior — independientemente de cuál función sea
+==============================================================
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Este archivo es un complemento de la "Pauta de redacción.txt" de esta
+misma carpeta. Ahí se define CÓMO escribir cada documento de función; acá
+se define, en detalle y de forma genérica (para cualquiera de las 8
+funciones), QUÉ SIGNIFICA que una función ocupe cada una de las cuatro
+posiciones conscientes de la pila. Cada documento de función (Ti, Te, Fi,
+Fe, Si, Se, Ne, Ni) debe aplicar estas cinco dimensiones a su caso
+concreto en vez de limitarse a decir "qué tipos la tienen ahí + un
+ejemplo".
+
+Como en el resto del proyecto: este modelo de 4 posiciones (y las 4
+posiciones "sombra" adicionales que existen en versiones más extendidas,
+que quedan fuera del alcance de este proyecto) es un desarrollo posterior
+a Jung, elaborado principalmente por Isabel Myers y luego por John Beebe.
+Jung no organiza las funciones en una jerarquía de cuatro posiciones fijas
+por tipo; sí es suyo, en cambio, el concepto de función "superior" (la
+más diferenciada) y función "inferior" (la menos diferenciada y más
+arcaica), que es el antecedente directo de los extremos de esta pila.
+
+LAS CINCO DIMENSIONES A CUBRIR EN CADA POSICIÓN
+----------------------------------------------------
+Para cada una de las 4 posiciones, cada documento de función debe
+desarrollar estas cinco dimensiones (no solo mencionarlas de pasada):
+
+1. GRADO DE CONSCIENCIA Y CONTROL
+   ¿Cuánto puede el sujeto decidir cuándo y cómo usar la función? ¿Es un
+   uso deliberado y ajustable, o algo que "aparece" de forma más
+   automática o incontrolable?
+
+2. MOMENTO DE DESARROLLO EN LA VIDA
+   ¿A qué edad o etapa se supone que esta posición madura y se vuelve
+   accesible, según la teoría de individuación de la que parte este
+   modelo? (ver cronología general más abajo)
+
+3. RELACIÓN CON LA IDENTIDAD
+   ¿Qué tan identificado está el sujeto con esa función? ¿La vive como
+   "así soy yo", como una herramienta útil, como un gusto ocasional, o
+   como algo ajeno que no reconoce como propio?
+
+4. CÓMO SE SIENTE USARLA (ESFUERZO VS. NATURALIDAD)
+   ¿Usarla resulta fácil, invisible, casi automática? ¿O requiere
+   esfuerzo consciente, resulta agotador, o directamente incómodo?
+
+5. RIESGO CARACTERÍSTICO DE ESA POSICIÓN
+   Cada posición tiene una forma típica de "salir mal" que le es propia
+   (no es el mismo riesgo en las cuatro). Ver detalle abajo.
+
+DESARROLLO DE CADA POSICIÓN
+--------------------------------
+
+a) DOMINANTE (también llamada "función héroe")
+   - Consciencia y control: es la función más consciente y mejor
+     controlada de las cuatro. El sujeto puede convocarla a voluntad en
+     casi cualquier situación.
+   - Desarrollo: es la primera en desarrollarse, típicamente durante la
+     infancia. Es "el lente por defecto" desde que el sujeto tiene
+     memoria de sí mismo.
+   - Identidad: aquí la función SÍ funciona como sinónimo de identidad.
+     El sujeto no la experimenta como "algo que hace" sino como "quien
+     es". Rara vez se pregunta si podría no usarla.
+   - Esfuerzo: mínimo. Es la vía de menor resistencia, la que el sujeto
+     usaría incluso sin proponérselo, en cualquier tipo de situación,
+     relevante o no.
+   - Riesgo característico: la unilateralidad. Precisamente porque
+     funciona tan bien y sin esfuerzo, el sujeto puede terminar
+     apoyándose en ella para todo, incluso donde no es la herramienta
+     adecuada, perdiendo de vista sus propios puntos ciegos. Es el
+     riesgo que más señala Jung en el libro que resumimos: la fórmula
+     consciente que se vuelve rígida y termina "reprimiendo" su opuesto.
+
+b) AUXILIAR (también llamada "función padre/madre" o "de apoyo")
+   - Consciencia y control: también es consciente y bastante bien
+     controlada, pero no funciona de forma autónoma: se activa
+     principalmente al servicio de lo que la dominante necesita en cada
+     momento, no como un fin en sí misma.
+   - Desarrollo: se consolida después que la dominante, típicamente
+     durante la adolescencia. Es la segunda herramienta que el sujeto
+     aprende a manejar bien.
+   - Identidad: el sujeto la reconoce como parte de sí, pero con más
+     distancia que la dominante — se vive más como "algo que sé hacer"
+     que como "lo que soy". Estructuralmente equilibra a la dominante: si
+     la dominante es una función de juicio, la auxiliar es de percepción
+     (o viceversa), y si la dominante mira hacia afuera, la auxiliar
+     suele mirar hacia adentro (o viceversa). Ese balance es lo que le da
+     a la persona acceso tanto al mundo interno como al externo.
+   - Esfuerzo: bajo, aunque algo mayor que la dominante. Se siente
+     cómoda y disponible bajo demanda, no agotadora.
+   - Riesgo característico: quedar completamente subordinada. Como su
+     rol natural es apoyar a la dominante, puede terminar usándose solo
+     en función de lo que esta necesita, sin desarrollarse nunca como
+     capacidad autónoma — el sujeto "sabe hacerlo" pero solo cuando la
+     dominante lo requiere, no por iniciativa propia.
+
+c) TERCIARIA (también llamada "función niño" o "eterno niño")
+   - Consciencia y control: mucho menos controlada y menos refinada que
+     las dos anteriores. El sujeto la usa con gusto, mucho gusto incluso,
+     pero sin el mismo nivel de autocrítica: no siempre nota cuándo la
+     está usando mal o de forma desproporcionada.
+   - Desarrollo: madura recién en la adultez (según distintas versiones
+     de esta teoría, entre los 20 y los 35-40 años aproximadamente), es
+     decir, mucho después que la dominante y la auxiliar.
+   - Identidad: el sujeto suele disfrutarla como una faceta propia, a
+     veces con un entusiasmo algo ingenuo o desproporcionado — como un
+     niño que recién descubrió un juguete y quiere usarlo todo el
+     tiempo, sin toda la sofisticación que tendría un adulto. Puede
+     sobreestimar cuánto la domina.
+   - Esfuerzo: variable. En su mejor versión se siente como un refugio
+     placentero (una vía de escape de la presión de la función
+     inferior); mal calibrada, puede sentirse frágil o quedar expuesta a
+     la crítica sin que el sujeto lo anticipe.
+   - Riesgo característico: la sobrecompensación ingenua. El sujeto
+     puede aferrarse a esta función como refugio ante la dificultad de
+     la función inferior, dándole más crédito o peso del que en
+     realidad tiene desarrollado, y quedando así expuesto cuando alguien
+     con esa función más madura señala sus límites.
+
+d) INFERIOR (también llamada "función sombra primaria" en el sentido
+   junguiano original — la más arcaica y menos diferenciada)
+   - Consciencia y control: es la menos consciente y peor controlada de
+     las cuatro. Aparece de forma esporádica, casi siempre ligada al
+     estrés, el cansancio, o situaciones límite ("grip" en el
+     vocabulario popular de esta teoría), no por decisión deliberada.
+   - Desarrollo: es, en teoría, la última en integrarse mínimamente, y
+     para muchas personas nunca llega a hacerlo del todo — la
+     individuación junguiana la sitúa recién en la mediana edad (a
+     partir de los 35-40 años aproximadamente), y aun así de forma
+     parcial.
+   - Identidad: el sujeto tiende a NO reconocerla como propia. Cuando
+     aparece, puede sentirse "no como uno mismo", ajena, incluso
+     vergonzosa. Al mismo tiempo, suele estar asociada a una fantasía
+     idealizada de lo que sería "ser" así (el pensador que fantasea con
+     mayor calidez social, por ejemplo), sin poder sostenerlo con
+     naturalidad.
+   - Esfuerzo: alto. Activarla de forma consciente, cuando se lo intenta,
+     requiere un esfuerzo notorio y sostenido — no es algo que "simplemente
+     ocurra" con práctica moderada.
+   - Riesgo característico: el desborde primitivo. Jung es explícito en
+     que la función inferior conserva "un carácter arcaico" y viene
+     cargada de afecto poco filtrado; cuando irrumpe (por estrés,
+     cansancio, o una amenaza a la función dominante), suele hacerlo de
+     forma desproporcionada, poco matizada, y difícil de controlar en el
+     momento — pero es, a la vez, la vía de mayor crecimiento posible si
+     se logra integrar de a poco.
+
+CRONOLOGÍA GENERAL (orientativa, no una regla exacta)
+----------------------------------------------------------
+Dominante: niñez. Auxiliar: adolescencia. Terciaria: adultez temprana
+(~20-35). Inferior: mediana edad en adelante (~35+), y de forma parcial.
+Esta cronología es una simplificación de la teoría de individuación de
+Jung tal como la popularizaron autores posteriores; no debe tomarse como
+un calendario literal ni exacto para cada persona.
+
+QUÉ NO HACER (aplica a todos los documentos de función)
+------------------------------------------------------------
+- No tratar estas cinco dimensiones como una fórmula que se repite
+  palabra por palabra en cada función: deben aplicarse al caso concreto de
+  cada función, con sus propios matices.
+- No confundir "menos consciente" con "sin valor": la función terciaria y
+  la inferior no son defectos, son etapas distintas de desarrollo.
+- No usar esta cronología como diagnóstico de edad de una persona real.

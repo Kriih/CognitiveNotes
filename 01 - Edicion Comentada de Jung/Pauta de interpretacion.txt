@@ -1,0 +1,79 @@
+PAUTA DE INTERPRETACIÓN
+Libro: "Descripción General de los Tipos" (C.G. Jung, Tipos Psicológicos)
+Versión: 1.0 — 2026-09-09
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Este documento define el criterio que uso para escribir la sección de
+"Interpretación" al final de cada parte del libro-PDF. Es editable: si quieres
+que cambie el enfoque, el tono, agregue o quite un eje de análisis, edita este
+archivo (o dime qué cambiar) y regenero el PDF con la nueva pauta.
+
+Las interpretaciones NO son parte del texto original de Jung. Son una lectura
+mía, señalada siempre como tal, que se apoya en el material original pero no
+pretende sustituirlo ni ser la única lectura válida.
+
+ESTRUCTURA DE CADA SECCIÓN DE INTERPRETACIÓN
+----------------------------------------------
+Cada "Interpretación" (una por cada Parte del libro) sigue estos 7 ejes, en
+este orden. No todos los ejes necesitan el mismo largo — se ajusta según lo
+que dé de sí el contenido de esa parte:
+
+1. IDEA CENTRAL
+   Una síntesis breve (2-4 frases) de qué es lo esencial que Jung está
+   planteando en esa parte, sin adornos.
+
+2. VIGENCIA HOY
+   Ejemplos contemporáneos y concretos (trabajo, redes sociales, pareja,
+   crianza, terapia, liderazgo, etc.) donde el patrón descrito se reconoce
+   hoy, un siglo después del texto original.
+
+3. EL MECANISMO PSICOLÓGICO DE FONDO
+   Explicar en lenguaje simple el mecanismo estructural que Jung usa (p. ej.
+   compensación inconsciente, función inferior, sombra, unilateralidad) y por
+   qué importa entenderlo más allá del "tipo" en sí.
+
+4. RIESGOS Y SEÑALES DE ALARMA
+   Traducir los cuadros patológicos o desequilibrios que describe Jung
+   (histeria, neurastenia, psicastenia, etc.) a un lenguaje actual, sin
+   diagnosticar ni patologizar al lector — como señales a las que prestar
+   atención, no etiquetas.
+
+5. PREGUNTAS PARA EL AUTOCONOCIMIENTO
+   3 a 5 preguntas directas que el lector pueda hacerse a sí mismo para
+   reconocer (o descartar) el patrón en su propia vida.
+
+6. MIRADA CRÍTICA / LÍMITES DEL MODELO
+   Qué matices o críticas aporta la psicología posterior (Big Five, MBTI,
+   evidencia empírica, neurociencia, críticas metodológicas al psicoanálisis)
+   sobre esta parte del modelo de Jung. El objetivo es que el lector no tome
+   el texto como verdad absoluta ni como ciencia dura, sino como un marco
+   interpretativo valioso pero situado históricamente.
+
+7. HILO CON EL RESTO DEL LIBRO
+   Cómo se conecta esta parte con las demás (p. ej. cómo la actitud
+   extravertida "explica" por contraste a la introvertida, o cómo la función
+   auxiliar modula todo lo anterior).
+
+TONO Y ESTILO
+-------------
+- Español neutro, directo, sin tecnicismos innecesarios.
+- Se puede usar segunda persona ("tú") en las preguntas de autoconocimiento.
+- Evitar el determinismo ("eres X tipo") — Jung mismo aclara que son tipos
+  puros raros en la realidad; la interpretación debe respetar eso.
+- Sin emojis. Sin relleno motivacional vacío.
+- Extensión orientativa: 600-1000 palabras por sección de interpretación
+  (puede variar si el contenido de la parte lo justifica).
+
+QUÉ NO HACER
+------------
+- No inventar citas de Jung que no estén en el texto original.
+- No presentar la interpretación como si fuera parte del texto de Jung
+  (siempre debe quedar tipográficamente diferenciada en el PDF).
+- No convertir la interpretación en resumen (eso ya lo cubre la sección de
+  "descripción accesible" de cada parte) — la interpretación debe aportar
+  algo nuevo: contexto, crítica, aplicación, preguntas.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-09: versión inicial.

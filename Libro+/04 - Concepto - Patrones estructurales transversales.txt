@@ -1,0 +1,115 @@
+PARTE 1 — CONCEPTOS
+4. PATRONES QUE ATRAVIESAN VARIAS FUNCIONES A LA VEZ
+==============================================================
+
+No todo lo útil de este sistema corresponde a una sola función aislada.
+Algunos de los patrones más interesantes describen, en cambio, cómo se
+relacionan varias funciones entre sí, o cómo cambia el comportamiento de
+un grupo entero de tipos según una misma variable estructural. Este
+bloque reúne los más importantes, para no tener que repetirlos ocho veces
+en la Parte 2.
+
+LAS FUNCIONES QUE DAN IDENTIDAD Y LAS QUE LA EJECUTAN
+------------------------------------------------------------
+El pensamiento introvertido y el sentimiento introvertido cumplen un rol
+equivalente entre sí, aunque por criterios distintos: ambos son las
+funciones que "resuelven" un problema puertas adentro y le dan a una
+persona su sentido de identidad —uno en términos lógicos ("¿esto es
+válido?"), el otro en términos morales ("¿esto está bien?")—. El
+pensamiento extravertido y el sentimiento extravertido, en cambio,
+comparten el rol de ejecutar esa resolución hacia afuera, en el mundo y
+frente a otros. Esta es, de hecho, una de las ideas mejor fundadas de todo
+el sistema: la formulación clínica original ya dedica una sección extensa
+a mostrar el parentesco profundo entre el pensamiento y el sentimiento
+introvertidos como dos caminos distintos hacia el mismo tipo de
+convicción interna, sin necesidad del vocabulario de "funciones de
+identidad" que se le agregó después.
+
+DÓNDE VIVE LA FUNCIÓN IDENTITARIA DECIDE QUÉ LE FALTA A CADA TIPO
+------------------------------------------------------------------------
+Sobre esa misma base se puede trazar una distinción entre los cuatro
+tipos extravertidos con juicio dominante y los cuatro con percepción
+dominante. En los segundos, la función identitaria (pensamiento o
+sentimiento introvertidos) está cerca del frente de la jerarquía, en
+posición auxiliar: eso da una identidad sólida, pero no necesariamente
+claridad sobre qué hacer con ella a largo plazo. En los primeros, esa
+misma función queda relegada al fondo —terciaria o inferior—, lo que da,
+en cambio, mucha capacidad de acción concreta pero poca claridad sobre
+quiénes son en realidad. Dicho de forma breve: uno sabe bien "qué es" pero
+no "dónde ubicarse"; el otro sabe bien "dónde ubicarse" pero no "qué es".
+Y hay una asimetría adicional: quienes tienen su función de juicio
+extravertida al frente pueden usarla como escudo ante cualquier cosa que
+amenace con exponer esa falta de autoconocimiento, mientras que en los
+tipos con juicio introvertido en posición terciaria esa misma función
+identitaria queda mucho más expuesta y es más fácil de "tocar" desde
+afuera.
+
+LAS FUNCIONES EXTRAVERTIDAS DE JUICIO "CONVERGEN"; LAS INTROVERTIDAS
+"DIVERGEN"
+---------------------------------------------------------------------------
+Frente al mismo problema o al mismo grupo de personas, distintas personas
+con la misma función de juicio extravertida tienden a coincidir en el
+diagnóstico de la situación, aunque después discrepen sobre las causas o
+sobre qué hacer al respecto. Distintas personas con la misma función de
+juicio introvertida, en cambio, tienden a llegar a conclusiones y a
+líneas de razonamiento propias y distintas entre sí, aunque compartan la
+misma función de base. Es, en esencia, la misma distinción que separa un
+criterio orientado por datos externos y ampliamente compartidos —más
+uniforme entre personas distintas— de un criterio orientado por el
+factor subjetivo de cada quien, necesariamente más variable de persona a
+persona.
+
+LAS FUNCIONES EXTRAVERTIDAS DE JUICIO COMO SOSTÉN DE GRUPO
+------------------------------------------------------------------
+En un registro más especulativo, el pensamiento y el sentimiento
+extravertidos suelen agruparse bajo una misma función social: ambos
+estarían orientados, aunque por mecanismos internos distintos, a sostener
+la cohesión de un grupo —uno organizando y planificando de forma
+estratégica, el otro sintonizando con el estado de ánimo colectivo—. Esto
+ayudaría a explicar por qué dos personas con estas funciones dominantes
+distintas, expuestas a las mismas expectativas sociales sostenidas
+durante mucho tiempo, pueden terminar pareciéndose más entre sí, en la
+superficie, de lo que sería esperable, tomando técnicas prestadas la una
+de la otra aunque el mecanismo interno de cada una siga siendo distinto.
+
+LA IDEA DE QUE NO HAY UN "YO" FIJO POR ENCIMA DE LAS FUNCIONES
+--------------------------------------------------------------------
+Un último patrón, que no es sobre un par de funciones sino sobre la
+propia idea de identidad que sostiene todo el sistema: no habría un "yo" o
+ego único que usa las funciones como herramientas intercambiables. En
+cada momento, una función —no necesariamente la dominante, y no
+necesariamente una de las menos visibles— puede "tomar el control" y
+dirigir a las demás, sin que la persona lo viva como algo extraño. Lo que
+se experimenta como "yo" en un instante dado sería, en ese instante, la
+función que está al mando; cuando esa función está muy cerca de la
+dominante en la jerarquía, el cambio pasa casi desapercibido. Esta idea
+converge de forma notable con una distinción que sí está desarrollada de
+forma explícita en la formulación original de todo este sistema: la
+diferencia entre el ego —el centro limitado de la consciencia— y una
+totalidad psíquica mucho más amplia, de la cual el ego es apenas una
+porción. Confundir ambos es un error tentador; la idea de que no hay un
+mando fijo por encima de las funciones es, dicho con otro vocabulario, una
+forma de tomarse en serio esa misma advertencia.
+
+¿HASTA DÓNDE LLEGA EL MODELO? UNA ESPECULACIÓN DE CIERRE
+--------------------------------------------------------------
+Para cerrar este bloque vale la pena mencionar, a título de curiosidad,
+una pregunta que se ha planteado alguna vez sin pretender resolverla: si
+las funciones cognitivas describen solo a la mente humana, o si tienen
+versiones más básicas presentes también en otras especies —sociedades
+animales con estructuras jerárquicas complejas, comparables a un
+pensamiento extravertido combinado con sentimiento introvertido; especies
+seleccionadas, por la naturaleza o de forma deliberada, por rasgos
+compatibles con un sentimiento extravertido muy marcado, que les
+permitiría "leer" a los humanos sin necesidad de lenguaje—. De ahí surgen
+dos hipótesis sobre por qué patrones parecidos podrían aparecer incluso
+fuera de la mente, en objetos o en fenómenos naturales: o bien las
+funciones reflejan patrones más básicos de la naturaleza misma, de los
+que la mente humana sería solo la expresión más compleja, o bien son un
+producto puramente humano que, al percibir el mundo, no puede evitar
+proyectar sobre todo lo que observa. Ninguna de las dos hipótesis se
+resuelve acá; pero vale la pena señalar que la segunda tiene un eco
+directo en un desarrollo posterior de la misma formulación clínica
+original: la idea de patrones heredados y universales que preceden a la
+experiencia individual y organizan, de antemano, la forma en que cualquier
+persona interpreta la realidad.

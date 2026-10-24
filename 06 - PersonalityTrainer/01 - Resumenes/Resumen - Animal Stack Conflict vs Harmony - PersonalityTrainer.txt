@@ -1,0 +1,54 @@
+RESUMEN DETALLADO: Animal Stack Conflict vs Harmony
+Fuente: Personality Trainer — https://www.youtube.com/watch?v=R41HlIzEtNU
+==============================================================
+
+Nota de terminología: usa el sistema "Animals" (Consume/Blast/Sleep/
+Play) propio de Objective Personality — ver el glosario en la Pauta de
+resúmenes de "05 - ObjectivePersonality" para más contexto.
+
+Kendrick (presentador del canal) responde a una pregunta de un
+espectador (Carlos) sobre si los distintos "animales" activados en cada
+persona pueden generar fricción entre tipos —por ejemplo, si alguien con
+fuerte ST Play resultaría molesto para alguien con fuerte NF Blast—.
+Responde que hay algo de verdad en esa idea, pero que no es tan simple
+como "esta combinación choca con esta otra": plantea que cada
+combinación de animales y funciones tiene pros y contras al interactuar
+con otras personas, y que conviene pensarlo caso por caso.
+
+Desarrolla en detalle el ejemplo de por qué ENFP e INFJ suelen llevarse
+muy bien: el Blast del INFJ es NF, y el Consume del ENFP también es NF
+— por lo tanto "hablan el mismo idioma": el INFJ comparte (blastea)
+información NF que el ENFP absorbe con gusto (consume), haciendo que el
+INFJ se sienta escuchado y tomado en serio, y que el ENFP disfrute
+genuinamente la información que recibe. La relación funciona también en
+sentido inverso: el Blast del ENFP es ST, y el Consume del INFJ también
+es ST, así que el INFJ puede absorber con facilidad los datos concretos
+que el ENFP comparte. Añade una segunda capa de coincidencia: el Play
+del ENFP es NT y el Sleep del INFP es SF, mientras que el Sleep del
+INFJ es NT y su Play es SF — lo cual explica, según el video, por qué
+cuando alguien le pide a otro que "hable de sí mismo" (algo que suele
+activar el modo Sleep), la combinación entre ENFP e INFJ permite que
+cada uno entre fácilmente en su propio modo introspectivo y logre
+compartir quién es como persona sin fricción.
+
+Contrasta este caso con el de ENFP y ESTP, que en teoría comparten el
+mismo stack de funciones que INFJ y ENFP respectivamente, pero cuya
+comunicación no fluye tan bien — explica que la razón principal es que
+ENFP e INFJ comparten el terreno común de la intuición (ambos "hablan"
+en el lenguaje de la intuición alta), mientras que un ESTP está más
+enfocado en lo sensorial, por lo que la comunicación con un ENFP no
+resulta tan fluida salvo que ese ESTP tenga, además, una Ni fuertemente
+activada en modo "doble".
+
+Da un consejo práctico general: la próxima vez que alguien sienta
+fricción con otra persona, conviene intentar identificar el tipo, el
+stack de funciones y el stack de animales de esa persona, compararlo
+con el propio, e identificar en qué punto específico se está dando el
+"choque de cabezas". Comparte su propio ejemplo personal: reconoce
+tener dificultades recurrentes con personas ESFJ en su trabajo (aclara
+que no tiene nada en contra de los ESFJ en general, y que tiene varios
+amigos de ese tipo), específicamente porque ciertos ESFJ intentan
+usar su SF Blast sobre él, y él responde resistiéndose porque tiene esa
+misma combinación (SF) en su propio Sleep — es decir, siente que le
+están imponiendo algo que él vive como parte íntima y personal de sí
+mismo, generando el choque.

@@ -1,0 +1,242 @@
+Ti — PENSAMIENTO INTROVERTIDO
+Las 4 posiciones de una misma función, contrastadas
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Ti es una función de juicio (organiza y evalúa, no percibe información
+nueva) orientada hacia adentro: construye un sistema lógico interno,
+coherente consigo mismo, contra el cual se contrastan los datos del mundo
+exterior. Le importa más que una idea "cierre" internamente que si es
+socialmente aceptada o inmediatamente útil. Como en el resto de esta
+carpeta, la idea de esta función distribuida en cuatro posiciones fijas
+(dominante/auxiliar/terciaria/inferior) es un desarrollo posterior a Jung
+(Myers, Beebe); la lectura independiente del texto original de Jung se
+desarrolla en la sección 5.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (INTP, ISTP)
+   - Consciencia y control: es la función que organiza casi toda la vida
+     interior de estos tipos. "Meeting INTPs" describe los "tangentes"
+     característicos del habla del INTP no como divagación sino como la
+     construcción paso a paso de premisas menores necesarias para
+     sostener una conclusión mayor: el sujeto está constantemente
+     revisando y reorganizando su propio sistema, con un grado de
+     control total sobre ese proceso interno.
+   - Momento de desarrollo: es la primera función en consolidarse, desde
+     la infancia; para la adultez ya es el "lente por defecto" con el
+     que se procesa cualquier problema.
+   - Relación con la identidad: "How I Study Types" ilustra esto en un
+     plano meta: el propio método del autor para estudiar tipos
+     (observación externa, contraste con gente real, "regla de tres"
+     antes de tratar un patrón como válido) es una aplicación de Ti
+     dominante aplicado a la tipología misma — pensar con rigor propio
+     no es una tarea que el sujeto "hace", es cómo procesa cualquier
+     interés genuino.
+   - Esfuerzo: mínimo puertas adentro (pensar es la vía de menor
+     resistencia); el esfuerzo real aparece al querer comunicar ese
+     proceso hacia afuera. "ISTP Advice and Immediate Action" agrega un
+     matiz importante sobre el ISTP dominante: pese a tener Ti dominante
+     (en teoría, "pensar antes de actuar"), varias personas ISTP le
+     recomendaron al autor actuar de inmediato ante un problema, sin
+     esperar a resolverlo del todo primero — lo que muestra que la
+     "consciencia y control" de Ti dominante no siempre se traduce en
+     lentitud para actuar, sino en una revisión constante que puede
+     convivir con la acción.
+   - Riesgo característico (unilateralidad): "Meeting INTPs" y "INTP or
+     ISTP?" describen una torpeza social recurrente — el INTP y el ISTP
+     pueden "desarmarse" notoriamente al mezclar contextos o grupos
+     sociales distintos, porque solo pueden sostener bien "una máscara a
+     la vez"; confiar en exceso en el propio sistema lógico interno deja
+     poco margen para improvisar socialmente cuando ese sistema no
+     alcanza.
+
+b) AUXILIAR (ENTP, ESTP)
+   - Consciencia y control: aquí Ti deja de ser el fin en sí mismo y pasa
+     a filtrar y organizar rápidamente lo que trae la función de
+     percepción extravertida dominante (Ne en ENTP, Se en ESTP).
+     "Observations on ENTPs" describe el estilo resultante como "poner a
+     prueba" a la gente de forma directa y rápida en vez de analizarla
+     con calma (que sería más un estilo de Ti dominante) — el control
+     sigue siendo alto, pero orientado a la acción inmediata, no a la
+     introspección.
+   - Momento de desarrollo: madura en la adolescencia, después de que la
+     función de percepción dominante ya está asentada.
+   - Relación con la identidad: se vive como una herramienta filosa antes
+     que como una identidad contemplativa. "ESTJ-ENTP Mistypes" describe
+     la Ti auxiliar del ENTP como "áspera": una lógica que se usa para
+     cortar rápido hacia el punto débil de una idea, no para explorarla
+     con la paciencia de un Ti dominante.
+   - Esfuerzo: bajo y veloz, pero con un costo notado en "ENTP vs INTP
+     Learning": el ENTP llega rápido a una comprensión del 80% de casi
+     cualquier tema, pero le cuesta mucho más cerrar el último tramo
+     hacia el dominio completo — el mismo motor rápido que permite
+     avanzar velozmente no está pensado para la profundidad sostenida
+     que sí logra un Ti dominante en su área de interés.
+   - Riesgo característico (subordinación completa): "Observations on
+     ENTPs" describe cómo el estilo directo y a veces hiriente que nace
+     de esta Ti auxiliar puesta al servicio de una Ne impaciente genera
+     buena parte de la mala fama social del tipo, aun cuando —según el
+     video— rara vez haya mala intención de fondo.
+
+c) TERCIARIA (ISFJ, INFJ)
+   - Consciencia y control: "Sorts of INFJs" describe lo que llama el
+     "INFJ pensador profundo" como alguien muy apegado a la lógica
+     propia, que "cristaliza" ideas tomadas de un pensador o filósofo
+     favorito y las sostiene con una rigidez que el propio video
+     describe como "terror a la posibilidad" — un uso de Ti con
+     convicción pero sin la flexibilidad autocrítica que tiene cuando es
+     dominante (aquí extraigo solo el mecanismo funcional descrito, no
+     el juicio de valor del video sobre que esto haga al INFJ
+     "manipulador", ver aviso de contenido del resumen original).
+   - Momento de desarrollo: maduraría en la adultez temprana, después de
+     Ni (dominante) y Fe (auxiliar).
+   - Relación con la identidad: se vive con orgullo intelectual —el
+     video describe a este INFJ "atacando con hechos y lógica"— pero sin
+     el mismo cuestionamiento interno que tendría un Ti dominante sobre
+     sus propias premisas.
+   - Esfuerzo: bajo mientras se mantiene dentro del marco ya adoptado de
+     un pensador o sistema externo; alto y conflictivo en el choque
+     descrito por el mismo video entre INFJ e INTJ, donde ambos usan su
+     lógica (terciaria en un caso, auxiliar en el otro) "como niños": sin
+     la sofisticación ni el manejo que tendría un tipo con Ti mejor
+     integrada.
+   - Riesgo característico (sobrecompensación ingenua): al no cuestionar
+     la fuente externa de sus ideas con el mismo rigor que un Ti
+     dominante aplicaría, el INFJ terciario corre el riesgo de sobrestimar
+     cuán propia y sólida es esa lógica, y de descartar a quien lo
+     contradice como simplemente equivocado.
+
+d) INFERIOR (ESFJ, ENFJ)
+   - Consciencia y control: sería la posición de menor control consciente
+     de las cuatro para esta función — aparecería de forma esporádica y
+     poco entrenada, no como un recurso habitual.
+   - Momento de desarrollo: según la cronología general de este modelo,
+     recién en la mediana edad, y de forma parcial.
+   - Relación con la identidad: probablemente vivida como ajena — un
+     ESFJ o ENFJ bajo el "grip" de su Ti inferior podría de pronto
+     necesitar "tener razón" con lógica de un modo que no reconoce como
+     propio de su forma habitual de vincularse con la gente.
+   - Esfuerzo: alto para sostenerla de forma consciente y prolongada.
+   - Riesgo característico (desborde primitivo): una lógica usada de
+     forma torpe y desproporcionada, más como arma emocional puntual que
+     como herramienta de análisis genuina.
+   No se encontró, tras una búsqueda ampliada por ESFJ y ENFJ en todo el
+   canal, un video dedicado a esta posición; lo anterior es extrapolación
+   teórica del marco general (ver "Límites de este material").
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+- Control: total y autocrítico (dominante, "How I Study Types") → alto
+  pero veloz y poco paciente (auxiliar, "Observations on ENTPs") →
+  cómodo dentro de un marco prestado, pero rígido (terciaria, "Sorts of
+  INFJs") → esporádico y torpe bajo presión (inferior).
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad.
+- Identidad: "así pienso, así soy" → "mi herramienta más filosa" → "mi
+  orgullo intelectual prestado" → "algo que no reconozco como propio".
+- Esfuerzo: mínimo puertas adentro, alto para comunicarlo (dominante) →
+  bajo y rápido pero sin cerrar el 100% (auxiliar) → bajo dentro del
+  marco adoptado, alto en el choque con otra lógica (terciaria) → alto y
+  desproporcionado (inferior).
+- Riesgo: desarmarse al mezclar contextos sociales (dominante) →
+  aspereza que genera rechazo social (auxiliar) → rigidez y descarte
+  fácil del otro (terciaria) → desborde torpe y puntual (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE SKIMMERLIT
+------------------------------------------
+- Dominante (INTP/ISTP): "Meeting INTPs", "How I Study Types", "INTP or
+  ISTP?", "ISTP Appreciation Post", "ISTP Advice and Immediate Action".
+- Auxiliar (ENTP/ESTP): "Observations on ENTPs", "ENTP vs INTP Learning",
+  "ESTJ-ENTP Mistypes".
+- Terciaria (ISFJ/INFJ): "Sorts of INFJs" (única fuente encontrada; no
+  hay un segundo video independiente sobre esta posición).
+- Inferior (ESFJ/ENFJ): sin ejemplos directos tras una búsqueda ampliada.
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. La
+posición terciaria queda respaldada por un solo video, y la inferior no
+tiene ningún respaldo directo: el canal no cubre a ESFJ ni a ENFJ como
+tema central en ningún video de los 127 disponibles.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "T:
+Pensamiento / Ti: El Tipo Pensante Introvertido", dentro de "EL TIPO
+INTROVERTIDO" (párrafos [632] a [637] aproximadamente).
+
+Hacia dónde se orienta: Jung usa a Kant como ejemplo del tipo puro,
+frente a Darwin como ejemplo del pensamiento extravertido: "El uno habla
+con hechos, el otro se basa en el factor subjetivo" [632]. Explica que
+este pensamiento "seguirá sus ideas como el extravertido, pero en la
+dirección inversa: hacia adentro y no hacia afuera. La intensidad es su
+objetivo, no la extensidad" [633].
+
+Rasgos de carácter: Jung describe una relación con el objeto que va "de
+la indiferencia a la aversión" [633], y anota una paradoja llamativa:
+mientras es "obstinado, testarudo, y completamente inaccesible a la
+influencia" en la búsqueda de sus ideas, resulta sorprendentemente
+sugestionable ante personas que le parecen inofensivas, al punto de
+"dejarse brutalizar y explotar de la manera más ignominiosa si solo se le
+puede dejar en paz para perseguir sus ideas" [634]. Sobre su vida social:
+"para los forasteros parece espinoso, inaccesible, y arrogante", pero
+"cuanto mejor uno lo conoce, más favorable se vuelve el juicio de uno, y
+sus amigos más cercanos valoran mucho su intimidad" [635].
+
+Riesgo cuando se vuelve unilateral: Jung describe cómo, al intensificarse
+el tipo, "sus convicciones se vuelven tanto más rígidas e inflexibles" y
+"se vuelve más antipático a su círculo más amplio de conocidos" [636],
+hasta un aislamiento creciente que "solo lo sumerge más profundamente en
+el conflicto que lo está destruyendo desde dentro" [636]. El desenlace
+patológico que describe es la psicastenia: "un estado de disociación...
+caracterizado por debilidad interna y agotamiento cerebral creciente"
+[631].
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es construir, ladrillo a ladrillo, una catedral que solo
+uno puede ver del todo: cada idea nueva se sostiene o se derrumba según
+encaje con las que ya están puestas, sin que le importe demasiado si
+alguien más, al pasar por fuera, reconoce en ella algo parecido a un
+edificio. La estructura crece hacia adentro, no hacia arriba a la vista
+de todos, y quien la habita puede pasar horas ajustando una sola columna
+que nadie más notará, satisfecho con que ahora sí sostiene el peso que
+debía sostener.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: el mayor problema no está en la calidad de lo que se
+construye puertas adentro, sino en la traducción hacia afuera. Esta
+persona puede pasar mucho tiempo perfeccionando un argumento que le
+resulta perfectamente claro, y solo notar al presentarlo que los demás no
+ven ni la mitad del andamiaje que lo sostiene — lo que se lee desde
+afuera como "irse por las ramas" es, puertas adentro, el trabajo real de
+construir los cimientos. Otro problema recurrente es la torpeza social
+que aparece al cambiar de contexto: puede manejarse con soltura dentro de
+un grupo conocido y quedar completamente perdida al mezclar ese grupo con
+otro, porque solo tiene entrenada "una máscara a la vez".
+
+RELACIONES: esta persona suele generar dos reacciones muy distintas según
+la distancia. De lejos, puede parecer arrogante, espinosa, difícil de
+abordar — alguien que corrige detalles que a nadie más le importan o que
+se pierde en aclaraciones que nadie pidió. De cerca, sin embargo, suele
+ganarse una lealtad genuina: quienes llegan a conocerla de verdad valoran
+mucho esa intimidad, precisamente porque es selectiva y no se reparte con
+cualquiera. El costo está en el medio: puede resultar sorprendentemente
+fácil de influir por alguien que se presenta como inofensivo o
+interesado en sus ideas, dejándose aprovechar en cuestiones prácticas
+mientras defiende con uñas y dientes el terreno de sus propias ideas.
+
+AUTOPERCEPCIÓN: la conciencia sobre el propio impacto social suele ser
+baja. Esta persona tiende a asumir que si algo le resulta lógico y claro,
+debería resultarle igual de claro a cualquiera dispuesto a pensarlo — y
+cuando eso no ocurre, la explicación instintiva no es "no me expliqué
+bien" sino "no lo pensó lo suficiente". Rara vez nota en el momento que
+está siendo torpe o hiriente al defender una idea; sí puede, con el
+tiempo y la distancia, reconocer el patrón y hasta reírse de él, pero el
+ajuste en el momento mismo de la discusión es difícil, porque ceder
+terreno lógico se siente, para esta persona, más costoso que ceder casi
+cualquier otra cosa.

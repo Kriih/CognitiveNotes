@@ -1,0 +1,202 @@
+PAUTA DE DOCUMENTOS — OBJECTIVE PERSONALITY
+Versión: 3.0 — 2026-10-11
+Reemplaza a la versión 2.1. Los documentos escritos con la versión 2.1
+quedaron guardados sin cambios en "_version 2 (2026-10-11)"; los de la
+versión 1.0, en "_version 1 (2026-09-16)".
+
+QUÉ SON ESTOS DOCUMENTOS
+------------------------
+Son la versión redactada y ordenada del conocimiento sobre Objective
+Personality (OPS) reunido en este proyecto. Cada documento explica un
+tema de forma autónoma, como un texto de referencia: se lee de corrido,
+sin necesidad de saber de dónde salió cada idea.
+
+QUÉ CAMBIA RESPECTO DE LA VERSIÓN 2.1
+-------------------------------------
+1. Sin referencias a las fuentes. Los documentos ya no mencionan
+   videos, títulos de videos, documentos, resúmenes ni apuntes. El
+   contenido se presenta como información observada y documentada sobre
+   el sistema.
+2. Sin personas con nombre. No se nombra a personas concretas: ni a los
+   creadores del sistema, ni a famosos, ni a familiares. Los ejemplos
+   se conservan, describiendo a la persona por su rol o por el rasgo que
+   el ejemplo ilustra.
+3. Sin secciones de límites ni marcas de calidad de la fuente. El
+   seguimiento de qué contenido conviene revisar queda en
+   "_progreso.txt", no dentro de los documentos.
+
+FUENTES (SOLO PARA QUIEN REDACTA)
+---------------------------------
+Quien redacta trabaja con los apuntes de "02 - Apuntes" y, si hace
+falta, con los resúmenes de "01 - Resumenes" y con "Documentos/OPS
+traducido.pdf". Nada de eso se nombra en el texto final, tampoco en la
+línea de encabezado de cada documento.
+
+ESTRUCTURA DE LA CARPETA (56 documentos)
+----------------------------------------
+  03 - Documentos/
+    Funciones/      8 documentos: Fi, Ti, Ni, Si, Fe, Te, Ne, Se
+    Monedas/       33 documentos: 11 monedas y 22 lados
+    Animals/        1 documento:  Animals
+    Sexuals/        5 documentos: Sexuals, Tester, Visual, Audio,
+                                  Kinesthetic
+    Socials/        1 documento:  Socials
+    Tipos/          1 documento:  Estructura del tipo
+    Metodologia/    5 documentos: Saviors y Demons, Tidal waves, Como
+                                  tipar, Errores al tipar, Que es OPS
+    Crecimiento/    2 documentos: El viaje del heroe, Herramientas para
+                                  crecer
+
+Monedas, numeradas según el orden en que se deciden al tipar (las dos
+monedas sexuales van al final):
+  01. O vs D              01a. Observer            01b. Decider
+  02. Di vs De            02a. Di                  02b. De
+  03. Oi vs Oe            03a. Oi                  03b. Oe
+  04. N vs S              04a. Intuition           04b. Sensory
+  05. F vs T              05a. Feeling             05b. Thinking
+  06. Sleep vs Play       06a. Sleep               06b. Play
+  07. Consume vs Blast    07a. Consume             07b. Blast
+  08. Info vs Energy      08a. Info                08b. Energy
+  09. I vs E              09a. Introverted         09b. Extroverted
+  10. Sensory M vs F      10a. Sensory masculina   10b. Sensory femenina
+  11. De M vs F           11a. De masculino        11b. De femenino
+
+FORMATO GENERAL
+---------------
+  TÍTULO EN MAYÚSCULAS — OBJECTIVE PERSONALITY
+  ==============================================================
+  Una línea que ubica el documento dentro de la carpeta (por ejemplo:
+  "Lado Observer de la moneda 01. La comparación entre los dos lados
+  está en '01. O vs D'."), sin mencionar apuntes ni fuentes.
+
+  1. SECCIÓN
+  ----------
+  Texto corrido en párrafos.
+
+  Ver también: <otros documentos de esta carpeta>
+
+- Párrafos, no viñetas, salvo listas cortas que ganen claridad (pasos de
+  un método, comparaciones de dos o tres puntos).
+- Términos de OPS en inglés (Savior, Demon, tribe, coin, Blast...),
+  explicados la primera vez que aparecen en cada documento.
+- Las remisiones a otros documentos de esta carpeta se mantienen ("Ver
+  también", o "ver '01. O vs D'" dentro del texto).
+
+ESTRUCTURA POR TIPO DE DOCUMENTO
+--------------------------------
+Funciones (Fi, Ti, Ni, Si, Fe, Te, Ne, Se). 900-1400 palabras.
+  1. Definición: qué hace la función, qué descarta, qué miedo la mueve,
+     qué vacío deja en los demás, su mayor miedo.
+  2. Como Savior.
+  3. Como Demon.
+  4. En el function flow: qué pregunta responde y qué pasa si se salta.
+  5. Frente a su par y a sus monedas.
+  Si no hay información sobre algún punto (por ejemplo, Ti como Demon),
+  se dice en una frase que no hay una descripción específica, sin
+  explicar por qué.
+
+Documento general de cada moneda (01 a 11). 800-1500 palabras; las
+monedas con poca información (08, 10, 11), lo que alcance.
+  1. Qué decide esta moneda.
+  2. Los dos lados, en resumen (el detalle está en los documentos de
+     cada lado).
+  3. La ola de cada lado.
+  4. Cómo decidirla al tipar: señales, verificaciones cruzadas, errores
+     típicos.
+  5. Relación con otras monedas.
+
+Lado de una moneda (01a a 11b). 400-1000 palabras, según la
+información disponible.
+  1. Qué es (con la definición del sistema).
+  2. Cómo es la persona.
+  3. Cómo habla.
+  4. Su ola o su punto ciego.
+  5. Cómo reconocerlo.
+
+Animals, Sexuals, Socials, Estructura del tipo, Metodología y
+Crecimiento: la misma organización temática de la versión 2.1, sin la
+sección de límites y sin referencias a fuentes. Los documentos de
+modalidad (Tester, Visual, Audio, Kinesthetic) son cortos: 300-500
+palabras.
+
+CÓMO SE ESCRIBE SIN FUENTES
+---------------------------
+- No escribir "según el video", "en el video X", "el documento
+  oficial", "OPS traducido", "el resumen", "el canal", "el presentador"
+  ni equivalentes.
+- El contenido se presenta como conocimiento del sistema: "en OPS...",
+  "se observa que...", "el sistema distingue...", "una forma de
+  reconocerlo es...".
+- Las afirmaciones fuertes del sistema (base genética, relación con la
+  salud, el físico o la orientación sexual, coincidencia entre
+  tipadores) se escriben como lo que sostiene u observa el sistema ("en
+  OPS se sostiene que...", "se ha observado que..."), no como hechos
+  científicos probados. Es la única marca de cautela que se mantiene.
+- Las cifras aproximadas (90/10, 60/40, 10 a 1) se presentan como
+  aproximaciones.
+
+CÓMO SE ESCRIBEN LOS EJEMPLOS SIN NOMBRES
+-----------------------------------------
+- No se nombra a ninguna persona concreta: ni a los creadores del
+  sistema, ni a tipadores, famosos, autores, personajes públicos o
+  familiares.
+- Se conserva el ejemplo y se describe a la persona por su rol o por el
+  rasgo que ilustra. Por ejemplo:
+    un empresario tecnológico conocido por concentrar toda su energía
+      en pocos proyectos
+    un orador motivacional famoso por sus seminarios maratónicos
+    un tipador con Consume Last (en lugar del nombre del creador)
+    un familiar ENFP
+- Las anécdotas personales se cuentan en tercera persona e impersonal
+  ("alguien que...", "una persona que...").
+- Los personajes de ficción y las obras (superhéroes, películas,
+  cuentos) tampoco se nombran: se describe el arquetipo ("un superhéroe
+  joven y bromista", "un villano de ciencia ficción que antes fue
+  bueno").
+- Las ideas de otros autores (mentalidad fija y de crecimiento,
+  pirámide de necesidades, viaje del héroe) se explican por su
+  contenido, nombrando el concepto pero no al autor.
+- Las tipificaciones de personas conocidas desaparecen como tales: se
+  conserva lo que ilustran ("un empresario que parece muy extravertido
+  pero pasó años encerrado construyendo su mundo interno es, para el
+  sistema, introvertido").
+
+TONO Y ESTILO
+-------------
+- Español neutro, directo, sin emojis ni relleno motivacional.
+- No conectar con otras fuentes del proyecto (Jung, otros sistemas),
+  salvo que sea parte del contenido de OPS.
+- No inventar contenido: todo lo que se escribe tiene que estar en los
+  apuntes o en los resúmenes.
+
+PROCESAMIENTO EN TANDAS DE 6
+----------------------------
+  Tanda 1: Metodologia/Saviors y Demons, Tipos/Estructura del tipo,
+           Animals/Animals, Monedas/01. O vs D, 01a, 01b
+  Tanda 2: Monedas/02, 02a, 02b, 03, 03a, 03b
+  Tanda 3: Monedas/04, 04a, 04b, 05, 05a, 05b
+  Tanda 4: Monedas/06, 06a, 06b, 07, 07a, 07b
+  Tanda 5: Monedas/08, 08a, 08b, 09, 09a, 09b
+  Tanda 6: Monedas/10, 10a, 10b, 11, 11a, 11b
+  Tanda 7: Funciones/Fi, Ti, Fe, Te, Ni, Si
+  Tanda 8: Funciones/Ne, Se; Sexuals/Sexuals, Tester, Visual, Audio
+  Tanda 9: Sexuals/Kinesthetic; Socials/Socials; Metodologia/Tidal
+           waves, Como tipar, Errores al tipar, Que es OPS
+  Tanda 10: Crecimiento/El viaje del heroe, Herramientas para crecer
+Al terminar cada tanda se actualiza "_progreso.txt".
+
+QUÉ NO HACER
+------------
+- No mencionar videos, documentos, resúmenes, apuntes ni el canal.
+- No nombrar personas concretas.
+- No agregar secciones de límites o de calidad de la fuente.
+- No inventar ejemplos nuevos: se adaptan los existentes.
+
+HISTORIAL DE CAMBIOS
+--------------------
+- 2026-09-16: versión 1.0 (24 documentos en 6 carpetas).
+- 2026-10-11: versión 2.0 (34 documentos en 8 carpetas).
+- 2026-10-11: versión 2.1 (monedas numeradas y un documento por lado;
+  56 documentos).
+- 2026-10-11: versión 3.0 (sin referencias a fuentes, sin personas con
+  nombre, sin secciones de límites).

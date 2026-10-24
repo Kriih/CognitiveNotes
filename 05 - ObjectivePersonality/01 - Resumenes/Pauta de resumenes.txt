@@ -1,0 +1,98 @@
+PAUTA DE RESÚMENES — OBJECTIVE PERSONALITY (canal ObjectivePersonality)
+========================================================================
+
+FUENTE
+------
+Canal: https://www.youtube.com/@ObjectivePersonality
+Playlist procesada: "NEW OPS PLAYLIST (2026)"
+https://www.youtube.com/playlist?list=PL4xdmElBVuNGD_RS8hW4Cw8c7Y_IT1wNM
+63 videos únicos (ver "_video_ids.txt" y "_orden_procesamiento.txt").
+
+SOBRE EL CANAL Y SU SISTEMA (OPS)
+----------------------------------
+Objective Personality (OPS), liderado por Dave Powers y Shan, es un
+sistema propio derivado de la tipología junguiana/MBTI pero con
+terminología y conceptos adicionales propios. Es importante no confundir
+sus términos con los del resto del proyecto (Skimmerlit, Type Cast
+Heroes) sin explicitar la equivalencia:
+
+- "Deciders" = funciones de juicio (Fi, Fe, Ti, Te).
+- "Observers" = funciones de percepción (Se, Si, Ne, Ni).
+- "Saviors" y "Demons" = terminología propia de OPS para posiciones de
+  la pila de funciones distintas al modelo de 8 posiciones de Beebe
+  usado en el resto del proyecto; no asumir equivalencia 1:1 sin
+  verificar en cada video qué posición describen exactamente.
+- "Tidal Waves" = concepto propio sobre cómo las funciones Savior/Demon
+  se manifiestan en oleadas de comportamiento.
+- "Animals" (Consume, Blast, Sleep, Play) = un sistema adicional de OPS,
+  no junguiano en origen, que describe patrones de "instinto" o
+  motivación cruzados con el stack de funciones. Tratar como capa
+  aparte, no mezclar con las 4/8 posiciones clásicas al escribir
+  apuntes.
+- "Social Types" = tipología social propia de OPS (paralela, no
+  reemplaza el stack de funciones).
+
+Al escribir cada resumen, indicar explícitamente si el video usa
+terminología propia de OPS y, cuando sea claro, anotar la equivalencia
+con los términos estándar del proyecto (dominante/auxiliar/terciaria/
+inferior + sombra) para que sea útil en el Paso 2 (Apuntes). Si un video
+trata un concepto exclusivo de OPS sin equivalente claro (p. ej.
+Animals, Tidal Waves), resumirlo igual pero dejar constancia de que es
+terminología propia del canal y no parte del modelo de 8 funciones.
+
+MÉTODO (igual al resto del proyecto)
+-------------------------------------
+1. Obtener subtítulos automáticos en inglés con yt-dlp hacia un archivo
+   temporal FUERA de la carpeta del proyecto (scratchpad de la sesión).
+2. Limpiar el .vtt (quitar cabeceras, timestamps, tags inline, líneas
+   duplicadas consecutivas) para lectura eficiente.
+3. Leer el texto limpio UNA vez.
+4. Escribir un resumen ORIGINAL, no verbatim, con palabras propias
+   (nunca copiar oraciones textuales de la transcripción — riesgo de
+   derechos de autor).
+5. Borrar inmediatamente los archivos temporales (.vtt y .clean.txt) al
+   terminar cada tanda. Nunca dejar transcripciones guardadas en ningún
+   archivo del proyecto.
+
+FORMATO DE CADA RESUMEN — VERSIÓN DETALLADA (actualizado)
+-----------------------------------------------------------
+Título, línea "Fuente: Objective Personality — <URL>", separador, y
+luego el desarrollo más extenso y detallado posible del contenido real
+del video, EN PALABRAS PROPIAS (nunca oraciones copiadas literalmente
+de los subtítulos — eso sería una transcripción y viola derechos de
+autor). La idea es maximizar el detalle y cobertura del razonamiento,
+ejemplos, afirmaciones y matices del video (idealmente siguiendo su
+mismo orden expositivo, punto por punto) sin reproducir su redacción
+exacta: parafrasear cada idea, cada ejemplo y cada afirmación con
+oraciones propias, tan fielmente como sea posible en cuanto a
+contenido pero nunca en cuanto a forma literal. Cuantos más
+puntos/ejemplos/matices del video queden cubiertos, mejor — no resumir
+de forma breve o superficial. Incluir también notas sobre terminología
+propia de OPS vs. equivalencias estándar cuando aplique, y advertencias
+sobre posibles errores de transcripción automática en siglas de tipo
+(Se/Si, Ne/Ni, etc.) cuando corresponda.
+
+PROCESAMIENTO EN TANDAS DE 5
+-----------------------------
+A partir de esta revisión (2026-09-11), los videos se procesan en
+tandas de 5 (antes eran tandas más grandes de 8-10) para poder dedicar
+más profundidad y detalle a cada resumen individual.
+
+NOMBRES DE ARCHIVO — REGLA DE SEGURIDAD
+-----------------------------------------
+Varios títulos de esta playlist traen ":", "?", "/" o comillas ("Dark"),
+que son caracteres ilegales en Windows / en el propio sistema de
+archivos Linux ("/" rompe la ruta) / problemáticos para sincronización
+en la nube. Ya sanitizados en "_orden_procesamiento.txt": ":" y "/" ->
+" -", "?" y '"' eliminados, espacios múltiples colapsados. (Nota:
+"_video_ids.txt" conserva los títulos originales sin sanitizar porque
+es solo metadata, no nombres de archivo — ahí sí pueden aparecer ":" y
+"/" tal cual.) El título original completo (con sus signos de puntuación)
+se cita dentro del contenido del archivo, nunca en el nombre de archivo.
+Ver el incidente y la regla general en
+"../../02 - Base (plantilla para nuevas fuentes)/README - Como usar
+esta base.txt".
+
+PROGRESO
+--------
+Ver "_progreso.txt" para el estado de avance por tandas.

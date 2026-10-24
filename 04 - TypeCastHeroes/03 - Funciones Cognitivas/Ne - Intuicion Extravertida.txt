@@ -1,0 +1,450 @@
+Ne — INTUICIÓN EXTRAVERTIDA
+Las 4 posiciones de una misma función, contrastadas
+Fuente: Type Cast Heroes
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Ne es una función de percepción (no de juicio): no evalúa ni decide,
+recoge información. Su orientación es extravertida, es decir, dirigida
+hacia el mundo externo antes que hacia el mundo interno del sujeto. Lo
+que percibe específicamente son posibilidades: conexiones, patrones y
+significados alternativos que un objeto, una conversación o una
+situación podrían tener, más allá de lo que esa situación es en el
+momento presente. Por eso funciona siempre emparejada con su opuesta en
+el mismo eje, Si (que archiva y compara con la experiencia ya vivida):
+donde Si pregunta "¿qué es esto, según lo que ya conozco?", Ne pregunta
+"¿qué más podría ser esto?" y suelta la respuesta anterior con la misma
+rapidez con la que la encontró.
+
+Como en el resto de esta carpeta, hay que separar dos cosas. El texto
+original de Jung ("Descripción General de los Tipos") no habla de "Ne"
+como pieza aislada dentro de una pila de ocho funciones: describe un
+tipo psicológico completo, "el tipo intuitivo extravertido". La
+nomenclatura de ocho funciones en cuatro posiciones es una elaboración
+posterior, sobre todo de Isabel Myers y John Beebe. Hay, de todos modos,
+una equivalencia razonable: lo que Jung llama la función intuitiva en su
+modo extravertido es la misma pieza que hoy se etiqueta "Ne", y su
+definición general sirve como punto de partida: la intuición "trata de
+aprehender la gama más amplia de posibilidades" y, como dominante, "cada
+situación ordinaria en la vida parece como una habitación cerrada que la
+intuición tiene que abrir" [612] (desarrollo completo en la sección 5).
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+El marco general de qué implica cada posición está desarrollado en "Las
+4 posiciones - que implica cada una.txt"; lo que sigue aplica ese marco
+específicamente al caso de Ne.
+
+a) DOMINANTE — "Ne Hero" (ENFP, ENTP)
+   - Consciencia y control: acá Ne es el modo por defecto de estar en el
+     mundo, no una herramienta que se elige activar. El material lo
+     describe como un "impulso de aprender de todo y jugar con ideas":
+     convertir cualquier interacción con el entorno en oportunidad para
+     explorar algo nuevo. No hay, estructuralmente, un momento en que el
+     sujeto decide "ahora voy a buscar posibilidades": la función ya está
+     siempre buscando una.
+   - Momento de desarrollo: al ser la más tempranamente consolidada, ya se
+     nota con fuerza en la infancia. El material sobre educación en ENFP
+     describe curiosidad marcada y dificultad real, a esa edad, para
+     sostener plazos u objetivos concretos —no porque la función esté
+     "mal", sino porque las funciones que ayudan a cerrar (terciaria e
+     inferior) están todavía poco desarrolladas en la niñez.
+   - Relación con la identidad: acá Ne no es "algo que el sujeto hace",
+     es parte de quién es. El material describe dificultad genuina para
+     comprometerse con una sola idea del modo en que sí lo haría una
+     función de juicio dominante, y señala que es difícil convencer a
+     alguien así de que algo importa si no le despierta interés genuino
+     — la curiosidad funciona como brújula de identidad, no como un gusto
+     entre otros.
+   - Esfuerzo: mínimo o nulo para generar y recolectar posibilidades; el
+     esfuerzo real aparece en el extremo opuesto, cerrar y decidir, tarea
+     que depende de apoyarse en la función auxiliar de juicio introvertido
+     (Fi en ENFP, Ti en ENTP).
+   - Riesgo característico (unilateralidad): el mismo mecanismo que la
+     hace tan fluida genera el patrón que el canal describe como
+     "aprender todo, no hacer nada" — parálisis por análisis en la que el
+     sujeto sigue buscando más opciones por temor a no haber encontrado
+     todavía la mejor, sin criterio interno propio para cerrar esa
+     búsqueda. La consecuencia social es concreta: esta configuración
+     puede generar más ideas buenas en un año que otras personas en toda
+     una vida, pero corre el riesgo de no concretar ninguna, e incluso de
+     pasarle una idea a otra persona, perder el interés y terminar sin
+     crédito por algo que originalmente salió de ella.
+
+b) AUXILIAR — "Ne Parent" (INFP, INTP)
+   - Consciencia y control: acá Ne ya no es el modo por defecto sino una
+     herramienta que se activa al servicio de la función de juicio
+     introvertido dominante (Fi en INFP, Ti en INTP). El material describe
+     a estos tipos liderando con un juicio "como un láser", muy enfocado,
+     y a la Ne auxiliar como lo que los equilibra abriéndolos a
+     posibilidades y conexiones externas. Lo ilustra con un ejemplo
+     puntual: un amigo INTP que arma, en minutos y sin que se lo pidieran,
+     una planilla con siete enfoques distintos para un mismo proyecto —
+     la función funciona puesta al servicio de un problema que el juicio
+     dominante ya planteó, no como exploración libre y autosuficiente.
+   - Momento de desarrollo: se consolida después que el juicio dominante
+     ya está asentado, durante la adolescencia según la cronología
+     general de este modelo. El material no detalla esa etapa en
+     particular, pero sí describe qué pasa cuando esta función queda
+     subdesarrollada frente a la terciaria: el riesgo de "looping" que se
+     trata más abajo.
+   - Relación con la identidad: se vive como capacidad propia y valorada,
+     pero puesta al servicio de un propósito externo a ella misma. El
+     material señala que la sociedad necesita esta Ne auxiliar sana
+     porque INFP e INTP están entre los tipos más creativos que existen
+     — pero advierte que esa creatividad quedaría atrapada "solo como
+     idea" si nunca se comparte, a diferencia de la dominante, que no
+     necesita ese paso extra para expresarse hacia afuera.
+   - Esfuerzo: bajo dentro del propósito que marca la función dominante,
+     pero requiere una salida activa hacia el entorno que no es automática
+     en un tipo introvertido. Por ser introvertidos, INFP e INTP corren
+     más riesgo de "looping" que un extravertido —saltar de su juicio
+     dominante directo a su Si terciaria, sin pasar por la Ne auxiliar—
+     porque no están forzados socialmente a salir de su cabeza; el
+     resultado es una "cámara de eco" de las propias ideas ya conocidas.
+   - Riesgo característico (subordinación completa / hipercrítica): la
+     función puede quedar casi enteramente puertas adentro y perder su
+     expresión hacia afuera si el looping se instala; además, estas
+     personas pueden volverse duras con quienes no ven tantas
+     posibilidades como ellas, y tienden a proyectar esa misma capacidad
+     sobre personas que admiran, asumiendo sin verificarlo que también
+     "ven todas las opciones" — lo cual puede llevarlas a confiar más en
+     el juicio ajeno que en el propio.
+
+c) TERCIARIA — "Ne Child" (ESTJ, ESFJ)
+   - Consciencia y control: el material describe esta Ne terciaria como
+     algo "que se manifiesta con menos matiz y más volatilidad" que en un
+     usuario dominante o auxiliar, propio de dos tipos con juicio
+     extravertido dominante (Te o Fe) muy orientados a la acción. Hay
+     control consciente real —a diferencia de la inferior— pero de
+     calidad más errática, sin la misma autoevaluación fina que tendría en
+     una posición más desarrollada.
+   - Momento de desarrollo: madura recién en la adultez temprana, después
+     de que la función dominante y la Si auxiliar ya son el eje central de
+     la personalidad. El material ubica la emergencia de un costado más
+     juguetón —a veces solo para "probar" una idea y ver cómo reacciona el
+     entorno— en la etapa universitaria.
+   - Relación con la identidad: se disfruta como faceta genuina, a veces
+     con entusiasmo desproporcionado para lo desarrollada que en realidad
+     está. ESTJ y ESFJ no son necesariamente aburridos y pueden mostrar
+     humor seco e ingenioso vía esta Ne — pero también hay una reacción
+     defensiva desproporcionada cuando alguien descarta con dureza una
+     idea que estaban jugando a proponer, más intensa que la de un ENFP o
+     ENTP frente al mismo comentario, justamente porque acá se trata de
+     su función más vulnerable de las tres conscientes.
+   - Esfuerzo: bajo en el momento puntual, lo cual explica que resulte
+     sorprendentemente visible en una conversación aislada, aunque el
+     patrón de fondo de estos tipos sigue dependiendo mucho más de su
+     función dominante y de su Si auxiliar que de esta Ne terciaria.
+   - Riesgo característico (sobrecompensación ingenua / looping): saltar
+     directo a la función terciaria sin apoyarse en la Si auxiliar (que
+     ancla a la experiencia y a la consistencia) tiene consecuencias
+     puntuales: en ESTJ, el looping Te-Ne puede llevar a perder noción del
+     tiempo y sobrecomprometerse, o a desconfiar en exceso de ideas no
+     ancladas en la experiencia; en ESFJ, el looping Fe-Ne puede hacer
+     perder de vista el propósito y la responsabilidad mientras se juega
+     con posibilidades. Se suma una percepción distorsionada del tiempo
+     (que "se estira" cuando esta Ne está activa) y un riesgo de
+     proyección: al reconocerla como su pieza menos desarrollada, ESTJ y
+     ESFJ tienden a ver como "inmaduros" a quienes la tienen dominante o
+     auxiliar (ENFP, ENTP), sin registrar que ahí está mucho más
+     desarrollada. En sentido opuesto, un entorno laboral que premia solo
+     la ejecución concreta puede terminar "aplastando" esta Ne con el
+     tiempo.
+
+d) INFERIOR — "Ne Inferior" (ISTJ, ISFJ)
+   - Consciencia y control: es la posición de menor control consciente de
+     las cuatro para esta función. Información totalmente nueva o "fuera
+     de la caja" puede generar rechazo defensivo inmediato ("eso es una
+     locura"), porque contrasta con la comodidad de estos tipos en lo ya
+     conocido, sostenida por su Si dominante. Es tan poco reconocida como
+     propia que a veces se autodefinen como "poco creativos" para proteger
+     el ego de ese punto débil.
+   - Momento de desarrollo: según la cronología general de este modelo,
+     recién asoma en la mediana edad, y de forma parcial. En ISFJ, late un
+     deseo de probar algo totalmente nuevo (mudarse, un hobby distinto)
+     que suele aparecer recién a los 30 o 40 años; en ISTJ hay también un
+     costado de humor random y necesidad genuina de metas nuevas de vez en
+     cuando, sin que eso altere su funcionamiento habitual al volver a la
+     rutina.
+   - Relación con la identidad: no se reconoce como propia mientras no se
+     activa. Respecto de una madre ISFJ que reacciona con ansiedad ante
+     ideas poco convencionales de su hija (mudarse a vivir en una casa
+     rodante), el material señala que pedir "pruebas" de que otros ya lo
+     hicieron con éxito es una forma de buscar validación externa de que
+     lo nuevo es seguro — la función no genera confianza propia hacia la
+     novedad. En ISTJ, la persona puede ofenderse genuinamente si la
+     llaman "aburrida", como si reconociera en algún nivel un deseo de que
+     esta faceta cuente más de lo que cuenta en la práctica.
+   - Esfuerzo: alto. Activarla de forma consciente no ocurre por simple
+     práctica moderada; el material recomienda animarse a probar algo que
+     despierte curiosidad genuina "sin esperar el momento perfecto", y en
+     ISTJ sugiere animarse a esta Ne inferior incluso antes de la mediana
+     edad.
+   - Riesgo característico (defensivo): más que un desborde emocional
+     intenso, el material describe una gestión defensiva y ansiosa frente
+     a lo desconocido —rechazo, pedido de pruebas externas— junto con un
+     riesgo señalado explícitamente: exagerar o directamente inventar
+     conexiones para parecer más "interesante", dado el prestigio social
+     de la intuición.
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+Lo que se mantiene igual en las cuatro posiciones es el tipo de
+información que la función procesa: posibilidades, conexiones y
+significados alternativos en el mundo externo, siempre en tensión con Si
+como su opuesta en el mismo eje. Lo que cambia, dimensión por dimensión:
+- Control: automático y constante, sin necesidad de ningún estímulo
+  especial (dominante) → activo pero puesto al servicio de la función de
+  juicio introvertida, con riesgo de quedar solo puertas adentro
+  (auxiliar) → real pero errático y visible sobre todo en lo puntual
+  (terciaria) → mínimo, defensivo, y dependiente de validación externa
+  (inferior).
+- Desarrollo: niñez, ya notable como curiosidad y dificultad de cierre →
+  adolescencia, después de que el juicio dominante ya está asentado →
+  adultez temprana, con la etapa universitaria como momento típico de
+  emergencia lúdica → mediana edad, y de forma parcial.
+- Identidad: brújula de la propia identidad, "así soy yo" (dominante) →
+  capacidad propia valorada pero orientada a un propósito externo
+  (auxiliar) → faceta disfrutada, a veces sobreestimada, pero secundaria
+  frente al núcleo Te/Fe + Si (terciaria) → algo no reconocido como
+  propio, que puede convivir con el deseo de que sí lo fuera (inferior).
+- Esfuerzo: nulo para abrir posibilidades, alto para cerrarlas
+  (dominante) → bajo dentro del propósito marcado por el juicio
+  dominante, pero exige una salida activa hacia afuera que no es
+  automática (auxiliar) → bajo en el momento puntual, aunque el patrón de
+  fondo depende de otras funciones (terciaria) → alto, y solo ante un
+  estímulo de curiosidad genuina o una crisis de vida (inferior).
+- Riesgo: unilateralidad, con parálisis por análisis y pérdida de crédito
+  (dominante) → subordinación completa e hipercrítica hacia quienes ven
+  menos posibilidades (auxiliar) → sobrecompensación ingenua, looping que
+  hace perder tiempo o propósito (terciaria) → rechazo defensivo de lo
+  nuevo y necesidad de validación externa (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE TypeCastHeroes
+------------------------------------------
+La búsqueda se hizo por el nombre de la función y por los ocho tipos que
+la tienen en alguna de las cuatro posiciones (ENFP, ENTP, INFP, INTP,
+ESTJ, ESFJ, ISTJ, ISFJ). Para cada posición hubo más de una fuente
+independiente:
+
+- Dominante (ENFP/ENTP): el video dedicado "ENFP and ENTP - Ne Hero
+  (Extroverted Intuition)" es la base principal. Se suman, con el tipo
+  correspondiente como tema central, "The 16 Personality Types - ENFP",
+  "The 16 Personality Types - ENTP" y "ENFP and Education - The Final
+  Results". Además, dos videos de comparación directa tratan el
+  mecanismo explícitamente: "The Cognitive Functions - Extroverted
+  Intuition (ENTP, ENFP, INFP, INTP)" y las dos entregas de "The
+  Definitive Video" que contrastan Ne con Se y con Ni.
+- Auxiliar (INFP/INTP): el video dedicado "INFP and INTP - Ne Parent
+  (Extroverted Intuition)" es la base principal. Se suman "The 16
+  Personality Types - INFP", "The 16 Personality Types - INTP", "INTP
+  and Education - The Final Results" y, de nuevo, "The Cognitive
+  Functions - Extroverted Intuition", que trata explícitamente tanto la
+  posición dominante como la auxiliar en el mismo video.
+- Terciaria (ESTJ/ESFJ): el video dedicado "ESTJ and ESFJ - Ne Child
+  (Extroverted Intuition)" es la base principal, y a diferencia de lo que
+  ocurre en otras fuentes de este proyecto para esta posición, acá cada
+  uno de los dos tipos tiene además su propio respaldo independiente:
+  "The 16 Personality Types - ESFJ" (looping Fe-Ne) y "The 16
+  Personality Types - ESTJ" (humor vía Ne terciaria y looping Te-Ne).
+- Inferior (ISTJ/ISFJ): el video dedicado "ISTJ and ISFJ - Ne Inferior
+  (Extroverted Intuition)" es la base principal, también con respaldo
+  individual para cada tipo: "The 16 Personality Types - ISFJ" (deseo
+  latente de novedad) y "The 16 Personality Types - ISTJ" (humor random y
+  consejo de crecimiento).
+
+Además, tres videos de comparación directa no dedicados a una sola
+posición aportan mecanismo transversal: "The Definitive Video - Ne vs.
+Se" (distinción con la percepción sensorial extravertida, incluyendo una
+referencia de las presentadoras a Jung sobre Se como la función más
+"pegada" a la realidad), "The Definitive Video - Ni vs. Ne" (distinción
+con la intuición introvertida) y "MBTI Break Down - S vs N" (el ejemplo
+de "la caja" y sus usos posibles). Las cuatro posiciones cuentan con más
+de una fuente independiente, incluyendo en terciaria e inferior
+cobertura separada para cada uno de los dos tipos que las comparten.
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Type Cast Heroes es un canal de YouTube llevado por dos presentadoras,
+Jessie (ENFP) y Amanda (INFJ), no un estudio validado ni una fuente
+académica: sus observaciones son lectura informal de patrones, apoyada en
+ejemplos personales y anecdóticos de las conductoras y de su entorno. El
+canal no declara un método propio para distinguir patrón de anécdota (a
+diferencia de otras fuentes de este proyecto); el criterio aplicado acá
+es que una observación de un solo video se marca como propia de ese
+video, y solo cuando coincide entre varios videos independientes se
+presenta con algo más de confianza, siempre como observación externa a
+la disciplina académica. La variación individual dentro de un mismo tipo
+puede ser considerable: dos personas ENFP, o dos ISTJ, no van a vivir
+esta función de forma idéntica. Dicho esto, y a diferencia de lo que
+ocurre con otras funciones de este proyecto, ninguna de las cuatro
+posiciones de Ne quedó sin respaldo: las cuatro tienen un video dedicado
+más al menos dos fuentes adicionales, y terciaria e inferior —que suelen
+ser las más difíciles de documentar— cuentan acá con cobertura individual
+separada para cada uno de los dos tipos que las comparten.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original ("Jung - Descripción general de los tipos (texto
+original).txt"), esta función corresponde al apartado "N: Intuición /
+Ne: El Tipo Intuitivo Extravertido", dentro de "EL TIPO EXTRAVERTIDO"
+(párrafos [610] a [615]).
+
+1) Hacia dónde se orienta: la intuición, dice Jung, "trata de aprehender
+la gama más amplia de posibilidades, ya que solo a través de la visión de
+posibilidades la intuición se satisface plenamente" [612]. Cuando es la
+función dominante, "cada situación ordinaria en la vida parece como una
+habitación cerrada que la intuición tiene que abrir" [612]: está
+constantemente buscando nuevas salidas en la vida externa, y "en muy poco
+tiempo toda situación existente se convierte en una prisión... una cadena
+que debe ser rota" [612]. Los objetos importan mientras sirven de
+"escalones o puentes" hacia una posibilidad nueva; en cuanto la
+cumplieron, "pierden completamente su valor y son descartados como
+apéndices molestos" [612].
+
+2) Tipo de vida y rasgos prácticos: Jung describe una vida sin asentarse,
+gobernada por "un olfato agudo para cualquier cosa nueva y en
+formación", donde "las condiciones estables lo sofocan" [613]. Se apodera
+de objetos o situaciones "con gran intensidad, a veces con extraordinario
+entusiasmo", solo para abandonarlos "fríamente, sin ningún escrúpulo...
+tan pronto como su alcance es conocido" [613]. Su moralidad "no está
+gobernada ni por el pensamiento ni por el sentimiento", sino que
+"consiste en una lealtad a su visión y en una sumisión voluntaria a su
+autoridad", con "poca consideración por el bienestar de otros" y por el
+propio [613]. Sobre profesiones típicas, Jung menciona "magnates de los
+negocios, empresarios, especuladores, corredores de bolsa, políticos", y
+agrega que en las mujeres esta capacidad se mostraría más en "la esfera
+social" que en la profesional [613] —observación fechada en su época,
+que hoy no se sostendría como diferencia de género, citada porque forma
+parte literal del texto original.
+
+3) Relación con otros, en las dos direcciones: cómo ve a los demás —
+mientras alguien sirva de "escalón o puente" hacia una posibilidad nueva,
+"parece tener un valor exagerado"; en cuanto deja de servir a ese fin,
+"pierde completamente su valor y es descartado" [612], de modo que el
+vínculo se sostiene en función de la posibilidad que esa persona
+representa, no de la persona en sí misma. Cómo lo ven a él: Jung es
+explícito en que "a menudo es considerado como un aventurero inmoral y
+sin escrúpulos" [613], no por buscar hacer daño deliberadamente, sino
+porque "tiene igualmente poca consideración por sus convicciones y forma
+de vida" propias que por las ajenas [613]. Pero Jung también describe un
+lado marcadamente positivo de este vínculo con otros: "puede prestar un
+servicio excepcional como iniciador o promotor de nuevas empresas", es
+"el campeón natural de todas las minorías con un futuro", y cuando está
+orientado más hacia las personas que hacia las cosas, es capaz de hacer
+"un diagnóstico intuitivo de sus habilidades y potencialidades" —
+literalmente, "también puede 'hacer' hombres" [614]. Su capacidad para
+"inspirar coraje o encender entusiasmo por cualquier cosa nueva no tiene
+rival", aunque "puede que ya la haya abandonado para el día siguiente"
+[614]; Jung aclara que esto "no es actuación, es una especie de destino"
+[614] — no hay impostura consciente en el entusiasmo, por pasajero que
+resulte.
+
+4) Relación con arquetipos / imágenes primordiales: a diferencia de Ti,
+Fi, Si o Ni, Jung no conecta esta función con el concepto de arquetipo en
+los párrafos [610]-[615]. Es coherente con el patrón general del texto:
+para Jung, lo arcaico y lo arquetípico quedan del lado de la función
+reprimida, no de la extravertida consciente. Cuando "el pensamiento y el
+sentimiento, estando en gran medida reprimidos, surgen con pensamientos y
+sentimientos infantiles, arcaicos similares a los del contratipo" [615],
+ese material es del mismo orden que en otras secciones Jung llama
+explícitamente imágenes primordiales — la palabra "arquetipo" no aparece
+acá, pero el fenómeno (contenido primitivo e inconsciente que irrumpe
+cuando la función dominante lo desplaza por completo) es el mismo. La
+conexión existe, entonces, pero indirecta: no a través de la intuición
+misma, sino de lo que ésta deja reprimido.
+
+5) Neurosis asociada: Jung no nombra aquí una categoría clínica
+específica (como sí hace, por ejemplo, con la histeria en el sentimiento
+extravertido), pero describe con detalle su forma concreta: el intuitivo
+"se exime de las restricciones de la razón solo para caer víctima de
+compulsiones neuróticas en forma de racionalizaciones sobre-sutiles,
+dialécticas que dividen cabellos, y un vínculo compulsivo a la sensación
+despertada por el objeto" [615], que en casos avanzados deriva en "ideas
+hipocondríacas compulsivas, fobias, y toda clase imaginable de sensación
+corporal absurda" [615]. El ejemplo concreto de ese vínculo compulsivo es
+"encontrarse súbitamente enredado con una mujer altamente inadecuada" (o,
+para una mujer, "con un hombre inadecuado") [615], porque esas personas
+"han despertado las sensaciones arcaicas" que el tipo mantiene
+reprimidas — "un vínculo inconsciente, compulsivo que no augura nada
+bueno para nadie" [615]. Aunque Jung no lo plantea aquí en términos de
+beneficio, el mecanismo que describe para el conjunto del libro aplica
+también acá: esa irrupción compulsiva fuerza a la consciencia a atender
+precisamente lo que la función dominante decidió ignorar (el propio
+cuerpo, la seguridad financiera, los vínculos ya formados). Lo que la
+vuelve dañina es que no llega como información utilizable sino como
+compulsión no elegida; las dificultades de vida que genera son relaciones
+no elegidas conscientemente y una salud descuidada que "tarde o temprano
+se venga" [615].
+
+6) Camino de vida / salida: Jung no ofrece en estos párrafos una
+prescripción explícita para este tipo, a diferencia de otras secciones
+del libro. Describe sí el costo de no encontrarla: "muy fácilmente el
+intuitivo puede malgastar su vida en cosas y personas, esparciendo a su
+alrededor una abundancia de vida que otros viven y no él mismo"; "siempre
+debe estar corriendo tras una nueva posibilidad, abandonando sus campos
+recién plantados mientras otros recogen la cosecha", de modo que "al
+final se va con las manos vacías" [615]. Siguiendo la lógica general que
+Jung aplica a los tipos irracionales del libro, la salida implícita es
+darle algún lugar consciente, aunque sea parcial, al pensamiento y al
+sentimiento que esta función desplaza por completo — no para reemplazar
+la búsqueda de posibilidades, sino para tener al menos un criterio propio
+que decida cuándo una posibilidad vale la pena sostenerse y cuándo no.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE
+------------------------------------------------------
+Cada objeto que se cruza en tu camino es, por un instante, una llave: la
+sostienes, la giras, sientes la promesa de la puerta que podría abrir, y
+en ese instante nada en el mundo importa más que ella. Pero apenas la
+cerradura cede, la llave se enfría en tu mano y ya estás mirando la
+siguiente puerta, la que todavía no se abrió. No hay descanso en el
+umbral, no hay ceremonia de llegada: solo el pasillo que sigue,
+iluminándose un tramo a la vez a medida que avanzas. No coleccionas
+llaves para guardarlas; las sueltas apenas cumplen su función, porque lo
+que buscas nunca fue la puerta en sí, sino la certeza fugaz de que,
+detrás de cualquier puerta cerrada, siempre hay otra por descubrir.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: esta persona genera ideas con una facilidad que
+sorprende a quienes la rodean, pero convertir esas ideas en algo
+terminado es otra historia. Es capaz de producir, en un solo año, más
+proyectos prometedores que muchas personas en toda una vida, y de
+abandonar la mayoría de ellos antes de que lleguen a ningún lado, no por
+falta de talento sino porque sostener algo después de que la novedad se
+agotó exige un tipo de esfuerzo que no le resulta natural. El patrón que
+más se repite es una suerte de parálisis por análisis: sigue buscando la
+opción todavía mejor, la conexión que todavía no exploró, y por eso le
+cuesta genuinamente cerrar una decisión sin ayuda externa o sin apoyarse
+de forma deliberada en su propio criterio interno, algo que no le sale
+solo. El resultado, mirado en conjunto, puede ser una historia de
+entusiasmos intensos y reales en el momento, pero con pocas cosas
+llevadas hasta el final.
+
+RELACIONES: este patrón tiene costos concretos en los vínculos. No es
+raro que comparta una idea con alguien, pierda el interés antes de
+desarrollarla del todo, y que sea esa otra persona la que termine
+llevándola a cabo y recibiendo el crédito por algo que en rigor nació de
+ella — sin que medie mala intención de ningún lado, solo la velocidad con
+la que una posibilidad deja paso a la siguiente. En el trabajo o en
+proyectos compartidos, esto puede traducirse en fama de poco confiable
+para sostener un compromiso en el tiempo, incluso cuando cada compromiso
+arrancó con un entusiasmo total y sincero. También puede generar
+fricción con quienes prefieren hablar de otra cosa que no sea ideas: le
+resulta difícil fingir interés en una charla social sin contenido, y eso
+a veces se lee, de forma injusta, como desinterés por la persona más que
+por el tema.
+
+AUTOPERCEPCIÓN: la conciencia sobre este patrón suele ser parcial. En el
+momento de cada entusiasmo nuevo, rara vez se detiene a notar que ya vivió
+una secuencia idéntica antes —cada posibilidad se siente como la primera
+y la definitiva, no como la enésima repetición de una estructura
+conocida—, lo cual dificulta anticipar cuándo el interés actual también
+va a apagarse. Cuando alguien de afuera señala el patrón de "aprender
+todo, no hacer nada", la reacción más común no es la negación sino cierto
+reconocimiento incómodo: sabe, en algún nivel, que su mayor fortaleza
+—la capacidad de ver posibilidades donde otros no ven ninguna— es también
+lo que le impide, una y otra vez, quedarse el tiempo suficiente para
+cosechar lo que empezó.

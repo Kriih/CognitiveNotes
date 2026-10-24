@@ -1,0 +1,101 @@
+CONFLICTO, ARMONÍA Y CAMBIO CON LA EDAD — PERSONALITY TRAINER
+Basado en "Apuntes Animales - PersonalityTrainer.txt" (entradas de
+"Animal Stack Conflict vs Harmony" y de "Your OP Animals You Use Should
+Change as You Get Older").
+==============================================================
+
+QUÉ CUBRE ESTE DOCUMENTO
+------------------------------
+A diferencia de los documentos de "Sleep.txt", "Play.txt", "Consume.txt"
+y "Blast.txt" (que describen cada animal en sí mismo), este documento
+reúne dos videos que no describen un animal puntual sino la relación
+ENTRE los stacks de animales de dos personas distintas, y la evolución
+del propio stack a lo largo del tiempo. Ninguno de los dos se presenta
+como parte del cuerpo doctrinal estándar de Objective Personality: el
+primero responde a una pregunta puntual de la audiencia con una
+reflexión del propio Kendrick; el segundo se presenta explícitamente
+como "theory crafting" ("ejercicio especulativo"), no como doctrina
+oficial de OPS.
+
+CONFLICTO Y ARMONÍA ENTRE STACKS DE ANIMALES
+--------------------------------------------------
+Kendrick responde a una pregunta de un espectador sobre si distintas
+combinaciones de animales pueden generar fricción entre tipos. Su
+respuesta matiza la premisa: hay algo de verdad en la idea, pero no es
+tan simple como decir que una combinación choca con otra — cada
+combinación de animales y funciones tiene pros y contras al interactuar
+con otras personas, y conviene analizarlo caso por caso.
+
+Desarrolla en detalle por qué ENFP e INFJ suelen llevarse muy bien: sus
+stacks de animales "coinciden" en varios puntos a la vez. El Blast NF
+del INFJ es lo mismo que el Consume NF del ENFP (el INFJ comparte
+información que el ENFP absorbe con gusto), y en sentido inverso el
+Blast ST del ENFP coincide con el Consume ST del INFJ. A esto se suma
+una segunda capa: el Play NT del ENFP coincide con el Sleep NT del
+INFJ, y el Sleep SF del ENFP con el Play SF del INFJ — lo cual explicaría
+por qué, cuando alguien pide "hablar de sí mismo" (activando el modo
+Sleep), ambos logran entrar fácilmente en su propio modo introspectivo
+sin fricción. Contrasta esto con el caso de ENFP y ESTP, que en teoría
+comparten un stack de funciones parecido al de ENFP/INFJ pero cuya
+comunicación no fluye tan bien: la razón, según Kendrick, es que ENFP e
+INFJ comparten el terreno común de la intuición, mientras que un ESTP
+está más enfocado en lo sensorial, salvo que tenga además una Ni
+fuertemente activada en modo "doble".
+
+El consejo práctico general que se desprende de este análisis es que,
+ante fricción con otra persona, conviene identificar su tipo, su stack
+de funciones y su stack de animales, compararlo con el propio, e
+identificar en qué punto específico se da el "choque de cabezas".
+Kendrick ilustra esto con su propio ejemplo: reconoce dificultades
+recurrentes con personas ESFJ en su trabajo (aclarando que no tiene nada
+en contra de los ESFJ en general) porque estas intentan usar su SF Blast
+sobre él, y él se resiste porque tiene esa misma combinación en su
+propio Sleep, viviéndola como parte íntima y personal de sí mismo.
+
+CÓMO DEBERÍA CAMBIAR EL PROPIO STACK DE ANIMALES CON LA EDAD
+-------------------------------------------------------------------
+Este segundo video propone una progresión orientativa de qué orden de
+prioridad de los cuatro animales convendría adoptar en cada etapa de la
+vida para maximizar carrera y felicidad, independientemente del stack
+"natural" de cada persona — otra vez, presentado explícitamente como
+ejercicio especulativo propio, no como parte validada del sistema:
+
+  - 18-30 años: Consume-Play-Blast-Sleep. Priorizar reunir experiencia
+    de vida y vínculos sociales; el trabajo (Blast) sirve sobre todo
+    para financiar esas experiencias; Sleep al final porque todavía no
+    hay demasiado que "procesar".
+  - 30-35 años (transición): Play-Blast-Consume-Sleep. Se mantiene la
+    vitalidad social, pero empieza el enfoque en la carrera.
+  - 35-40 años: Blast-Play-Sleep-Consume. La carrera pasa a ser
+    prioridad central; Sleep sube por la necesidad de más rutinas de
+    salud; Consume queda último.
+  - 40-60 años: Blast-Sleep-Consume-Play. Consolidar carrera y
+    finanzas; rutinas de salud ya imprescindibles; Play último porque
+    la prioridad ya no es hacer nuevas amistades sino sostener el
+    círculo reducido existente.
+  - 60-65 años (cierre de carrera): Sleep-Blast-Play-Consume. La salud
+    pasa a ser prioridad número uno; reconectar con viejas amistades y
+    familia de cara al retiro.
+  - 65 años en adelante: Sleep-Consume-Play-Blast. Salud y longevidad
+    primero; dedicar tiempo pleno a actividades de disfrute ya
+    identificadas; Blast último salvo para quienes elijan seguir
+    trabajando por decisión propia (el propio Kendrick aclara que no
+    planea jubilarse nunca).
+
+Cierra con dos puntos que el propio video considera no negociables, a
+diferencia del resto del esquema (que reconoce como flexible y
+personal): priorizar Consume y Play en la juventud (20 y primeros 30
+años), y mantener siempre a Sleep entre los tres primeros animales en
+cualquier etapa de la vida, incluso si es un animal "demonio" natural
+para la persona, porque de eso depende directamente la salud y la
+longevidad.
+
+LÍMITES
+-----------
+Ambos videos son, por su propia naturaleza, más especulativos que el
+resto del material de esta fuente sobre animales: el primero es una
+respuesta improvisada a una pregunta puntual, sin verificación cruzada
+con otros videos; el segundo se presenta a sí mismo como teoría personal
+no oficial. Ninguno de los dos debe citarse como si reflejara consenso
+del sistema OPS más amplio, y así se señala explícitamente en ambos
+tramos de este documento.

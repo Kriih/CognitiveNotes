@@ -1,0 +1,63 @@
+De M vs F (DECIDER EXTRAVERTIDO MASCULINO / FEMENINO) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes De M vs F.txt", con apoyo en "Apuntes
+Sexuals.txt". Hay poco material propio: lo específico viene del video
+"Masculine & Feminine Functions" y de "OPS traducido.pdf".
+
+1. QUÉ DECIDE ESTA MONEDA
+-------------------------
+Es la otra moneda sexual de OPS (ver "Sexuals/Sexuals.txt"). Pregunta si
+el Decider extravertido de la persona (Fe o Te, esté donde esté en el
+stack) es masculino o femenino. Por la estructura de pares, la respuesta
+decide también el Decider introvertido del mismo eje: si Te es
+masculino, Fi es femenino, y al revés.
+
+Según "OPS traducido.pdf", el De es, junto con la función sensorial, una
+de las dos funciones que deciden la sexualidad de las funciones y las
+modalidades de una persona.
+
+2. CADA LADO
+------------
+Las definiciones generales se aplican al De:
+- De masculino: seguro, firme, difícil de mover, que empuja, impositivo.
+- De femenino: flexible, que cede, no confrontativo, tranquilo.
+
+El video "Masculine & Feminine Functions" da la única pista específica:
+el rasgo "amabilidad" (agreeableness) del Big Five se parecería a lo que
+OPS describe como un Decider extravertido femenino.
+
+3. EL ORIGEN DE LA DISTINCIÓN
+-----------------------------
+Según el mismo video, esta distinción nació justamente de un De. Al
+tipar a la misma persona por separado, Dave y Shannon a veces llegaban a
+resultados opuestos, y notaron que dos personas con Fe podían ser
+completamente distintas: una tenía Fe masculino y la otra, Fe femenino.
+Al definir esos términos pudieron rastrearlo.
+
+4. QUÉ EFECTOS SE LE ATRIBUYEN
+------------------------------
+- La combinación sexual. Cruzada con la moneda sensorial, da las cuatro
+  combinaciones: De femenino en FF y MF, De masculino en FM y MM (ver la
+  tabla en "Sexuals/Sexuals.txt").
+- Las modalidades. El De decide el orden fino dentro de cada par. Con
+  sensorial femenina, el De femenino pone Tester primero (FF) y el De
+  masculino pone Visual primero (FM). Con sensorial masculina, el De
+  femenino pone Audio primero (MF) y el De masculino, Kinesthetic (MM).
+
+5. CÓMO DECIDIRLA AL TIPAR
+--------------------------
+El material no da un procedimiento propio. La regla general del video
+es empezar por los extremos y preguntarse qué cede y qué no cede: en el
+De, eso se ve en cómo la persona se planta frente a la tribu, si empuja
+o se acomoda. Las monedas sexuales están entre las que más se corrigen
+al retipar ("Typing Services").
+
+6. LÍMITES DE LA FUENTE
+-----------------------
+Es una de las monedas con menos material: una breve mención en el video
+y la página 5 de "OPS traducido.pdf". La relación con la amabilidad del
+Big Five es una comparación del propio canal, no un estudio. Este
+documento no agrega nada a lo que dicen esas fuentes.
+
+Ver también: Monedas/11a. De masculino.txt; Monedas/11b. De femenino.txt; Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt;
+Monedas/02. Di vs De.txt; Funciones/Fe.txt; Funciones/Te.txt

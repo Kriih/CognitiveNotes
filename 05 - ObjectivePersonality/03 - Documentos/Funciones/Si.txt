@@ -1,0 +1,137 @@
+Si (SENSACIÓN INTROVERTIDA) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes Si.txt", con apoyo en "Apuntes Oi vs Oe.txt" y
+"Apuntes N vs S.txt". Buena parte del material viene de dos resúmenes
+que todavía están en su versión 1 (no verificada): el video del function
+flow "Si: How is the data organized?" y "Sensing: Se vs Si". Se indica
+en el texto.
+
+1. DEFINICIÓN
+-------------
+Si es una función de percepción (Observer) introvertida: organiza los
+hechos concretos según un criterio propio. En OPS forma parte de las
+Oi, junto con Ni: la necesidad de organizar, reducir y concluir (ver
+"Monedas/03. Oi vs Oe.txt").
+
+La descripción oficial de "OPS traducido.pdf" dice que el Si Savior
+descarta conceptos, explicaciones y posibilidades nuevas para poder
+repasar y refinar los hechos personales que ya conoce. Lo mueve el miedo
+a que "cualquier cosa pueda pasar", y por eso controla lo físico dentro
+de su "caja". Cuando habla, no se da cuenta de que solo repite los
+mismos hechos y detalles de una vida acotada. A los demás les deja el
+vacío de preguntarle por qué, de intentar entender y de mostrarle
+posibilidades nuevas. Su mayor miedo es que un caos aleatorio, que nunca
+habría podido prever, caiga del cielo y destruya todo lo que construyó.
+
+Como Oi, comparte el patrón general del documento: tiene un camino,
+reduce opciones, concluye y aparta lo nuevo, y habla "en capítulos",
+buscando siempre cerrar. Al final del año, la información nueva que fue
+dejando de lado arrasa con sus rutinas viejas.
+
+2. COMO SAVIOR
+--------------
+"Intuition vs Sensory" usa la imagen de la "caja", las "murallas de
+Jericó": una rutina segura a la que la persona con Si Savior vuelve, aun
+cuando muestre mucha intuición. Los ejemplos de OPS son Bruce Lipton y
+Dr. Mike, a quienes tipifica como Fe-Si: muestran más Ne que casi
+cualquiera, pero lo que los distingue de los Fe-Ne es que conservan esa
+caja.
+
+Según el resumen (v1) de "Sensing: Se vs Si", el "sabor" de Si se parece
+a cocinar por primera vez una receta compleja: hay que seguir los pasos
+sin improvisar ni saltar ninguno, y si falta uno, aparece el pánico,
+porque no hay margen para adivinar el resultado. El video aclara que es
+una ilustración para sentir la función, no una definición.
+
+Bajo presión, según el mismo resumen, quien tiene Si dominante insiste
+en que los hechos puntuales cambian, pero que el patrón es conocido:
+"esto siempre pasa así". Se aferra a lo que ya tiene organizado en lugar
+de salir a buscar datos nuevos.
+
+Según el resumen (v1) de "CRYING", Dave asocia de forma tentativa una
+actitud tipo Fe/Si al duelo ritualizado del Antiguo Testamento: llorar
+durante un año acompañado por la tribu, como parte esperada de la vida
+compartida.
+
+3. COMO DEMON
+-------------
+"Demon Sensing" trata la sensación en general como Demon y agrega una
+distinción específica para Si. Ante el mantenimiento de un aparato (un
+dron, un monopatín eléctrico), quien tiene Si como Demon lo vive como
+control: quiere usar el aparato para explorar ideas nuevas, y las
+limitaciones sensoriales (repuestos, reparaciones, documentación) lo
+encierran.
+
+Los rasgos generales de la sensación como Demon son creer que ya se
+sabe con uno o dos datos, aburrirse con lo sensorial y querer pasar a
+algo más abstracto. El consejo es darle respeto al Demon: sin hechos,
+papeles en orden e ideas ancladas en la realidad, no hay cuadro
+completo. El detalle está en "Monedas/04. N vs S.txt".
+
+Los tipos que con seguridad tienen la sensación como Demon son INTJ,
+INFJ, ENFP y ENTP. En la mitad de los IP y EJ puede ser Savior o Demon.
+
+4. EN EL FUNCTION FLOW: ¿CÓMO SE ORDENA?
+----------------------------------------
+Si es el paso de organizar lo que se juntó con Se. Según el resumen (v1)
+de "Si: How is the data organized?", casi todo el mundo duda qué es Si,
+si la tiene o si la necesita. La respuesta del video es que, dentro del
+function flow, Si es un paso valioso por sí mismo, sea o no la Savior de
+alguien: sin algún sistema que organice los datos, cualquier proyecto
+falla por falta de estructura.
+
+Cómo se hace, según el mismo resumen:
+- Juntar bastante primero. Por ejemplo, encontrar entre 5 y 30 personas
+  que ya hacen lo que uno quiere hacer. Una o dos referencias no
+  alcanzan.
+- Con suficiente volumen, la información empieza a ordenarse sola.
+- El criterio de orden lo elige uno, según sus objetivos: cuánto ganan,
+  cuánto valor aportan, cuánto tiempo llevan. Ahí está el carácter
+  introvertido y subjetivo de Si.
+- El resultado es un mapa del territorio: quién está mejor o peor
+  posicionado, según qué criterio y por qué.
+
+El video señala que es muy común saltarse este paso: juntar información
+y nunca sentarse a mirarla, categorizarla y sacar conclusiones. Y marca
+dónde termina: con la información ordenada, falta ver cómo se relacionan
+los datos y qué va a pasar, y eso ya es Ne.
+
+"OBSERVERS: Se Si Ne Ni" coincide en lo básico. En el ejemplo del experto
+que rescata negocios, Si es el momento de sentarse con los dueños a
+revisar los números (costos, tiempos, metas). En un proyecto propio, es
+ordenar los datos en listas: quiénes son los actores del mercado, cuánto
+ganan, cómo evolucionaron, costos, ganancias. "Ni: Which pattern is best
+for me?" agrega que, de tanto repasar y organizar los datos, como quien
+juega un videojuego una y otra vez, aparecen los patrones.
+
+"Ni: Which pattern is best for me?" también muestra qué pasa cuando se
+salta Si: quien tiene Ni como Savior tiende a saltarse Se, y todavía más
+Si, y elige un patrón sin base.
+
+5. FRENTE A SU PAR Y A SUS MONEDAS
+----------------------------------
+- Si frente a Se. Según el resumen (v1) de "Sensing: Se vs Si", Dave
+  rechaza las descripciones de foros (Si como sentido del deber y
+  confiabilidad, Se como arriesgado y táctico), porque se desmoronan al
+  aplicarlas. Propone en cambio cruzar juntar/organizar con
+  concreto/abstracto: Si organiza y Se junta, y las dos son concretas.
+  Una señal práctica son los "reportes sensoriales": bajo presión, Si
+  presenta los hechos ordenados, línea por línea, como una lista ya
+  pensada, y meses después repite el mismo relato en el mismo orden,
+  porque saca siempre del mismo "balde". Se los tira desordenados y los
+  extrae en bruto cada vez.
+- Si frente a Ni. Las dos son Oi: organizan y concluyen, una con hechos
+  concretos y otra con patrones abstractos.
+- Monedas donde participa: Oi vs Oe (lado Oi), N vs S (lado S) y
+  Sensory M vs F. Como Oi, forma parte de Sleep y de Blast.
+
+6. LÍMITES DE LA FUENTE
+-----------------------
+Si depende más que ninguna otra función de resúmenes en versión 1: su
+video del function flow y la comparación con Se no están verificados.
+Lo verificado viene de "OBSERVERS", "Intuition vs Sensory", "Demon
+Sensing", "Ni: Which pattern is best for me?" y la descripción oficial.
+Conviene revisar este documento cuando se reprocesen esos videos.
+
+Ver también: Monedas/03. Oi vs Oe.txt; Monedas/04. N vs S.txt; Funciones/Se.txt;
+Funciones/Ni.txt; Funciones/Ne.txt

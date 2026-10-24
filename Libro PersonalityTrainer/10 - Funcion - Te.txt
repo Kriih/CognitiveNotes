@@ -1,0 +1,100 @@
+PARTE 3 — LAS OCHO FUNCIONES
+CAPÍTULO 10 — Te (PENSAMIENTO EXTRAVERTIDO)
+==============================================================
+
+DEFINICIÓN Y UBICACIÓN EN EL STACK
+-----------------------------------------
+Te es una función de juicio orientada a que las cosas funcionen para la
+tribu: se usa para trabajar de forma colaborativa con otros, dando
+razones que no se sienten "personales" para quien las da, y orientada a
+la eficiencia y efectividad de ejecución en tiempo real. Mientras Ti
+puede ver el espectro completo de razones posibles pero elige la que
+funciona para uno mismo, Te elige la que funcionaría mejor para todo el
+grupo.
+
+Según el "Beginner's Guide" dedicado a esta función, Te es dominante en
+ENTJ y ESTJ; inferior —demonio— en INFP e ISFP; y queda "del medio",
+relativamente equilibrada (~60/40) con Fi, en ENFP, INTJ, ISTJ y ESFP.
+
+TE COMO SAVIOR
+--------------------
+Te aparece con más detalle en "NT Play" (Ne+Te, típico de ENFP, ESTJ,
+ISTJ e INFP), donde su aporte es ejecutar con eficiencia y efectividad
+en tiempo real para "resolver el rompecabezas de la tribu": la fuente
+desarrolla en particular la dimensión de delegar tareas o personal en un
+equipo, señalando que las personas con NT Play suelen ser buenas
+contratando porque combinan esta ejecución práctica con la lectura de
+motivaciones ajenas (Ne+Fi). También es central en "ST Play" (Se+Te,
+típico de INTJ, ESFP, ENTJ e ISFP), donde se manifiesta como trabajo
+colaborativo concreto —la fuente señala explícitamente que "trabajo en
+equipo" es, literalmente, ST Play en acción—, y en "NT Blast" (Ni+Te,
+típico de ISFP, ESFP, ENTJ e INTJ), donde organiza sistemas abstractos y
+generalizables para enseñarlos a la tribu: un marco conceptual sobre
+categorías de relación con el dinero, un sistema de alimentación basado
+en principios generales de porciones en vez de dietas temporales.
+
+TE COMO DEMONIO
+----------------------
+El caso más desarrollado de Te débil en esta fuente es el video dedicado
+conjuntamente a ISFP e INFP, ambos con Te en última posición del stack
+pese a tener stacks de funciones parecidos. El consejo metodológico
+central que da Kendrick antes que cualquier teoría es la actitud: querer
+genuinamente ayudar a la tribu, hacerla feliz, servirla — sin esa
+disposición de fondo, ningún conocimiento teórico sobre Te va a mejorar
+la vida de la persona ni evitar el rechazo social que tanto temen los
+INFP/ISFP. Da una progresión práctica concreta: para principiantes,
+reservar tiempo para escuchar genuinamente a los amigos (Play) y ofrecer
+una solución si surge un problema (Blast); en un nivel intermedio,
+ayudar activamente en situaciones concretas, como ayudar a alguien a
+mudarse el día que lo necesita; y aplicar la regla 80/20, dedicando solo
+un 20% del propio tiempo a la tribu para generar el 80% del resultado
+deseado en términos de aceptación social. Advierte, con dureza, que
+descuidar esta función a largo plazo puede llevar al rechazo social
+extremo —dejar de recibir invitaciones, perder el interés de los
+demás—, y que los logros personales, por grandes que sean, no importan
+demasiado a los demás si la persona ha descuidado por completo sus
+relaciones cercanas en el camino.
+
+El "Beginner's Guide" de Te agrega, del otro extremo, el riesgo de
+sobre-usarla en ENTJ y ESTJ: puede llevar a "olvidarse de uno mismo",
+acumular resentimiento o incluso odio hacia sí mismo por no atender las
+propias emociones (Fi); sobre-usar Te además puede resultar abrumador
+para la tribu, que en ciertos momentos no necesita ayuda práctica sino
+simplemente escuchar los propios sentimientos y valores de la persona.
+
+POLARIDAD MASCULINA/FEMENINA
+------------------------------------
+La versión masculina de Te es más confiada y agresiva, con mayor
+probabilidad de ofender a quienes tienen Ti; la femenina es más insegura
+e indirecta, pero más flexible.
+
+EQUILIBRIO CON Fi
+------------------------
+El "Beginner's Guide" de Te señala a Fi como su contraparte de
+equilibrio, con la misma lógica que se desarrolla desde el lado opuesto
+en el capítulo de Fi: sub-usar Te (INFP, ISFP) genera riesgo real de
+rechazo social —"tribe hate"—, porque la tribu valora el trabajo
+conjunto y nadie quiere trabajar con alguien percibido como poco
+dispuesto a ceder por egoísmo, aunque la fuente aclara que muchos
+INFP/ISFP son, de hecho, excelentes compañeros de trabajo cuando lo
+practican. Los tipos que, según la fuente, mantienen Te relativamente
+equilibrada con Fi en el medio de su stack son ENFP, INTJ, ISTJ y ESFP.
+
+LOS ANIMALES QUE FORMA
+-----------------------------
+Te se combina con otras cuatro funciones, una por cuadrante: con Ne
+forma NT Play (resolver problemas para la tribu, delegar y contratar,
+humor ingenioso); con Si forma ST Blast (enseñar información concreta
+en pasos, con resultados tangibles); con Se forma ST Play (trabajo
+colaborativo concreto, humor obvio); con Ni forma NT Blast (enseñar
+sistemas abstractos y generalizables, soluciones de largo plazo). Ver
+Parte 4 para el desarrollo completo de cada combinación.
+
+LÍMITES DE ESTE CAPÍTULO
+------------------------------
+El respaldo es sólido para las cuatro combinaciones: NT Play, ST Play y
+NT Blast tienen cada una un video dedicado y extenso, y el caso ISFP/INFP
+aporta un quinto video centrado específicamente en Te débil — poco
+frecuente en esta fuente, donde la mayoría de las funciones no cuentan
+con un video dedicado exclusivamente a su posición "demonio". Es, junto
+con Si, una de las funciones mejor documentadas de esta fuente.

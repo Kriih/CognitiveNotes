@@ -1,0 +1,165 @@
+INTRODUCCIÓN
+==============================================================
+
+Este libro es la puesta en orden de un trabajo que se armó en capas, a lo
+largo de varias semanas, sobre un mismo texto de partida: "Descripción
+General de los Tipos", el capítulo de Carl Gustav Jung en el que describe
+por primera vez, en 1921, la actitud extravertida y la introvertida, y
+las cuatro funciones psicológicas básicas —pensamiento, sentimiento,
+sensación e intuición— combinadas con cada una de esas dos actitudes.
+
+A ese texto se le sumó después una tercera fuente de este proyecto (las
+dos anteriores fueron los canales Skimmerlit y Type Cast Heroes, cada uno
+con su propio libro): Objective Personality, un sitio y canal de YouTube
+—objectivepersonality.com— llevado por dos tipadores, Dave y Shan, que
+desarrollaron su propio sistema de tipología a partir del andamiaje que
+dejó Jung. Y se sumó, como en los otros dos libros, el propio trabajo de
+organización de este proyecto: 63 videos de esta fuente resumidos,
+clasificados en notas atómicas por tema, elaborados después en 21
+documentos completos, y ahora, en este libro, reunidos en un texto legible
+de principio a fin.
+
+Antes de entrar en materia hace falta dejar varias cosas claras, porque el
+resto del libro las va a dar por sabidas.
+
+QUÉ ES DE JUNG Y QUÉ NO
+---------------------------
+El texto de Jung que usamos como base describe la actitud
+extravertida/introvertida y las cuatro funciones básicas, pero no usa
+ninguno de los vocabularios que estructuran este libro: ni el modelo de
+"ocho funciones en cuatro posiciones conscientes" que sí usaron los
+libros de Skimmerlit y Type Cast Heroes, ni el vocabulario propio que
+desarrolló el equipo de Objective Personality (Saviors y Demons,
+"necesidades humanas", animales, tidal waves, "monedas" genéticas). Todo
+eso es un desarrollo posterior: una parte de la comunidad de tipología en
+general (dominante/auxiliar/terciaria/inferior, funciones "de sombra"), y
+otra parte —la que ocupa la mayor parte de este libro— es una
+construcción propia de Dave y Shan, presentada por ellos mismos como una
+extensión de ideas que, según dicen, ya estaban en germen en el propio
+Jung. A lo largo del libro se señala, cada vez que corresponde, qué idea
+es textualmente de Jung y cuál es una capa agregada después.
+
+QUÉ ES OBJECTIVE PERSONALITY Y QUÉ NO
+------------------------------------------
+Objective Personality tiene un formato distinto al de las otras dos
+fuentes de este proyecto. No es una sola persona compartiendo
+observaciones informales (como Skimmerlit) ni dos presentadoras narrando
+un canal educativo (como Type Cast Heroes): es un equipo, Dave y Shan,
+que tipa a las personas de forma independiente, en habitaciones
+separadas, usando un checklist de nueve "monedas" binarias genéticas, sin
+influenciarse entre sí, y después compara resultados. Ese formato de
+"doble tipador" es la pieza central de la que este material deriva su
+autopercepción: se presenta a sí mismo como más "objetivo" y cercano al
+método científico que el resto de la tipología, con un vocabulario
+deliberado de monedas, checklists, muestras de referencia de cien
+personas y porcentajes de consistencia (afirman haber pasado de un 60% a
+un 90% de acuerdo entre ambos tipadores, tras miles de personas
+tipadas), y hasta con un "Objective Challenge" público, desafiando a
+escépticos de otros sistemas (Eneagrama, MBTI estándar, Socionics) a
+igualar esa consistencia.
+
+Ese lenguaje es real y está documentado en el propio material —el FAQ
+oficial del sitio y la aplicación de definiciones oficiales citada en
+este libro lo confirman con el mismo vocabulario—, y se lo reporta acá
+con el mismo detalle que las afirmaciones de las otras dos fuentes de
+este proyecto. Pero este libro no adopta esa autopercepción sin
+cuestionarla. El propio video "Cold Reading (Barnum, Forer Effect)" de
+esta misma fuente reconoce abiertamente que el sistema no cumple los tres
+requisitos que ese mismo video identifica como mínimos para hablar de
+ciencia: definiciones precisas, experimentos falsables, y revisión por
+pares externos e independientes al equipo. El "90% de consistencia" es
+una cifra autorreportada entre los propios dos tipadores del equipo, no
+una medición publicada ni auditada desde afuera; las correlaciones que
+reclaman con rasgos físicos, salud y orientación sexual se presentan como
+hallazgos de una base de datos propia, no como estudios revisados por
+terceros. El capítulo 1 de este libro desarrolla esta tensión con más
+detalle: es, de las tres fuentes de este proyecto, la que reclama para sí
+el estatus más "científico" y, a la vez, la que documenta con mayor
+franqueza —en su propio material— la distancia real entre ese reclamo y
+lo que efectivamente puede sostener.
+
+POR QUÉ ESTE LIBRO NO TIENE LA MISMA ESTRUCTURA QUE LOS OTROS DOS
+------------------------------------------------------------------------
+Los libros de Skimmerlit y Type Cast Heroes tienen dos partes: Conceptos
+y Funciones, porque esas dos fuentes organizan prácticamente todo su
+contenido alrededor del modelo estándar de ocho funciones en cuatro
+posiciones. Objective Personality no se organiza así. Tiene, además de
+las ocho funciones, capas propias igual de centrales: las dos
+"necesidades humanas" que el propio material insiste en resolver antes
+que cualquier otra cosa (Observer/Decider, Introvertido/Extravertido),
+los "animales" (Sleep, Play, Consume, Blast), variantes sexuales y
+sociales, y una capa de metodología y crecimiento personal con entidad
+propia. Por eso este libro tiene seis partes en vez de dos —Conceptos y
+Metodología, Tipos, Las ocho funciones, Animales, Modalidades y Tipos
+Sociales, Crecimiento Personal—, siguiendo la misma división que ya se
+usó para organizar los documentos de trabajo de esta fuente (ver
+"Pauta del libro.txt" de esta carpeta para el detalle completo de esa
+decisión).
+
+Esto tiene una consecuencia práctica que conviene anticipar: como en
+Objective Personality el patrón "Savior" de una persona puede caer en la
+primera y segunda posición del stack (el patrón esperado) o en la primera
+y tercera (el patrón "jumper", según el propio material igual de
+frecuente), el concepto de función dominante/auxiliar/terciaria/inferior
+que organizó los otros dos libros de este proyecto no se usa acá de la
+misma manera. La Parte 3 (Las ocho funciones) lo explica en detalle:
+cada función se describe según su lugar en el checklist de flujo de
+Objective Personality y según si es "Savior" o "demonio" de una persona,
+no según una posición fija en una jerarquía de cuatro pasos.
+
+UNA NOTA SOBRE LAS FUENTES DE REFERENCIA USADAS EN ESTE LIBRO
+--------------------------------------------------------------------
+Además de los 63 videos resumidos, este libro —y los documentos de
+trabajo en los que se apoya— usa tres piezas de referencia que no vienen
+de un video puntual: el FAQ oficial de objectivepersonality.com, un
+documento con las definiciones oficiales del sistema ("OPS traducido.pdf"
+en la carpeta de trabajo de esta fuente, con las definiciones de
+"Necesidades Humanas", las ocho funciones, los cuatro animales, y las
+variantes sexuales, tal como las redacta el propio equipo) y un ejemplo
+de la herramienta de análisis de tipos de un proyecto independiente
+("checklist.pdf", la "Subjective Personality App" de Roqb Hosler, un
+proyecto de código abierto que reutiliza y organiza en forma de tabla las
+mismas "Class Notes" oficiales de Objective Personality, sin ser un
+producto oficial del equipo de Dave y Shan). Estas tres piezas se citan a
+lo largo del libro con el mismo criterio de honestidad que los videos:
+como lo que dice la fuente, no como hechos verificados por este proyecto.
+
+UNA NOTA SOBRE CONTENIDO EXCLUIDO
+---------------------------------------
+El libro de Skimmerlit tuvo que excluir, de un total de 127 videos
+resumidos, un puñado que contenía generalizaciones deshumanizantes hacia
+un tipo completo o instructivos de manipulación real. En esta fuente,
+igual que ya había ocurrido con Type Cast Heroes, la revisión de los 58
+resúmenes con contenido real no encontró ese tipo de material —el criterio
+de exclusión se aplicó de la misma manera, pero no encontró qué excluir.
+Esto se aclara acá como dato honesto sobre esta fuente en particular, no
+porque el criterio se haya relajado.
+
+Sí existen, en cambio, cinco resúmenes "stub" —videos sin contenido real
+que resumir, señalados como tales desde el Paso 1 del proceso de este
+proyecto—: "Demon Thinking", "Feeling: Fe vs Fi", "Intuition: Ne vs Ni",
+"Organize vs Gather" y "Ti: What works for me". Donde el material de esta
+fuente depende de uno de esos videos para cubrir un punto (por ejemplo,
+la comparación directa entre Fe y Fi, o entre Ne y Ni), este libro lo dice
+explícitamente en el capítulo correspondiente, en vez de inventar un
+contraste que la fuente misma no desarrolló.
+
+CÓMO ESTÁ ORGANIZADO ESTE LIBRO
+------------------------------------
+El libro tiene seis partes. La Parte 1, Conceptos y Metodología, cubre el
+marco general que hace falta entender antes que cualquier otra cosa: qué
+es y qué no es Objective Personality, qué son los Saviors y los Demons,
+qué son las "tidal waves" (olas) y su variante oscura, y los errores más
+comunes al tipar a otros o a uno mismo. La Parte 2, Tipos, desarrolla las
+dos "necesidades humanas" (Observer/Decider, Introvertido/Extravertido) y
+sus variantes estructurales. La Parte 3 dedica un capítulo a cada una de
+las ocho funciones cognitivas. La Parte 4 cubre los cuatro "animales". La
+Parte 5 cubre las variantes sexuales y los tipos sociales. La Parte 6
+reúne el material de crecimiento personal y filosofía de vida que usa el
+vocabulario de este sistema. Al cierre de esta versión del libro, la
+Parte 1 está completa; el resto de las partes se va a ir sumando en
+versiones siguientes (ver el estado de avance en "Pauta del libro.txt" de
+esta misma carpeta).
+
+Se puede leer de corrido o consultar un capítulo suelto; cada uno intenta
+sostenerse por sí mismo, aunque leídos en orden se entienden mejor.

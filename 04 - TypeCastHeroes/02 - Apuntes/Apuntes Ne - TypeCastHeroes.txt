@@ -1,0 +1,420 @@
+APUNTES Ne (Intuición Extrovertida) — TYPE CAST HEROES
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Ne dominante en la infancia (ENFP): curiosidad y dificultad de cierre
+Se nota en curiosidad muy marcada y dificultad real para sostener plazos
+u objetivos concretos, porque a esa edad las funciones terciaria e
+inferior (que ayudan a "cerrar" y estructurar) están poco desarrolladas.
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#2] Ne hero: definición
+Impulso de aprender de todo y jugar con ideas: acumular tantas
+posibilidades como sea posible, convertir cualquier interacción con el
+entorno en oportunidad para compartir y explorar ideas nuevas, sin
+comprometerse con una sola del modo en que sí lo haría una función de
+juicio dominante.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#3] Distinción Ne/Se: "por la idea de la cosa" (comparación con Se)
+Ne actúa "por la idea de la cosa", no por la experiencia física en sí
+misma — puede entusiasmarse mucho con un plan (ej. hablar semanas sobre
+mudarse a otro país) sin necesidad de llevarlo a cabo y sin vivirlo como
+un fracaso, a diferencia de Se dominante, que si dice que va a hacer algo
+tiende a implementarlo de verdad.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#4] Ne "se gana" la etiqueta de creativo (comparación con Ni)
+Ser creativo es, literalmente, hacer algo inusual o distinto con una
+idea: Ne "se gana" ese calificativo del mismo modo que Ni se gana el de
+"filosófica" — descripción literal de lo que hace cada función, no una
+jerarquía de valor.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt
+
+[#5] Ne hero: recolecta y suelta ideas con la misma rapidez
+Recolecta ideas constantemente y las suelta con la misma rapidez con la
+que las junta; disfruta hablar de ideas mucho más que de charla social
+sin contenido; es difícil convencerlo de que algo importa si no le
+interesa genuinamente.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#6] Riesgo de "inflación heroica" en Ne hero: "aprender todo, no hacer nada"
+Parálisis por análisis: sigue buscando más posibilidades por miedo a no
+haber encontrado todavía la mejor, y nunca termina de decidirse porque no
+tiene, sin ayuda de una función de juicio introvertida (Ti o Fi), un
+criterio interno para cerrar esa búsqueda.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#7] Salida recomendada al patrón "aprender todo, no hacer nada"
+Apoyarse más en la función "parent" (auxiliar, de juicio introvertido)
+cuando aparece este patrón, ya que es la que permite convertir una
+posibilidad en una decisión concreta.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#8] Riesgo social de Ne hero: ideas sin concretar y sin crédito
+Puede generar más ideas buenas en un año que otras personas en toda una
+vida, pero corre el riesgo de no concretar ninguna — y a veces de pasarle
+una idea a otra persona, perder el interés, y terminar sin crédito por
+algo que en realidad salió de él.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#9] Definición de Ne pura (variante)
+Percibir el mundo en términos de posibilidades: jugar con ideas, generar
+variaciones a partir de cualquier estímulo, incluso sin conexión aparente
+con la realidad inmediata.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#10] Ne child en ESTJ/ESFJ: menos matiz, más volatilidad
+Como función terciaria en dos tipos con juicio extravertido dominante (Te
+o Fe) y muy orientados a la acción, esta Ne child se manifiesta con menos
+matiz y más volatilidad que en un usuario dominante o auxiliar.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#11] Ne child: el tiempo "se estira" en la percepción
+Dificultad real para estimar cuánto tiempo va a llevar algo, porque la
+orientación hacia la posibilidad hace que el tiempo "se estire" en la
+percepción de la persona; se corrige apoyándose en la Si auxiliar.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#12] Ne child: costado juguetón que emerge en la adultez temprana
+Un costado más juguetón o con humor particular suele emerger en la
+adultez temprana (mencionan la etapa universitaria), a veces solo para
+"probar" una idea y ver cómo reacciona el entorno, sin estar realmente
+convencidos de ella.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#13] Ne child: reacción defensiva desproporcionada al descarte de una idea
+Reacción defensiva desproporcionada si alguien descarta con dureza una
+idea que estaban jugando a proponer — más intensa que la que tendría un
+ENFP o ENTP (Ne dominante) frente al mismo comentario, justamente porque
+en ESTJ/ESFJ se trata de su función más vulnerable.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#14] Proyección de Ne child: ver como "inmaduros" a ENFP/ENTP
+Al reconocer Ne como su propia función "child" (poco desarrollada), ESTJ
+y ESFJ tienden a ver como "inmaduros" a los tipos que la tienen como
+dominante o auxiliar (ENFP, ENTP), sin registrar que la tienen mucho más
+desarrollada.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#15] Ne "aplastada" por un entorno laboral que premia solo la ejecución
+Observación personal de las presentadoras: haber visto en dos conocidas
+de tipo ESTJ cómo su Ne fue "aplastada" con el tiempo por el tipo de
+entorno laboral que eligieron (uno que premia sobre todo la ejecución
+concreta), perdiendo espacio para jugar con ideas.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#16] Riesgo de "loop": saltar a Ne terciaria sin apoyo en Si auxiliar
+ESTJ y ESFJ pueden pasar directo de su función de juicio extravertida a
+esta Ne terciaria sin apoyarse en su Si auxiliar (que los ancla a la
+experiencia real y a la consistencia), lo cual puede volverlos
+desorientados respecto a la realidad concreta.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#17] Recomendación de equilibrio para Ne child
+Apoyarse en Si sin por eso dejar que la propia Ne se apague del todo, ya
+que aporta perspectivas genuinamente valiosas; no tomarse personal cuando
+alguien descarta una idea que se estaba jugando a proponer.
+Fuente: Resumen - ESTJ and ESFJ - Ne Child (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#18] Ne parent en INFP/INTP: equilibra el juicio introvertido "como un láser"
+INFP e INTP lideran con un juicio introvertido muy enfocado (Fi o Ti,
+"como un láser"), y la Ne auxiliar equilibra eso abriéndolos a
+posibilidades y conexiones externas en vez de quedarse solo en su sistema
+interno; al aconsejar a otros tienden a mostrarles múltiples opciones y
+ángulos posibles — ejemplo: un amigo INTP que arma en minutos una
+planilla con siete enfoques distintos para un proyecto, sin que se lo
+pidieran.
+Fuente: Resumen - INFP and INTP - Ne Parent (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#19] Riesgo de Ne parent: hipercrítica y proyección de "ver todas las opciones"
+Pueden volverse hipercríticos de quienes no ven tantas posibilidades, y
+tienden a proyectar esta capacidad sobre personas que admiran, asumiendo
+que también "ven todas las opciones" sin verificarlo — puede llevar a
+confiar más en el juicio ajeno que en el propio.
+Fuente: Resumen - INFP and INTP - Ne Parent (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#20] Mayor riesgo de looping en introvertidos con Ne auxiliar
+Por ser introvertidos, INFP e INTP corren más riesgo de looping (saltar
+de su juicio dominante a su Si terciaria, ignorando la Ne auxiliar) que
+un extravertido, ya que no están forzados socialmente a salir de su
+cabeza; genera una "cámara de eco" de las propias ideas ya conocidas, sin
+incorporar posibilidades nuevas.
+Fuente: Resumen - INFP and INTP - Ne Parent (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#21] Ne auxiliar sana: creatividad que se pierde si no se comparte
+La sociedad necesita esta Ne sana porque INFP e INTP están entre los
+tipos más creativos que existen, capaces de conexiones que nadie más
+haría — pero esa creatividad quedaría atrapada "solo como idea" si nunca
+se comparte.
+Fuente: Resumen - INFP and INTP - Ne Parent (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#22] "Mirando desde la luna": desajuste Ne/Ti con preguntas concretas (INTP)
+El desajuste entre el pensamiento abstracto de un INTP (Ne dominante, Ti
+auxiliar) y las preguntas puntuales y concretas que exige el sistema
+educativo: el estudiante queda "mirando desde la luna" sin ver el
+propósito de una pregunta demasiado acotada.
+Fuente: Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#23] Ne inferior en ISTJ/ISFJ: rechazo defensivo a lo "fuera de la caja"
+Información totalmente nueva o "fuera de la caja" puede generar rechazo
+defensivo ("eso es una locura") porque contrasta con su comodidad en lo
+ya conocido (Si dominante); a veces se autodefinen como "poco creativos"
+para proteger su ego de ese punto débil.
+Fuente: Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#24] Ne inferior: necesidad de validación externa ante ideas poco convencionales
+Ejemplo personal: una madre (ISFJ) reacciona con ansiedad ante ideas poco
+convencionales de su hija (mudarse a vivir en una casa rodante), pidiendo
+"pruebas" de que otros ya lo hicieron con éxito antes de aceptarlas —
+necesita validación externa de que lo nuevo es seguro.
+Fuente: Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#25] Ne inferior sana: "vacación" placentera desde la mediana edad
+En su versión sana, esta función puede ser una "vacación" placentera:
+probar algo totalmente distinto a la propia rutina (un restaurante raro,
+un viaje espontáneo), típicamente recién a partir de la mediana edad.
+Fuente: Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#26] Riesgo de exagerar o inventar conexiones para parecer "interesante"
+Riesgo de exagerar o inventar conexiones para parecer más "interesantes",
+dado el prestigio social de la intuición.
+Fuente: Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#27] Ne inferior sana: evitar el cierre total a lo nuevo
+La sociedad necesita esta Ne sana para que ISTJ/ISFJ no se cierren del
+todo a lo nuevo; el consejo de cierre es animarlos a probar, sin esperar
+el momento "perfecto", algo que sientan curiosidad genuina de hacer.
+Fuente: Resumen - ISTJ and ISFJ - Ne Inferior (Extroverted Intuition) - TypeCastHeroes.txt
+
+[#28] Ejemplo de "la caja": Ne ve posibilidades y usos alternativos
+Ne ve posibilidades y usos alternativos que la caja "podría" tener,
+desconectados de la experiencia propia.
+Fuente: Resumen - MBTI Break Down - S vs N - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#29] Ne hero en ENFP: recolecta posibilidades pensando "en voz alta"
+Recolecta ideas y posibilidades sin apego, pensando "en voz alta" con
+otros, lo que los hace parecer muy sociables y abiertos.
+Fuente: Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+
+[#30] Ne hero en ENTP: conecta ideas dispares de forma original
+Recolecta y conecta ideas dispares de forma muy original, pensando en
+voz alta con otros.
+Fuente: Resumen - The 16 Personality Types - ENTP - TypeCastHeroes.txt
+
+[#31] Riesgo de looping Ne-Fe en ENTP (saltando la Ti auxiliar)
+Buscar aprobación externa sin haber filtrado la idea por su propio
+criterio lógico.
+Fuente: Resumen - The 16 Personality Types - ENTP - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#32] Desmontan asociación de Ne con TDAH (ENTP)
+Es dificultad para sostener el interés, no incapacidad de concentrarse.
+Fuente: Resumen - The 16 Personality Types - ENTP - TypeCastHeroes.txt
+
+[#33] Ne terciaria en ESFJ: riesgo de looping perdiendo el propósito
+Riesgo de looping entre Fe y su Ne terciaria (saltando la Si auxiliar):
+perder de vista el propósito y la responsabilidad mientras se juega con
+posibilidades.
+Fuente: Resumen - The 16 Personality Types - ESFJ - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#34] Ne terciaria en ESTJ: humor seco e ingenioso
+No son necesariamente aburridos: pueden tener humor seco e ingenioso vía
+su Ne terciaria.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#35] Riesgo de looping Te-Ne en ESTJ (saltando la Si auxiliar)
+Perder noción del tiempo y sobrecomprometerse, o desconfiar de forma
+desproporcionada de ideas nuevas por no estar ancladas en la experiencia.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#36] Ne auxiliar en INFP: creatividad hacia adentro
+Creatividad hacia adentro (mundos imaginados, conexiones entre ideas) más
+que hacia la acción externa —a diferencia de un Ne dominante, no sienten
+el mismo impulso de "sacarlo al mundo".
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#37] Riesgo de looping Fi-Si en INFP (saltando la Ne auxiliar)
+Juicios rígidos basados solo en experiencia pasada, con más ansiedad
+ante lo no resuelto.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#38] Ne auxiliar en INTP: saca del sistema cerrado con nuevas conexiones
+Los saca de ese sistema cerrado con nuevas conexiones e ideas "fuera de
+la caja"; riesgo de looping hacia su Si terciaria (saltando el Ne),
+volviéndose nostálgicos y cerrados a lo nuevo.
+Fuente: Resumen - The 16 Personality Types - INTP - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#39] Consejo de crecimiento INTP: no descuidar el Ne por comodidad en la Ti
+No descuidar el Ne por más cómoda que sea la Ti; y no temer mudarse o
+cambiar de entorno si donde están no hay lugar para lo que quieren hacer.
+Fuente: Resumen - The 16 Personality Types - INTP - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt
+
+[#40] Ne inferior en ISFJ: deseo latente de probar algo nuevo
+Late en ellos un deseo de probar algo totalmente nuevo (mudarse, un
+hobby distinto), que suele aparecer recién a los 30 o 40 años; conviene
+animarlos a concretarlo cuando surge, a su propio ritmo.
+Fuente: Resumen - The 16 Personality Types - ISFJ - TypeCastHeroes.txt
+
+[#41] Ne inferior en ISTJ: se ofenden si los llaman "aburridos"
+Tienen también su costado de humor random y necesidad genuina de metas
+nuevas de vez en cuando, sin que eso los saque de su funcionamiento
+habitual al volver.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+
+[#42] Consejo de crecimiento ISTJ: animarse a la Ne inferior antes de tiempo
+Animarse a la Ne inferior antes de la mediana edad, sin reprimir del
+todo la Fi terciaria por expectativas de género.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#43] Definición general de Ne: función "consumidora" de posibilidades (comparación con Si)
+Quiere novedad constante y suelta información vieja para hacer lugar a
+más, funcionando siempre junto a Si (su opuesto en el eje), que archiva
+experiencia pasada como contrapeso.
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#44] Fenómeno de "memoria inversa" en usuarios de Ne
+Recuerdos completos que permanecen inaccesibles hasta que algo externo
+los "activa" de golpe, a diferencia de tenerlos siempre disponibles.
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+
+[#45] Ne hero (ENTP, ENFP): dificultad para sostener el foco
+Dificultad real para sostener el foco en una sola cosa, no por
+incapacidad sino por la necesidad constante de explorar; describen
+ciclos de entusiasmo intenso seguidos de "parálisis por análisis" ante
+demasiadas opciones.
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+
+[#46] Ne auxiliar (INFP, INTP): exploración canalizada hacia adentro
+Al ser introvertidos, canalizan esa misma exploración hacia adentro
+—mundos imaginarios, escritura, conexiones abstractas— antes que hacia
+la acción externa inmediata, aunque conservan la dificultad para las
+tareas rutinarias (tender la cama, trámites).
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+
+[#47] El entusiasmo "ADHD-like" de Ne es entrenable, no un defecto (comparación con Si)
+Ni el entusiasmo ("ADHD-like") ni la dificultad para planificar son
+defectos de carácter, sino rasgos de esta función que se pueden
+entrenar: desarrollar disciplina de forma activa, y no descuidar la
+propia Si, que da la estructura necesaria para que la Ne "juegue" dentro
+de límites sanos en vez de generar caos.
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#48] Ne encaja mal en ambientes corporativos rígidos
+Recomiendan buscar (o crear) un entorno de trabajo más flexible cuando
+sea posible.
+Fuente: Resumen - The Cognitive Functions - Extroverted Intuition (ENTP, ENFP, INFP, INTP) - TypeCastHeroes.txt
+
+[#49] Comparación Ne/Se: se funden con el entorno en vez de controlarlo
+Ambas son funciones de percepción extravertida que se confunden porque
+"se funden" con el entorno en vez de controlarlo (a diferencia de las
+funciones de juicio). Se enfoca en el detalle concreto real, presente,
+filtrado por los cinco sentidos; Ne enfoca uno o dos elementos y salta a
+conexiones y posibilidades, perdiendo de vista el resto. Citan a Jung:
+Se sería la función más "pegada" a la realidad de las ocho; rechazan la
+idea de que Ne sea "sensing plus" o superior.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#50] Comparación Ne/Se: elegir ropa y diseñar un espacio
+Eligiendo ropa, Se piensa en la textura y sensación concreta del día; Ne
+piensa en qué podría pasar si usa tal outfit. Diseñando un espacio, Se
+lo hace funcional y estéticamente coherente en el presente; Ne lo
+organiza pensando en usos futuros posibles, sin que "se vea bien" importe
+tanto.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#51] Comparación Ne/Se: distracción en una conversación aburrida
+Se se distrae con el entorno concreto; Ne se distrae armando conexiones
+internas random (ejemplo: pasar de una mazorca de maíz a los
+extraterrestres en segundos) y luego le cuesta explicar cómo llegó ahí.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#52] Comparación Ne/Se: tolerancia a la rutina
+Se tolera bien la repetición si mejora una habilidad concreta (entrenar
+un tiro en un deporte); Ne la tolera muy mal, salvo que sea literalmente
+"como unas vacaciones" mental ocasional.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#53] Comparación Ne/Se: el contraste más fuerte, quedar "sin posibilidades"
+Para Ne, quedar "sin posibilidades" (una rutina cerrada, un hecho
+innegociable presentado de golpe) se vive casi como angustia existencial
+("las paredes se cierran"); para Se, quedar sin poder actuar o explorar
+físicamente el mundo sería el equivalente.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#54] Comparación Ne/Se: consejo práctico para distinguirlas
+Si cuesta distinguir Ne de Se en uno mismo, ver cuál de las dos
+descripciones genera más rechazo o incomodidad al reconocerse en ella —
+esa suele ser la función ajena, no la propia.
+Fuente: Resumen - The Definitive Video - Ne vs. Se (Extroverted Intuition vs. Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#55] Comparación Ni/Ne: marco fijo vs. sin marco
+Ambas son funciones de patrones abstractos que pueden parecer
+"introvertidas" desde afuera porque no interactúan mucho con el entorno
+inmediato. La diferencia clave: Ni construye, a lo largo del tiempo, un
+marco fijo y coherente de conceptos propios contra el cual filtra todo
+lo que percibe (si algo no encaja, se descarta); Ne no tiene ese marco —
+solo juega con conexiones e ideas sin necesidad de integrarlas a un
+sistema, y las suelta con facilidad. Advierten que Ni no es "más rápida"
+ni mágica, y que Ne no es "sensing plus" ni superior a Se.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#56] Comparación Ni/Ne: investigar un tema
+Ni ya tiene un marco y filtra la información nueva para ver si encaja
+(ejemplo: alguien con marco vegano relacionando hasta qué auto comprar
+con esa identidad); Ne consume información amplia y superficial,
+saltando de tema en tema sin comprometerse, y puede tener "50 pestañas
+abiertas" por miedo a perder información sin filtrar del todo.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#57] Comparación Ni/Ne: una idea nueva en el trabajo y malas noticias
+Ante una idea nueva, Ne la acepta con entusiasmo inmediato sin juicio
+previo; Ni la filtra primero por su marco existente antes de aceptarla.
+Ante malas noticias, Ni necesita días para procesarlas porque su función
+solo opera bien con calma externa; Ne las acepta de inmediato pero puede
+generar ansiedad saltando a posibilidades catastróficas antes de
+filtrarlas por otra función.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#58] Comparación Ni/Ne: necesitarse mutuamente
+Ambas presentadoras (una Ni, otra Ne, y "sombras" mutuas) reconocen
+necesitarse: una empuja a poner ideas en el mundo, la otra sostiene el
+enfoque necesario para llevarlas a cabo con profundidad — el propio
+proyecto del canal no existiría sin esa combinación.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#59] Comparación Ni/Ne: consejo de cierre
+Buscar en la propia vida a alguien del tipo opuesto y aprender a tolerar
+su ritmo (paciencia con Ni; menos juicio hacia la exploración de Ne), y
+revisar los ejes Se/Si de cada una si aún cuesta distinguirlas en uno
+mismo.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt

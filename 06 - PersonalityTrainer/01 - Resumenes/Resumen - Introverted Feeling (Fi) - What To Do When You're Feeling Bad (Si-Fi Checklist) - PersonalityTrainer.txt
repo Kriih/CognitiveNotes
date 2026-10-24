@@ -1,0 +1,24 @@
+RESUMEN: Introverted Feeling (Fi) - What To Do When You're Feeling Bad (Si-Fi Checklist)
+Fuente: Personality Trainer — https://www.youtube.com/watch?v=U76LY1gpnLY
+==============================================================
+
+NOTA METODOLÓGICA: este video no tiene subtítulos automáticos ni
+manuales disponibles en YouTube al momento de procesar esta fuente
+(verificado con "yt-dlp --list-subs"), por lo que no fue posible generar
+un resumen de contenido real siguiendo el método habitual de esta serie
+(lectura de subtítulos + parafraseo extenso en palabras propias). No se
+inventa contenido para rellenar este archivo.
+
+Por su título, y por referencias explícitas hechas en otro video ya
+procesado de esta misma fuente ("ENFP, ESTJ, ISTJ, INFP - How To Use SF
+(Si+Fi) Sleep Last", que desarrolla un "checklist Si-Fi" de seis
+preguntas para cuando alguien se siente mal: ejercicio, hacer algo por
+uno mismo, hacer algo por otros, expresar emociones retenidas, gratitud,
+y ser intencional vs. "adormecerse"), es razonable esperar que este
+video desarrolle ese mismo checklist con mayor detalle y foco exclusivo
+en Fi. Esto es solo una expectativa razonable basada en referencias
+cruzadas dentro de la misma fuente, NO un resumen del contenido real de
+este video específico, que permanece desconocido.
+
+Pendiente de revisión manual si se necesita el contenido exacto — ver
+la URL arriba.

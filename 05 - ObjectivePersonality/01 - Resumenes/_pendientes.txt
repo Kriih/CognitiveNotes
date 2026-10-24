@@ -1,0 +1,33 @@
+RESÚMENES PENDIENTES — REVISIÓN 2 (formato punto por punto)
+==========================================================
+Estado al 2026-10-11: 49 de 63 reescritos. Los 14 de abajo conservan
+su versión anterior. El número es el de "_orden_procesamiento.txt" y
+el ID es el del video de YouTube (ver "_video_ids.txt").
+
+
+A) SALTADOS POR ERROR 429 DE YOUTUBE (se pueden reintentar)
+------------------------------------------------------------
+YouTube limitó temporalmente las descargas de subtítulos. En otra
+sesión deberían poder bajarse sin problema.
+
+  #7   T9b5ree2J8g | CRYING: Do you have a routine?
+  #27  Pk4_0jp56F0 | Introverts vs Extroverts
+  #29  R8rOOMWtPBY | iNtuition vs Sensing
+  #40  M1DJxaTpXag | Saviors & Demons
+  #44  0MEvy5VIf04 | Sensing: Se vs Si
+  #45  OPKHKzQSWsg | Si: How is the data organized?
+  #57  n4vefQ7_Pxk | Thinking vs Feeling
+  #58  1hAZ_Ec73J0 | Ti: What works for me?
+  #60  YR_O2eXWSzo | Website Walkthrough
+  #63  j8ESeY5aCQc | ZEN vs Idealism (fighting the Universe)
+
+
+B) SIN SUBTÍTULOS EN YOUTUBE (no se pueden hacer por ahora)
+------------------------------------------------------------
+Estos videos no tienen subtítulos automáticos en inglés. Sus
+resúmenes son "stubs" que indican la ausencia de fuente.
+
+  #14  yeDzdXG4t38 | Demon Thinking
+  #17  GX-2EZnUCII | Feeling: Fe vs Fi
+  #28  m8UlqJxSqLU | Intuition: Ne vs Ni
+  #38  UBujdfk-ZxQ | Organize vs Gather

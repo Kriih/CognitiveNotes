@@ -1,0 +1,120 @@
+PARTE 1 — CONCEPTOS
+6. LÍMITES Y ADVERTENCIAS METODOLÓGICAS
+==============================================================
+
+Antes de entrar en el detalle de cada función conviene reunir, en un solo
+lugar, las advertencias que este mismo sistema hace sobre sus propios
+límites. Es notable que buena parte de esas advertencias salgan de la
+misma tradición que en otros momentos usa el modelo sin tantos reparos:
+la comunidad que más entusiastamente aplica este sistema es, también, la
+que más veces se detiene a señalar sus propios puntos ciegos.
+
+CÓMO ESTUDIAR ESTO DE FORMA RESPONSABLE
+--------------------------------------------
+Un criterio metodológico extendido en esta tradición piensa el
+aprendizaje de esta disciplina como una escalera de cuatro escalones:
+primero los fundamentos, después las teorías históricas relevantes,
+después la discusión contemporánea, y recién al final la investigación
+propia. Quedarse detenido en el tercer escalón —discutir con una
+comunidad masiva, sin nunca desarrollar un criterio propio— sería la
+razón más común por la que la mayoría de quienes se acercan a este tema
+terminan sin manejarlo bien: es más fácil adoptar una interpretación ya
+popular que construir la propia. Un dominio más avanzado del sistema no
+sería, en este sentido, un cuerpo fijo de conocimiento que se pueda
+memorizar, sino precisamente el punto en el que alguien deja de depender
+de sistemas ya hechos y empieza a probar su propio método contra la
+realidad. El criterio para saber si ese método funciona no sería si
+coincide con lo que otros dicen que es "correcto", sino dos cosas mucho
+más verificables: si permite predecir con más precisión la conducta de
+otras personas, y si acompaña un crecimiento real en el autoconocimiento
+de quien lo usa. Y una distinción final, que conecta con el punto
+siguiente: usar este sistema sobre todo para sentirse identificado o
+para pertenecer a un grupo, en vez de como herramienta de análisis, es la
+explicación más común de por qué a la mayoría le termina costando tanto
+usarlo bien. Sobre esa misma base metodológica se apoya una regla simple
+para no sobreestimar un patrón: un rasgo observado una sola vez es más
+bien una particularidad individual; si se repite en una segunda persona
+del mismo tipo, merece atención; recién si aparece una tercera vez
+conviene empezar a tratarlo como un patrón probable, y aun así seguir
+poniéndolo a prueba.
+
+CORRELACIÓN NO ES CAUSACIÓN
+--------------------------------
+Una advertencia más básica, que conviene tener presente en cada uno de
+los capítulos de la Parte 2: que un rasgo de conducta aparezca repetidas
+veces junto a una función no significa que esa función lo cause, ni que
+tener la función garantice ese rasgo. Es una distinción elemental pero
+fácil de perder de vista cuando se profundiza en este tema durante mucho
+tiempo seguido.
+
+"ALTO NIVEL" Y "BAJO NIVEL", NO "SALUDABLE" Y "NO SALUDABLE"
+------------------------------------------------------------------
+Otra advertencia, más específica de esta disciplina: los términos
+"saludable" y "no saludable", tan usados para describir el uso de una
+función, en la práctica no miden nada objetivo sobre las funciones en sí
+— funcionan, casi siempre, como sinónimos de "conducta que me gusta" o
+"que no me gusta". Una alternativa más honesta habla, en cambio, de "alto
+nivel" (un uso sofisticado, deliberado y efectivo de las propias
+funciones) y "bajo nivel" (funciones subdesarrolladas que terminan
+controlando a la persona en vez de que la persona las controle a ellas).
+Pero incluso esta alternativa viene con su propia advertencia: "alto
+nivel" no es sinónimo de "buena persona". Es sinónimo de "domina bien sus
+herramientas", nada más — y ese mismo dominio puede usarse, justamente,
+para hacer daño real a otros. Confundir sofisticación psicológica con
+virtud moral es un error que ni siquiera necesita aclararse en la
+formulación clínica original de este sistema, porque ese marco nunca
+pretendió equiparar diferenciación psíquica con bondad.
+
+POR QUÉ LA GENTE REACCIONA MAL A LEER SOBRE SU PROPIO TIPO
+----------------------------------------------------------------
+Un tercer bloque de advertencias tiene que ver con cómo se usa —y se
+malusa— este sistema en la práctica. Buena parte de quienes se acercan a
+él lo hacen buscando una identidad o queriendo sentirse especiales, no
+autoconocimiento real; de ahí que reaccionen con hostilidad ante
+información sobre su propio tipo que contradiga la imagen que quieren
+tener de sí mismos, sin que importe demasiado si esa información es
+neutral o incluso favorable. Detrás de esa reacción suele haber alguna de
+cuatro razones, que vale la pena tener presentes tanto si se las
+reconoce en uno mismo como si se las nota en otra persona: que haya algo
+de verdad en lo dicho, y eso se sienta como un ataque a una identidad ya
+construida; que describa una versión pasada de uno mismo de la que ya se
+alejó; que se tema que otros crean que esa descripción define a la
+persona por completo, aunque uno mismo sepa que no es así; o,
+genuinamente, que la información sea incorrecta —en cuyo caso vale la
+pena usar esa misma reacción como punto de partida para pensar por qué,
+en vez de simplemente enojarse y descartarla sin más—.
+
+NO SUSTITUYE EL AUTOCONOCIMIENTO NI CURA HERIDAS PERSONALES
+------------------------------------------------------------------
+Una advertencia más, que aparece de forma independiente en distintos
+momentos de esta tradición: este sistema es una herramienta de
+comunicación y de diagnóstico general, no un sustituto de procesar
+heridas personales profundas ni una respuesta definitiva a la pregunta de
+"quién soy". Conviene desconfiar de cualquiera que lo presente como una
+solución completa a ese tipo de problemas. Ningún marco —ni este, ni la
+meditación, ni la filosofía, ni la autoayuda— ofrece una cura definitiva
+a la insatisfacción existencial, y cuanto más profundo se busca esa
+respuesta final, más se acentúa la sensación de que no hay ninguna
+disponible. Una recomendación práctica y acotada, para quien recién
+empieza: aprender las funciones cognitivas priorizando la diferencia
+entre sentimiento extravertido e introvertido por sobre cualquier otro
+concepto (por ser, según esta misma tradición, la distinción con mayor
+poder explicativo sobre la conducta ajena); identificar el propio tipo y
+su jerarquía como diagnóstico general de fortalezas y debilidades, sin
+profundizar demasiado en las funciones menos visibles; y, para aprender a
+tratar con la gente en la práctica del día a día, priorizar directamente
+recursos de comunicación interpersonal ya probados antes que seguir
+acumulando teoría.
+
+EGO Y UNA TOTALIDAD MÁS AMPLIA: LA DISTINCIÓN DE FONDO
+-------------------------------------------------------------
+Buena parte de estas advertencias, leídas en conjunto, señalan hacia el
+mismo lugar: el riesgo de confundir una etiqueta de cuatro letras —o una
+jerarquía de ocho funciones— con la totalidad de quién es una persona. Es
+exactamente la distinción que la formulación original de este sistema
+desarrolla entre el ego, el centro limitado de la consciencia, y una
+totalidad psíquica mucho más amplia, de la cual el ego es apenas una
+porción. Confundir ambos es un error tan tentador como empobrecedor. Este
+sistema puede ser una herramienta genuinamente útil para entenderse mejor
+a uno mismo y a los demás. Pero, como cualquier mapa, deja de servir en el
+momento en que se lo confunde con el territorio que describe.

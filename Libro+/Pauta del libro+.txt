@@ -1,0 +1,758 @@
+PAUTA DEL LIBRO+
+Proyecto: el mismo cuerpo de conocimiento, integrado desde varias
+fuentes y reescrito en voz de tratado unificado
+Versión: 2.0 — 2026-09-17
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Esta carpeta ("Libro+") deja de ser una segunda versión de un solo libro
+(la de Skimmerlit) para convertirse en lo que la versión 1.0 de esta
+pauta ya anticipaba como objetivo de largo plazo: el libro que integra,
+en una sola voz, el contenido de TODAS las fuentes ya procesadas hasta
+el Paso 3/Libro de este proyecto. Al momento de escribir esta versión
+son cuatro:
+
+  - Skimmerlit — usando como base "../Skimmerlit Pure/", no
+    "../Libro Skimmerlit/" (ver más abajo por qué).
+  - Type Cast Heroes — "../Libro TypeCastHeroes/".
+  - Objective Personality — "../Libro ObjectivePersonality/".
+  - PersonalityTrainer — "../Libro PersonalityTrainer/".
+
+Sigue tratando todo el contenido —el de Jung, el de las cuatro fuentes,
+y la síntesis propia de este proyecto— como UNA SOLA cosa: el cuerpo de
+conocimiento del sistema de tipos psicológicos y funciones cognitivas,
+presentado en voz directa, sin nombrar canales ni videos, como se
+presentaría cualquier tratado establecido sobre un tema. Esa regla
+central no cambia (ver más abajo). Lo que cambia de fondo en esta
+versión 2.0 es que ya no hay una sola fuente detrás de esa voz, sino
+cuatro — con la complicación real de que dos de ellas (Skimmerlit, Type
+Cast Heroes) organizan la personalidad con el modelo estándar de cuatro
+posiciones conscientes, y las otras dos (Objective Personality y
+PersonalityTrainer, que comparten el mismo sistema de base) la
+organizan con un vocabulario propio —Saviors y Demonios, Animales,
+modalidades sexuales, tipos sociales— que no siempre calza limpio en el
+molde de "dominante/auxiliar/terciaria/inferior". Esta pauta define cómo
+integrar ambos mundos sin fingir que son lo mismo ni tratarlos como
+irreconciliables.
+
+POR QUÉ "SKIMMERLIT PURE" Y NO "LIBRO SKIMMERLIT"
+------------------------------------------------------
+"Skimmerlit Pure" es una reescritura completa de "Libro Skimmerlit" en
+primera persona: mismo contenido de fondo, mismas fuentes, misma
+honestidad sobre los límites, pero contado como lo contaría quien pasó
+horas metida en el material, con sus propias dudas y reacciones
+genuinas en vez de la distancia de "este proyecto documenta que...". A
+efectos de "Libro+" esto no cambia la regla central (acá tampoco se
+escribe en primera persona ni se nombra a nadie: ver más abajo), pero
+"Skimmerlit Pure" suele tener, en varios tramos, una síntesis más
+directa y menos fragmentada por citas que la versión original — más
+fácil de fundir con las otras tres fuentes sin que se note la costura.
+Al integrar contenido de Skimmerlit a "Libro+", partir de "Skimmerlit
+Pure" y despersonalizarlo al mismo tiempo que se le quita la
+atribución (ambos pasos a la vez: quitar "yo" y quitar "el video X"),
+no de "Libro Skimmerlit".
+
+QUÉ CAMBIA DE FONDO RESPECTO A LA VERSIÓN 1.0 DE ESTA PAUTA
+-------------------------------------------------------------------
+La versión 1.0 asumía que integrar una fuente nueva era simple: "alcanza
+con sumar el nuevo material a las secciones correspondientes" de la
+misma estructura de dos partes (Conceptos, Funciones) ya usada para
+Skimmerlit. Eso funciona perfecto para Type Cast Heroes, que comparte el
+mismo modelo de base. No funciona igual de simple para Objective
+Personality y PersonalityTrainer, que traen:
+  - Un vocabulario alternativo para las mismas ocho funciones (Savior en
+    vez de "dominante/auxiliar", Demonio en vez de "terciaria/
+    inferior"), que además NO siempre coincide en la posición exacta:
+    la mayoría de las personas tiene su Savior en 1ª y 2ª posición
+    (equivalente limpio a dominante+auxiliar), pero una porción real
+    de la población —los "jumpers"— lo tiene en 1ª y 3ª, rompiendo esa
+    equivalencia. Esta pauta no fuerza una traducción perfecta entre
+    ambos vocabularios: los presenta como dos lentes de la misma
+    tradición, señalando explícitamente dónde coinciden y dónde no.
+  - Una capa de polaridad masculina/femenina de cada función, sin
+    equivalente en Skimmerlit ni en Type Cast Heroes.
+  - Capas enteras sin equivalente en el modelo estándar: Animales
+    (Sleep/Play/Consume/Blast), modalidades sexuales, tipos sociales,
+    una metodología de tipado propia (tidal waves, doble ciego, jumpers,
+    cómo evitar errores comunes), y contenido de crecimiento personal
+    organizado de forma distinta al resto.
+Por eso esta versión 2.0 deja de tener dos partes y pasa a tener cuatro
+(ver estructura completa más abajo), agregando una Parte 3 (perfiles de
+tipo, aportada solo por Type Cast Heroes) y una Parte 4 (las capas sin
+equivalente en el modelo estándar, aportadas solo por Objective
+Personality y PersonalityTrainer).
+
+LA REGLA CENTRAL: INFORMACIÓN, NO ATRIBUCIÓN (sin cambios de fondo)
+-------------------------------------------------------------------------
+En vez de "Jung describe esta función como...", se escribe directamente
+"esta función se orienta hacia...". En vez de "un video del canal
+explica que los ENTJ...", se escribe directamente "los ENTJ tienden
+a...". El conocimiento se presenta como el estado actual de lo que se
+entiende sobre el sistema, extrapolado y sintetizado a partir de sus
+distintas capas históricas y de sus distintas ramas, no como una serie
+de citas a personas, canales o videos puntuales.
+
+Excepción explícita: el bloque de historia del modelo (Parte 1, primer
+capítulo) SÍ puede nombrar a Jung, a Katharine Briggs, a Isabel Myers, a
+la tradición posterior de la comunidad de tipología, y —de forma
+igualmente genérica, como hecho histórico objetivo, no como cita que
+respalda una afirmación puntual— puede mencionar que una rama posterior
+de esa misma comunidad desarrolló el sistema "Objective Personality"
+como reformulación alternativa. Fuera de ese bloque, evitar nombrar
+personas, canales, sistemas con nombre propio o videos: ni "Skimmerlit",
+ni "Type Cast Heroes", ni "Objective Personality" ni "PersonalityTrainer"
+deberían aparecer como nombre propio en ningún otro capítulo del libro.
+
+CÓMO ESCRIBIR CADA TRAMO: INTERPOLAR, NO PEGAR
+-------------------------------------------------------
+El método de trabajo no es copiar un párrafo de un libro de origen,
+pegarle al lado un párrafo de otro, y limar las costuras (sacar el
+nombre del canal, cambiar "el video dice" por "se observa"). Es leer
+TODO el material relevante de las fuentes que correspondan a ese tramo
+—completo, no en diagonal ni de memoria— antes de escribir una sola
+palabra, y recién después escribir de cero, con una sola voz, lo que
+queda una vez que esa lectura se asentó: la síntesis de alguien que ya
+leyó todo y ahora lo está ordenando para explicárselo a otra persona,
+no un collage de fragmentos ya redactados en otro lado.
+
+En la práctica:
+- Si el resultado se lee como el original con dos palabras cambiadas,
+  no está interpolado, está pegado — hay que reescribirlo.
+- Cuando dos fuentes describen lo mismo con matices distintos, no
+  alternar "una fuente dice esto, la otra dice aquello" en oraciones
+  separadas: fundir ambos matices en una sola descripción más completa
+  que ninguna de las dos por separado tenía, como haría alguien que
+  entendió el mecanismo de fondo a partir de ver dos descripciones
+  parciales de él.
+- Cuando una idea aparece en una sola fuente, igual reescribirla con la
+  voz propia de este libro en vez de trasladarla casi literal solo
+  porque no hay con qué compararla — la ausencia de una segunda fuente
+  no es excusa para pegar en vez de interpolar.
+- El orden de exposición, los ejemplos elegidos y las transiciones entre
+  ideas pueden (y deberían) diferir de cualquiera de los cuatro libros
+  de origen: este libro tiene su propia lógica de organización, la de
+  alguien que ya tiene el panorama completo en la cabeza, no la de cada
+  fuente leída por separado.
+- Esto vale también para los tramos que dependen de una sola fuente
+  (Parte 3 casi entera, algunos capítulos de la Parte 4): "una sola
+  fuente" no es excusa para copiar y desatribuir — sigue siendo una
+  reescritura genuina desde la comprensión del contenido, no una
+  transcripción con los nombres borrados.
+
+CÓMO SOSTENER LA HONESTIDAD SIN CITAR, CON CUATRO FUENTES EN VEZ DE UNA
+-------------------------------------------------------------------------------
+La calibración de siempre se sostiene con el lenguaje de la propia
+prosa, no con notas al pie:
+  - Lo mejor establecido —lo que viene del texto clínico original y lo
+    que se repite de forma consistente entre varias de las cuatro
+    fuentes— se escribe en tono directo y afirmativo: "esta función se
+    orienta hacia...".
+  - Lo que aparece en una sola de las cuatro fuentes, o en un solo video
+    dentro de ella, se escribe con un matiz explícito: "se ha sugerido
+    que...", "una lectura posible es...", "en algunos casos se observa
+    que...", sin necesidad de decir de dónde sale esa lectura ni cuántas
+    fuentes la respaldan.
+  - Cuando una idea es evidentemente un desarrollo posterior a Jung (el
+    modelo de cuatro posiciones, la terminología de función "sombra", el
+    propio vocabulario de Saviors/Demonios/Animales) se puede seguir
+    marcando ese origen posterior de forma genérica ("un desarrollo
+    posterior", "otra rama de esta tradición propone en cambio..."), sin
+    nombrar a nadie en particular.
+  - Nuevo con esta versión: cuando dos ramas de la tradición describen
+    lo mismo con vocabulario distinto (dominante/Savior; función sombra/
+    Demonio), presentarlo como una sola idea vista desde dos ángulos,
+    con ambos términos introducidos la primera vez que aparecen ("en su
+    posición más consciente y cómoda —lo que otra parte de esta
+    tradición llama la función 'Savior'—..."), y no como si fueran dos
+    afirmaciones independientes que casualmente coinciden.
+  - Nuevo con esta versión: cuando dos ramas de la tradición no
+    coinciden del todo (el caso "jumper", donde el Savior cae en 1ª+3ª
+    en vez de 1ª+2ª), decirlo explícitamente como una variante
+    reconocida, no como una contradicción a resolver ni como una nota al
+    margen a esconder.
+  - Nuevo con esta versión: cuando una idea viene de una sola de las dos
+    ramas del sistema OPS (Objective Personality o PersonalityTrainer) y
+    la otra no la tiene o la contradice en algún detalle menor
+    (Objective Personality y PersonalityTrainer coinciden en casi todo
+    por ser la misma base, pero difieren en matices puntuales: por
+    ejemplo, PersonalityTrainer agrega una teoría personal no
+    confirmada sobre el orden ideal de los animales según la edad, que
+    la fuente original no tiene), tratar esas ideas como "se ha
+    planteado, sin confirmación oficial dentro de esta tradición, que...".
+
+QUÉ CONTENIDO EXCLUIDO SE MANTIENE EXCLUIDO
+-------------------------------------------------
+Las generalizaciones deshumanizantes hacia un tipo y los instructivos de
+manipulación operativa que ya se excluyeron al procesar Skimmerlit
+siguen sin reproducirse acá, y siguen sin listarse en detalle ni
+siquiera en lenguaje neutro — alcanza con un párrafo general, en el
+bloque de límites metodológicos de la Parte 1, que explique el criterio
+sin nombrar casos. Ninguna de las otras tres fuentes (Type Cast Heroes,
+Objective Personality, PersonalityTrainer) arrojó contenido de ese tipo
+al procesarla, así que el párrafo de exclusión aclara que ese problema
+es específico de una sola rama del material de origen, no transversal a
+las cuatro.
+
+ESTRUCTURA GENERAL DEL LIBRO
+---------------------------------
+Portada / Introducción (capítulo 0)
+Parte 1 — HISTORIA Y MARCO GENERAL
+Parte 2 — LAS OCHO FUNCIONES
+Parte 3 — PERFILES DE LOS 16 TIPOS
+Parte 4 — CAPAS ADICIONALES DE LA TRADICIÓN
+Cierre (límites generales del libro, no un capítulo de contenido nuevo)
+
+Numeración con huecos deliberados entre partes, para poder sumar
+capítulos después sin renumerar todo:
+
+  00 - Introduccion.txt
+
+  Parte 1 — Historia y marco general (01-09)
+    01 - Concepto - Historia del modelo.txt
+    02 - Concepto - Las 4 posiciones conscientes.txt
+    03 - Concepto - Saviors, Demonios y los jumpers.txt
+    04 - Concepto - Funciones sombra y terminologia derivada.txt
+    05 - Concepto - Patrones estructurales transversales.txt
+    06 - Concepto - La polaridad masculina y femenina de cada funcion.txt
+    07 - Concepto - Trabajo con la funcion menos desarrollada y las
+         crisis periodicas.txt
+    08 - Concepto - Limites y advertencias metodologicas.txt
+    09 - Concepto - Sesgos en las fuentes y que se dejo afuera.txt
+
+  Parte 2 — Las ocho funciones (10-17)
+    10 - Funcion - Te.txt
+    11 - Funcion - Ti.txt
+    12 - Funcion - Fe.txt
+    13 - Funcion - Fi.txt
+    14 - Funcion - Se.txt
+    15 - Funcion - Si.txt
+    16 - Funcion - Ne.txt
+    17 - Funcion - Ni.txt
+
+  Parte 3 — Perfiles de los 16 tipos (20-35, aportada solo por Type
+  Cast Heroes — ver nota más abajo)
+    20 - Tipo - ENTJ.txt   ...   35 - Tipo - INTJ.txt
+    (mismo orden y agrupación que "../Libro TypeCastHeroes/Pauta de
+    perfiles de tipo.txt")
+
+  Parte 4 — Capas adicionales de la tradición (40-89, aportada solo por
+  Objective Personality y PersonalityTrainer — ver nota más abajo)
+    Tipos, estructura ampliada (40-41)
+      40 - Tipos - Jumpers y self above tribe, en profundidad.txt
+      41 - Tipos - De 16 a miles de configuraciones.txt
+    Animales (50-55)
+      50 - Animal - Info Dominante vs Energy Dominante.txt
+      51 - Animal - Sleep.txt
+      52 - Animal - Play.txt
+      53 - Animal - Consume.txt
+      54 - Animal - Blast.txt
+      55 - Animal - Conflicto, armonia y cambio con la edad.txt
+    Modalidades y Tipos Sociales (60-61)
+      60 - Modalidad - Modalidades sexuales y polaridad.txt
+      61 - Modalidad - Tipos sociales (numero 1 a 4).txt
+    Metodología de tipado, en profundidad (70-73)
+      70 - Metodologia - Que es y que no es este sistema.txt
+      71 - Metodologia - Tidal waves y crisis periodicas, en detalle.txt
+      72 - Metodologia - Como tipar sin caer en errores comunes.txt
+      73 - Metodologia - Por que la gente se autotipa mal.txt
+    Crecimiento Personal (80-82)
+      80 - Crecimiento - El viaje del heroe y la mentalidad de
+           crecimiento.txt
+      81 - Crecimiento - Crecer y sostener el proceso.txt
+      82 - Crecimiento - Recomendaciones por cuadrante y casos de
+           estudio.txt
+
+  99 - Cierre.txt
+
+(Los números 42-49, 56-59, 62-69, 74-79, 83-98 quedan libres. Los
+nombres de archivo de la Parte 4 son orientativos: al escribir, fusionar
+o dividir según cuánto material real termine aportando cada fuente —
+por ejemplo, "71" ya fusiona el contenido equivalente de las dos fuentes
+OPS, que es casi el mismo; "73" en cambio es mayormente de
+PersonalityTrainer, que lo desarrolla con más detalle que la fuente
+original.)
+
+CAPÍTULO 0 — INTRODUCCIÓN
+------------------------------
+Explica, para un lector que abre este libro sin haber visto ninguna otra
+carpeta del proyecto:
+  - Qué es este libro: una síntesis, en una sola voz, del texto clínico
+    de Jung de 1921 y de cuatro fuentes contemporáneas de tipología
+    popular que —cada una a su manera— retoman y desarrollan ese
+    vocabulario.
+  - Por qué no cita fuentes puntuales ni nombra canales: porque busca
+    leerse como un cuerpo de conocimiento unificado, no como un
+    reportaje sobre quién dijo qué (remitir a "no atribución" arriba).
+  - Que existen dos ramas distintas dentro de ese cuerpo de
+    conocimiento —una organizada en cuatro posiciones fijas, otra en
+    Saviors/Demonios y capas propias (Animales, modalidades, tipos
+    sociales)— y que este libro las integra sin fingir que son
+    idénticas: donde coinciden, se cuentan como una sola cosa; donde no,
+    se dice.
+  - La misma nota de honestidad ya sostenida en todos los libros de este
+    proyecto: qué es de Jung y qué es un desarrollo posterior; qué
+    contenido se excluyó (y de qué rama del material salió ese
+    problema); que ninguna de las cuatro fuentes es un estudio académico
+    validado, aunque una de sus dos ramas se presente a sí misma como
+    más cercana al método científico que el resto.
+  - Cómo está organizado el libro en sus cuatro partes y por qué en ese
+    orden: primero el marco general (necesario para leer el resto sin
+    tropezar con vocabulario nuevo sin definir), después las ocho
+    funciones (el núcleo compartido por las cuatro fuentes), después los
+    perfiles de los 16 tipos (una síntesis por persona completa, no por
+    función suelta, que solo una de las cuatro fuentes permite armar con
+    este nivel de detalle), y por último las capas que dos de las cuatro
+    fuentes agregan y las otras dos no tienen.
+
+PARTE 1 — HISTORIA Y MARCO GENERAL
+-----------------------------------------
+Nueve bloques temáticos (ver lista de archivos arriba), cada uno de
+entre 800 y 1600 palabras —el límite superior sube un poco respecto a la
+versión 1.0 porque varios bloques ahora fusionan material de más de una
+fuente—. Proceso para cada uno:
+
+1. Leer completo el bloque equivalente ya escrito en "Skimmerlit Pure" y
+   en "Libro TypeCastHeroes" (cuando ambas fuentes lo cubran), y escribir
+   de cero un solo texto que interpole ambas lecturas (ver "Cómo
+   escribir cada tramo" más arriba) — sin las marcas de primera persona
+   de la primera ni las citas puntuales de la segunda, y sin que se note
+   cuál frase vino de cuál.
+2. Para los bloques que corresponda (03, 06, 07, 08, 09 en particular),
+   leer también el material equivalente del capítulo de Metodología y
+   Tipos de "Libro ObjectivePersonality" y "Libro PersonalityTrainer", e
+   integrarlo en esa misma reescritura —tomando SOLO el nivel
+   introductorio necesario para que el lector entienda el vocabulario
+   que va a encontrar en las Partes 2 y 4, no el desarrollo técnico
+   completo, que se deja para la Parte 4—.
+3. El capítulo 03 ("Saviors, Demonios y los jumpers") y el capítulo 06
+   ("La polaridad masculina y femenina") son enteramente nuevos respecto
+   a la versión 1.0 de esta pauta: no tienen equivalente en Skimmerlit
+   ni en Type Cast Heroes, así que se escriben desde cero a partir de
+   Objective Personality y PersonalityTrainer únicamente, con el mismo
+   registro de tratado que el resto del libro.
+4. En el capítulo 04 (funciones sombra), aclarar explícitamente la
+   homonimia entre "Demonio" en el sentido de función sombra clásica
+   (Beebe) y "Demonio" en el sentido de Objective Personality (función
+   evitada, sin relación necesaria con el arquetipo del "Demonio" de la
+   pila sombra extendida) — son dos usos distintos de la misma palabra
+   en dos ramas distintas de la tradición, y este libro no los funde en
+   uno solo para no perder precisión.
+
+PARTE 2 — LAS OCHO FUNCIONES
+---------------------------------
+Mismo orden que siempre: Te, Ti (pensamiento), Fe, Fi (sentimiento), Se,
+Si (sensación), Ne, Ni (intuición).
+
+Para cada función, el capítulo integra CUATRO fuentes en vez de una, pero
+trata la función como una pieza aislada: qué es y cómo se vive, no cómo
+encastra con las demás piezas del stack de una persona. El vocabulario de
+Saviors, Demonios, jumpers y Animales —central en la Parte 1 (capítulo
+03) y en la Parte 4— NO se usa dentro de la Parte 2: son formas de
+describir cómo varias funciones se combinan entre sí, y esta parte del
+libro se lee función por función, sin necesitar todavía ese nivel de
+combinación. Ocho encabezados fijos, en este orden:
+
+1. DEFINICIÓN DE LA FUNCIÓN. Un solo párrafo que interpola las cuatro
+   definiciones ya escritas —la de "Skimmerlit Pure"/"Libro
+   TypeCastHeroes" (qué describe el texto original de la tipología, sin
+   el modelo de posiciones) y la de "Libro ObjectivePersonality"/"Libro
+   PersonalityTrainer" (más escueta y funcional)— en una definición
+   nueva: es la misma función descrita con distinto vocabulario, no dos
+   funciones ni dos definiciones yuxtapuestas. Cierra con al menos una
+   escena o ejemplo concreto y cotidiano que muestre la función actuando
+   —de las varias que suelen aparecer en el material de origen para
+   ilustrar justamente esto—, generalizado y sin atribuir a nadie en
+   particular: la definición abstracta sola no alcanza para que alguien
+   sin vocabulario previo de psicología entienda de qué se habla. No
+   sumar acá la comparación con la función opuesta en el mismo eje (eso
+   ya tiene su propio lugar en el punto 4).
+
+2. LA FUNCIÓN EN SUS CUATRO POSICIONES. Eje central del capítulo. Regla
+   de esta versión, con dos partes:
+     - No se nombran los dieciséis tipos por su sigla de cuatro letras
+       (ISTJ, ENFP, etc.): este libro está escrito para alguien que no
+       sabe qué es el MBTI, y las siglas no le dicen nada por sí solas.
+       Son vocabulario propio de la Parte 3 (perfiles de los 16 tipos),
+       donde sí cumplen su función real: nombrar una persona completa.
+     - No se explica cada posición a través de qué otra función la
+       acompaña en el stack ("dominante en quienes combinan esto con tal
+       juicio introvertido", etc.): esa es información sobre
+       combinaciones, y esta parte trata cada función de forma aislada.
+       Alcanza con nombrar la posición (dominante, auxiliar, terciaria,
+       inferior — ya definidas en la Parte 1) y describir, para ESA
+       función en particular, qué significa ahí: cuánto control tiene la
+       persona sobre ella, cuándo madura, cómo se relaciona con la
+       propia identidad, cuánto esfuerzo exige usarla, y cuál es el
+       riesgo de tenerla en esa posición (las cinco dimensiones del
+       capítulo 05 de la Parte 1), fundidas en prosa corrida, sin
+       subtítulos ni etiquetas de una sola palabra para el riesgo.
+   Cuatro párrafos, uno por posición ("Como dominante, ...", "Como
+   auxiliar, ...", "Como terciaria, ...", "Como función poco
+   desarrollada o inferior, ..."), y cada uno necesita, además, al menos
+   una escena o ejemplo puntual y concreto —no solo la descripción
+   abstracta del mecanismo—: el material de origen trae decenas de
+   ejemplos ya hechos (una persona anticipando un problema en un rubro
+   donde lleva años trabajando, alguien armando en minutos siete enfoques
+   distintos para un mismo proyecto, un padre que recién a los cuarenta
+   empieza a interesarse por el sentido de su propia historia, una idea
+   de vida poco convencional que genera ansiedad real en quien la
+   escucha) y hay que usarlos, generalizados y sin atribución, en vez de
+   quedarse solo en la explicación conceptual. Una descripción sin
+   ejemplo no cumple esta sección, sin importar cuán precisa sea la
+   abstracción.
+
+   El párrafo de la posición inferior necesita, además, recoger los
+   extremos que el material de origen documenta para esa posición en
+   particular —varían de función en función, así que no hay una fórmula
+   única para todas—: puede ser un rango de amplitud recortado (ni
+   picos ni caídas tan marcados como en otras posiciones, o lo
+   contrario: nada de término medio, o silencio casi total la mayor
+   parte del tiempo y una irrupción desproporcionada bajo mucha presión).
+   Cuando el material describe ambos polos para esa función, mencionar
+   los dos; cuando documenta solo uno, no inventar el que falta.
+
+3. POLARIDAD MASCULINA Y FEMENINA. Un párrafo breve sobre esta función en
+   sí misma —más confiada o más insegura, mejor o peor memoria según su
+   variante, etc.— remitiendo al capítulo 06 de la Parte 1 para la
+   explicación general del concepto. Cuando el material no tenga
+   contenido específico para esta función en particular (le pasó a Ne:
+   no es una de las dos funciones que fijan el tipo sexual), decirlo en
+   la misma frase en vez de omitir la sección o inventar contenido para
+   llenarla.
+
+4. EQUILIBRIO CON SU CONTRAPARTE. Dos párrafos.
+     - El primero da la comparación directa que el modelo estándar
+       desarrolla con la función que más se le confunde o con la que más
+       material comparativo trae el material de origen (no
+       necesariamente la misma función en las ocho funciones: para Te es
+       Ti, para Fe en cambio es Te, y así según lo que cada función
+       traiga mejor documentado): en qué se parecen, en qué se
+       diferencian, y por qué se confunden con facilidad. Cuando el
+       material de origen trae un ejemplo concreto para diferenciar
+       ambas funciones (una escena, una situación cotidiana), sumarlo
+       generalizado en vez de dejar la comparación solo en el plano
+       abstracto.
+     - El segundo contrasta la función con su respectiva inferior: la
+       pareja fija que resulta de invertir a la vez la actitud
+       (extravertido/introvertido) y el tipo de función (pensamiento con
+       sentimiento, sensación con intuición) — Te↔Fi, Ti↔Fe, Se↔Ni,
+       Si↔Ne (y en el sentido inverso, Fi↔Te, Fe↔Ti, Ni↔Se, Ne↔Si). Esta
+       pareja no varía según qué tan rico sea el material comparativo de
+       cada fuente: es la misma relación estructural para las ocho
+       funciones, ya introducida como concepto general en la Parte 1.
+       Este párrafo describe qué significa, en términos prácticos y con
+       al menos un ejemplo concreto, que la función más ajena a esta —la
+       que casi no se usa cuando esta otra domina— sea justamente esa y
+       no cualquier otra: qué cuesta reconocer o valorar de esa función
+       inferior, y qué pasa cuando finalmente se desarrolla un poco.
+
+5. ALCANCE DE ESTA DESCRIPCIÓN. Un párrafo que valora, fuente por fuente
+   del modelo estándar (sin nombrar cuál es cuál, alcanza con "en una de
+   las fuentes..." / "en otra..."), qué tan sólido queda cada tramo del
+   capítulo: qué posiciones quedaron con poco respaldo en cualquiera de
+   las dos.
+
+6. MODIFICACIÓN. Sección nueva. El retrato clínico original de este tipo
+   psicológico, escrito hace más de un siglo, seguía una estructura fija
+   de seis partes (sin nombrar esa fuente por su nombre propio, igual que
+   en el resto de la Parte 2, pero manteniendo su organización interna
+   como esqueleto de esta sección): hacia dónde orienta su atención esta
+   función; qué rasgos de carácter y qué forma de vida práctica genera en
+   quien la tiene desarrollada; cómo se relaciona con los demás, en las
+   dos direcciones (cómo ve esta función a otras personas, y cómo es
+   vista por ellas); qué conexión tiene con lo no consciente o lo
+   heredado; qué desequilibrio o patología aparece cuando se vuelve
+   unilateral; y qué salida o integración es posible. Esta sección toma
+   esa misma estructura de seis partes y la actualiza con todo lo que las
+   cuatro fuentes de este libro aportan, sin repetir lo ya dicho en el
+   resto del capítulo: el objetivo no es resumir de nuevo la función, es
+   señalar específicamente en qué se sostiene ese retrato original, en
+   qué se corrige o se suaviza (por ejemplo, un juicio moral de época
+   sobre el carácter de este tipo, o una diferencia de género que hoy no
+   se sostendría), y en qué se extiende con algo que el material clínico
+   original no podía tener (mecanismos concretos, mucho más numerosos y
+   accionables, sobre cómo se ve esto en la práctica). Cuando el material
+   moderno no tenga nada que agregar a alguna de las seis partes —el caso
+   más frecuente es la conexión con lo no consciente o heredado, un tema
+   que ninguna de las cuatro fuentes modernas retoma en profundidad—,
+   decirlo así en vez de forzar contenido donde no lo hay: la sección no
+   necesita seis párrafos completos si dos o tres bastan, siempre que cubra
+   con honestidad qué se sostiene, qué se corrige y qué se queda sin
+   actualizar. Tres o cuatro párrafos alcanzan en la práctica.
+
+7. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE. Una imagen central
+   propia, no tomada tal cual de "Skimmerlit Pure" ni de "Libro
+   TypeCastHeroes": puede partir de la misma idea de fondo que cualquiera
+   de las dos ya usó (una puerta, una raíz, un cauce), pero desarrollada
+   con metáfora e imágenes nuevas, para que el capítulo no se lea como el
+   original con un par de frases cambiadas. Solo se escribe para la
+   posición dominante, igual que siempre.
+
+8. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE. Tres bloques fijos
+   —PROBLEMAS TÍPICOS, RELACIONES, AUTOPERCEPCIÓN—, escritos de cero a
+   partir de lo que el modelo estándar describe para esa posición
+   dominante, con el mismo criterio de interpolación que el resto del
+   capítulo: no partir de un bloque ya escrito en otra fuente y
+   ajustarlo, sino redactar los tres bloques desde la comprensión general
+   de cómo se vive esa función al mando.
+
+QUÉ PASA CON EL CONTENIDO DE OBJECTIVE PERSONALITY Y PERSONALITYTRAINER
+EN LA PARTE 2: no se pierde, se posterga. El vocabulario de Saviors,
+Demonios, la polaridad masculina/femenina y los Animales sigue viniendo
+de esas dos fuentes, pero su desarrollo completo por función (qué
+función es Savior de quién, cómo se combina con cuál otra para formar
+qué Animal) queda para la Parte 1 (marco general del vocabulario) y la
+Parte 4 (desarrollo en profundidad, organizado por categoría, no por
+función suelta). La Parte 2 usa de esas dos fuentes solo lo que describe
+la función en sí misma sin necesitar el resto del vocabulario: su
+definición funcional y su polaridad masculina/femenina.
+
+PARTE 3 — PERFILES DE LOS 16 TIPOS
+------------------------------------------
+Esta parte es enteramente nueva respecto a la versión 1.0 de esta pauta,
+y depende de una sola fuente: Type Cast Heroes es, de las cuatro, la
+única que produjo un documento dedicado a cada uno de los 16 tipos
+completos (no solo a sus funciones por separado). Ninguna de las otras
+tres fuentes tiene un equivalente de este nivel de detalle por tipo, así
+que esta parte no se "completa" con material de las otras tres — se lee
+completo y se reescribe de cero, en la voz de este libro y sin cita, el
+contenido ya escrito en "Libro TypeCastHeroes" (capítulos 20-35),
+aplicando igual el criterio de interpolación de "Cómo escribir cada
+tramo": aunque acá haya una sola fuente de base, no es una transcripción
+con los nombres borrados, es una reescritura genuina desde la
+comprensión del contenido. Al hacerlo, revisar si algún dato de la pila
+de funciones de ese tipo ya cambió de redacción en la Parte 2 de este
+mismo libro y reflejar esa misma actualización acá para no
+contradecirse entre partes; a diferencia de la Parte 2, en esta Parte 3
+sí corresponde nombrar el ángulo Savior/Demonio y la sigla de cuatro
+letras del tipo, porque acá el capítulo describe una persona completa,
+no una función suelta.
+
+Si más adelante alguna otra fuente de este proyecto llega a producir
+perfiles de tipo equivalentes, sumarlos como una segunda capa dentro de
+cada capítulo de esta parte (no como capítulos nuevos separados),
+fusionando con el mismo criterio ya usado en el resto del libro.
+
+PARTE 4 — CAPAS ADICIONALES DE LA TRADICIÓN
+-------------------------------------------------
+Esta parte reúne todo el contenido de Objective Personality y
+PersonalityTrainer que NO se reduce a una sola función ni a un tipo
+puntual: Tipos (estructura ampliada), Animales, Modalidades y Tipos
+Sociales, Metodología de tipado en profundidad, y Crecimiento Personal.
+Ninguna de estas cinco categorías tiene equivalente en Skimmerlit ni en
+Type Cast Heroes, así que esta parte tampoco se "completa" con esas dos
+fuentes — es, en ese sentido, el espejo de la Parte 3.
+
+Para cada capítulo, el proceso es leer completos los documentos
+equivalentes ya escritos en "Libro ObjectivePersonality" y en "Libro
+PersonalityTrainer" (cuando ambos lo cubran, que es el caso más
+frecuente por compartir la misma base) y escribir un solo texto nuevo
+que interpole ambas lecturas, sin atribución, aplicando la misma
+calibración ya descrita arriba para las ideas que solo aparecen en una
+de las dos (en particular, marcar como teoría personal no confirmada las
+dos ideas que PersonalityTrainer agrega sin respaldo del sistema
+original: el orden ideal de animales según la edad, y la hipótesis
+sobre cuál modalidad sexual sería la más rara).
+
+Sub-secciones y su fuente principal:
+  - Tipos, estructura ampliada: fusiona "Tipos/" de ambas fuentes
+    (jumpers, self above tribe/tribe above self, doble decisor/doble
+    observador, recolectar vs. organizar, la multiplicación de
+    configuraciones — Objective Personality llega a 512, PersonalityTrainer
+    a 2.048 al sumar una capa más de tipos sociales; usar la cifra mayor
+    como la más actualizada y aclarar de dónde sale la diferencia sin
+    nombrar la fuente).
+  - Animales: fusiona los cinco documentos de Objective Personality con
+    los seis de PersonalityTrainer — el sexto documento de
+    PersonalityTrainer (conflicto/armonía entre stacks y cambio con la
+    edad) no tiene equivalente en Objective Personality, así que ese
+    capítulo se basa en una sola fuente y debe decirlo en su propia
+    sección de límites.
+  - Modalidades y Tipos Sociales: fusiona los dos documentos de cada
+    fuente — PersonalityTrainer desarrolla los cuatro tipos sociales con
+    mucho más detalle (un video propio por tipo) que el material
+    equivalente de Objective Personality; usar ese desarrollo más rico
+    como base y sumar lo que Objective Personality aporte de más.
+  - Metodología de tipado en profundidad: fusiona los cuatro o cinco
+    documentos de "Conceptos y Metodologia" de Objective Personality con
+    los dos de "Metodologia de Tipado" de PersonalityTrainer — dividir en
+    varios capítulos si el volumen combinado lo justifica (ver números
+    de archivo sugeridos arriba), fusionar en menos si al escribir se ve
+    que se solapan demasiado.
+  - Crecimiento Personal: fusiona los dos documentos de Objective
+    Personality (la categoría con más material crudo de esa fuente) con
+    el único documento, mucho más breve, de PersonalityTrainer — no
+    forzar una extensión pareja entre los tres capítulos resultantes
+    solo por estar en la misma parte del libro.
+
+TONO Y ESTILO
+-------------
+- Español neutro, directo — el mismo registro de siempre en este
+  proyecto.
+- Tono de tratado: afirmativo pero no dogmático, calibrado con matices
+  en la propia frase (ver arriba), nunca con citas ni nombres propios de
+  fuente fuera del bloque de historia.
+- Sin emojis. Sin relleno motivacional vacío.
+- Se mantiene, sin excepción, la política de no reproducir contenido
+  deshumanizante ni manipulación operativa.
+- Escrito para alguien sin formación previa en psicología ni en
+  tipología: cualquier término técnico que no sea una de las ocho
+  funciones ya definidas en capítulos anteriores del libro (percepción/
+  juicio, introvertido/extravertido, Savior/Demonio, jumper, Animal,
+  etc.) se explica en la misma frase donde aparece por primera vez en
+  cada capítulo, en vez de asumir que el lector ya lo trae de afuera. Una
+  frase abstracta y correcta no reemplaza una explicación entendible: si
+  una oración necesita leerse dos veces para entenderse, se reescribe más
+  simple o se le suma un ejemplo, no se deja como está porque es precisa.
+- Cada mecanismo importante se ilustra con al menos un ejemplo concreto,
+  cotidiano y generalizado (nunca atribuido a una fuente puntual) antes o
+  después de explicarlo en abstracto — el material de origen es rico en
+  ejemplos ya hechos para esto; no hay que inventarlos de cero, hay que
+  encontrarlos, generalizarlos y usarlos.
+
+QUÉ NO HACER
+------------
+- No nombrar a Jung, a ninguna de las cuatro fuentes, a ningún canal, ni
+  usar números de párrafo entre corchetes, fuera del bloque de historia
+  del modelo.
+- No forzar una equivalencia exacta entre el modelo de cuatro posiciones
+  y el de Saviors/Demonios donde no la hay (el caso "jumper" en
+  particular): señalar la diferencia, no maquillarla.
+- No fundir en una sola cosa los dos sentidos distintos de "Demonio"
+  (función sombra clásica vs. función evitada de Objective Personality)
+  sin aclarar la homonimia.
+- No perder la calibración honesta solo porque desaparecieron las citas:
+  seguir marcando en la propia prosa qué es más sólido y qué es más
+  especulativo, y qué es teoría personal de una sola fuente sin
+  confirmación del resto de esa misma tradición.
+- No reintroducir, con el pretexto de "ya no citamos fuentes", ningún
+  contenido excluido en cualquiera de los cuatro libros de origen o en
+  sus respectivos "apuntes".
+- No inventar contenido nuevo que no esté ya respaldado, en alguna
+  medida, por al menos uno de los cuatro libros de origen.
+- No completar la Parte 3 o la Parte 4 con material de las fuentes que
+  no las cubren: ambas partes dependen, por diseño, de menos de las
+  cuatro fuentes, y eso debe quedar dicho en sus respectivas
+  introducciones de parte, no disimulado.
+- No nombrar siglas de tipo de cuatro letras (ISTJ, ENFP, etc.) dentro
+  de la Parte 2: describir cada posición por su combinación de
+  funciones o por cuántos de los dieciséis perfiles la ocupan, nunca por
+  sigla — esas siglas son vocabulario propio de la Parte 3.
+- No copiar párrafos de los libros de origen con cambios cosméticos
+  (sacar el nombre del canal, cambiar una palabra suelta): cada tramo
+  tiene que ser una reescritura genuina desde la comprensión del
+  contenido, no un collage con las costuras limadas (ver "Cómo escribir
+  cada tramo: interpolar, no pegar").
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-11: versión 1.0. Nace como reescritura sin atribución del
+  entonces único libro del proyecto ("Libro Skimmerlit"), con la
+  estructura de dos partes (Conceptos, Funciones) y la nota explícita de
+  que el objetivo de largo plazo era integrar más fuentes cuando
+  existieran.
+- 2026-09-17 (primera pasada): versión 2.0. Reescritura completa de la
+  pauta para reflejar que ya existen cuatro fuentes procesadas hasta el
+  libro dedicado (Skimmerlit —vía "Skimmerlit Pure" en vez de "Libro
+  Skimmerlit", por su síntesis más directa—, Type Cast Heroes, Objective
+  Personality, PersonalityTrainer). Pasa de una estructura de dos partes
+  a una de cuatro (se agregan Parte 3, perfiles de los 16 tipos, y Parte
+  4, capas adicionales de la tradición sin equivalente en el modelo
+  estándar), y define cómo integrar el vocabulario de Saviors/Demonios y
+  el modelo de cuatro posiciones sin forzar una equivalencia que el
+  propio material no sostiene en los casos "jumper".
+- 2026-09-17 (segunda pasada, mismo día): se agrega la sección "Cómo
+  escribir cada tramo: interpolar, no pegar" y se revisa el lenguaje de
+  proceso de las cuatro partes (que hablaba de "fusionar" o "copiar"
+  documentos) para dejar explícito que el método es leer todo el
+  material relevante y escribir de cero una síntesis propia — como
+  alguien que ya leyó todo y lo está ordenando —, no pegar fragmentos ya
+  redactados con las citas quitadas. Contenido de este libro: todavía no
+  reescrito bajo esta pauta (ver "_progreso.txt" si existe, o el listado
+  de archivos de esta carpeta, para el estado real capítulo por
+  capítulo).
+- 2026-09-17 (tercera pasada, mismo día): se reescribe la sección "PARTE
+  2 — LAS OCHO FUNCIONES" para que describa la estructura que en la
+  práctica se usó al escribir Te, Ti, Fe, Fi, Se, Si y Ne —ocho
+  párrafos/secciones en prosa corrida por función, con las cinco
+  dimensiones de cada posición fundidas en un párrafo en vez de
+  desglosadas en una lista, y sin etiquetas de una sola palabra para el
+  riesgo de cada posición— en vez del formato de lista por dimensión que
+  planteaba la versión anterior de esta misma sección y que nunca se
+  usó al escribir. Se corrige además "16 - Funcion - Ne.txt", que sí
+  había introducido dos etiquetas de riesgo ("la unilateralidad", "la
+  sobrecompensación ingenua") ausentes en los seis capítulos anteriores,
+  para que las cuatro posiciones queden parejas entre sí.
+- 2026-09-17 (cuarta pasada, mismo día): se agrega la regla de no
+  nombrar siglas de tipo de cuatro letras dentro de la Parte 2 —el libro
+  está pensado para alguien sin conocimiento previo de MBTI, y esas
+  siglas no aportan nada que la propia combinación de funciones no diga
+  ya, mientras que sí exigen un vocabulario externo al lector—; las
+  siglas quedan reservadas a la Parte 3, donde nombran personas
+  completas. Se corrige "16 - Funcion - Ne.txt" para aplicar esta regla
+  de inmediato; los otros seis capítulos ya escritos de la Parte 2 (Te,
+  Ti, Fe, Fi, Se, Si) todavía tienen siglas de tipo y quedan pendientes
+  de la misma corrección.
+- 2026-09-17 (quinta pasada, mismo día): se suma a la Parte 2 la
+  exigencia de accesibilidad y ejemplos concretos: cada término técnico
+  nuevo se explica en la misma frase donde aparece, y cada mecanismo
+  importante —definición, los cuatro párrafos de posición, la
+  comparación de equilibrio— necesita al menos un ejemplo puntual y
+  generalizado, tomado del material de origen (que trae muchos) en vez
+  de quedarse solo en la descripción abstracta. Se corrige
+  "16 - Funcion - Ne.txt" para cumplir esta regla; los otros seis
+  capítulos ya escritos quedan pendientes de la misma revisión.
+- 2026-09-17 (sexta pasada, mismo día): cambio de fondo en la Parte 2 —
+  deja de nombrarse el vocabulario de Saviors, Demonios, jumpers y
+  Animales dentro de los capítulos de función, y deja de explicarse cada
+  posición a través de qué otra función la acompaña en el stack de una
+  persona. La Parte 2 pasa a tratar cada función de forma aislada (qué
+  es, cómo se vive en cada una de sus cuatro posiciones, con ejemplos
+  concretos), y ese vocabulario de combinación entre funciones queda
+  reservado a la Parte 1 (marco general) y la Parte 4 (desarrollo en
+  profundidad). La estructura de ocho encabezados pasa a ser de siete:
+  se elimina "Los animales que forma" como sección propia de cada
+  función (su contenido, íntegro, sigue viviendo en la Parte 4) y
+  "Equilibrio con su contraparte" pasa de dos párrafos a uno solo (queda
+  la comparación del modelo estándar; se retira el eje de equilibrio
+  propio de Saviors/Demonios). Se corrige "16 - Funcion - Ne.txt" para
+  aplicar este cambio; los otros seis capítulos ya escritos quedan
+  pendientes de la misma revisión.
+- 2026-09-19 (séptima pasada): se agrega una octava sección fija a la
+  Parte 2, "MODIFICACIÓN", ubicada entre "Alcance de esta descripción" y
+  la narración poética. Toma la estructura de seis partes del retrato
+  clínico original de cada tipo psicológico (orientación, rasgos de
+  carácter y forma de vida, relación con otros en las dos direcciones,
+  conexión con lo no consciente o heredado, desequilibrio o patología, y
+  camino de salida) y la usa como esqueleto para señalar, con lo que
+  aportan las cuatro fuentes de este proyecto, qué de ese retrato
+  original se sostiene, qué se corrige o se suaviza (juicios de época,
+  diferencias de género ya superadas) y qué se extiende con mecanismos
+  concretos que el material clínico original no tenía — sin nombrar esa
+  fuente por su nombre propio, igual que el resto de la Parte 2. Se
+  corrige "16 - Funcion - Ne.txt" para sumar esta sección; los otros seis
+  capítulos ya escritos quedan pendientes de la misma revisión.
+- 2026-09-21 (octava pasada): la sección "EQUILIBRIO CON SU CONTRAPARTE"
+  de la Parte 2 pasa a tener dos párrafos otra vez: el primero, sin
+  cambios, es la comparación directa con la función que el material de
+  origen desarrolla mejor; el segundo es nuevo y contrasta la función
+  con su respectiva función inferior (la pareja fija que invierte a la
+  vez actitud y tipo de función: Te↔Fi, Ti↔Fe, Se↔Ni, Si↔Ne — para Ne es
+  Si), con al menos un ejemplo concreto de qué implica que esa sea la
+  función casi inaccesible cuando esta otra domina. A diferencia del eje
+  de equilibrio de Saviors/Demonios retirado en la sexta pasada, esta
+  pareja es un concepto clásico ya introducido en la Parte 1, no
+  vocabulario de esa rama, así que no reintroduce lo que se sacó
+  entonces. Se corrige "16 - Funcion - Ne.txt" para sumar este segundo
+  párrafo; los otros seis capítulos ya escritos quedan pendientes de la
+  misma revisión.
+- 2026-09-21 (novena pasada): se agrega, dentro del párrafo de la
+  posición inferior en "LA FUNCIÓN EN SUS CUATRO POSICIONES" (Parte 2),
+  la exigencia de recoger los extremos que el material de origen
+  documenta específicamente para esa posición (rango de amplitud
+  recortado, o silencio casi total con una irrupción desproporcionada
+  bajo presión, según lo que cada función traiga documentado) — sin
+  forzar una fórmula única para las ocho funciones ni inventar un polo
+  que el material no describe. Se corrige "16 - Funcion - Ne.txt" para
+  sumar esto; los otros seis capítulos ya escritos (incluido
+  "15 - Funcion - Si.txt") quedan pendientes de la misma revisión.

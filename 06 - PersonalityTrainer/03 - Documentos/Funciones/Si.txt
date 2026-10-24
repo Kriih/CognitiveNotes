@@ -1,0 +1,107 @@
+Si (SENSACIÓN INTROVERTIDA) — PERSONALITY TRAINER
+Basado en "Apuntes Si - PersonalityTrainer.txt" y en las entradas
+correspondientes de "Apuntes Animales - PersonalityTrainer.txt".
+==============================================================
+
+1. DEFINICIÓN Y UBICACIÓN EN EL STACK
+-------------------------------------------
+Si es una función perceptiva (Observer): organiza hechos y datos ya
+conocidos, con una secuencia de acción específica para lograr
+resultados, y memoria sensorial (recordar el pasado a partir de
+imágenes, sonidos, tacto u olores). Se usa para planificar los pasos
+concretos necesarios para alcanzar una meta.
+
+Según el "Beginner's Guide" dedicado a esta función, Si es dominante en
+ISTJ e ISFJ; inferior (demonio) en ENFP y ENTP; y queda "del medio",
+relativamente equilibrada (~60/40) con Ne, en INFP, INTP, ESTJ y ESFJ.
+Su definición se repite, con formulaciones casi idénticas, en al menos
+tres videos distintos de la serie "How to Use [Animal]" (ST Sleep, SF
+Blast y SF Sleep), lo que sugiere que es una de las funciones que la
+propia fuente presenta de forma más estable y consistente.
+
+2. LA FUNCIÓN BIEN DESARROLLADA (SAVIOR)
+---------------------------------------------
+Si aparece con más detalle dentro de "ST Sleep" (Si+Ti, típico de ENTP,
+ESFJ, INTP e ISFJ), donde aporta las rutinas concretas que permiten
+"tener una mente y un cuerpo que funcionan": rutinas de ejercicio y
+dieta estrictas y específicas, tiempo de descanso programado con rigor,
+y un presupuesto que nunca se rompe. La fuente ilustra esto con el
+ejemplo de una amiga ENTP que respeta tanto su presupuesto de viajes que
+llegó a dormir al aire libre para poder gastar más en excursiones, y con
+un ESFJ entrevistado que respeta rigurosamente el descanso total los
+fines de semana y en vacaciones largas pese a trabajar jornadas largas
+entre semana.
+
+También es central en "SF Sleep" (Si+Fi, típico de ENFP, ESTJ, ISTJ e
+INFP), donde su aporte es el "checklist Si-Fi" de seis preguntas para
+cuando alguien se siente mal (ejercicio, hacer algo por uno mismo,
+hacer algo por otros, expresar emociones retenidas, gratitud, e
+intencionalidad vs. "adormecerse"), y las rutinas de salud física y
+mental que Kendrick detalla extensamente en su propio testimonio de
+progreso personal (incluyendo un diagnóstico real de apnea del sueño
+corregido con cirugía y CPAP).
+
+3. LA FUNCIÓN DÉBIL (DEMONIO)
+------------------------------------
+El "Beginner's Guide" de Si describe dos riesgos simétricos. Sobre-usar
+Si (en ISFJ e ISTJ) implica comprometerse de inmediato con un camino de
+vida sin antes explorar otras posibilidades con Ne. Sub-usar Si (en
+ENFP y ENTP) puede generar una sensación combinada de desesperanza e
+impotencia: impotencia porque sigue sin haber nada concreto que mostrar
+como logro, desesperanza porque cuanto más se demora en empezar a
+construir, más abrumadora parece la tarea pendiente. La fuente aclara
+que no es demasiado tarde: incluso un poco de Si aplicado con
+constancia puede transformar la vida de alguien en un plazo de dos a
+cinco años. Las recomendaciones concretas incluyen crear una rutina de
+salud, ahorrar para una vivienda propia como forma de "asegurar una
+caja Si" que dé sensación de estabilidad, y comprometerse con una de
+las posibilidades que Ne ya identificó en vez de intentar tenerlas
+todas.
+
+El caso de estudio de John (INFP) ilustra el costo de no desarrollar Si
+en combinación con Te (ST Blast): su mayor dificultad es "producir y
+concretar" —no ha grabado ni publicado su música pese a componerla— y
+Kendrick señala que, aunque su Si está entre sus tres funciones más
+fuertes, el problema real está en la falta de un sistema práctico
+Si-Te que le dé algo concreto que mostrar frente a las críticas de su
+padre.
+
+4. POLARIDAD MASCULINA/FEMENINA
+-------------------------------------
+La versión masculina de Si es más confiada y tiene mejor memoria,
+aunque puede resultar "aburrida"; la femenina es más insegura y
+olvidadiza, pero más flexible en los pasos necesarios para lograr una
+meta.
+
+5. EQUILIBRIO CON SU CONTRAPARTE (Ne)
+--------------------------------------------
+El "Beginner's Guide" de Si señala a Ne como su contraparte de
+equilibrio: usar primero Ne para ver las posibilidades futuras y
+después Si para elegir el camino más práctico y satisfactorio evita
+tanto la rigidez prematura como la parálisis por exceso de opciones.
+Los tipos que, según la fuente, mantienen Si relativamente equilibrada
+(~60/40) con Ne en el medio de su stack son INFP, INTP, ESTJ y ESFJ.
+
+6. LOS ANIMALES QUE FORMA
+--------------------------------
+Si se combina con otras cuatro funciones, una por cuadrante, para
+formar cuatro animales:
+  - Si+Te (cuadrante Delta) = ST Blast: enseñar a la tribu información
+    concreta en pasos, con resultados tangibles.
+  - Si+Fi (cuadrante Delta) = SF Sleep: procesar emociones profundas,
+    rutinas de salud, cuidado de la estética personal.
+  - Si+Fe (cuadrante Alfa) = SF Blast: corregir comportamientos,
+    enseñar buenos modales, dar consejos de imagen.
+  - Si+Ti (cuadrante Alfa) = ST Sleep: rutinas de salud efectivas,
+    identidad ligada a la competencia propia.
+Ver "Animales/Blast.txt" y "Animales/Sleep.txt" para el desarrollo
+completo de cada combinación.
+
+7. LÍMITES
+--------------
+Es una de las funciones mejor respaldadas de toda la fuente: su
+definición aparece de forma consistente en al menos cuatro videos
+distintos ("Beginner's Guide" propio, ST Sleep, SF Blast y SF Sleep),
+sumado al testimonio personal extenso de Kendrick y al caso de estudio
+de John. No se identificó ningún tramo de este documento que dependa de
+una sola fuente sin respaldo cruzado.

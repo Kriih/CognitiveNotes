@@ -1,0 +1,104 @@
+PARTE 3 — LAS OCHO FUNCIONES
+CAPÍTULO 12 — Fe (SENTIMIENTO EXTRAVERTIDO)
+==============================================================
+
+DEFINICIÓN Y UBICACIÓN EN EL STACK
+-----------------------------------------
+Fe es una función de juicio orientada a la tribu: usa las emociones para
+tomar decisiones que no se sienten "personales", mide en un espectro los
+valores del grupo, generalmente sabe qué conducta es socialmente
+aceptable, y conecta emocionalmente con otros miembros de la tribu. Su
+lema informal, tal como lo resume la fuente, es "si te sientes bien,
+funciona" — prioriza la armonía social por sobre la autenticidad
+individual.
+
+Según el "Beginner's Guide" dedicado a esta función, Fe es dominante en
+ESFJ y ENFJ; inferior —demonio— en INTP e ISTP; y queda "del medio",
+relativamente equilibrada (~60/40) con Ti, en INFJ, ISFJ, ENTP y ESTP.
+
+FE COMO SAVIOR
+--------------------
+La combinación más desarrollada de Fe en esta fuente es "SF Play"
+(Se+Fe, típico de INFJ, ENFJ, ISTP y ESTP), un animal extravertido que
+se manifiesta como interacción social tipo "ping-pong": conversación o
+humor de ida y vuelta, fluidez social, capacidad de reflejar el estado
+de ánimo del grupo. La fuente plantea una observación central: quienes
+tienen NT Sleep como función Savior suelen tomarse a sí mismos muy en
+serio, pero eso no garantiza que los demás los tomen en serio a ellos;
+en cambio, quienes desarrollan bien SF Play, aunque su rol público sea
+entretenido o cómico, suelen ser tomados en serio y muy respetados
+socialmente, generando estatus y simpatía —a veces incluso más que
+personas percibidas como muy inteligentes—.
+
+También aparece de forma prominente en "SF Blast" (Si+Fe, típico de
+ENTP e INTP, con posibilidad de patrón "jumper" en ISFJ/ESFJ): ahí Fe es
+la función que enseña valores a la tribu, guía o corrige su
+comportamiento en tiempo real, y le enseña a "verse bien" física o
+socialmente. La fuente ilustra esto con una figura pública del mundo de
+la lucha libre corrigiendo en público un comentario inapropiado, y con
+varias anécdotas personales de Kendrick sobre corregir o guiar el
+comportamiento de amigos de forma cuidadosa.
+
+FE COMO DEMONIO
+----------------------
+El "Beginner's Guide" de Fe advierte sobre el riesgo de sobre-usarla en
+ESFJ y ENFJ: si solo comparten cosas emocionales o sociales sin mostrar
+su trabajo o sus verdades internas, la tribu puede empezar a percibirlos
+como poco competentes o poco inteligentes, dañando su autoestima —dado
+que la identidad de un ESFJ suele estar ligada a sentirse competente, y
+la de un ENFJ a sentirse inteligente o capaz de resolver problemas—. La
+solución es desarrollar conscientemente su Ti, construir habilidades
+reales y compartir su trabajo con otros.
+
+En el extremo opuesto, sub-usar Fe en INTP e ISTP tiene un riesgo
+distinto y quizás más citado en esta fuente: al enfocarse tanto en sus
+propios proyectos, apps o creaciones, corren el riesgo real de descuidar
+amistades y familia hasta el punto de ser vistos como malos amigos o
+familiares. La recomendación es programar deliberadamente tiempo para
+compartir experiencias con la tribu usando Fe, sin necesidad de que ese
+tiempo social sirva para "demostrar" su valor mediante Ti.
+
+POLARIDAD MASCULINA/FEMENINA
+------------------------------------
+La versión masculina de Fe es más directa y agresiva —resultado, según
+la fuente, de percibir a la tribu como agresiva, aunque paradójicamente
+sea la propia persona la que actúa con agresividad y confianza—. La
+versión femenina es más indirecta y cuidadosa —percibe a la tribu como
+frágil y evita herir sentimientos ajenos—, y tiende a "ir con la
+corriente" con más facilidad.
+
+EQUILIBRIO CON Ti
+------------------------
+El "Beginner's Guide" de Fe señala a Ti como su contraparte de
+equilibrio: Fe conecta emocionalmente con la tribu, pero esta no
+confiará del todo si no se respalda también con verdades y razones
+propias (Ti) — usar ambas funciones en conjunto genera más simpatía y
+más confianza a la vez. Los tipos que, según la fuente, mantienen Fe
+relativamente equilibrada con Ti en el medio de su stack son INTP, ENTP,
+INFJ, ISFJ, ESTP y ESFJ — la lista más larga de "tipos equilibrados"
+entre los ocho capítulos de esta parte.
+
+LOS ANIMALES QUE FORMA
+-----------------------------
+Fe se combina con otras cuatro funciones, una por cuadrante: con Se
+forma SF Play (interacción social de ida y vuelta, reunir lo que está de
+moda, reflejar el ánimo del grupo); con Ni forma NF Blast (enseñar
+información abstracta cargada de valor emocional para motivar a la
+tribu); con Ne forma NF Play (interacción de ida y vuelta sobre
+emociones y valores abstractos, "trampas emocionales" divertidas); con
+Si forma SF Blast (enseñar comportamiento y modales correctos, consejos
+de imagen o decoración). La combinación NF Play merece una nota
+especial: el único video de esta fuente dedicado exclusivamente a ella
+es uno de los seis resúmenes "stub" sin contenido real, así que su única
+descripción disponible proviene del propio "Beginner's Guide" de Fe —y,
+en espejo, del de Ne—. Ver Parte 4 para el desarrollo completo de las
+demás combinaciones.
+
+LÍMITES DE ESTE CAPÍTULO
+------------------------------
+El respaldo es sólido para SF Play y SF Blast, cada una con un video
+propio y extenso. NF Blast está bien cubierto desde el lado de Ni. NF
+Play, en cambio, depende casi por completo del "Beginner's Guide" de Fe
+y de Ne, sin un video dedicado que la desarrolle con ejemplos propios —
+es la combinación de Fe peor respaldada de las cuatro, y debe tratarse
+con esa cautela adicional.

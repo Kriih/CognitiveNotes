@@ -1,0 +1,82 @@
+APUNTES Si (Sensación Introvertida) — OBJECTIVE PERSONALITY
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Llanto ritualizado en duelo colectivo como marcador cercano a Fe/Si (comparación tentativa)
+El duelo estructurado de un año descrito en el Antiguo Testamento, con llanto colectivo y participación de la tribu, se compara tentativamente con una actitud cercana a Fe/Si: procesar emociones como parte normal y compartida de la experiencia humana, no como vergüenza individual.
+Fuente: Resumen - CRYING - Do you have a routine - ObjectivePersonality.txt
+Ver también: Apuntes Fe - ObjectivePersonality.txt, Apuntes Crecimiento Personal - ObjectivePersonality.txt
+
+[#2] Intuitivos dominantes tienen sensación (Se/Si) como demonio
+INTJ, INFJ, ENFP, ENTP tienen sensación garantizada como demonio (última posición); ISTJ, ISFJ, ESFP, ESTP tienen sensación garantizada como Savior; la mitad de los IP y la mitad de los EJ no tienen esto garantizado automáticamente por las cuatro letras (patrón alternativo 1ª+3ª).
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt, Apuntes Tipos - ObjectivePersonality.txt
+
+[#3] Sensación demonio: creer entender todo con uno o dos datos sueltos, falla "a escala"
+La persona cree entender de inmediato una situación completa a partir de apenas uno o dos datos ("ya sé lo que está pasando"), lo cual funciona rápido y entretenido cotidianamente pero falla sistemáticamente en campos que exigen precisión factual estricta (policía, fuerzas armadas, programación).
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt
+
+[#4] Ejemplo: entusiasmo por gadgets abstractos, fastidio por su mantenimiento concreto
+Ejemplo de patinetas de una rueda o drones: entusiasmo inmediato con la idea abstracta, pero fastidio ante la necesidad concreta de mantenimiento (reparar, conseguir repuestos, trámites) — contraste con sensación Savior, para quien ese mantenimiento es obvio y natural.
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt
+
+[#5] Si como demonio: las reglas y rutinas sensoriales se sienten como imposición de límites
+Cuando Si está en posición demonio, la persona siente que las reglas y rutinas sensoriales le "imponen límites y control", prefiriendo explorar libremente el concepto abstracto que le interesa.
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+
+[#6] Principio general de funciones demonio: respetar sin necesidad de amar, para no sabotear la dominante
+No se trata de exigir que la persona ame su función sensorial débil, sino que la respete lo suficiente para no descuidarla por completo, porque ese descuido termina saboteando la posibilidad de disfrutar y sostener lo que sí apasiona (la función dominante).
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#7] Si en el ejemplo de negocio: pedir números concretos y organizar la información
+Tras la observación inicial, se procesa reuniéndose con los dueños del negocio y pidiendo números concretos (costos, tiempos, cifras) — momento en que los dueños "empiezan a sudar" al tener que dar cuentas concretas.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+
+[#8] Si en el ejemplo de crear un canal de YouTube: la información se organiza sola
+A medida que se recopila la información de competidores, naturalmente empieza a organizarse sola (por ejemplo, separando en columnas a los competidores grandes de los pequeños), permitiendo entender el panorama en detalle.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+
+[#9] Descripciones de rasgos de carácter para Se/Si en foros son "barro" poco confiable
+(Comparación explícita Se vs Si.) Critica descripciones típicas como "Se: tomador de riesgos, solucionador táctico" y "Si: profundo sentido del deber, confiable" — se sienten ciertas intuitivamente pero se desmoronan al aplicarlas a casos reales (ejemplo: alguien con Si que no es dedicado ni confiable).
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt
+
+[#10] Se y Ne comparten "recolectar"; Si y Ni comparten "organizar"
+Marco metodológico: Si y Ni comparten "organizar", Se y Ne comparten "recolectar"; Se/Si comparten lo concreto, Ne/Ni comparten lo abstracto.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt, Apuntes Ne - ObjectivePersonality.txt, Apuntes Ni - ObjectivePersonality.txt
+
+[#11] El "sabor" de Si: pánico si falta un paso en una receta estructurada
+Ilustración (no definición literal): cocinar por primera vez una receta compleja que exige seguir una lista de pasos sin poder improvisar, generando pánico genuino si falta un paso, porque no hay margen para "adivinar" el resultado.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+
+[#12] Bajo presión, Si dominante se aferra a "el patrón ya conocido, esto siempre pasa así"
+A diferencia de Se dominante, que sale a buscar hechos nuevos bajo presión, Si dominante insiste en que "los hechos puntuales cambian, pero conocemos el patrón" y se aferra a su comprensión ya organizada.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt
+
+[#13] "Reportes sensoriales": Si presenta datos ordenados, como lista pre-pensada, repetida igual meses después
+A diferencia del "disparo de perdigones" desordenado de Se, Si presenta los datos ordenados línea por línea; el mismo relato repetido meses después con los mismos datos en el mismo orden exacto es señal de Si (extraer siempre del mismo "balde" de información ya organizado).
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt
+
+[#14] Si en el checklist: organizar los datos recopilados es indispensable, sea o no la función Savior
+Sin algún tipo de organización de los datos, cualquier proyecto queda condenado a fallar por falta de estructura, independientemente de si Si es la función dominante de la persona.
+Fuente: Resumen - Si - How is the data organized - ObjectivePersonality.txt
+
+[#15] Ejemplo: ordenar referencias online según un criterio subjetivo propio
+Tras juntar entre 5 y 30 referencias de personas que ya hacen lo que uno quiere lograr, esa información se organiza sola una vez que hay volumen suficiente (por ejemplo, ordenando según cuánto dinero ganan o cuánto valor aportan) — el criterio de ordenamiento es enteramente subjetivo y personal, elegido por uno mismo, que es donde entra el carácter introvertido de Si ("es mi criterio, es introvertido para mí").
+Fuente: Resumen - Si - How is the data organized - ObjectivePersonality.txt
+
+[#16] Es sorprendentemente común saltarse el paso de organización activa
+Juntar información y nunca sentarse a mirarla en detalle, categorizarla y sacar conclusiones organizadas de ella es un error común y generalizable.
+Fuente: Resumen - Si - How is the data organized - ObjectivePersonality.txt
+
+[#17] Límite de Si dentro del proceso: organiza pero no examina relaciones futuras entre los datos
+Una vez organizada la información en categorías claras, todavía falta examinar cómo esos datos se relacionan entre sí y qué dinámicas emergen — eso corresponde ya al territorio de Ne.
+Fuente: Resumen - Si - How is the data organized - ObjectivePersonality.txt
+Ver también: Apuntes Ne - ObjectivePersonality.txt

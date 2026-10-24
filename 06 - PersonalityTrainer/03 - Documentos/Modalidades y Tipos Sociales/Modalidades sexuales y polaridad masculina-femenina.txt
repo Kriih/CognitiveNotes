@@ -1,0 +1,115 @@
+MODALIDADES SEXUALES Y POLARIDAD MASCULINA-FEMENINA — PERSONALITY TRAINER
+Basado en "Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt"
+(entradas del video "Sexual Modalities Explained For Beginners" y de la
+sección de polaridad de los ocho "Beginner's Guide" de función) y en
+"What is ACTUALLY the RAREST Personality Type".
+==============================================================
+
+ACLARACIÓN DE ENTRADA
+--------------------------
+Como en el resto del sistema Objective Personality del que esta fuente
+forma parte, "masculino" y "femenino" en este contexto NO se refieren al
+género de la persona: son polaridades de cada función cognitiva
+individual, presentes en cualquier persona sin importar cómo se
+identifique.
+
+DE 16 A 2.048 CONFIGURACIONES
+-----------------------------------
+Antes de entrar en el detalle de las modalidades, la fuente ubica esta
+capa dentro de la multiplicación general de variantes del sistema: a
+partir de los 16 tipos originales de Myers-Briggs, cada uno tiene 128
+variaciones posibles considerando el patrón "jumper", el stack
+específico de animales, y los 4 tipos sociales (ver "Tipos/" y
+"Modalidades y Tipos Sociales/Tipos sociales (numero 1 a 4).txt"); al
+sumar las 4 modalidades sexuales, el total llega a 2.048 configuraciones
+distintas dentro del sistema.
+
+LAS CUATRO MODALIDADES SEXUALES
+--------------------------------------
+Se definen por la combinación de polaridad masculina/femenina entre la
+función sensorial (Si/Se) de la persona y su función "tribal" (Te/Fe):
+
+  - Audio-Kinestésico: sensorial masculina + tribal femenina.
+    Aprendizaje auditivo, memoria por canales de audio.
+  - Kinestésico-Audio: sensorial masculina + tribal masculina.
+    Aprendizaje por movimiento y actividad física, memoria ligada al
+    peso, el tacto y el movimiento.
+  - Visual-Gustativo/olfativo: sensorial femenina + tribal masculina.
+    Aprendizaje visual, memoria por visualización.
+  - Gustativo/olfativo-Visual: sensorial femenina + tribal femenina.
+    Aprendizaje por olfato y gusto, memorias y emociones asociadas a
+    olores.
+
+EL EFECTO EN CADENA DE LA POLARIDAD
+------------------------------------------
+La polaridad de una función determina automáticamente la de otras dos:
+si la función sensorial es masculina, la intuitiva correspondiente se
+vuelve femenina (y viceversa); si la función "tribal" (Te/Fe) es
+masculina, la de identidad correspondiente (Ti/Fi) se vuelve femenina (y
+viceversa). En general, una función masculina es más confiada, con mejor
+memoria, más contundente y más rígida; una femenina es más insegura,
+olvidadiza y flexible — con una precisión adicional para las funciones
+tribales y de identidad: la versión masculina se percibe como
+amenazante, la femenina como no amenazante.
+
+CÓMO SE EXPRESA ESTA POLARIDAD SEGÚN LA FUNCIÓN
+-------------------------------------------------------
+Cada uno de los ocho documentos de "Funciones/" desarrolla, en su
+sección 4, cómo se manifiesta esta polaridad en esa función particular
+(remitir ahí para el detalle función por función). A nivel general, el
+video dedicado explica el patrón para las funciones de juicio/identidad
+con más detalle: alguien con Ti/Fi femenina puede sentirse vulnerable
+internamente pero actuar de forma agresiva hacia la tribu con su Te/Fe
+masculina (por percibir erróneamente que la tribu lo ataca primero), y
+suele sufrir más crisis de identidad al no lograr fijar con claridad
+quién es — aunque también puede aprovechar esa flexibilidad adoptando
+distintos roles o identidades según la etapa de su vida. En cambio,
+alguien con Ti/Fi masculina es más argumentativo o más rígido con sus
+propios valores (llegando a rebelarse activamente contra normas
+sociales que no le resuenan), pero suele tener más estabilidad interna y
+menos crisis de identidad, salvo que su función de identidad esté en
+última posición del stack (como en los tipos EJ). De forma simétrica,
+quienes tienen Te/Fe femenina son más flexibles y sumisos ante la tribu;
+quienes la tienen masculina son más agresivos imponiendo lo que
+"funciona" o lo socialmente correcto, lo cual puede sentirse invasivo
+para quienes tienen Ti o Fi introvertidas.
+
+Un ejemplo aplicado que da la fuente para mostrar por qué esta capa
+importa y por qué no conviene fiarse de estereotipos simples de
+Myers-Briggs: un ENTJ con tipo social "1" y polaridad doblemente
+masculina encajaría con el estereotipo popular del "CEO déspota",
+mientras que un ENTJ con tipo social "4" y polaridad doblemente
+femenina se muestra amigable y sociable en la superficie — pero ambos
+siguen siendo ENTJ con Fi en última posición, compartiendo el mismo
+problema de fondo de identidad y dificultad relacional, aunque se
+expresen de forma muy distinta hacia afuera.
+
+CUÁL MODALIDAD ES LA "MÁS RARA" (TEORÍA PERSONAL, NO CONFIRMADA)
+-------------------------------------------------------------------------
+En un video posterior sobre qué tipo es realmente el más raro, Kendrick
+plantea que la verdadera rareza del sistema no está en el tipo de cuatro
+letras (los 16 tipos de Myers-Briggs están, según los datos del equipo
+de OPS, distribuidos de forma relativamente pareja en la población),
+sino en las cuatro modalidades sexuales. Según esos mismos datos, la
+modalidad más común sería la doblemente femenina (menos conflictiva con
+la tribu por su mayor flexibilidad), seguida de Audio/MF. Kendrick
+plantea, EXPLÍCITAMENTE como teoría propia no confirmada oficialmente
+por el equipo de OPS, que la modalidad más rara sería Visual/FM: al
+combinar una función sensorial femenina (más insegura, menos "fuerte"
+físicamente en general) con una función tribal masculina (más agresiva y
+confrontativa), generaría más conflictos con el entorno sin
+necesariamente la contextura física para sostenerlos, a diferencia del
+tipo doblemente masculino (Kinestésico), que sí suele tener un físico
+más robusto para respaldar su propia agresividad. Insiste en que, aunque
+alguien resulte tener esta modalidad efectivamente rara, no debería
+usarla como fuente de autoestima: el verdadero camino de crecimiento
+sigue siendo desarrollar la propia cuarta función y animal.
+
+LÍMITES
+-----------
+El desarrollo técnico de las cuatro modalidades depende de un único
+video dedicado, sin una segunda fuente independiente dentro de esta
+misma serie que lo confirme o lo amplíe (a diferencia de OPS, donde este
+tema tiene además un PDF traducido de referencia). La teoría sobre cuál
+modalidad es la más rara es, por diseño, una especulación personal de
+Kendrick — se marca así en el propio video y se mantiene esa marca acá.

@@ -1,0 +1,42 @@
+APUNTES Fi (Sentimiento Introvertido) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Fi definida en el contexto de "SF Sleep"
+"Fi como función de identidad, decisor interno, que prioriza lo que importa para uno mismo, detecta inconsistencias de comportamiento ajeno (cuándo alguien actúa distinto a su patrón normal) y se agota ante personas poco auténticas, priorizando valores personales por sobre los valores que impone la tribu."
+Fuente: Resumen - ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last - PersonalityTrainer.txt
+
+[#2] Ejemplo de valores personales propios de Kendrick como ilustración de Fi
+Comparte sus propios valores personales —crecimiento, autenticidad, honestidad y coraje— como ejemplo concreto de lo que Fi prioriza.
+Fuente: Resumen - ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last - PersonalityTrainer.txt
+
+[#3] Fi definida en el contexto de "SF Consume"
+"Fi (función de identidad, decisor interno, prioriza lo que importa a uno mismo, detecta inconsistencias de comportamiento ajeno —le molesta profundamente ver a alguien comportarse de forma distinta según el contexto, porque valora mucho la autenticidad—, prioriza valores personales por sobre los de la tribu)."
+Fuente: Resumen - INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last - PersonalityTrainer.txt
+
+[#4] Fi definida en el contexto de "NF Sleep"
+"Fi (identidad, decisor interno, prioriza lo que más importa a uno mismo, detecta inconsistencias de comportamiento ajeno, prioriza valores personales por sobre los de la tribu aunque pueda ver el espectro completo de valores del grupo)."
+Fuente: Resumen - INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep - PersonalityTrainer.txt
+
+[#5] Fi: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en INFP e ISFP; inferior (demonio) en ENTJ y ESTJ; función "del medio" en ENFP, INTJ, ISTJ y ESFP. Definida como función de juicio (decisor) usada para tomar decisiones emocionales para uno mismo, y para construir un sistema de valores propio que permita mantenerse lo más auténtico posible.
+Fuente: Resumen - Introverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Polaridad masculina/femenina de Fi
+La masculina es más confiada y con mejor memoria emocional, pero tiende a guardar rencor o aferrarse demasiado tiempo a emociones negativas; la femenina es más insegura (con crisis de identidad más frecuentes) y las emociones se activan con más facilidad, pero también se liberan y se olvidan antes de volverse tóxicas.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#7] Comparación Fi/Te: por qué es importante equilibrar Fi con Te
+(Comparación explícita con Te.) Sobre-usar Fi (INFP, ISFP) puede generar rechazo social real, porque la tribu valora el trabajo conjunto y nadie quiere colaborar con alguien percibido como demasiado egoísta para ceder. Sub-usar Fi (ENTJ, ESTJ) puede generar auto-desprecio o resentimiento acumulado por no atender las propias emociones ni cumplir las promesas que uno se hace a sí mismo; sobre-usar Te sin este equilibrio puede resultar abrumador para otros, que a veces solo necesitan ser escuchados.
+Ver también: Apuntes Te - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#8] Tipos que mantienen Fi relativamente equilibrada con Te
+ENFP, INTJ, ISTJ y ESFP mantienen Fi relativamente equilibrada (~60/40) con Te en el medio de su stack, alternando entre honrar lo que valoran personal y emocionalmente (Fi) y ayudar a la tribu a concretar objetivos (Te).
+Fuente: Resumen - Introverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#9] Fi definida en el contexto de "NF Consume"
+"Fi (identidad, decisor interno, prioriza lo que importa a uno mismo, detecta inconsistencias de comportamiento ajeno y se agota con la falta de autenticidad, prioriza valores personales por sobre los de la tribu aunque pueda verlos)."
+Fuente: Resumen - ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last - PersonalityTrainer.txt

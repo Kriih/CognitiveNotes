@@ -1,0 +1,51 @@
+APUNTES Te (Pensamiento Extravertido) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Te definida en el contexto de "NT Play"
+"Te como función orientada a la tribu, que da razones (también impersonales), ejecuta con eficiencia y efectividad en tiempo real para que las cosas funcionen para el grupo, y está orientada a la acción."
+Fuente: Resumen - ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play - PersonalityTrainer.txt
+
+[#2] Te: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en ENTJ y ESTJ; inferior (demonio) en INFP e ISFP; función "del medio" en ENFP, INTJ, ISTJ y ESFP. Definida como función de juicio orientada a que las cosas funcionen para la tribu: se usa para trabajar de forma colaborativa con otros, y ni el trabajo ni las razones se sienten "personales" para quien la tiene.
+Fuente: Resumen - Extroverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#3] Polaridad masculina/femenina de Te
+La masculina es más confiada y agresiva, con mayor probabilidad de ofender a quienes tienen Ti; la femenina es más insegura e indirecta, pero más flexible.
+Ver también: Apuntes Ti - PersonalityTrainer.txt, Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#4] Comparación Te/Fi: por qué es importante equilibrar Te con Fi
+(Comparación explícita con Fi.) Sub-usar Te (INFP, ISFP) genera riesgo real de rechazo social ("tribe hate"), porque la tribu valora el trabajo conjunto y nadie quiere trabajar con alguien percibido como poco dispuesto a ceder por egoísmo. Sobre-usar Te (ENTJ, ESTJ) puede llevar a "olvidarse de uno mismo", acumular resentimiento o incluso odio hacia sí mismo por no atender las propias emociones (Fi); además puede resultar abrumador para la tribu, que a veces no necesita ayuda práctica sino simplemente escuchar los propios sentimientos y valores.
+Ver también: Apuntes Fi - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Tipos que mantienen Te relativamente equilibrada con Fi
+ENFP, INTJ, ISTJ y ESFP mantienen Te relativamente equilibrada (~60/40) con Fi en el medio de su stack, alternando entre valorar lo personal (Fi) y materializar objetivos concretos en el mundo (Te) mientras ayudan a la tribu.
+Fuente: Resumen - Extroverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Te definida en el contexto de "ST Play"
+"Te (función de juicio orientada a la tribu, da razones no personales, prioriza eficiencia y efectividad de ejecución en tiempo real para que las cosas funcionen para el grupo, orientada a la acción)."
+Fuente: Resumen - INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te) - PersonalityTrainer.txt
+
+[#7] Te definida y contrastada con Ti (video dirigido a ISFP e INFP)
+"Te (función de juicio orientada a la tribu, da razones no personales, se enfoca en que las cosas funcionen de manera eficiente para el grupo en tiempo real, orientada a la acción)." Contrasta con Ti: mientras Ti puede ver el espectro de razones posibles pero elige la que funciona para uno mismo, Te elige la que funcionaría mejor para todo el grupo.
+Ver también: Apuntes Ti - PersonalityTrainer.txt
+Fuente: Resumen - ISFP and INFP - How To Use Extroverted Thinking (Te) - PersonalityTrainer.txt
+
+[#8] Recomendación de tipos-modelo para INFP e ISFP con Te débil
+Fijarse en tipos con el mismo stack de funciones pero con Te mejor balanceada: ENFP e INTJ para INFP; ESFP e INTJ para ISFP — estos tipos tienen su eje Fi/Fe relativamente equilibrado en el medio, logrando hacer cosas para sí mismos y para la tribu de forma balanceada.
+Fuente: Resumen - ISFP and INFP - How To Use Extroverted Thinking (Te) - PersonalityTrainer.txt
+
+[#9] La actitud correcta importa más que la teoría para desarrollar Te
+Antes que la teoría, lo que realmente hace falta es la actitud correcta — querer genuinamente ayudar a la tribu, hacerla feliz, servirla — sin esa disposición de fondo, ningún conocimiento teórico sobre Te va a mejorar la vida de la persona ni evitar el rechazo social que tanto temen los INFP/ISFP.
+Fuente: Resumen - ISFP and INFP - How To Use Extroverted Thinking (Te) - PersonalityTrainer.txt
+
+[#10] Consejos prácticos progresivos para practicar Te
+Para principiantes: reservar tiempo para estar con amigos y escuchar genuinamente sus historias (Play), y si surge un problema, ofrecer una solución (Blast). Nivel intermedio: ayudar activamente a los amigos en situaciones concretas (ejemplo: ayudar a alguien a mudarse el día que lo necesita). Aceptar sistemáticamente las invitaciones sociales; aplicar la regla 80/20 (dedicar solo un 20% del propio tiempo a la tribu puede generar el 80% del resultado deseado).
+Fuente: Resumen - ISFP and INFP - How To Use Extroverted Thinking (Te) - PersonalityTrainer.txt
+
+[#11] Advertencia sobre el costo de descuidar Te a largo plazo
+Descuidar sistemáticamente esta función durante mucho tiempo puede llevar al rechazo social extremo —dejar de recibir invitaciones, perder el interés de los demás, quedar aislado—, mientras que dedicar solo un par de horas por semana a estar disponible para los amigos puede marcar una diferencia enorme. Los logros personales, por grandes que sean, no importan demasiado a los demás si la persona ha descuidado por completo sus relaciones cercanas.
+Fuente: Resumen - ISFP and INFP - How To Use Extroverted Thinking (Te) - PersonalityTrainer.txt

@@ -1,0 +1,74 @@
+PARTE 1 — CONCEPTOS
+En qué se diferencia esta fuente de otras ya procesadas
+==============================================================
+
+Este proyecto ya había procesado antes una primera fuente de tipología,
+el canal Skimmerlit, con la que armó un libro propio ("Libro
+Skimmerlit"). Vale la pena cerrar esta Parte 1 explicando, de forma
+concentrada, en qué se parece y en qué se diferencia Type Cast Heroes de
+esa fuente anterior, porque varias de las decisiones que tomamos al
+escribir este libro —qué tan seguido se declara "poco respaldo" para una
+posición, por ejemplo— dependen directamente de estas diferencias.
+
+DE UNA PERSONA A DOS. Skimmerlit es el trabajo de una sola persona, que
+se identifica a sí misma como INTP, compartiendo observaciones
+informales y anecdóticas construidas a partir de lo que notó mirando a
+otros creadores, lo que le contaron sus espectadores, y lo que vivió en
+sus propias relaciones. Type Cast Heroes está llevado por dos
+presentadoras, Jessie y Amanda, con una estructura de contenido mucho
+más planificada desde el inicio.
+
+DE LA ANÉCDOTA SUELTA A LA COBERTURA SISTEMÁTICA. La diferencia más
+importante para cómo se lee este libro es esta: Skimmerlit generó
+observaciones según lo que le iba llamando la atención video a video, lo
+que dejó posiciones enteras —sobre todo auxiliar, terciaria e
+inferior de varias funciones— con muy poco o ningún ejemplo directo.
+Type Cast Heroes, en cambio, dedicó desde el diseño mismo del canal un
+video propio a cada una de las cuatro posiciones de cada una de las ocho
+funciones, cubriendo siempre a los dos tipos que la comparten en esa
+posición. Esto significa que, en los ocho capítulos de función que
+siguen, la cobertura de las cuatro posiciones tiende a ser bastante más
+pareja que en el libro basado en Skimmerlit —no hay, en este libro,
+posiciones con "cero ejemplos" por simple ausencia de contenido sobre el
+tema—.
+
+UN MÉTODO PROPIO DECLARADO, FRENTE A LA AUSENCIA DE UNO. Skimmerlit
+declara explícitamente su propio estándar de honestidad, la "regla de
+tres": no tratar un patrón como válido hasta que se repite en al menos
+tres casos independientes. Type Cast Heroes no declara un umbral
+equivalente. Este libro, para esta fuente, aplica en su lugar el
+criterio que ya explicamos en la introducción: presentar con más
+confianza lo que coincide entre varios videos independientes del propio
+canal, y marcar como observación puntual lo que aparece en uno solo.
+
+SIN CONTENIDO QUE HUBO QUE EXCLUIR. En el trabajo con Skimmerlit
+aparecieron, entre 127 videos, algunos con generalizaciones
+deshumanizantes hacia un tipo completo o con instrucciones de
+manipulación real, que el libro basado en esa fuente no reprodujo. En
+la revisión completa de los 77 resúmenes de Type Cast Heroes no apareció
+nada de ese tipo: el tono del canal es, de punta a punta, respetuoso
+hacia los dieciséis tipos.
+
+UNA POSTURA REIVINDICATIVA EXPLÍCITA QUE SKIMMERLIT NO TIENE. Como
+desarrollamos en un bloque anterior de esta misma Parte 1, Type Cast
+Heroes toma una posición editorial activa de defender a ciertos tipos
+que percibe como maltratados en el resto de la comunidad de tipología.
+Skimmerlit, más centrado en la observación anecdótica caso por caso, no
+construye un argumento equivalente sobre la comunidad de tipología como
+tal.
+
+UN PROYECTO DE INVESTIGACIÓN INFORMAL QUE NO TIENE EQUIVALENTE EN
+SKIMMERLIT. El proyecto de entrevistas sobre tipología y educación,
+también desarrollado en un bloque anterior, es un aporte propio de esta
+fuente sin equivalente directo en el material de Skimmerlit ya
+procesado.
+
+LO QUE SE MANTIENE IGUAL. Pese a estas diferencias, el criterio de fondo
+de este proyecto no cambia de una fuente a otra: separar siempre con
+claridad qué es de Jung, qué es de la fuente informal en cuestión, y qué
+es interpretación propia de este proyecto; no tratar ninguna función ni
+ningún tipo como inherentemente mejor o peor que otro; y ser honestos
+sobre qué tan sólido —o qué tan delgado— es el respaldo real detrás de
+cada afirmación concreta. Esos tres compromisos son los mismos en este
+libro que en el basado en Skimmerlit, y son los que sostienen, también,
+los ocho capítulos de función que siguen a continuación.

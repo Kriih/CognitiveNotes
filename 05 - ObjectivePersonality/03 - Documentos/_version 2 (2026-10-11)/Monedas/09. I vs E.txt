@@ -1,0 +1,189 @@
+I vs E (INTROVERTIDO / EXTRAVERTIDO) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes I vs E.txt", con apoyo en "Apuntes Animals.txt".
+Parte del material viene del resumen "Introverts vs Extroverts", que
+todavía está en su versión 1 (no verificada); se indica en el texto.
+
+1. QUÉ DECIDE ESTA MONEDA
+-------------------------
+Introvertido o extravertido es una distinción milenaria, presente en
+casi todos los sistemas de personalidad, incluido el Big Five. El video
+"The Math of Introverts vs Extroverts" sostiene que, aun así, nunca
+estuvo bien definida, y que la definición que propone OPS es una de las
+cosas de las que Dave está más orgulloso. Según el resumen (v1) de
+"Introverts vs Extroverts", el canal la presenta como la tercera
+variable más importante del sistema.
+
+Es la última moneda de la "Elimination Tool". La definición oficial de
+"OPS traducido.pdf" la plantea por lo que provoca la persona:
+- Introvertido: la tribu siempre tiene que "empujarlo" a hablar y a
+  moverse, y estalla más tarde.
+- Extravertido: siempre se cansa a sí mismo y cansa a la tribu, y se
+  derrumba más tarde.
+
+2. POR QUÉ OPS LA DEFINE DE OTRA MANERA
+--------------------------------------
+Todos tenemos lados introvertidos y extravertidos. Los extremos de la
+campana son fáciles de reconocer, pero según "Introverts & Extroverts
+(an introduction)" el 80% del medio es difícil. Ese es el problema
+histórico de la psicología: el resto de la ciencia define sus términos
+de forma medible y repetible, y con definiciones basadas en
+sensaciones ("¿te gustan las fiestas?") no se obtienen resultados
+consistentes.
+
+"The Math of Introverts vs Extroverts" agrega el problema del
+observador: lo que uno juzga depende de lo extravertido que sea uno
+mismo. Si Sally parece ruidosa, se la tipa de extravertida, pero alguien
+mucho más ruidoso la verá como introvertida. Sin verificaciones
+cruzadas, la moneda es un espejismo: clara de lejos, borrosa de cerca.
+
+Por eso OPS la trata como una moneda binaria. Admite que la impresión
+de "ambivertido" existe, pero sostiene que "matemáticamente" cada
+persona es una cosa o la otra, y sugiere que podría ser genético. Las
+monedas de OPS, recuerda "Introverts & Extroverts (an introduction)",
+no describen conductas aisladas, sino desequilibrios que se acumulan
+con el tiempo.
+
+3. LOS TRES CRITERIOS DE OPS
+----------------------------
+"Introverts & Extroverts (an introduction)" define la moneda con tres
+preguntas: qué crisis ("ola") tiene la persona al final de un año, qué
+la saca de esa crisis, y qué carga les pone a los que la rodean. En la
+práctica, "The Math of Introverts vs Extroverts" las convierte en tres
+criterios que se verifican entre sí.
+
+Criterio 1: la ola de vida.
+- El extravertido colapsa por hacer demasiado. Durante años la tribu
+  siente que va muy rápido y se preocupa. Cuando cae, todos coinciden
+  con alivio en que por fin se toma un descanso, y lo que lo cura es
+  parar, la quietud y el procesamiento interno ("Consume Last").
+- El introvertido acumula lo contrario. Durante una década la tribu
+  desea que haga más, que salga, produzca, hable y deje el
+  perfeccionismo. Cuando llega su crisis, o el mundo le golpea la
+  puerta, lo que lo cura es decidirse a actuar, y la tribu siente alivio
+  porque al fin cubre esos vacíos.
+Según el resumen (v1) de "Introverts vs Extroverts", el error más caro
+es diagnosticarse al revés. Un extravertido que se cree introvertido
+intentará sanarse con más introspección (más de lo mismo), y eso empeora
+la situación porque no ataca la causa.
+
+Criterio 2: el orden de los animales. Para tener Play o Blast entre sus
+tres primeros animales, la persona tiene que estar en el mundo
+exterior. El ejemplo del video es Lewis Howes, a quien OPS tipifica con
+el orden Consume, Play, Sleep, Blast. Su Consume lo hace buen
+entrevistador, su Play explica las preguntas y el aprender sobre la
+marcha, y su Sleep, el procesar después. Su "estado alfa" aparece cuando
+enseña en un escenario, con Blast como Demon, al final.
+
+Criterio 3: el último animal. Es el atajo más rápido:
+- Sleep Last o Consume Last implica extravertido.
+- Play Last o Blast Last implica introvertido.
+
+4. LA PRUEBA DE LAS QUEJAS
+--------------------------
+La herramienta más práctica, y la que más se repite, es mirar desde
+afuera. "Introverts & Extroverts (an introduction)" propone preguntar
+qué reclaman de forma constante unas diez personas del entorno al cabo
+de un año:
+- "Es lento, no comunica, nos deja colgados, ¿dónde está?": introvertido.
+- "Va demasiado rápido, que baje un cambio, necesito alejarme para
+  descansar": extravertido.
+
+Tienen que ser varias personas, porque a otro extravertido el ritmo de
+alguien extravertido le parece normal. "What is OPS" lo resume desde el
+lado del extravertido: al final del año, el entorno desea que se tome
+tiempo para sí y procese, y volver a su mundo interno le sienta bien.
+
+"The Math of Introverts vs Extroverts" propone una versión imaginaria
+de la misma prueba: si fueras una semana de campamento con esa persona,
+¿te frustraría que vaya demasiado rápido y quiera hacer todo, o que
+pregunte y dude todo el tiempo?
+
+"Dave's non-fake Typing Tips" lo resume en una regla: no es "habla
+mucho, entonces es extravertido". El introvertido se retira ante el
+estrés y el extravertido sale hacia afuera.
+
+5. LAS TRAMPAS: HABLADORES INTROVERTIDOS Y CALLADOS EXTRAVERTIDOS
+-----------------------------------------------------------------
+Como la moneda no mide la conducta social, hay muchas inversiones:
+- Habladores introvertidos. Bobby Lee, comediante muy hablador, es
+  introvertido según OPS: lo indican las quejas típicas de sus
+  relaciones. Jeff Bezos y MrBeast, que parecen muy extravertidos, son
+  EP introvertidos para OPS. MrBeast pasó años solo en su cuarto antes
+  de "explotar" hacia afuera.
+- Blast Last que parecen extravertidos. Muchos, sobre todo con Play
+  como Savior, son enérgicos, pero la caída aparece igual, sobre todo en
+  la comunicación ("Blast Last").
+- Extravertidos calmados. Un Blast-Sleep-Play puede ser tranquilo y
+  poco hablador, y aun así su ola anual es no reponerse a sí mismo
+  ("The Math of Introverts vs Extroverts").
+- Extravertidos que pasan tiempo solos. Un extravertido puede creerse
+  introvertido porque pasa mucho tiempo a solas, pero eso pasa cuando
+  está colapsado, en estado Demon ("What is OPS").
+
+Tampoco sirve preguntar qué "puede" hacer alguien. Quien está en un
+estado de alto rendimiento usa todo: según OPS, MrBeast es mejor en lo
+extravertido que la mayoría de los extravertidos y mejor en lo
+introvertido que la mayoría de los introvertidos. Lo que hay que mirar
+es el estado por defecto y qué vino primero en su historia. Bezos,
+MrBeast y Musk empezaron en un mundo muy introvertido y luego se
+volcaron hacia afuera. Tony Robbins, muy extravertido, conoce bien su
+mundo interno. Las fotos también engañan: Jordan Peterson puede parecer
+introvertido en una imagen, pero según OPS es un extravertido con
+crisis repetidas por exceso de actividad externa.
+
+6. LA "RUEDA" DE LOS EXTRAVERTIDOS
+----------------------------------
+El video "Sleep Last" describe cómo procesa un extravertido: tiene que
+hablarlo en voz alta. Dave lo compara con una rueda mecánica: miles de
+vueltas molestando al mundo exterior producen una sola vuelta en el
+mundo interno, con un gasto enorme de energía. No se le puede pedir que
+salte de golpe al polo opuesto ("andá a procesar a solas"). Tiene que
+pasar un tiempo en el medio. Por eso, agrega, el viaje del héroe lleva
+décadas, sobre todo para los extravertidos.
+
+7. CÓMO DECIDIRLA AL TIPAR
+--------------------------
+- Calibrar con los extremos. Empezar por casos muy claros, como Tony
+  Robbins (extravertido extremo) y Jerry Seinfeld (introvertido
+  extremo), y comparar contra ellos.
+- Usar los tres criterios y verificar uno con otro. "The Math of
+  Introverts vs Extroverts" lo muestra con Lewis Howes. Di + Oe implica
+  Consume arriba, así que no puede ser Consume Last. Pregunta y explora
+  (Play), así que no es Play Last. Su ola es de introvertido, así que no
+  es Sleep Last. Queda Blast Last, que confirma la introversión.
+- Aprovechar que a veces salta primero. En muchas personas es lo
+  primero que se ve, aunque no sirve con los que están en el medio. La
+  regla general es ir primero por las monedas que están en los extremos
+  ("Dave's non-fake Typing Tips").
+- Encadenarla con los animales. "Info Dominant vs Energy Dominant"
+  propone empezar por I/E, que es fácil de probar, llegar al último
+  animal por eliminación y después intentar refutarlo con otras
+  monedas.
+- Una señal en video. Los Blast Last, en los videos de tipado, suelen
+  quedarse callados mirando a cámara varios segundos antes de hablar.
+
+Según el resumen (v1) de "Introverts vs Extroverts", el objetivo de
+definirla así es que dos tipadores, o una IA, lleguen por separado a la
+misma conclusión. "The Math of Introverts vs Extroverts" sostiene que,
+con definiciones claras y pareja de tipado, la coincidencia supera el
+90%.
+
+8. EJEMPLOS DE OPS
+------------------
+Introvertidos: Jerry Seinfeld, Lewis Howes, Bobby Lee, Jeff Bezos,
+MrBeast, Elon Musk. Extravertidos: Tony Robbins, Bruce Lipton, Jordan
+Peterson, y el propio Dave (Consume Last). Todas son tipificaciones del
+canal.
+
+9. LÍMITES DE LA FUENTE
+-----------------------
+La moneda tiene mucho material: tres videos dedicados, los videos de
+"último animal" y una definición oficial. El de "Introverts vs
+Extroverts" está en su versión 1, así que la idea de diagnosticarse al
+revés y la frase de "tercera variable más importante" no están
+verificadas. El "más del 90%" de coincidencia es una afirmación del
+presentador, sin datos publicados.
+
+Ver también: Monedas/09a. Introverted.txt; Monedas/09b. Extroverted.txt; Animals/Animals.txt; Monedas/06. Sleep vs Play.txt; Monedas/
+07. Consume vs Blast.txt; Monedas/08. Info vs Energy.txt

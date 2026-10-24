@@ -1,0 +1,90 @@
+PROGRESO — PASO 2 (APUNTES CRUDOS) — PERSONALITY TRAINER
+Fecha: 2026-09-16
+==============================================================
+
+ESTADO: COMPLETO.
+
+Se procesaron los 45 resúmenes de "01 - Resumenes/" siguiendo "Pauta de
+apuntes.txt":
+  - 39 resúmenes con contenido real → extraídos en entradas atómicas.
+  - 6 resúmenes "stub" (sin contenido real) → verificados uno por uno y
+    excluidos, sin generar entradas:
+      - Resumen - ENFPs and INFPs - How to Use Te, Si, and ST Blast
+        (Learn How To Be an Effective Communicator) - PersonalityTrainer.txt
+      - Resumen - How To Get Positive Tidal Waves - PersonalityTrainer.txt
+      - Resumen - INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti)
+        Consume Last or Demon - PersonalityTrainer.txt
+      - Resumen - INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play -
+        PersonalityTrainer.txt
+      - Resumen - Introverted Feeling (Fi) - What To Do When You're
+        Feeling Bad (Si-Fi Checklist) - PersonalityTrainer.txt
+      - Resumen - Introverted Intuition (Ni) Planning vs Extroverted
+        Intuition (Ne) Planning - PersonalityTrainer.txt
+
+No se procesaron (por diseño, son archivos de control, no resúmenes):
+  _orden_procesamiento.txt, _video_ids.txt, Pauta de resumenes.txt
+  (todos en "01 - Resumenes").
+
+ARCHIVOS GENERADOS EN "02 - Apuntes" Y CANTIDAD DE ENTRADAS
+----------------------------------------------------------------
+  - Apuntes Fi - PersonalityTrainer.txt                              9 entradas
+  - Apuntes Ti - PersonalityTrainer.txt                              8 entradas
+  - Apuntes Ni - PersonalityTrainer.txt                              6 entradas
+  - Apuntes Si - PersonalityTrainer.txt                              9 entradas
+  - Apuntes Fe - PersonalityTrainer.txt                              8 entradas
+  - Apuntes Te - PersonalityTrainer.txt                             11 entradas
+  - Apuntes Ne - PersonalityTrainer.txt                              8 entradas
+  - Apuntes Se - PersonalityTrainer.txt                              8 entradas
+  - Apuntes Animales - PersonalityTrainer.txt                      158 entradas
+  - Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt   34 entradas
+  - Apuntes Tipos - PersonalityTrainer.txt                           9 entradas
+  - Apuntes Metodologia de Tipado - PersonalityTrainer.txt          22 entradas
+  - Apuntes Crecimiento Personal - PersonalityTrainer.txt            2 entradas
+  ------------------------------------------------------------------
+  TOTAL: 292 entradas (numeración correlativa independiente por archivo)
+
+NOTAS SOBRE LA DISTRIBUCIÓN
+----------------------------------
+- Igual que en "05 - ObjectivePersonality", "Apuntes Animales" concentra
+  la mayoría de las entradas (158 de 292): esta fuente está dominada por
+  la serie "How to Use [Animal] (Función+Función)" (~18 de 45 videos) y
+  por los ocho "Beginner's Guide" de función, cada uno de los cuales
+  aporta también 3-4 descripciones de animal por cuadrante.
+- "Apuntes Crecimiento Personal" quedó, como anticipaba la Pauta, con
+  muy pocas entradas (2): casi todo el contenido de crecimiento
+  personal de esta fuente aparece incrustado dentro de un animal o una
+  función específica (p. ej. "poner límites" fue a SF Sleep, no acá).
+- Los dos videos de estudio de caso real (INFP "John", INTP "Jessica")
+  se repartieron entre Tipos (perfil de stack), Animales (animal
+  trabajado), Metodologia de Tipado (método de diagnóstico) y
+  Crecimiento Personal (una cita de cierre), según el criterio (h) de
+  la Pauta.
+- Las definiciones de función que se repiten casi textualmente en
+  varios videos "How to Use [Animal]" (p. ej. Si definida igual en tres
+  videos distintos) se registraron cada vez, con su propia línea de
+  Fuente, en vez de omitirse por redundancia — así lo indica la Pauta
+  ("se anota todo lo que aparezca").
+- Los ocho "Beginner's Guide" de función generaron, cada uno, una
+  entrada de comparación explícita con su función de juicio/identidad
+  opuesta (criterio b): esa entrada se duplicó en ambos archivos de
+  función con "Ver también" cruzado (p. ej. Fe/Ti, Ne/Si, Te/Fi, Se/Ni).
+- Numerosas entradas de "Apuntes Animales" quedaron cruzadas entre sí
+  con "Ver también" cuando la misma combinación de animal aparecía
+  descrita en más de un video (una vez en un video dedicado exclusivo,
+  y de nuevo, más brevemente, dentro de un "Beginner's Guide" de una de
+  sus dos funciones componentes) — se registró cada mención por
+  separado, sin fusionarlas, para no perder matices de cada fuente.
+
+CASOS AMBIGUOS O A REVISAR EN UNA PRÓXIMA ETAPA
+----------------------------------------------------
+- Ninguna clasificación quedó sin resolver, pero el reparto de los dos
+  videos de estudio de caso (criterio h) fue discrecional y podría
+  revisarse al redactar los documentos finales.
+- No se encontraron problemas de fuente (los 39 resúmenes no-stub
+  tenían contenido completo y legible).
+
+PRÓXIMO PASO
+------------
+Paso 3 del pipeline: interpretación y conexión con Jung sobre esta base
+de apuntes crudos, en "03 - Funciones Cognitivas" (fuera del alcance de
+esta etapa).

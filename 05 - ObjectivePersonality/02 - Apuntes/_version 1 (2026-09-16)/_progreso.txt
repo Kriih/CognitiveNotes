@@ -1,0 +1,89 @@
+PROGRESO — PASO 2 (APUNTES CRUDOS) — OBJECTIVE PERSONALITY
+Fecha: 2026-09-16
+==============================================================
+
+ESTADO: COMPLETO.
+
+Se procesaron los 63 resúmenes de "01 - Resumenes/" siguiendo "Pauta de
+apuntes.txt":
+  - 58 resúmenes con contenido real → extraídos en entradas atómicas.
+  - 5 resúmenes "stub" (sin contenido real, con NOTA METODOLÓGICA propia)
+    → verificados uno por uno y excluidos, sin generar entradas:
+      - Resumen - Demon Thinking - ObjectivePersonality.txt
+      - Resumen - Feeling - Fe vs Fi - ObjectivePersonality.txt
+      - Resumen - Intuition - Ne vs Ni - ObjectivePersonality.txt
+      - Resumen - Organize vs Gather - ObjectivePersonality.txt
+      - Resumen - Ti - What works for me - ObjectivePersonality.txt
+
+No se procesaron (por diseño, son archivos de control, no resúmenes):
+  _orden_procesamiento.txt, _progreso.txt, _video_ids.txt,
+  Pauta de resumenes.txt (todos en "01 - Resumenes").
+
+ARCHIVOS GENERADOS EN "02 - Apuntes" Y CANTIDAD DE ENTRADAS
+----------------------------------------------------------------
+  - Apuntes Fi - ObjectivePersonality.txt                          15 entradas
+  - Apuntes Ti - ObjectivePersonality.txt                           4 entradas
+  - Apuntes Ni - ObjectivePersonality.txt                          15 entradas
+  - Apuntes Si - ObjectivePersonality.txt                          17 entradas
+  - Apuntes Fe - ObjectivePersonality.txt                          19 entradas
+  - Apuntes Te - ObjectivePersonality.txt                          13 entradas
+  - Apuntes Ne - ObjectivePersonality.txt                          11 entradas
+  - Apuntes Se - ObjectivePersonality.txt                          17 entradas
+  - Apuntes Animales - ObjectivePersonality.txt                    57 entradas
+  - Apuntes Modalidades y Tipos Sociales - ObjectivePersonality.txt 14 entradas
+  - Apuntes Tipos - ObjectivePersonality.txt                       55 entradas
+  - Apuntes Metodologia de Tipado - ObjectivePersonality.txt      136 entradas
+  - Apuntes Crecimiento Personal - ObjectivePersonality.txt        58 entradas
+  ------------------------------------------------------------------
+  TOTAL: 431 entradas (numeración correlativa independiente por archivo,
+  verificada sin huecos ni duplicados)
+
+NOTAS SOBRE LA DISTRIBUCIÓN
+----------------------------------
+- Los archivos de función (Fi/Ti/Ni/Si/Fe/Te/Ne/Se) concentran menos
+  entradas que en otras fuentes del proyecto porque buena parte del
+  contenido de OPS no describe una función puntual, sino metodología de
+  tipado general o el sistema de "animales" — tal como anticipaba la
+  Pauta. "Apuntes Metodologia de Tipado" y "Apuntes Animales" son,
+  esperablemente, los dos archivos más grandes.
+- Varias entradas están duplicadas en dos archivos de función con "Ver
+  también" cruzado, según el criterio (b) de la Pauta (comparaciones
+  explícitas Te vs Fe, Ti vs Te) y, por extensión razonada, en casos
+  donde el propio resumen no distinguía con precisión entre dos
+  funciones de un mismo eje (ej. "Feeling" genérico en "Demon Feelings",
+  "intuición" genérica en "Demon iNtuition" y en la comparación Ni or
+  Ne) — se marcó explícitamente esa falta de distinción en el cuerpo de
+  la entrada en vez de forzar una atribución que el resumen no hace.
+- El video "DECIDERS - Fi Fe Ti Te" y los videos del "checklist de flujo
+  de funciones" (Fi, Se, Si, Ne, Ni, Te, Fe) se repartieron entre los
+  ocho archivos de función según qué paso describía cada uno, más una
+  entrada general del marco del checklist en "Apuntes Metodologia de
+  Tipado" (criterio a + nota general).
+- El video "Website Walkthrough" (recorrido general de la web) se
+  repartió entre Metodologia de Tipado, Tipos y Animales según el tramo
+  del sistema que resumía en cada parte.
+- El video "Thinking vs Feeling" (definición general T/F para entrenar
+  la IA del canal) y la parte general de "Thinking Te vs Ti" (Thinking
+  = razones / Feeling = valores) se registraron en "Apuntes Metodologia
+  de Tipado" con "Ver también" a los cuatro archivos de función
+  (Fi/Fe/Ti/Te), en vez de duplicar el contenido en los cuatro, porque
+  el resumen mismo no distingue una función puntual sino el eje general.
+
+CASOS AMBIGUOS O A REVISAR EN UNA PRÓXIMA ETAPA
+----------------------------------------------------
+- Ninguna clasificación quedó sin resolver, pero algunas fueron
+  discrecionales y podrían revisarse al redactar los documentos finales:
+  el tratamiento de contenido "genérico" de Feeling/Intuition/Thinking
+  (arriba) es una extensión razonada del criterio (h) de la Pauta, no
+  un caso explícitamente cubierto por ella.
+  "Snipe Typing", "Self vs Tribe" y "The Dark Tidal Waves" tienen
+  contenido that podría discutirse entre Metodologia de Tipado y Tipos;
+  se resolvió priorizando el eje temático más específico mencionado en
+  cada criterio (e vs f) y añadiendo "Ver también" cruzado.
+- No se encontraron problemas de fuente (todos los 58 resúmenes no-stub
+  tenían contenido completo y legible).
+
+PRÓXIMO PASO
+------------
+Paso 3 del pipeline: interpretación y conexión con Jung sobre esta base
+de apuntes crudos (fuera del alcance de esta etapa).

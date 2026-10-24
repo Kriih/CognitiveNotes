@@ -1,0 +1,269 @@
+PAUTA DEL LIBRO
+Proyecto: libro integrador — Jung + funciones cognitivas + Type Cast Heroes
+Versión: 1.0 — 2026-09-12
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Esta carpeta ("Libro TypeCastHeroes") reúne, en un solo texto legible de
+punta a punta, todo lo trabajado en las otras tres carpetas del proyecto:
+  1. "../00 - Fuente Original de Jung/": el texto original de
+     "Descripción General de los Tipos" y (en
+     "../01 - Edicion Comentada de Jung/") el libro-PDF ya armado sobre
+     él.
+  2. "../04 - TypeCastHeroes/03 - Funciones Cognitivas/": 8 documentos ya
+     redactados (uno por función), cada uno con definición, las 4
+     posiciones, ejemplos, límites, cita directa de Jung, y narración
+     poética + realista de la posición dominante.
+  3. "../04 - TypeCastHeroes/02 - Apuntes/": notas crudas, resumen por
+     resumen, organizadas en 8 archivos por función más "Conceptos e
+     ideas - TypeCastHeroes.txt".
+Este archivo define cómo combinar las tres fuentes en un libro con dos
+partes: primero CONCEPTOS, después FUNCIONES. Es el mismo esquema que ya
+se usó en "../Libro Skimmerlit/Pauta del libro.txt", adaptado a esta
+fuente. Es editable: si querés cambiar el orden, agregar o sacar un
+capítulo, editá este archivo o decime qué cambiar.
+
+QUÉ ES TYPE CAST HEROES Y EN QUÉ SE DIFERENCIA DE SKIMMERLIT
+-------------------------------------------------------------------
+Vale la pena dejar esto anotado acá porque cambia cómo se lee el libro:
+- Type Cast Heroes (https://www.youtube.com/@TypeCastHeroes) está
+  llevado por dos presentadoras, Jessie (ENFP) y Amanda (INFJ), no por
+  una sola persona como Skimmerlit.
+- El contenido es mucho más planificado y sistemático: cada posición de
+  cada función tiene su propio video dedicado, cubriendo siempre a los
+  dos tipos que la comparten en esa posición. Esto significa que, a
+  diferencia de Skimmerlit, la cobertura de las 4 posiciones tiende a
+  ser más pareja entre funciones (no hay posiciones con "cero videos"
+  por simple ausencia de tema).
+  El canal usa su propia terminología, equivalente a la de este libro:
+  Hero = dominante, Parent = auxiliar, Child = terciaria, Inferior =
+  inferior.
+- El canal no declara un método explícito equivalente a la "regla de
+  tres" de Skimmerlit (un umbral propio para distinguir patrón de
+  anécdota). El estándar de honestidad que aplica este libro en su
+  lugar: cuando una idea aparece en un solo video, se marca como
+  observación de ese video puntual, no como regla general del canal;
+  cuando coincide entre varios videos independientes (por ejemplo, el
+  mismo mecanismo descrito tanto en el video de "Hero" de una función
+  como en el video de "Comparing the Functions" correspondiente), se
+  presenta con algo más de confianza, siempre como observación externa
+  a la disciplina académica.
+- A diferencia de Skimmerlit, en la revisión de los 77 resúmenes de esta
+  fuente no se encontró contenido que ameritara un aviso de contenido
+  (generalizaciones deshumanizantes o instrucciones de manipulación
+  real) — el tono del canal es, en general, respetuoso hacia los 16
+  tipos. Esto se aclara en la Introducción para que quede registrado
+  como dato honesto sobre la fuente, no asumido en silencio.
+
+DECISIONES YA TOMADAS (no volver a preguntar)
+--------------------------------------------------
+- Los capítulos de función PARTEN de los documentos ya escritos en
+  "Funciones Cognitivas" (no se rehacen desde cero). Se completan con lo
+  que los apuntes sumaron y todavía no esté reflejado ahí.
+- El libro se guarda en esta carpeta ("Libro TypeCastHeroes"), todo en
+  formato .txt (sin PDF por ahora).
+- Orden general: Parte 1 = Conceptos. Parte 2 = Funciones.
+
+ESTRUCTURA GENERAL DEL LIBRO
+---------------------------------
+Portada / Introducción (capítulo 0)
+Parte 1 — CONCEPTOS
+Parte 2 — LAS OCHO FUNCIONES
+Cierre (límites generales del libro, no un capítulo de contenido nuevo)
+
+Cada parte y cada capítulo de función va en su propio archivo .txt dentro
+de esta carpeta, numerado para que el orden de lectura sea obvio con solo
+mirar el listado de archivos:
+
+  00 - Introduccion.txt
+  01 - Concepto - <tema>.txt   (uno por cada bloque temático de la Parte 1)
+  ...
+  10 - Funcion - Te.txt
+  11 - Funcion - Ti.txt
+  12 - Funcion - Fe.txt
+  13 - Funcion - Fi.txt
+  14 - Funcion - Se.txt
+  15 - Funcion - Si.txt
+  16 - Funcion - Ne.txt
+  17 - Funcion - Ni.txt
+  99 - Cierre.txt
+
+(La numeración exacta de la Parte 1 depende de cuántos bloques temáticos
+se definan — ver más abajo — así que puede no llegar exactamente al 10;
+lo importante es el orden, no el número en sí.)
+
+CAPÍTULO 0 — INTRODUCCIÓN
+------------------------------
+Explica, para un lector que abre el libro sin haber visto las otras tres
+carpetas:
+  - Qué es este libro y de dónde sale (Jung + el canal Type Cast Heroes
+    + el trabajo de organización propio de este proyecto).
+  - La aclaración de fuentes: el texto de Jung es una obra clínica de
+    1921 que describe la actitud extra/introvertida y las funciones
+    básicas, SIN el modelo de 8 funciones en 4 posiciones; ese modelo
+    (dominante/auxiliar/terciaria/inferior + funciones sombra: némesis,
+    crítica, punto ciego, demonio) es un desarrollo posterior de Myers
+    y, sobre todo, de la comunidad de tipología (incluido Beebe). Type
+    Cast Heroes es un canal de dos presentadoras compartiendo un sistema
+    propio, bastante más estructurado que una serie de observaciones
+    anecdóticas sueltas, pero tampoco un estudio académico validado.
+  - Qué tan pareja o desigual es la cobertura de este canal comparada
+    con Skimmerlit (ver bloque anterior) y por qué eso cambia levemente
+    el tono de las secciones de "límites" de cada capítulo de función.
+  - Una nota breve aclarando que, a diferencia del libro basado en
+    Skimmerlit, acá no hubo que excluir contenido por generalizaciones
+    deshumanizantes — no porque el criterio se haya relajado, sino
+    porque no apareció ese tipo de material en esta fuente.
+  - Cómo está organizado el libro (Parte 1 conceptos generales, Parte 2
+    las ocho funciones) y por qué en ese orden: los conceptos generales
+    son la base que hace legible cada capítulo de función — presentarlos
+    primero evita repetir esas explicaciones ocho veces.
+
+PARTE 1 — CONCEPTOS
+------------------------
+Fuente principal: "Conceptos e ideas - TypeCastHeroes.txt" (ver la
+carpeta de apuntes para el número de entradas al cierre de esta versión)
++ "Las 4 posiciones - que implica cada una.txt" (carpeta "Funciones
+Cognitivas") + el glosario y la Parte 3 del libro de Jung ya armado,
+cuando corresponda.
+
+A diferencia de "apuntes" (notas crudas, una idea por entrada, sin hilar),
+acá cada bloque temático se escribe como PROSA CONTINUA Y LEGIBLE: se
+agrupan las entradas crudas relacionadas, se conecta la idea con
+transiciones propias, y se cita la fuente al pie de cada afirmación
+puntual (no una lista de notas sueltas).
+
+Bloques temáticos sugeridos, en este orden (agregar, fusionar o reordenar
+si al escribir se ve que conviene distinto — esto es un punto de partida,
+no una lista cerrada; se arma leyendo primero "Conceptos e ideas -
+TypeCastHeroes.txt" completo para ver qué material real hay disponible
+en esta fuente antes de forzarlo a calzar en los mismos 8 bloques que
+usó el libro de Skimmerlit):
+
+1. Breve historia del modelo: de Jung al MBTI y a las "8 funciones"
+   (aclarar qué es de Jung y qué es posterior; puede reutilizar en gran
+   parte lo ya sabido del bloque equivalente de Skimmerlit, más lo que
+   agreguen los videos "For Beginners" de esta fuente sobre el tema).
+2. El modelo de las 4 posiciones conscientes (dominante, auxiliar,
+   terciaria, inferior), incluyendo la equivalencia de terminología
+   propia del canal (Hero/Parent/Child/Inferior): retomar y adaptar "Las
+   4 posiciones - que implica cada una.txt" como base de este bloque.
+3. Las funciones "sombra" y la terminología derivada, en la medida en
+   que el material de Type Cast Heroes las mencione (revisar "Conceptos
+   e ideas" para ver cuánto cubrió esta fuente en particular sobre este
+   punto — puede ser menos que Skimmerlit si el canal no profundizó
+   tanto en la pila sombra).
+4. Patrones estructurales transversales que aparezcan en el material
+   (EJ vs. EP, funciones que "convergen" entre personas vs. las que
+   "divergen", etc.) — solo si el canal los trata; si no, no forzar
+   este bloque y fusionarlo con otro.
+5. Contenido de los videos "For Beginners" que no encaje en un bloque
+   anterior: qué son las funciones cognitivas y la "pila" de funciones
+   explicadas para principiantes, y el video crítico sobre los límites
+   de los tests de MBTI.
+6. Límites y advertencias metodológicas: correlación no es causación;
+   la distinción ego / sí-mismo de Jung como trasfondo, en la medida en
+   que el material de la fuente lo amerite.
+7. Nota sobre sesgos u observaciones de género en las fuentes, si el
+   material de Type Cast Heroes trae algo relevante (revisar "Conceptos
+   e ideas"; si no hay material propio de esta fuente sobre el punto, un
+   bloque más corto que remita a lo ya dicho en el libro de Skimmerlit
+   sobre Jung es aceptable, dejándolo explícito).
+8. Qué diferencia a esta fuente de otras ya procesadas (Skimmerlit): el
+   bloque de "diferencias" descrito arriba, en prosa, incluyendo la nota
+   sobre ausencia de contenido excluido.
+
+Cada bloque temático es un archivo separado ("01 - Concepto -
+<tema>.txt", etc.), de entre 800 y 1500 palabras — más corto que un
+capítulo de función porque acá no hay narración ni las 4 posiciones que
+desarrollar. Si el material real de "Conceptos e ideas - TypeCastHeroes"
+no alcanza para 8 bloques completos, fusionar los que tengan menos
+contenido en vez de rellenar con paja — avisar en el archivo de progreso
+cuántos bloques terminó teniendo esta Parte 1 y por qué.
+
+PARTE 2 — LAS OCHO FUNCIONES
+---------------------------------
+Orden de los capítulos: agrupados de a pares por proceso psíquico
+(pensamiento, sentimiento, sensación, intuición), extravertida antes que
+introvertida dentro de cada par — el mismo orden en que Jung presenta las
+funciones en el texto original:
+  Te, Ti  (Pensamiento)
+  Fe, Fi  (Sentimiento)
+  Se, Si  (Sensación)
+  Ne, Ni  (Intuición)
+
+Para cada función, el capítulo del libro PARTE del documento ya existente
+en "../04 - TypeCastHeroes/03 - Funciones Cognitivas/[Función] -
+[Nombre].txt", con este proceso:
+
+1. Copiar el documento existente como base — ya tiene la estructura
+   aprobada (definición, 4 posiciones con sus 5 dimensiones, ejemplos,
+   límites, cita de Jung, narración poética, narración realista). No
+   reescribir lo que ya funciona.
+
+2. Abrir "apuntes/Apuntes <Función> - TypeCastHeroes.txt" y revisar cada
+   entrada: si esa idea, ejemplo o cita YA está reflejada en el documento
+   base (aunque sea con otras palabras), no se toca. Si es información
+   NUEVA que el documento base no cubre, se integra en la sección que
+   corresponda (mismo criterio detallado que ya usó
+   "../Libro Skimmerlit/Pauta del libro.txt" para este mismo paso: nuevo
+   ejemplo → sección 2/3; hueco de una posición que ahora sí tiene
+   ejemplo → actualizar sección 5 (Límites); comparación entre funciones
+   marcada "Ver también" → agregar con su referencia cruzada; si no
+   encaja en ninguna sección existente → agregar al final una "8. NOTAS
+   ADICIONALES").
+
+3. Revisar si el material nuevo de apuntes justifica agregar o corregir
+   algo en la lista de "Límites de este material" (por ejemplo, si el
+   documento base de Funciones Cognitivas ya buscó ejemplos para las 4
+   posiciones — cosa que la propia pauta de redacción de esta fuente
+   exige — puede que este paso agregue poco comparado con lo que pasó en
+   Skimmerlit, donde los apuntes solían rellenar huecos reales).
+
+4. Mantener intactas las secciones 6 y 7 (narración poética y realista)
+   salvo que el nuevo material de apuntes aporte algo que cambie
+   sustancialmente la comprensión de la posición DOMINANTE.
+
+Extensión esperada por capítulo de función: la del documento base más
+entre 100 y 400 palabras de material nuevo integrado (se espera menos
+integración adicional que en el libro de Skimmerlit, porque el proceso
+de redacción de "Funciones Cognitivas" para esta fuente ya exige buscar
+varios ejemplos por posición desde el principio, dejando menos huecos
+para que los apuntes llenen después).
+
+TONO Y ESTILO DEL LIBRO (unifica las tres fuentes)
+-------------------------------------------------------
+- Español neutro, directo, sin tecnicismos innecesarios — mismo registro
+  que ya se usó en "Funciones Cognitivas".
+- La Parte 1 (Conceptos) se escribe en prosa conectada, no en notas
+  sueltas — es la diferencia principal con la carpeta
+  "../04 - TypeCastHeroes/02 - Apuntes/", que sigue siendo la fuente, no
+  el texto final.
+- La Parte 2 (Funciones) hereda el tono ya fijado en cada documento base:
+  no cambiar el registro solo por estar ahora "dentro de un libro".
+- Se mantiene, en ambas partes, la separación honesta entre qué es de
+  Jung, qué es de Type Cast Heroes, y qué es interpretación propia de
+  este proyecto — nunca presentar una cosa como la otra.
+- Sin emojis. Sin relleno motivacional vacío.
+
+QUÉ NO HACER
+------------
+- No reescribir de cero los capítulos de función: son una integración
+  del material ya aprobado, no una redacción nueva.
+- No inventar ni sumar un aviso de contenido que no exista en el
+  material de origen: a diferencia del libro de Skimmerlit, esta fuente
+  no arrojó contenido que ameritara exclusión — no crear esa sección
+  donde no corresponde.
+- No mezclar el registro de notas crudas (formato "[#N] tema / cita /
+  Fuente:") dentro de los capítulos del libro — ese formato es propio de
+  "apuntes" y no debe aparecer en el texto final, aunque las fuentes se
+  sigan citando (de forma narrativa, ej. "el video 'ENTJ and ESTJ: Te
+  Hero' describe...").
+- No inventar contenido nuevo que no esté respaldado por alguna de las
+  tres fuentes (Jung, Type Cast Heroes, o los documentos/apuntes ya
+  existentes).
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-12: versión inicial, adaptada de "../Libro Skimmerlit/Pauta
+  del libro.txt" para la fuente Type Cast Heroes.

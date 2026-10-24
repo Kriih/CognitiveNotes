@@ -1,0 +1,393 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Ti — PENSAMIENTO INTROVERTIDO
+==============================================================
+
+1. QUÉ ENTIENDO POR ESTA FUNCIÓN
+----------------------------------
+Ti es una función de juicio (organiza y evalúa, no percibe información
+nueva) orientada hacia adentro: construye un sistema lógico interno,
+coherente consigo mismo, contra el cual se contrastan los datos del
+mundo exterior. Le importa más que una idea "cierre" internamente que si
+es socialmente aceptada o inmediatamente útil. Como ya dije, la idea de
+esta función distribuida en cuatro posiciones fijas es un desarrollo
+posterior a Jung (Myers, Beebe); mi lectura del texto original va en la
+sección 5.
+
+Mis apuntes ampliados me ayudaron a precisar varios aspectos de esta
+definición. Ti estaría motivado por reconstruir el proceso detrás de
+algo que funciona ("¿qué causó esto?"), no por usarlo de inmediato —eso
+sería más propio de Te—; esa reconstrucción nunca se siente como certeza
+total sino como "probablemente esto es así", lo cual genera fricción
+social porque suena a especulación sin fundamento hasta que los hechos
+la confirman. En la misma línea, mientras Te reduce un problema a pocas
+preguntas binarias para volverlo manejable de inmediato, Ti multiplica
+variables y sistemas hasta sentir que capturó la complejidad real de
+algo —aunque parta de información limitada—: ante un desacuerdo, Ti
+sigue empujando la pregunta hacia atrás indefinidamente en vez de
+aceptar una respuesta cerrada. Esa misma diferencia de fondo se repite
+frente a una anomalía que contradice reglas ya conocidas: Te la trataría
+como algo que "no debería" existir y que debe eliminarse para preservar
+el orden ya aceptado, mientras que Ti la trataría como evidencia de que
+el entendimiento previo es incompleto y debe corregirse — ambos serían
+"fundamentalistas" a su manera, uno defendiendo la interpretación
+existente sobre la evidencia, el otro la evidencia sobre la
+interpretación; Ti, en este sentido, no busca una respuesta última y
+unificada, sino que acumula respuestas parciales y a veces
+contradictorias entre sí.
+
+Un matiz sobre cómo se experimenta esta función desde adentro que me
+resultó revelador: es mejor detectando qué está mal que afirmando con
+certeza qué es lo correcto — "nunca vas a poder decirle a alguien qué
+debería hacer, pero sí le podés decir mil cosas que no debería hacer";
+quien parece tener siempre "una respuesta lista para todo" probablemente
+está proyectando más seguridad de la que realmente siente, porque así no
+se experimenta genuinamente el pensamiento introvertido. Por último, en
+su rol como ancla de identidad —comparable al que cumple Fi, aunque con
+categorías distintas—, Ti piensa en términos de válido/inválido en vez
+de correcto/incorrecto: un valor Ti suele formarse al obsesionarse con
+un tema puntual, entender su funcionamiento, y —el paso más
+problemático— asumir que esa comprensión puntual revela una verdad
+universal, sometida recién al final al contacto con la realidad; y a
+diferencia de Fi, que tiende a defender una convicción cuestionada de
+forma activa y confrontativa, Ti tiende a evitar la confrontación,
+intuyendo que su convicción "podría estar mal" — un cambio de opinión en
+Ti ocurre como un proceso lento e imperceptible, incluso para la propia
+persona, en vez de como el quiebre repentino y visible que es en Fi.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (INTP, ISTP)
+   Es la función que organiza casi toda la vida interior de estos
+   tipos. Un video describe los "tangentes" característicos del habla
+   del INTP no como divagación sino como la construcción paso a paso de
+   premisas menores necesarias para sostener una conclusión mayor: la
+   persona está constantemente revisando y reorganizando su propio
+   sistema, con un grado de control total sobre ese proceso interno. Ese
+   mismo control interno tiene un costo al comunicarlo: al explicar
+   algo por escrito, Ti tiende a ir directo de la premisa a la
+   conclusión sin desarrollar los pasos intermedios, porque para la
+   persona esos pasos "ya deberían ser evidentes" — lo que puede hacer
+   que sus explicaciones parezcan incompletas aunque internamente
+   sientan coherencia total.
+
+   Es la primera función en consolidarse, desde la infancia; para la
+   adultez ya es el "lente por defecto" con el que se procesa cualquier
+   problema. Un video sobre metodología me hizo pensar esto en un plano
+   meta: el propio método del autor del canal para estudiar tipos
+   (observación externa, contraste con gente real, "regla de tres" antes
+   de tratar un patrón como válido) es en sí mismo una aplicación de Ti
+   dominante aplicado a la tipología misma — pensar con rigor propio no
+   es una tarea que se "hace", es cómo se procesa cualquier interés
+   genuino. Sobre esa identidad, otro video agrega que "quién sos" no
+   sería, para un tipo con Ti y Ne dominantes, una esencia fija (como
+   esperaría un tipo Fi), sino capas superpuestas: conocimiento e
+   intereses acumulados, la versión de sí mismo que emerge según cada
+   persona (adaptar la conducta no sería una máscara sobre un "yo real"
+   sino parte legítima de la identidad), y rasgos tomados prestados de
+   otras personas que se sostienen en el tiempo — lo más "central" y
+   estable no estaría en lo que sabe, sino en sus inseguridades de
+   fondo. Un aspecto más experiencial de esta combinación Ti+Ne que me
+   pareció bonito: un video describe su uso conjunto como una especie de
+   "nube" mental sobre la que se proyectan impresiones sensoriales para
+   poder analizarlas, activada de forma deliberada y solo en ciertos
+   entornos, no en cualquier momento.
+
+   El esfuerzo es mínimo puertas adentro (pensar es la vía de menor
+   resistencia); el esfuerzo real aparece al querer comunicar ese
+   proceso hacia afuera. Un video sobre ISTP agrega un matiz que no
+   esperaba: pese a tener Ti dominante (en teoría, "pensar antes de
+   actuar"), varias personas ISTP le recomendaron al autor actuar de
+   inmediato ante un problema, sin esperar a resolverlo del todo primero
+   — lo que muestra que la "consciencia y control" de Ti dominante no
+   siempre se traduce en lentitud para actuar, sino en una revisión
+   constante que puede convivir con la acción. Sobre la combinación
+   Ti+Ne en particular, otro video describe un esfuerzo adicional
+   necesario para que esta función rinda bien: la "intuición" de
+   detectar que algo no encaja sin poder explicar por qué no es un don
+   fijo, sino algo que se calibra con exposición repetida a la realidad
+   y a la gente; sin esa exposición, la misma capacidad genera
+   conclusiones que se sienten igual de certeras pero desconectadas de
+   los hechos. El ciclo que describe tiene tres etapas: actuar por
+   suposición y fallar por falta de experiencia; volverse desconfiado de
+   las propias corazonadas (dudar, investigar); y, con suficiente
+   exposición sostenida, volver a confiar en corazonadas ya calibradas
+   con datos reales.
+
+   El riesgo característico —la unilateralidad— me quedó claro con dos
+   videos que describen una torpeza social recurrente: el INTP y el
+   ISTP pueden "desarmarse" notoriamente al mezclar contextos o grupos
+   sociales distintos, porque solo pueden sostener bien "una máscara a
+   la vez"; confiar en exceso en el propio sistema lógico interno deja
+   poco margen para improvisar socialmente cuando ese sistema no
+   alcanza. Uno de esos videos contrasta esto, además, con un tipo de Ni
+   dominante y Fe auxiliar (INFJ), que integraría distintas versiones de
+   sí mismo sin que se note la costura; la forma más efectiva de
+   "enganchar" a un INTP en una conversación, según el mismo video,
+   sería plantearle un hipotético absurdo y sin consecuencias prácticas.
+   Otro riesgo tiene que ver con cómo Ti procesa el error: a diferencia
+   de un tipo Fi, que puede decir algo incorrecto sin que eso encaje en
+   ningún sistema lógico particular, un tipo Ti integra el error dentro
+   de su "teoría de todo" personal, lo que vuelve el señalamiento de ese
+   error más vergonzoso porque revela un agujero en un sistema del que
+   la persona se siente orgullosa; el mismo video agrega que el punto
+   más bajo que una persona haya tocado en su vida no desaparece con el
+   tiempo, sino que queda como referencia permanente contra la cual se
+   sigue evaluando el mundo, consciente o inconscientemente. Un riesgo
+   relacional específico que me pareció muy concreto: para un tipo con
+   Ti y Ne dominantes, acercarse a alguien nuevo empieza casi siempre
+   como investigación de interés neutral (reunir información, poner a
+   prueba ideas), lo que funciona como distancia protectora inconsciente
+   hasta que el interés se revela como atracción genuina —algo
+   desestabilizador, porque Si y Fe, más reprimidas en esta jerarquía,
+   permanecen "fuera de modo de detección" hasta que ya es tarde para
+   evitar la sorpresa—. Por último, un video describe un patrón donde
+   hablar mucho de una cualidad que se admira (disciplina, inteligencia)
+   sin hacer nada concreto por desarrollarla vendría de una Fe inferior
+   y un Te reprimido buscando validación externa sin sustancia real para
+   sostenerla — un patrón más visible para los demás de lo que la propia
+   persona cree, por el "punto ciego" que impide notar la
+   inconsistencia.
+
+b) AUXILIAR (ENTP, ESTP)
+   Acá Ti deja de ser el fin en sí mismo y pasa a filtrar y organizar
+   rápidamente lo que trae la función de percepción extravertida
+   dominante (Ne en ENTP, Se en ESTP). Un video describe el estilo
+   resultante como "poner a prueba" a la gente de forma directa y
+   rápida en vez de analizarla con calma (que sería más un estilo de Ti
+   dominante) — el control sigue siendo alto, pero orientado a la acción
+   inmediata, no a la introspección. Madura en la adolescencia, después
+   de que la función de percepción dominante ya está asentada, y se
+   vive como una herramienta filosa antes que como una identidad
+   contemplativa: otro video describe la Ti auxiliar del ENTP como
+   "áspera" — una lógica que se usa para cortar rápido hacia el punto
+   débil de una idea, no para explorarla con la paciencia de un Ti
+   dominante. El esfuerzo es bajo y veloz, pero con un costo: un video
+   sobre aprendizaje señala que el ENTP llega rápido a una comprensión
+   del 80% de casi cualquier tema, pero le cuesta mucho más cerrar el
+   último tramo hacia el dominio completo — el mismo motor rápido que
+   permite avanzar velozmente no está pensado para la profundidad
+   sostenida que sí logra un Ti dominante en su área de interés. El
+   riesgo, la subordinación completa, es que el estilo directo y a
+   veces hiriente que nace de esta Ti auxiliar puesta al servicio de una
+   Ne impaciente genera buena parte de la mala fama social del tipo, aun
+   cuando —según el video que describe esto— rara vez haya mala
+   intención de fondo.
+
+c) TERCIARIA (ISFJ, INFJ)
+   Un video describe lo que llama el "INFJ pensador profundo" como
+   alguien muy apegado a la lógica propia, que "cristaliza" ideas
+   tomadas de un pensador o filósofo favorito y las sostiene con una
+   rigidez que el propio video describe como "terror a la posibilidad"
+   — un uso de Ti con convicción pero sin la flexibilidad autocrítica
+   que tiene cuando es dominante (extraigo acá solo el mecanismo
+   funcional que describe, no el juicio de valor de ese video sobre que
+   esto haga al INFJ "manipulador" — ya expliqué en la primera parte por
+   qué decidí no reproducir ese tipo de encuadre). En un registro
+   distinto, otro video menciona, como ejemplo hipotético dentro de una
+   explicación más general, el caso de un INFJ recurriendo a "su propio
+   Ti" para intentar organizar y encontrar comodidad en la lógica propia
+   ante un problema, antes de que algo inesperado rompa esa estructura
+   lógica y dispare la crisis real — un uso más defensivo y cotidiano de
+   esta posición que el descrito en el video anterior.
+
+   Maduraría en la adultez temprana, después de Ni (dominante) y Fe
+   (auxiliar), y se vive con orgullo intelectual —el primer video
+   describe a este INFJ "atacando con hechos y lógica"— pero sin el
+   mismo cuestionamiento interno que tendría un Ti dominante sobre sus
+   propias premisas. El esfuerzo es bajo mientras se mantiene dentro del
+   marco ya adoptado de un pensador o sistema externo; alto y
+   conflictivo en el choque que describe ese mismo video entre INFJ e
+   INTJ, donde ambos usan su lógica (terciaria en un caso, auxiliar en
+   el otro) "como niños": sin la sofisticación ni el manejo que tendría
+   un tipo con Ti mejor integrada. El riesgo, que llamo sobrecompensación
+   ingenua, es que al no cuestionar la fuente externa de sus ideas con
+   el mismo rigor que un Ti dominante aplicaría, el INFJ terciario corre
+   el riesgo de sobrestimar cuán propia y sólida es esa lógica, y de
+   descartar a quien lo contradice como simplemente equivocado.
+
+d) INFERIOR (ESFJ, ENFJ)
+   Sería la posición de menor control consciente de las cuatro para
+   esta función — aparecería de forma esporádica y poco entrenada, no
+   como un recurso habitual. Según la cronología general de este
+   modelo, maduraría recién en la mediana edad, y de forma parcial.
+   Probablemente se viviría como ajena — un ESFJ o ENFJ bajo el "grip"
+   de su Ti inferior podría de pronto necesitar "tener razón" con lógica
+   de un modo que no reconoce como propio de su forma habitual de
+   vincularse con la gente. El esfuerzo sería alto para sostenerla de
+   forma consciente y prolongada, y el riesgo (desborde primitivo) sería
+   una lógica usada de forma torpe y desproporcionada, más como arma
+   emocional puntual que como herramienta de análisis genuina. Tengo que
+   ser honesto acá: después de buscar bastante por ESFJ y ENFJ en todo
+   el canal, no encontré ningún video dedicado a esta posición; todo lo
+   anterior es extrapolación teórica del marco general, no algo que
+   pueda respaldar con una fuente concreta (ver la sección 4).
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+En control: total y autocrítico (dominante) → alto pero veloz y poco
+paciente (auxiliar) → cómodo dentro de un marco prestado, pero rígido
+(terciaria) → esporádico y torpe bajo presión (inferior). En desarrollo:
+niñez → adolescencia → adultez temprana → mediana edad. En identidad:
+"así pienso, así soy" → "mi herramienta más filosa" → "mi orgullo
+intelectual prestado" → "algo que no reconozco como propio". En
+esfuerzo: mínimo puertas adentro, alto para comunicarlo (dominante) →
+bajo y rápido pero sin cerrar el 100% (auxiliar) → bajo dentro del marco
+adoptado, alto en el choque con otra lógica (terciaria) → alto y
+desproporcionado (inferior). Y en riesgo: desarmarse al mezclar
+contextos sociales (dominante) → aspereza que genera rechazo social
+(auxiliar) → rigidez y descarte fácil del otro (terciaria) → desborde
+torpe y puntual (inferior).
+
+3. EJEMPLOS QUE ENCONTRÉ EN EL MATERIAL DE SKIMMERLIT
+------------------------------------------------------------
+Dominante (INTP/ISTP): "Meeting INTPs", "How I Study Types", "INTP or
+ISTP?", "ISTP Appreciation Post", "ISTP Advice and Immediate Action",
+"How Ti Feels", "INTP Self", "INTP Crush", "INTPs Need Experience",
+"INTPs Are Useless", "INTP Contextual Frameworks", "Cognitive Functions
+Are Magic". Auxiliar (ENTP/ESTP): "Observations on ENTPs", "ENTP vs
+INTP Learning", "ESTJ-ENTP Mistypes". Terciaria (ISFJ/INFJ): "Sorts of
+INFJs" como fuente principal, con "Consoling Introverts" aportando un
+ejemplo hipotético adicional (no un caso documentado independiente).
+Inferior (ESFJ/ENFJ): sin ejemplos directos, como ya dije. Y para
+conceptos transversales sobre Ti en general: "Differentiating Ti and
+Te", "Te vs Ti in Elden Ring", "Ti Values", "Ti Is an Identity
+Function", "EJ vs. EP", "Cognitive Functions Explained", "Critic
+Posturing", "Experiencing Demon Functions".
+
+4. LOS LÍMITES QUE LE VEO A ESTE MATERIAL
+-------------------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. La
+posición terciaria sigue respaldada, en rigor, por un solo video
+dedicado; el ejemplo adicional que mencioné es solo una mención
+hipotética dentro de un tema distinto, no un segundo caso independiente,
+así que no alcanza la "regla de tres" del propio canal. La posición
+inferior no tiene ningún respaldo directo: el canal no cubre a ESFJ ni a
+ENFJ como tema central en ninguno de los 127 videos disponibles. Vale
+además señalar algo que noté y que me pareció mejor no ocultar: un video
+("Ti Is an Identity Function") describe al INTJ como si tuviera "Ti
+dominante", cuando en el resto de este material —incluido mi capítulo
+sobre Te— el stack estándar que uso para INTJ es Ni dominante, Te
+auxiliar, Fi terciaria y Se inferior (con Ti como su función "crítica").
+No resuelvo esta discrepancia acá: la dejo registrada como un ejemplo
+concreto de que ni siquiera dentro de una misma fuente informal el uso
+de la terminología es totalmente consistente.
+
+5. QUÉ ENCONTRÉ EN JUNG SOBRE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "T:
+Pensamiento / Ti: El Tipo Pensante Introvertido", dentro de "EL TIPO
+INTROVERTIDO" (párrafos [632] a [637] aproximadamente).
+
+Hacia dónde se orienta: Jung usa a Kant como ejemplo del tipo puro,
+frente a Darwin como ejemplo del pensamiento extravertido: "El uno habla
+con hechos, el otro se basa en el factor subjetivo" [632]. Explica que
+este pensamiento "seguirá sus ideas como el extravertido, pero en la
+dirección inversa: hacia adentro y no hacia afuera. La intensidad es su
+objetivo, no la extensidad" [633].
+
+Rasgos de carácter: Jung describe una relación con el objeto que va "de
+la indiferencia a la aversión" [633], y anota una paradoja que me
+pareció llamativa: mientras es "obstinado, testarudo, y completamente
+inaccesible a la influencia" en la búsqueda de sus ideas, resulta
+sorprendentemente sugestionable ante personas que le parecen
+inofensivas, al punto de "dejarse brutalizar y explotar de la manera más
+ignominiosa si solo se le puede dejar en paz para perseguir sus ideas"
+[634]. Sobre su vida social: "para los forasteros parece espinoso,
+inaccesible, y arrogante", pero "cuanto mejor uno lo conoce, más
+favorable se vuelve el juicio de uno, y sus amigos más cercanos valoran
+mucho su intimidad" [635].
+
+Riesgo cuando se vuelve unilateral: Jung describe cómo, al intensificarse
+el tipo, "sus convicciones se vuelven tanto más rígidas e inflexibles" y
+"se vuelve más antipático a su círculo más amplio de conocidos" [636],
+hasta un aislamiento creciente que "solo lo sumerge más profundamente en
+el conflicto que lo está destruyendo desde dentro" [636]. El desenlace
+patológico que describe es la psicastenia: "un estado de disociación...
+caracterizado por debilidad interna y agotamiento cerebral creciente"
+[631].
+
+6. CÓMO ME IMAGINO QUE SE SENTIRÍA TENERLA AL MANDO
+-------------------------------------------------------
+Tenerla al mando sería construir, ladrillo a ladrillo, una catedral que
+solo yo puedo ver del todo: cada idea nueva se sostendría o se
+derrumbaría según encaje con las que ya están puestas, sin que me
+importe demasiado si alguien más, al pasar por fuera, reconoce en ella
+algo parecido a un edificio. La estructura crecería hacia adentro, no
+hacia arriba a la vista de todos, y yo podría pasar horas ajustando una
+sola columna que nadie más notará, satisfecho con que ahora sí sostiene
+el peso que debía sostener.
+
+7. CÓMO ME IMAGINO QUE SE VIVIRÍA, SIN IDEALIZARLO
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: sospecho que el mayor problema no estaría en la
+calidad de lo que construyo puertas adentro, sino en la traducción hacia
+afuera. Podría pasar mucho tiempo perfeccionando un argumento que me
+resulta perfectamente claro, y solo notar al presentarlo que los demás
+no ven ni la mitad del andamiaje que lo sostiene — lo que se lee desde
+afuera como "irse por las ramas" sería, puertas adentro, el trabajo real
+de construir los cimientos. Otro problema recurrente sería la torpeza
+social que aparece al cambiar de contexto: podría manejarme con soltura
+dentro de un grupo conocido y quedar completamente perdido al mezclar
+ese grupo con otro, porque solo tengo entrenada "una máscara a la vez".
+
+RELACIONES: imagino que generaría dos reacciones muy distintas según la
+distancia. De lejos, podría parecer arrogante, espinoso, difícil de
+abordar — alguien que corrige detalles que a nadie más le importan o que
+se pierde en aclaraciones que nadie pidió. De cerca, sin embargo,
+sospecho que me ganaría una lealtad genuina: quienes lleguen a
+conocerme de verdad valorarían mucho esa intimidad, precisamente porque
+sería selectiva y no repartida con cualquiera. El costo estaría en el
+medio: podría resultar sorprendentemente fácil de influir por alguien
+que se presenta como inofensivo o interesado en mis ideas, dejándome
+aprovechar en cuestiones prácticas mientras defiendo con uñas y dientes
+el terreno de mis propias ideas.
+
+AUTOPERCEPCIÓN: mi conciencia sobre el propio impacto social
+probablemente sería baja. Tendería a asumir que si algo me resulta
+lógico y claro, debería resultarle igual de claro a cualquiera dispuesto
+a pensarlo — y cuando eso no ocurriera, mi explicación instintiva no
+sería "no me expliqué bien" sino "no lo pensó lo suficiente". Rara vez
+notaría en el momento que estoy siendo torpe o hiriente al defender una
+idea; sí podría, con el tiempo y la distancia, reconocer el patrón y
+hasta reírme de él, pero el ajuste en el momento mismo de la discusión
+sería difícil, porque ceder terreno lógico se me haría, sospecho, más
+costoso que ceder casi cualquier otra cosa.
+
+8. LO QUE ME QUEDÓ SUELTO
+------------------------------
+Ti y Fi como funciones de identidad: retomando algo que ya introduje en
+la sección 1, un video señala que Ti y Fi cumplirían un rol equivalente
+entre sí: ambas son las funciones que "resuelven" un problema puertas
+adentro para su tipo, dando una noción firme de identidad, mientras que
+Te y Fe solo ejecutan esa resolución hacia afuera. Otro video agrega una
+capa a esta idea: la posición de Ti o Fi en la jerarquía determinaría
+qué tan resuelta se siente esa identidad. Cuando está cerca del frente
+(auxiliar, como en ENTP/ESTP para Ti), da una identidad sólida pero sin
+mucha claridad todavía sobre qué hacer con ella a largo plazo; cuando
+queda relegada al fondo (terciaria, como en INFJ), la identidad basada
+en esa función queda menos desarrollada y más expuesta — más fácil de
+"tocar" o desestabilizar si alguien la cuestiona directamente, a
+diferencia de los tipos EJ, que pueden usar su función de juicio
+extravertida (Te o Fe) al frente como escudo. Una entrada distinta
+contrasta además cómo reaccionan Ti y Fi ante un hecho difícil de
+asimilar; no repito acá la cita completa porque ya la desarrollé, con
+más sentido, en mi capítulo de Fi.
+
+Una imagen personal que me gustó para pensar la función: un video
+propone, como asociación personal del propio autor y no como parte de
+ningún sistema formal, imaginar a Ti como una figura que "todo lo sabe y
+nunca puede ser destruida" — una imagen útil para intuir la sensación de
+invulnerabilidad interna de un sistema lógico bien construido, sin que
+eso implique que el sistema sea correcto.
+
+Y algo curioso sobre Ti como función "crítica" en el INTJ: un video
+describe un patrón particular en el INTJ, para quien Ti sería la
+función "crítica" —en la terminología de sombra que expliqué en la
+primera parte, la que se ataca activamente en otros— y no una de sus
+cuatro posiciones conscientes. Pese a eso, un INTJ proyectaría hacia
+afuera, sin proponérselo, una imagen de sí mismo como pensador
+profundamente lógico e introspectivo — justamente el estilo que, según
+este mismo patrón, despreciaría en otros. Me pareció una ironía bastante
+humana, la verdad.

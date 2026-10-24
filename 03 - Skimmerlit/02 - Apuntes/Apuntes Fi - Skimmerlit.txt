@@ -1,0 +1,296 @@
+APUNTES Fi (Sentimiento Introvertido) — SKIMMERLIT
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Fi auxiliar como genuinidad momentánea (ENFP)
+"cada entusiasmo del ENFP es sentido como cien por ciento genuino, por
+Fi, en el momento en que ocurre" — la convicción interna es real en cada
+etapa, aunque cambie de contenido con cada nuevo entusiasmo.
+Fuente: Resumen - Are ENFPs Fake (INTP) - Skimmerlit.txt
+
+[#2] Fi dominante como brújula interna estable (comparación con Te)
+"los tipos Fi... suelen tener una noción sólida de dónde están parados
+incluso en el caos —pone como ejemplo a los INFJ, que aunque no tengan
+una idea 'concreta' de lo que pasa, 'a nivel animal' saben exactamente
+dónde están parados."
+Fuente: Resumen - Clingy Fe (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#3] Fi "sin atenuar" (especulativo, TAP)
+Cuando no está moderada por la socialización normal, se vería
+"manteniendo convicciones morales fuertes pero sin que eso frene una
+conducta que las contradice" — observación especulativa e informal del
+autor, basada en un grupo pequeño de personas autodescritas con TAP.
+Fuente: Resumen - ASPD Heightens MBTI (INTP) - Skimmerlit.txt
+
+[#5] Fi vs Ti: qué "produce" una creencia vs qué "encaja" lógicamente
+(ENFP/INFJ)
+"Ti y Fi cumplen el mismo propósito de fondo —hacer que el mundo 'tenga
+sentido' para la persona— pero usan criterios distintos: Ti pregunta si
+una idea 'encaja' lógicamente con lo que ya se sabe; Fi pregunta si una
+creencia 'produce' el resultado vital que la persona necesita (seguridad,
+pertenencia, sentido de propósito), sin que la corrección objetiva de esa
+creencia sea lo central en ningún caso."
+Fuente: Resumen - ENFPs (Fi) and Belief (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt
+
+[#6] Patrón de cambio de creencias: INFJ (Ni+Fe) vs ENFP (Ne+Fi)
+En el INFJ, saltar de una convicción a otra se describe como armar y
+abandonar ecuaciones incompletas, buscando la fórmula "más correcta"; en
+el ENFP, es un proceso más experimental, probando distintas identidades
+hasta encontrar la que "funciona" para esa persona en particular, sin
+buscar una fórmula universal. Diferencia adicional: el ENFP probaría
+identidades de forma más errática a lo largo del tiempo; el INFP, una
+vez que elige un compromiso, tendería a quedarse y esforzarse por
+hacerlo funcionar en vez de abandonarlo.
+Fuente: Resumen - ENFPs (Fi) and Belief (INTP) - Skimmerlit.txt
+
+[#7] Fi inferior en ENTJ: una "ilusión" de identidad que sostiene el
+funcionamiento diario
+Los ENTJ sostendrían su funcionamiento diario sobre una imagen de sí
+mismos que ellos mismos construyen y necesitan defender activamente. Esa
+imagen no sería solo "una parte protegida" de la personalidad, sino algo
+de lo que depende su funcionamiento cotidiano: si se derrumba, no queda
+una base alternativa sobre la cual sostenerse. Bastaría con señalar esa
+grieta de forma certera para desestabilizarlos de un modo del que no se
+recuperan con facilidad.
+Fuente: Resumen - ENTJ Illusions (INTP) - Skimmerlit.txt
+
+[#8] Fi inferior en ENTJ: miedo a la influencia en relaciones de pareja
+Patrón relacional en ENTJ (sobre todo mujeres, según la experiencia del
+autor): fase inicial de "ostentación" para impresionar → fase de
+vulnerabilidad genuina → un quiebre cerca del compromiso definitivo,
+alejamiento brusco interpretado no como falta de interés sino como miedo
+a cuánto ha llegado a importarle la otra persona (miedo a que sus
+propios planes cambien de verdad por otra persona — pérdida de control
+sobre el propio rumbo). Quienes atraviesan ese punto crítico describirían
+después una confianza más relajada y menos "actuada".
+Fuente: Resumen - ENTJ Relationship Problems 1 - Fear of Influence
+(INTP) - Skimmerlit.txt
+
+[#9] Fi inferior en ENTJ: bloqueo genuino, no indiferencia
+Al pedirle a un ENTJ que hable de cómo se siente, se bloquea o se pone
+de mal humor no por indiferencia sino porque el proceso mismo de
+identificar y verbalizar una emoción le resulta ajeno y agotador —cada
+ENTJ entrevistado por el autor tendría extrema dificultad con esto,
+llegando a describir el proceso con imágenes visuales "morbosas".
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+
+[#10] Profecías autocumplidas por poca Si + Fi inferior (ENTJ)
+Al tener poca Si (poca base de datos concretos ya probados) y Fi
+inferior (dificultad para procesar objetivamente lo que sienten respecto
+a alguien), los ENTJ (y los NJ en general) tenderían a limitar los datos
+que toman en cuenta cuando algo o alguien les desagrada, construyendo una
+única conclusión negativa aún no confirmada, y actuando como si ya
+hubiera pasado — generando así la realidad negativa que "predijeron".
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+Ver también: Apuntes Si - Skimmerlit.txt; Apuntes Ni - Skimmerlit.txt
+
+[#11] "Poner a prueba" a la gente antes de confiar (ENTJ)
+Patrón observado: los ENTJ "pondrían a prueba" a la gente cercana
+(especialmente a quienes les interesan como amigos o parejas) antes de
+otorgarles confianza plena, no de forma consciente o maliciosa según el
+autor, sino como una manera de generar la certeza que su tipo tiene
+dificultad para obtener de otro modo (dada su Fi inferior).
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+
+[#12] Tratar a la gente cercana como "proyectos a mejorar" (ENTJ)
+Los ENTJ tenderían a crear planes de mejora para las personas que les
+importan (amistad o pareja), lo cual puede sentirse deshumanizante para
+el otro, especialmente si el ENTJ no aplica esa misma exigencia de
+fortaleza a sí mismo cuando se siente vulnerable.
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+
+[#14] Fi como función de identidad, hostilidad individual (comparación
+con Fe)
+Fi y Ti cumplirían una función de identidad equivalente (autopercepción
+central), mientras que Fe queda mucho más condicionada por el ánimo del
+grupo/entorno inmediato — lo cual explicaría por qué la hostilidad de un
+tipo Fe casi siempre necesita el respaldo de un grupo, mientras que un
+tipo Fi puede sostener hostilidad de forma individual y directa.
+Fuente: Resumen - Fi Self-Importance (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#15] Fi de "bajo nivel": asumir la propia valoración moral como
+realidad objetiva
+Un tipo Fi de bajo nivel puede asumir que su propia valoración moral o
+emocional de una situación es la realidad objetiva, sin registrar que
+otras personas tienen su propia perspectiva independiente — descrito
+como una falla similar a la "permanencia del objeto" aplicada a las
+personas. Un tipo Fi de "alto nivel" o más desarrollado, en cambio,
+consigue lo que quiere entendiendo primero la perspectiva del otro y
+enmarcando su pedido en términos que tengan sentido para esa persona.
+Fuente: Resumen - Fi Self-Importance (INTP) - Skimmerlit.txt
+
+[#16] Fi de bajo nivel vs. alto nivel: etiquetar una emoción vs.
+diagramarla con precisión
+Fi de "bajo nivel": frente a una pregunta sobre por qué algo se siente de
+tal manera, la respuesta se limita a acumular adjetivos o etiquetas sin
+explicar el mecanismo interno. Fi de "alto nivel": capaz de nombrar y
+desglosar con precisión una experiencia emocional propia o ajena, de
+forma tan sistemática como Ti con una idea — cumpliendo para las
+emociones el mismo rol que Ti cumple para ideas y sistemas. Se compara
+con un "mecánico con el manual del auto delante".
+Fuente: Resumen - High-End Fi (INTP) - Skimmerlit.txt
+
+[#17] Fi vs Ti ante un hecho difícil: "circunstancia a resolver" vs
+"identidad a sostener"
+Un tipo Ti trataría un hecho difícil como una circunstancia a procesar y
+superar; un tipo Fi lo trataría como parte constitutiva de su identidad,
+algo para explorar y sostener indefinidamente, no para "resolver y
+avanzar". Ambas posturas serían simultáneamente válidas e
+irreconciliables entre sí: cada tipo termina siendo, sin proponérselo, la
+"amenaza" que el otro necesita neutralizar para funcionar con
+normalidad.
+Fuente: Resumen - Experiencing Demon Functions (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt; Conceptos e ideas -
+Skimmerlit.txt
+
+[#18] Fi avanzada: "entrar" genuinamente en el punto de vista ajeno
+(comparación con Fe)
+Fi, en su forma más desarrollada, puede "meterse" en el punto de vista de
+otra persona con precisión (aunque de forma poco predecible: cuando
+acierta, acierta mucho; cuando falla, falla igual de fuerte), a
+diferencia de un nivel más básico que confunde "haber desarrollado mi
+propio punto de vista" con "entender el punto de vista ajeno". La empatía
+de Fe, cuando falla, se siente como imitar lo que Fe *cree* que el otro
+siente; la de un Fi avanzado, cuando funciona, se siente como que el otro
+"se convirtió" temporalmente en quien escucha.
+Fuente: Resumen - INFP Point-Of-View Generation (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#19] Fi experimenta el arte de forma física e involuntaria (comparación
+con Ti)
+Los tipos Fi experimentarían el arte de forma casi física e involuntaria
+(una pieza puede "abrumarlos" sin previo aviso), mientras los tipos Ti
+tendrían una reacción más analítica incluso ante una obra que los
+conmueve, tratando de identificar qué la hace efectiva. Ninguno de los
+dos enfoques sería superior: Ti busca capturar algo específico con
+precisión técnica; Fi busca construir una base desde la cual algo
+emocionalmente genuino pueda surgir.
+Fuente: Resumen - INFPs and Music (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt
+
+[#20] Fi terciaria en INTJ: reciprocidad no automática, "doble estándar
+estructural"
+Los INTJ (Fi terciaria) no tendrían la misma reciprocidad social
+automática que Te o Fe: esperarían que se respete su perspectiva de
+forma incondicional, sin extender la misma consideración incondicional
+hacia la perspectiva ajena — actuarían según lo que ellos mismos creen
+que corresponde, más que en respuesta directa a cómo los tratan.
+Fuente: Resumen - INTJ Individuality (INTP) - Skimmerlit.txt
+
+[#21] Fi poco desarrollada + Se inferior: inseguridad de estándares
+prestados (INTJ, comparación con ENTJ)
+La inseguridad de un INTJ vendría de adoptar como "identidad central"
+ideales tomados de afuera que además no logra cumplir. El ENTJ (misma Fi
+poco desarrollada) puede "despersonalizarse" de sus contradicciones
+internas de forma más funcional durante más tiempo; el INTJ queda más
+expuesto a la vergüenza por no estar a la altura de esos estándares
+prestados.
+Fuente: Resumen - INTJ Insecurity (INTP) - Skimmerlit.txt
+Ver también: Apuntes Se - Skimmerlit.txt
+
+[#22] Fi terciaria "no vivida" genera insatisfacción de fondo (INTJ)
+Al no haber vivido según lo que realmente querían sino según un ideal de
+cómo "debían" construirse a sí mismos, los INTJ terminarían insatisfechos
+incluso cumpliendo sus propios estándares — porque esos estándares no
+están definidos en sus propios términos sino en relación (a favor o en
+contra) de estándares externos.
+Fuente: Resumen - INTJ Stagnation (INTP) - Skimmerlit.txt
+
+[#23] Fi "avanzada" (terciaria): comprender la perspectiva ajena sin
+evaluarla (INTJ)
+Existiría una forma avanzada de usar Fi: en vez de usarla solo para
+juzgar si los demás cumplen los propios valores, se puede usar para
+construir mentalmente el punto de vista de otra persona y comprenderlo
+desde adentro, sin evaluarlo todavía (paralelo a un uso igualmente
+avanzado de Ti: comprender la lógica interna ajena en sus propios
+términos, no solo evaluar si encaja con la propia). Los INTJ tendrían
+capacidad natural para esto por tener Fi terciaria, pero la rechazarían
+activamente por sentir como amenaza existencial que exista un punto de
+vista válido distinto al propio.
+Fuente: Resumen - INTJs' Overlooked Strength (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt
+
+[#24] Fi de "altísimo nivel": actuar por un bien percibido, sin imagen
+propia que defender
+Variante de Fi muy poco común que no opera imponiendo una imagen de sí
+misma (a diferencia del Fi "estándar", orientado a construir y defender
+una imagen propia incluso creyéndose generosa) ni negocia con el entorno
+como Fe: actúa de forma consistente en la dirección de lo que percibe
+como bueno, incluso sin que nadie lo note o reconozca.
+Fuente: Resumen - More Thoughts on Fi (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#25] Fi terciaria/inferior relegada permite "compartimentar" identidad
+sin conflicto consciente (NTJ)
+Los NTJ (INTJ/ENTJ) pueden sostener creencias o facetas contradictorias
+entre sí sin el mismo conflicto interno que sentiría un tipo con Ti
+dominante, porque relegan esas contradicciones a Fi (terciaria/inferior)
+en vez de integrarlas conscientemente. Ventaja funcional a corto plazo,
+costo a largo plazo cuando el malestar reprimido en Fi eventualmente
+"explota" emocionalmente. El quiebre de un INTJ se describe como una
+baja anímica sostenida; el de un ENTJ, como más agudo y potencialmente
+destructivo hacia afuera.
+Fuente: Resumen - NTJ Compartmentalization (INTP) - Skimmerlit.txt
+
+[#26] "Fi de consumo" (prestada) vs. "Fi primitiva" (genuina reprimida)
+Dos niveles de Fi: uno "de consumo cultural", donde la persona elige
+creencias o identidades ya empaquetadas (ideología, estética de moda)
+como defensa —sentiría, en el fondo, que esa identidad no encaja del
+todo, y por eso la defiende con más fuerza de la que la convicción
+justificaría—; y la "Fi primitiva", fuente real de las propias
+convicciones, reprimida por miedo al rechazo social, que si se ignora
+"toma el volante" de forma descontrolada. El conflicto típico de un tipo
+Fi no sería sobre "qué es correcto" sino sobre si tiene el coraje de
+sostener lo que en el fondo ya sabe que cree.
+Fuente: Resumen - Primeval Fi (INTP) - Skimmerlit.txt
+
+[#27] Fi como función "demonio" en un INTP: conflicto con la Fe consciente
+Un INTP describe un momento puntual en que su Fi (su función más
+reprimida) lo empujó a actuar en contra de lo que el resto de sus
+funciones conscientes indicaba con claridad, sintiendo simultáneamente
+"esto es lo correcto" (Fi) y "esto es riesgoso, alejate" (su Fe
+consciente, más entrenada para leer señales sociales de alarma).
+Fuente: Resumen - Interfacing with Demon Functions (INTP) - Skimmerlit.txt
+Ver también: Conceptos e ideas - Skimmerlit.txt
+
+[#27b] Fi dominante (INFP): calma superficial con opiniones "espinosas"
+por debajo
+Los INFP proyectarían calma y accesibilidad iniciales (vestimenta,
+actitud) que se rompe apenas empieza la conversación, revelando
+opiniones u intereses inesperadamente intensos. Comparten sus intereses
+de nicho con entusiasmo genuino sin ajustar el gesto aunque perciban
+desinterés, y suelen apoyar sus argumentos en referencias a libros o
+autores concretos, descartando opiniones que no coincidan con esas
+fuentes aunque la lógica del otro sea sólida.
+Fuente: Resumen - Meeting INFPs (INTP) - Skimmerlit.txt
+
+[#27c] Fi puede alcanzar un conocimiento "ya formado" de golpe, sin
+acumulación gradual (comparación con Ti)
+A diferencia del aprendizaje gradual de Ti (acumulación consciente, como
+llenar un vaso), algunos tipos Fi desarrollarían una comprensión profunda
+de un tema ajeno a su formación o entorno "ya formada", casi de golpe,
+sin poder explicar de dónde salió. Esto sería una excepción notable a la
+tendencia de Fi a depender de Te (normas y expertos establecidos) para
+relacionarse con el conocimiento en general.
+Fuente: Resumen - The Peculiar Magic of Fi (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ti - Skimmerlit.txt
+
+[#27d] Ti como función de identidad, paralelo con Fi (ver Apuntes Ti para
+la cita completa)
+Ver también: Apuntes Ti - Skimmerlit.txt
+Fuente: Resumen - Ti Is an Identity Function (INTP) - Skimmerlit.txt
+
+[#27e] Fi vs Ti: "correcto/incorrecto" vs "válido/inválido" (ver Apuntes
+Ti para la cita completa)
+Ver también: Apuntes Ti - Skimmerlit.txt
+Fuente: Resumen - Ti Values (INTP) - Skimmerlit.txt
+
+[#28] Definición resumida de Fi (video introductorio)
+"juicios morales personales que la persona procesa y revisa activamente
+(no una convicción fija de una sola vez), sin un estándar de 'bien y
+mal' necesariamente compartido entre distintas personas Fi."
+Fuente: Resumen - Cognitive Functions Explained (INTP) - Skimmerlit.txt

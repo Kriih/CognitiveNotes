@@ -1,0 +1,56 @@
+APUNTES Ne (Intuición Extravertida) — OBJECTIVE PERSONALITY
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Personas sensoriales dominantes (Se/Si Savior) tienen intuición (Ni/Ne) como demonio
+(El resumen no distingue si el ejemplo corresponde a Ni o Ne específicamente.) INTJ, INFJ, ENFP, ENTP tienen intuición garantizada como Savior; ISTJ, ISFJ, ESTP, ESFP tienen sensación como Savior y por tanto intuición en última posición de forma no negociable — para el resto, las dos funciones Savior pueden seguir el patrón estándar (1ª+2ª) o el alternativo (1ª+3ª), dividiéndose la población ~50/50.
+Fuente: Resumen - Demon iNtuition - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt, Apuntes Tipos - ObjectivePersonality.txt
+
+[#2] Ejemplo: comprar un teléfono — intuición demonio revisa detalle por detalle sin ver el panorama
+(El resumen no distingue si el ejemplo de "intuición dominante" es Ni o Ne específicamente.) Quien tiene intuición como demonio insiste en investigar cada característica antes de decidir; quien tiene intuición dominante reconoce rápidamente el patrón general y confía en la tendencia general por sobre los detalles puntuales.
+Fuente: Resumen - Demon iNtuition - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt
+
+[#3] La intuición (como demonio) prioriza los hechos sensoriales conocidos, y falla en lo ambiguo
+Ante la duda, esta función da el beneficio de la duda a los hechos sensoriales conocidos ("si funcionó antes, va a volver a funcionar"), lo cual funciona bien la mayoría de las veces pero falla en situaciones ambiguas o "raras" donde hace falta reconocer un patrón oculto detrás de los hechos superficiales.
+Fuente: Resumen - Demon iNtuition - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt
+
+[#4] Consejo práctico: dar permiso para "hacer diez conjeturas" sin miedo a equivocarse
+A personas con intuición demonio les da miedo arriesgar una suposición o salto conceptual sin todos los datos confirmados; el problema de fondo de cualquier función demonio no es la falta de habilidad sino el miedo a usar esa función y a fallar.
+Fuente: Resumen - Demon iNtuition - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt, Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#5] Ne en el checklist: examinar patrones y conexiones creativas entre datos ya reunidos
+Una vez cumplidos los pasos previos (Fi, Ti, Se, Si) y con suficiente información concreta organizada, recién entonces tiene sentido pasar a Ne — función perceptiva que no juzga ni decide, solo observa relaciones entre los hechos ya reunidos. Quienes la tienen como Savior "la aman, pero están hartos de ella porque no pueden apagarla".
+Fuente: Resumen - Ne - What are the patterns in the data - ObjectivePersonality.txt
+
+[#6] Ejemplo: predecir un escenario hipotético en una sandwichería gracias al conocimiento fáctico previo
+Alguien que trabajó años en una sandwichería puede predecir qué pasaría en un escenario nunca vivido literalmente (que falte un empleado, llueva y se acabe la carne) gracias al profundo conocimiento fáctico acumulado, no por arriesgarse a adivinar sin base.
+Fuente: Resumen - Ne - What are the patterns in the data - ObjectivePersonality.txt
+
+[#7] Usar Ne de forma sana requiere haber cumplido antes el trabajo fáctico (Se/Si)
+Solo así la persona puede ver conexiones entre los hechos, proyectar escenarios futuros, y desarrollar la confianza de seguir entendiendo el funcionamiento profundo de las cosas aunque se le "rompan" datos concretos puntuales.
+Fuente: Resumen - Ne - What are the patterns in the data - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt, Apuntes Si - ObjectivePersonality.txt
+
+[#8] Ne "adivinador" con muchos canales paralelos, resiste fijarse en una sola conclusión
+(Comparación explícita con Ni.) Ne se describe como un "adivinador" con muchos canales abiertos en paralelo, capaz de sostener varias conjeturas a la vez, siempre buscando más opciones y resistiendo fijarse en una sola conclusión definitiva.
+Fuente: Resumen - Ni or Ne (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt
+
+[#9] Ne permanece flexible y dispuesta a cambiar de opinión (como las demás funciones extravertidas)
+A diferencia de Ni (y de Ti), que se comprometen fuertemente con una idea con el riesgo de estar equivocadas, las funciones extravertidas (Te, Ne, Fe, Se) permanecen más flexibles y dispuestas a cambiar si aparece una opción mejor.
+Fuente: Resumen - Ni or Ne (Which do you have) - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt
+
+[#10] Ne en el ejemplo de negocio: conectar las partes y simular escenarios de mejora
+En el ejemplo de análisis de un negocio (Marcus Lemonis), la etapa de Ne consiste en entender cómo se conectan las distintas partes (ubicación de maquinaria, empleados problemáticos, cuellos de botella) usando la imaginación para simular mentalmente escenarios de mejora.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+
+[#11] Ne en el ejemplo de crear un canal de YouTube: patrones que emergen sin forzarlos
+A medida que crece la lista de competidores investigados, empiezan a emerger patrones de por qué ciertos competidores destacan; advierte explícitamente no forzar este paso — si los patrones no aparecen todavía, hay que seguir alimentando la investigación (Se/Si) hasta que sí aparezcan naturalmente.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+Ver también: Apuntes Se - ObjectivePersonality.txt, Apuntes Si - ObjectivePersonality.txt

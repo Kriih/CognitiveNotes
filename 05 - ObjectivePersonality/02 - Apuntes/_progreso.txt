@@ -1,0 +1,103 @@
+PROGRESO — PASO 2 (APUNTES CRUDOS), VERSIÓN 2 — OBJECTIVE PERSONALITY
+Pauta: "Pauta de apuntes.txt" versión 2.0 (2026-10-11)
+Versión anterior guardada en "_version 1 (2026-09-16)".
+==============================================================
+
+Plan: 13 tandas de 5 resúmenes (orden de
+"01 - Resumenes/_orden_procesamiento.txt") + tanda 14 con
+"Documentos/OPS traducido.pdf".
+
+Tanda 1 (#1-5) — 2026-10-11: ANIMALS Consume vs Blast; ANIMALS Sleep vs
+Play; Becoming the Villain; Blast Last; Cold Reading (Barnum, Forer
+Effect). 69 entradas (contando duplicados con "Ver también").
+
+Tanda 2 (#6-10) — 2026-10-11: Consume Last; CRYING [resumen v1, no
+verificado]; Dave's non-fake Typing Tips; DECIDERS - Fi Fe Ti Te;
+Deciders=Pain Observers=Fear. 72 entradas.
+
+Tanda 3 (#11-15) — 2026-10-11: Demon Feelings; Demon iNtuition; Demon
+Sensing; Double Observers. #14 Demon Thinking es stub: sin entradas.
+57 entradas.
+
+Tanda 4 (#16-25, tanda doble) — 2026-10-11: Fe - Do people actually
+like this; Feeling Overwhelmed (Maslow); Fi - What is valuable to me;
+Grow and Give; GROWTH vs FIXED Mindset; Hero's Journey; How to tell
+which Middle Animal is a Savior; I HATE MY TYPE!; Info Dominant vs
+Energy Dominant. #17 Feeling - Fe vs Fi es stub: sin entradas.
+86 entradas.
+
+Tanda 5 (#26-35, tanda doble) — 2026-10-11: Introverts & Extroverts
+(intro); Introverts vs Extroverts [v1]; iNtuition vs Sensing [v1];
+Intuition vs Sensory; IxxJ ExxP; IxxP ExxJ; Masculine & Feminine
+Functions; Ne - What are the patterns; Ni or Ne. #28 Intuition - Ne vs
+Ni es stub: sin entradas. 103 entradas.
+
+Tanda 6 (#36-45, tanda doble) — 2026-10-11: Ni - Which pattern is
+best; OBSERVERS; Play Last; Saviors & Demons [v1]; Saviors & Demons =
+Tidal Waves; Se - What is the data; Self vs Tribe; Sensing - Se vs Si
+[v1]; Si - How is the data organized [v1]. #38 Organize vs Gather es
+stub: sin entradas. 91 entradas.
+
+Tanda 7 (#46-55, tanda doble) — 2026-10-11: Sleep Last; Snipe Typing;
+Social Types Intro; Stereotypes! (S vs N); STONEHENGE; Te - Does this
+work for everyone; Te or Fe; The Core of OPS - Triggers; The Dark Tidal
+Waves; The Math of Introverts vs Extroverts. 100 entradas.
+
+Tanda 8 (#56-63) — 2026-10-11: Thinking Te vs Ti; Thinking vs Feeling
+[v1]; Typing Services; Website Walkthrough [v1]; What is OPS; You got
+fooled! (Peacocking); ZEN vs Idealism [v1]. #58 Ti - What works for me
+es stub: sin entradas. 66 entradas.
+
+Tanda final — 2026-10-11: "Documentos/OPS traducido.pdf" (páginas 1-5):
+Elimination Tool, definición oficial de cada moneda, Savior/Demon,
+O/D, Di/De, Oi/Oe, letras, las 8 funciones, los 4 animales, sexuales y
+modalidades. 82 entradas.
+
+ESTADO: COMPLETO.
+
+2026-10-11 — Renombrado a nombres cortos según "OPS traducido.pdf"
+(pauta 2.1): por ejemplo "Apuntes Moneda Observer-Decider -
+ObjectivePersonality.txt" pasó a "Apuntes O vs D.txt". "Modalidades y
+Tipos Sociales" se dividió en "Apuntes Sexuals" (18 entradas) y
+"Apuntes Socials" (13); 3 entradas que tratan ambos temas quedaron en
+los dos. Numeración y "Ver también" actualizados. 63/63 resúmenes recorridos (58 con contenido, 5
+stubs sin entradas) + "OPS traducido.pdf".
+
+2026-10-11 — Se agregan cuatro archivos de modalidad (pauta 2.2):
+Apuntes Tester, Visual, Audio y Kinesthetic, con 7 entradas cada uno
+tomadas de "Documentos/OPS traducido.pdf" (página 5), única fuente
+que describe las modalidades.
+
+CONTEO DE ENTRADAS POR ARCHIVO (final, nombres cortos)
+------------------------------------------------------------------
+  - Apuntes Fi.txt                     14 entradas
+  - Apuntes Ti.txt                     11 entradas
+  - Apuntes Ni.txt                     23 entradas
+  - Apuntes Si.txt                     21 entradas
+  - Apuntes Fe.txt                     21 entradas
+  - Apuntes Te.txt                     18 entradas
+  - Apuntes Ne.txt                     20 entradas
+  - Apuntes Se.txt                     24 entradas
+  - Apuntes O vs D.txt                    39 entradas
+  - Apuntes Di vs De.txt                  19 entradas
+  - Apuntes Oi vs Oe.txt                  18 entradas
+  - Apuntes N vs S.txt                    37 entradas
+  - Apuntes F vs T.txt                    24 entradas
+  - Apuntes Sleep vs Play.txt             19 entradas
+  - Apuntes Consume vs Blast.txt          33 entradas
+  - Apuntes Info vs Energy.txt             8 entradas
+  - Apuntes I vs E.txt                    34 entradas
+  - Apuntes Sensory M vs F.txt            14 entradas
+  - Apuntes De M vs F.txt                 11 entradas
+  - Apuntes Animals.txt                43 entradas
+  - Apuntes Sexuals.txt                18 entradas
+  - Apuntes Socials.txt                13 entradas
+  - Apuntes Tester.txt                  7 entradas
+  - Apuntes Visual.txt                  7 entradas
+  - Apuntes Audio.txt                   7 entradas
+  - Apuntes Kinesthetic.txt             7 entradas
+  - Apuntes Tipos.txt                  30 entradas
+  - Apuntes Metodologia.txt           152 entradas
+  - Apuntes Crecimiento.txt            65 entradas
+  TOTAL: 757 (726 originales + 3 duplicadas al dividir Sexuals/Socials
+  + 28 de los archivos de modalidad)

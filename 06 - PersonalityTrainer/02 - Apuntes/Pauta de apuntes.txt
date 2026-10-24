@@ -1,0 +1,263 @@
+PAUTA DE APUNTES — PERSONALITY TRAINER
+Versión: 1.0 — 2026-09-16
+Reemplaza a la versión anterior (plantilla genérica copiada de "02 -
+Base", pensada para el modelo junguiano estándar de 8 funciones en 4
+posiciones). Esta versión se escribió después de leer completos los 45
+resúmenes de "01 - Resumenes".
+
+POR QUÉ HACÍA FALTA UNA PAUTA DISTINTA A LA PLANTILLA GENÉRICA
+------------------------------------------------------------------
+PersonalityTrainer (canal presentado por Kendrick) no es una fuente
+independiente de tipología: es un canal que enseña y aplica el mismo
+sistema Objective Personality (OPS) ya procesado en "05 -
+ObjectivePersonality" de este proyecto — Kendrick se presenta como
+tipado por el propio equipo de OPS (Dave y Shannon/"Shan") y usa su
+vocabulario técnico completo (Savior/Demonio, Animals, jumpers, doble
+decisor/observador, modalidades sexuales, tipos sociales). Por eso esta
+carpeta reutiliza, con ajustes menores, la misma pauta ya escrita para
+"05 - ObjectivePersonality/02 - Apuntes/Pauta de apuntes.txt" en vez de
+partir de la plantilla genérica de 8 funciones + "Conceptos e ideas":
+usar la misma estructura de archivos en ambas fuentes facilita más
+adelante integrar o comparar el contenido de las dos al escribir
+documentos finales o el libro.
+
+Con todo, el material de PersonalityTrainer tiene un perfil distinto al
+del canal original de OPS, que conviene tener claro antes de clasificar:
+
+- Domina ampliamente la serie "How to Use [Animal] (Función+Función)"
+  dirigida a los cuatro tipos que comparten esa combinación en distinta
+  posición del stack: alrededor de 18 de los 45 videos siguen este
+  formato. Cada uno suele DEFINIR POR SEPARADO sus dos funciones
+  componentes antes de describir el "animal" combinado — a diferencia
+  del canal original de OPS, donde la definición de función suelta y la
+  descripción del animal combinado tienden a mezclarse en un mismo
+  tramo sin separación tan clara.
+- Tiene una serie propia de 8 videos "Beginner's Guide" (uno por cada
+  una de las 8 funciones cognitivas) que combina el modelo estándar de
+  Jung/Myers-Briggs (posición dominante/inferior/media según el tipo,
+  polaridad masculina/femenina) con el vocabulario de animales de OPS,
+  explicando en qué dos animales se combina cada función según el
+  "cuadrante" del tipo.
+- Tiene un formato de estudio de caso/testimonio personal mucho más
+  desarrollado que el canal original de OPS: dos videos donde el propio
+  Kendrick repasa en detalle su progreso de varios años trabajando su
+  animal más débil ("My Demon..."), y dos videos de análisis en
+  profundidad de una persona real entrevistada antes en el canal (John,
+  INFP; Jessica, INTP), con perfil técnico completo, metas de vida y
+  recomendaciones concretas.
+- Desarrolla la serie de los cuatro "Tipos Sociales" (Social Type #1 a
+  #4) con mucho más detalle y extensión que el material ya procesado de
+  "05 - ObjectivePersonality" (un video largo y dedicado por cada tipo
+  social, con señales de identificación, ventajas/desventajas, lenguajes
+  del amor probables, y varios ejemplos de figuras públicas "buenas" y
+  "malas" de cada tipo).
+- Un video ("Your OP Animals You Use Should Change as You Get Older")
+  es explícitamente "theory crafting" personal de Kendrick (aclarado así
+  en el propio video), no doctrina oficial de OPS: propone un orden de
+  prioridad de los cuatro animales distinto según la etapa de la vida.
+  Registrar su contenido igual que el resto, pero sin perder de vista
+  esa aclaración de origen especulativo.
+- No tiene, por ahora, un equivalente propio a los documentos generales
+  de "Documentos" de OPS (FAQ, PDF traducido, checklist) — solo los 45
+  resúmenes de video de "01 - Resumenes".
+
+ARCHIVOS DE ESTA CARPETA
+----------------------------
+Ocho archivos por función (mismo criterio atómico que en las otras
+fuentes del proyecto):
+  - Apuntes Fi - PersonalityTrainer.txt
+  - Apuntes Ti - PersonalityTrainer.txt
+  - Apuntes Ni - PersonalityTrainer.txt
+  - Apuntes Si - PersonalityTrainer.txt
+  - Apuntes Fe - PersonalityTrainer.txt
+  - Apuntes Te - PersonalityTrainer.txt
+  - Apuntes Ne - PersonalityTrainer.txt
+  - Apuntes Se - PersonalityTrainer.txt
+
+Más cinco archivos temáticos, con el mismo criterio y (en la medida de
+lo posible) los mismos nombres ya usados en "05 - ObjectivePersonality"
+para esta fuente hermana:
+  - Apuntes Animales - PersonalityTrainer.txt (Sleep, Consume, Blast,
+    Play; Info Dominant vs Energy Dominant; fricción o armonía entre
+    stacks de animales; cómo cambia el orden ideal de animales con la
+    edad; los dos videos testimoniales de progreso personal de Kendrick
+    trabajando su propio animal más débil)
+  - Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+    (modalidades sexuales Audio/Kinestésico/Visual/Gustativo-olfativo,
+    polaridad masculina/femenina en cadena entre funciones, y los cuatro
+    "tipos sociales" 1-4 con sus saviors/demonios propios, señales de
+    identificación, ejemplos y recomendaciones de crecimiento)
+  - Apuntes Tipos - PersonalityTrainer.txt (jumpers, self above tribe/
+    tribe above self, doble decisor/doble observador, recolectar vs.
+    organizar, y la multiplicación de 16 a 128/512/2048 configuraciones)
+  - Apuntes Metodologia de Tipado - PersonalityTrainer.txt (por qué la
+    gente se autotipa mal, el método "doble ciego" de OPS, Saviors y
+    Demonios como concepto general, las "tidal waves"/crisis de mediana
+    edad, fragmentos reales de sesiones de tipado, y la estructura
+    general del sistema explicada en el video introductorio)
+  - Apuntes Crecimiento Personal - PersonalityTrainer.txt (contenido de
+    crecimiento o filosofía de vida que NO quede ligado a una función o
+    un animal puntual — ver nota de tamaño esperado más abajo)
+
+Más los archivos de control ya existentes en "01 - Resumenes"
+(_orden_procesamiento.txt, _video_ids.txt), que no se duplican acá, y
+un "_progreso.txt" propio de esta carpeta para la etapa de apuntes.
+
+CRITERIO DE CLASIFICACIÓN
+------------------------------
+a) Si un tramo del resumen DEFINE POR SEPARADO una función puntual
+   (algo muy frecuente en esta fuente: casi todos los videos "How to
+   Use [Animal]" abren definiendo cada componente antes de combinarlos,
+   y los ocho "Beginner's Guide" son en sí mismos la definición de una
+   función) → esa definición y sus mecanismos van al apunte de esa
+   función, aunque el resto del mismo resumen sea sobre el animal
+   combinado. Incluye ejemplos concretos que ilustren solo esa función
+   (p. ej. "así usa su Fi tal persona").
+
+b) Si la idea compara explícitamente DOS funciones entre sí (Te vs Fe,
+   Ni vs Ne, Se vs Si, Ti vs Te) → entrada duplicada en cada uno de los
+   dos archivos de función, aclarando que es una comparación y con "Ver
+   también" cruzado.
+
+c) Si la idea es sobre un "Animal" (Sleep, Consume, Blast, Play) como
+   combinación ya integrada —su definición conjunta, sus dimensiones,
+   consejos prácticos para practicarlo, ejemplos de figuras públicas o
+   testimonios personales ilustrando el animal, fricción/armonía entre
+   stacks de animales de distintas personas, Info Dominant vs Energy
+   Dominant, o cómo cambia el animal prioritario con la edad— → va a
+   "Apuntes Animales". Esto incluye TODO el contenido de los dos videos
+   testimoniales de progreso personal de Kendrick ("My Demon NF
+   Consume...", "My Demon SF Sleep Last..."), que están organizados en
+   torno a un animal y no separan definiciones de función sueltas.
+
+d) Si la idea es sobre modalidades sexuales (Audio/Kinestésico/Visual/
+   Gustativo-olfativo), la cadena de polaridad masculina/femenina entre
+   funciones, o tipos sociales (número 1 a 4) → va a "Apuntes
+   Modalidades y Tipos Sociales".
+
+e) Si la idea es sobre jumpers, self above tribe/tribe above self,
+   doble decisor/doble observador, recolectar vs. organizar, o la
+   multiplicación de 16 a 128/512/2048 configuraciones → va a "Apuntes
+   Tipos".
+
+f) Si la idea es sobre el método de tipado en sí mismo —por qué la
+   gente se autotipa mal, el método "doble ciego", Saviors/Demonios
+   como mecanismo general (no una función puntual), las "tidal waves"
+   como fenómeno general y la crisis de mediana edad asociada,
+   fragmentos de sesiones reales de tipado, o la estructura general del
+   sistema tal como la resume el video introductorio— → va a "Apuntes
+   Metodologia de Tipado".
+
+g) Si la idea es de crecimiento personal o filosofía de vida genérica,
+   SIN quedar ligada a una función, un animal, una modalidad o un tipo
+   social puntual → va a "Apuntes Crecimiento Personal". Nota de
+   tamaño esperado: a diferencia de "05 - ObjectivePersonality" (donde
+   esta categoría concentró 58 entradas), en esta fuente se espera que
+   quede con pocas entradas, porque casi todo el contenido de
+   crecimiento personal de PersonalityTrainer aparece ya incrustado
+   dentro de un animal o una función específica (p. ej. los consejos de
+   "poner límites" van dentro de SF Sleep, no acá) — no forzar una
+   entrada acá si ya quedó mejor clasificada en otro archivo por el
+   criterio (c).
+
+h) Los dos videos de análisis de caso real (INFP "John", INTP
+   "Jessica") y los cuatro videos de "Social Type" mezclan varias
+   categorías dentro del mismo resumen: repartir cada tramo según de
+   qué habla en ese momento (perfil técnico de stack → Tipos/Animales;
+   animal puntual trabajado → Animales; método de diagnóstico usado por
+   Kendrick → Metodologia de Tipado; consejo de vida no ligado a un
+   animal → Crecimiento Personal), agregando "Ver también" cruzado
+   cuando una misma idea sea relevante en más de un archivo.
+
+i) Si una idea podría ir en más de un lugar, agregarla en ambos con
+   nota cruzada "Ver también".
+
+FORMATO DE CADA ENTRADA
+----------------------------
+Igual que en las otras fuentes de este proyecto:
+
+  [#N] Tema breve (3-8 palabras)
+  "Cita o paráfrasis cercana tomada del resumen" — o síntesis breve si
+  no hay una frase citable puntual.
+  Fuente: Resumen - <Título exacto> - PersonalityTrainer.txt
+
+- Numeración correlativa independiente por archivo.
+- La línea "Fuente" es obligatoria siempre, con el nombre exacto del
+  archivo tal como aparece en "../01 - Resumenes".
+- Si es una comparación o aparece en más de un archivo, agregar "Ver
+  también: <archivo>".
+
+CÓMO TRATAR LOS RESÚMENES "STUB" (SIN CONTENIDO REAL)
+-----------------------------------------------------------
+Seis resúmenes de esta fuente son "stub" (sin subtítulos disponibles en
+YouTube, o con subtítulos descargados pero completamente
+ininteligibles), verificado leyendo cada uno de los 45 resúmenes
+completos:
+  - Resumen - ENFPs and INFPs - How to Use Te, Si, and ST Blast... -
+    PersonalityTrainer.txt
+  - Resumen - How To Get Positive Tidal Waves - PersonalityTrainer.txt
+  - Resumen - INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume
+    Last or Demon - PersonalityTrainer.txt
+  - Resumen - INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play -
+    PersonalityTrainer.txt
+  - Resumen - Introverted Feeling (Fi) - What To Do When You're Feeling
+    Bad (Si-Fi Checklist) - PersonalityTrainer.txt
+  - Resumen - Introverted Intuition (Ni) Planning vs Extroverted
+    Intuition (Ne) Planning - PersonalityTrainer.txt
+
+No generan ninguna entrada de apuntes: cada uno de estos resúmenes ya
+aclara explícitamente que su contenido es "razonable esperar" a partir
+del patrón de la serie, NO un resumen real — los apuntes no deben
+completar lo que el propio resumen ya se abstuvo de completar. Si en el
+futuro se consigue el contenido real de alguno (revisión manual, nuevos
+subtítulos disponibles), procesar recién en ese momento.
+
+QUÉ TENER EN CUENTA AL LEER EL MATERIAL DE ESTA FUENTE EN PARTICULAR
+-------------------------------------------------------------------------
+- Kendrick habla en primera persona sobre su propia vida con MUCHA más
+  frecuencia que Dave en el canal original de OPS — su tipo (ENFP
+  "jumper", stack Play-Blast-Consume-Sleep), su biografía (nacido en
+  Filipinas, criado en Canadá, historia familiar, salud, viajes,
+  negocio) aparecen en casi todos los videos. Registrar estos ejemplos
+  autobiográficos igual que cualquier otro (aportan valor ilustrativo
+  real), sin perder de vista que son anécdotas de una sola persona, no
+  prueba del mecanismo general que ilustran.
+- Varios videos giran en torno a personas reales entrevistadas antes en
+  el canal, identificadas por nombre de pila (John, Jessica, Chinia,
+  Wendy, Shannon, Lindsay, Greg, Veravia, Nathan, entre otras): son
+  casos de estudio del propio canal, no figuras públicas famosas —
+  registrar sus datos igual que cualquier ejemplo, sin necesidad de
+  aclarar cada vez que se trata de una persona no célebre.
+  Los ejemplos de figuras públicas SÍ famosas se describen en los
+  resúmenes sin citar textualmente chistes, diálogos o declaraciones
+  controvertidas por derechos de autor de terceros o sensibilidad del
+  contenido — los apuntes deben mantener ese mismo criterio: registrar
+  el patrón de tipo que ilustran, no reproducir ni ampliar la cita.
+- Como en "05 - ObjectivePersonality", registrar el mecanismo funcional
+  descrito en videos con contenido sensible (crítica a figuras públicas
+  por comentarios misóginos, homofóbicos, etc.) sin adoptar el tono
+  moralizante o la valoración personal del presentador sobre esas
+  figuras — el juicio de valor es del canal, no un hecho a preservar
+  como tal en el apunte.
+- El sistema de "tipos sociales" en esta fuente incluye afirmaciones no
+  validadas oficialmente por OPS presentadas por el propio Kendrick como
+  hipótesis o "teoría propia" en más de un video (p. ej. cuál sería la
+  modalidad sexual más rara) — registrarlas igual, sin marcarlas como
+  más o menos ciertas que el resto del contenido de la fuente.
+
+QUÉ NO HACER
+------------
+- No interpretar ni conectar con Jung en esta etapa (eso, si
+  corresponde, es tarea de los documentos finales de "03 - Funciones
+  Cognitivas", no de acá).
+- No resumir de nuevo el video entero — extraer ideas puntuales y
+  atómicas.
+- No aplicar ningún filtro de "¿esto es válido o no?" al decidir qué
+  anotar — se anota todo lo que aparezca.
+- No inventar contenido para los 6 resúmenes "stub".
+- No dejar una entrada sin su línea de "Fuente".
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16: versión 1.0, reemplaza la plantilla genérica, escrita
+  después de leer los 45 resúmenes completos de "01 - Resumenes".

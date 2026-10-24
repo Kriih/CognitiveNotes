@@ -1,0 +1,146 @@
+PAUTA DE PERFILES DE TIPO
+Proyecto: Parte 3 del libro — un capítulo por cada uno de los 16 tipos
+Versión: 1.0 — 2026-09-12
+
+PROPÓSITO DE ESTE ARCHIVO
+-------------------------
+Los capítulos de la Parte 2 de este libro ("10 - Funcion - Te.txt" a
+"17 - Funcion - Ni.txt") ya cubren, función por función, las cuatro
+posiciones (dominante, auxiliar, terciaria, inferior) con ejemplos de
+cada uno de los ocho tipos que ocupan esa posición. Lo que todavía no
+existe es el recorte inverso: un capítulo por tipo que junte, en un solo
+lugar, la pila completa de las cuatro funciones de ESE tipo en
+particular, sin obligar al lector a ir armando el rompecabezas
+saltando entre ocho capítulos distintos. Esta pauta define cómo se
+escribe cada uno de esos dieciséis capítulos nuevos (Parte 3 del libro).
+
+DECISIÓN DE ALCANCE: NO DUPLICAR, SINTETIZAR
+------------------------------------------------
+La Parte 2 ya desarrolla en profundidad, para cada función y posición,
+las cinco dimensiones (control, desarrollo, identidad, esfuerzo, riesgo),
+ejemplos concretos y límites. Repetir todo eso con las mismas palabras,
+cuatro veces por capítulo de tipo, sería redundante. Pero resumirlo en
+dos o tres frases genéricas por función tampoco alcanza: el capítulo de
+tipo tiene que poder leerse solo, sin que haga falta ir a buscar la
+Parte 2 para entender de qué se está hablando. El equilibrio correcto
+es este:
+  1. Para cada una de las cuatro funciones de la pila, releer
+     COMPLETA la sub-sección correspondiente del capítulo de función
+     (por ejemplo, para un ENTP: la sub-sección "a) DOMINANTE" del
+     capítulo de Ne, "b) AUXILIAR" del capítulo de Ti, "c) TERCIARIA"
+     del capítulo de Fe, "d) INFERIOR" del capítulo de Si) y
+     reescribirla en prosa propia para este tipo, cubriendo las cinco
+     dimensiones (consciencia y control, momento de desarrollo,
+     relación con la identidad, esfuerzo, riesgo característico) con el
+     mismo nivel de detalle y los mismos ejemplos concretos que ya
+     existen ahí — no una síntesis achicada, sino la misma información
+     puesta en words propias y en formato de párrafo corrido en vez de
+     viñetas, con referencia cruzada explícita al capítulo de función
+     ("desarrollado en el capítulo de Ne de este libro") para quien
+     quiera profundizar en el respaldo de fuentes y en cómo se compara
+     esa posición con las otras tres que no le tocan a este tipo.
+  2. Se concentra en agregar lo que la Parte 2, por estar organizada
+     función por función, no puede mostrar: cómo esas cuatro funciones
+     se combinan y se friccionan entre sí DENTRO de una misma persona
+     (ej. cómo la Ne dominante y la Ti auxiliar de un ENTP conviven en
+     la práctica, no cada una por separado). Este es el aporte real y
+     nuevo del capítulo, y debe quedar claramente diferenciado del
+     resumen de las cuatro funciones que lo precede.
+  3. Vuelca contenido del resumen "The 16 Personality Types: <Tipo>" que
+     todavía no se haya usado en los capítulos de función (cada capítulo
+     de función solo tomó de ese resumen lo relevante a SU función
+     puntual; el resumen del tipo completo suele tener más material
+     transversal: consejos relacionales, estereotipos que desmontar,
+     datos generales).
+  4. Si existe una encuesta propia del canal sobre este tipo y educación
+     ("<Tipo> and Education: The Final Results" — solo existe para
+     ENFP, ENTJ, ESTP, INFP, INTP e ISTP), la sintetiza en este capítulo
+     en vez de fragmentarla entre los capítulos de función (los
+     capítulos de función ya citan partes puntuales; acá se cuenta la
+     entrega completa).
+  5. Si este tipo es uno de los que el canal reivindica explícitamente
+     frente al resto de la comunidad de tipología (ver "06 - Concepto -
+     Reivindicacion de tipos subestimados.txt": INFP, INTP, ISFJ, ISFP,
+     ISTJ), lo retoma acá de forma puntual para ese tipo, sin repetir el
+     desarrollo general que ya hizo ese bloque de la Parte 1.
+
+PROCESO PASO A PASO PARA CADA TIPO
+---------------------------------------
+1. Identificar la pila de las cuatro funciones conscientes del tipo
+   (dominante, auxiliar, terciaria, inferior) — es información fija, no
+   hace falta releer nada para esto, está en "Las 4 posiciones - que
+   implica cada una.txt" y en cada capítulo de función.
+2. Leer completo el resumen "Resumen - The 16 Personality Types -
+   <Tipo> - TypeCastHeroes.txt" en "../04 - TypeCastHeroes/01 -
+   Resumenes/". Es la fuente principal y nueva de este capítulo.
+3. Buscar (grep o lectura dirigida) todas las entradas que mencionen a
+   este tipo en los 8 archivos de apuntes de función, para no perderse
+   ningún fragmento ya extraído que sea relevante y no haya llegado al
+   capítulo de función correspondiente (los capítulos de función a veces
+   dejaron afuera detalles menores por no ser el foco de esa sección).
+4. Si corresponde, leer el resumen de la encuesta de educación de ese
+   tipo.
+5. Escribir el capítulo con esta estructura fija:
+     1. QUIÉN ES ESTE TIPO, SEGÚN TYPE CAST HEROES (retrato general a
+        partir del resumen introductorio: cómo lo describen, qué
+        estereotipos desmontan, qué consejo relacional dan)
+     2. SU PILA DE FUNCIONES (las cuatro funciones en sus cuatro
+        posiciones, con referencia cruzada a cada capítulo de función,
+        y un desarrollo propio de cómo se combinan entre sí en la
+        práctica — esto es lo único que no está ya escrito en otro
+        lado)
+     3. EL PROYECTO DE EDUCACIÓN, SI EXISTE PARA ESTE TIPO (o, si no
+        existe, una línea aclarándolo en vez de omitirlo en silencio)
+     4. LÍMITES DE ESTE MATERIAL PARA ESTE TIPO EN PARTICULAR
+   No lleva narración poética ni realista propia: esas ya existen, una
+   por función, en la Parte 2, y repetirlas dieciséis veces (una por
+   tipo) sería redundante sin aportar nada nuevo.
+6. Extensión orientativa: 2000-2800 palabras. Sigue siendo más corto que
+   un capítulo de función completo (que cubre cuatro posiciones para dos
+   tipos cada una), pero más largo que un simple resumen, porque la
+   sección de la pila de funciones desarrolla las cinco dimensiones de
+   las cuatro posiciones con el mismo detalle que la Parte 2, solo que
+   reescritas en prosa propia y enfocadas en un único tipo.
+
+CONVENCIÓN DE NOMBRES Y ORDEN
+----------------------------------
+Archivos: "2N - Tipo - <TIPO>.txt", numerados del 20 al 35, agrupados de
+a pares por función dominante compartida, en el mismo orden que ya usa
+la Parte 2 para las ocho funciones (Te, Ti, Fe, Fi, Se, Si, Ne, Ni), y
+dentro de cada par en el mismo orden que usa el título de video propio
+del canal para esa posición:
+  20 - Tipo - ENTJ.txt      (Te dominante)
+  21 - Tipo - ESTJ.txt      (Te dominante)
+  22 - Tipo - INTP.txt      (Ti dominante)
+  23 - Tipo - ISTP.txt      (Ti dominante)
+  24 - Tipo - ENFJ.txt      (Fe dominante)
+  25 - Tipo - ESFJ.txt      (Fe dominante)
+  26 - Tipo - INFP.txt      (Fi dominante)
+  27 - Tipo - ISFP.txt      (Fi dominante)
+  28 - Tipo - ESTP.txt      (Se dominante)
+  29 - Tipo - ESFP.txt      (Se dominante)
+  30 - Tipo - ISTJ.txt      (Si dominante)
+  31 - Tipo - ISFJ.txt      (Si dominante)
+  32 - Tipo - ENFP.txt      (Ne dominante)
+  33 - Tipo - ENTP.txt      (Ne dominante)
+  34 - Tipo - INFJ.txt      (Ni dominante)
+  35 - Tipo - INTJ.txt      (Ni dominante)
+Esta numeración pasa a ser la "Parte 3" del libro, entre la Parte 2 (las
+ocho funciones) y el Cierre (99). El orden de escritura no tiene que
+coincidir con este orden de lectura: se puede escribir cualquier tipo
+primero sin romper nada, ya que cada capítulo se sostiene solo.
+
+QUÉ NO HACER
+------------
+- No repetir las cinco dimensiones completas de cada posición: eso ya
+  está en la Parte 2, acá se cita con referencia cruzada.
+- No inventar contenido que no esté en el resumen del tipo, en los
+  apuntes, o en los capítulos de función ya escritos.
+- No escribir narración poética ni realista nueva.
+- No tratar la pila de funciones como un compartimento estanco: el
+  aporte real de este capítulo es mostrar la fricción y la combinación
+  entre las cuatro, no una lista de cuatro párrafos inconexos.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-12: versión inicial.

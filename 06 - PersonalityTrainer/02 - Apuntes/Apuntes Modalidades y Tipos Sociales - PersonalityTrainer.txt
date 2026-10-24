@@ -1,0 +1,144 @@
+APUNTES MODALIDADES Y TIPOS SOCIALES — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado. Incluye modalidades sexuales
+(Audio/Kinestésico/Visual/Gustativo-olfativo), la cadena de polaridad
+masculina/femenina entre funciones, y los cuatro "tipos sociales" (1-4).
+==============================================================
+
+[#1] Multiplicación de configuraciones dentro de OPS: de 16 a 2.048
+A partir de los 16 tipos originales, cada uno tiene 128 variaciones posibles (considerando el patrón "jumper", el stack específico de animales, y los 4 "tipos sociales"), y sumando las 4 modalidades sexuales el total llega a 2.048 configuraciones distintas.
+Ver también: Apuntes Tipos - PersonalityTrainer.txt
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#2] Las cuatro modalidades sexuales y su composición
+Definidas por la combinación de polaridad masculina/femenina entre la función sensorial (Si/Se) y la función "tribal" (Te/Fe): Audio-Kinestésico (sensorial masculina + tribal femenina, aprendizaje auditivo); Kinestésico-Audio (sensorial masculina + tribal masculina, aprendizaje por movimiento y actividad física); Visual-Gustativo/olfativo (sensorial femenina + tribal masculina, aprendizaje visual); Gustativo/olfativo-Visual (sensorial femenina + tribal femenina, aprendizaje por olfato y gusto).
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#3] Efecto en cadena de la polaridad masculina/femenina entre funciones
+Si la función sensorial es masculina, la función intuitiva correspondiente se vuelve automáticamente femenina (y viceversa); si la función "tribal" (Te/Fe) es masculina, la función de identidad correspondiente (Ti/Fi) se vuelve automáticamente femenina (y viceversa). Una función masculina es más confiada, con mejor memoria, más contundente y más rígida; una femenina es más insegura, olvidadiza y flexible — para las funciones tribales y de identidad, la versión masculina se percibe como amenazante y la femenina como no amenazante.
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#4] Cómo la polaridad de Ti/Fi afecta el comportamiento e identidad
+Alguien con Ti/Fi femenina puede sentirse vulnerable internamente pero actuar de forma agresiva hacia la tribu con su Te/Fe masculina (por percibir erróneamente que la tribu lo ataca primero), y suele sufrir más crisis de identidad, aunque también puede aprovechar esa flexibilidad adoptando distintos roles según la etapa de su vida. Alguien con Ti/Fi masculina es más argumentativo o más rígido con sus propios valores (llegando a rebelarse contra normas sociales que no le resuenan), pero suele tener más estabilidad interna y menos crisis de identidad, salvo que su función de identidad esté en última posición del stack (como en los tipos EJ).
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#5] Cómo la polaridad de Te/Fe afecta el comportamiento
+Quienes tienen Te/Fe femenina son más flexibles y sumisos ante la tribu; quienes la tienen masculina son más agresivos imponiendo lo que "funciona" o lo socialmente correcto, lo cual puede sentirse invasivo para quienes tienen Ti o Fi introvertidas.
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#6] Efectos de la polaridad en las funciones sensoriales e intuitivas
+De forma simétrica a las funciones de juicio/identidad: la polaridad afecta la memoria de hechos y la comodidad física (funciones sensoriales) y la confianza y memoria de patrones (funciones intuitivas), con riesgo de exceso de confianza en el propio camino si la intuición es masculina, frente a mayor flexibilidad si es femenina.
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#7] Ejemplo aplicado: por qué no fiarse de estereotipos simples de Myers-Briggs
+Compara a un ENTJ con tipo social "1" y polaridad doblemente masculina (que encajaría con el estereotipo autoritario) frente a un ENTJ con tipo social "4" y polaridad doblemente femenina (amigable y sociable en la superficie) — pese a la diferencia de comportamiento visible, ambos siguen siendo ENTJ con Fi en última posición, compartiendo el mismo problema de fondo de identidad y dificultad relacional.
+Fuente: Resumen - Sexual Modalities Explained For Beginners (Objective Personality) - PersonalityTrainer.txt
+
+[#8] Tipo social 1 ("Achievers"): rasgos generales
+Buscan estatus, motivados por el ego, muy competitivos, dispuestos a ganar por cualquier medio incluso a costa de amistades, quieren asociar su nombre a algo importante, buscan aplastar a la competencia, y prosperan con el refuerzo negativo (la crítica los motiva más que el elogio). Correlacionado con el animal Sleep.
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#9] Saviors y demonios del tipo social 1
+Primer Savior: tipo 1 (estatus, alardear, ganar, ego grande, metas de identidad). Segundo Savior: tipo 2 (independencia, responsable, "todólogo", emprendimiento/gestión). Demonio menor: tipo 3 (especializarse, rutina, equilibrio vida-trabajo, maestría de nicho). Demonio mayor: tipo 4 (amistad, cuidar de otros, conexiones genuinas, familia).
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#10] Señales prácticas para identificar un tipo social 1
+Revisar logros de vida reales (ascensos, cargos directivos, premios, títulos académicos); necesidad marcada de destacar y recibir admiración; cuidar mucho la propia imagen; incomodidad al recibir dinero o regalos gratuitos por miedo a quedar en deuda. Lenguajes del amor probables: "palabras de afirmación" y "actos de servicio".
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#11] Desventajas y fortalezas del tipo social 1
+Desventajas: soledad en la cima por sacrificar relaciones genuinas; tomarse las cosas de forma muy personal; volverse excesivamente competitivo incluso en contextos recreativos; riesgo de tener mucho impulso pero poco talento real en el área elegida. Fortaleza principal: ser genuinamente inspiradores, con enorme capacidad de resistencia. Disonancia cognitiva si además tiene Play muy activado (tensión entre servir a la tribu y perseguir metas individuales).
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#12] Ejemplos de tipo social 1 "bueno" y "malo" entre figuras públicas
+Ejemplo positivo: un youtuber filántropo cuya motivación principal sería "ganar" más que la fama o el dinero, reinvirtiendo sistemáticamente en su canal filantrópico. Ejemplos "malos" discutidos de forma crítica: un expresidente estadounidense por comentarios despectivos hacia mujeres, un divulgador de masculinidad por declaraciones misóginas pasadas, una exfuncionaria de gobierno por decisiones letales en su cargo. Caso "en zona gris": un fundador de comercio electrónico, criticado por condiciones laborales pero reconocido por sus planes filantrópicos y de exploración espacial.
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#13] Visión de largo plazo de un empresario tipo 1: "sacrificar a unos pocos para salvar a muchos"
+A partir de una entrevista pública, describe su visión de colonización espacial para preservar la Tierra trasladando industria pesada fuera del planeta, permitiendo que la población crezca y produzca más personas excepcionales; Kendrick interpreta las condiciones laborales duras de sus centros de distribución como el costo que esa lógica de largo plazo implicaría.
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#14] Quejas personales de Kendrick sobre tipos sociales 1 conocidos
+Un amigo universitario (INTJ tipo 1) que describía a sus amistades como desechables en su camino al éxito; tipos 1 estancados que se vuelven amargados al no alcanzar el éxito deseado; tipos 1 cuya amistad se siente condicionada a que el otro también esté "ganando".
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#15] Recomendaciones de crecimiento para el tipo social 1
+Elegir conscientemente un área donde realmente tengan talento; invertir en un pequeño grupo de amistades genuinas elegidas por afecto real, no por status; aprender del tipo social 4 a encontrar alegría en cosas pequeñas de la vida cotidiana.
+Fuente: Resumen - Social Type #1 - The Complete Guide To What We Know So Far About The Achievers - PersonalityTrainer.txt
+
+[#16] Tipo social 2 ("Generalist"): rasgos generales
+Buscan y valoran por sobre todo la independencia, se obsesionan con asumir responsabilidad, tienden a ser "todólogos" (buenos en muchas cosas, maestros de ninguna), atraídos por el emprendimiento o la gestión/management. Tensión interna entre su Ti (obsesión con el trabajo) y su Fe (deseo genuino de amistades). Correlacionado con el animal Consume.
+Fuente: Resumen - Social Type #2 - The Complete Guide To What We Know So Far About The Generalist - PersonalityTrainer.txt
+
+[#17] Saviors y demonios del tipo social 2
+Primer Savior: tipo 2 (independencia, responsabilidad, "todólogo", emprendimiento/gestión). Segundo Savior: tipo 4 (amistad genuina, cuidado de otros, familia). Demonio menor: tipo 1 (estatus y reconocimiento). Demonio mayor: tipo 3 (especializarse, rutina, maestría de nicho) — por evitar la especialización, muchos tipo 2 fantasean con ser gerentes rodeados de especialistas.
+Fuente: Resumen - Social Type #2 - The Complete Guide To What We Know So Far About The Generalist - PersonalityTrainer.txt
+
+[#18] Señales prácticas, desventajas y fortalezas del tipo social 2
+Señales: múltiples trabajos en campos distintos, seguir trabajando fuera de horario, fuerte interés en emprendimiento. Desventajas: dispersión excesiva entre tareas, dificultad para soltar amistades antiguas que ya no aportan, esconderse detrás de la tribu, quedarse siempre "cerca de la cima" sin llegar nunca a ella. Fortalezas: amigos muy serviciales ("síndrome del héroe"), gran resistencia para gestionar personas, búsqueda incansable de independencia. Lenguajes del amor probables: "actos de servicio" y "tiempo de calidad".
+Fuente: Resumen - Social Type #2 - The Complete Guide To What We Know So Far About The Generalist - PersonalityTrainer.txt
+
+[#19] Ejemplos de tipo social 2 y por qué rara vez alcanzan independencia genuina
+Ejemplo positivo: una actriz reconocida que combina especialización actoral con su faceta de productora. Ejemplo "malo": un expresidente estadounidense cuya candidatura tardía respondería más a un "síndrome de héroe" fuera de tiempo. El trabajo funciona casi como "soporte vital" psicológico para el tipo 2 si no hace un cambio consciente — ejemplo de un empresario e inversor que reconoce arrepentirse de no haber viajado más en su juventud por estar demasiado enfocado en trabajar.
+Fuente: Resumen - Social Type #2 - The Complete Guide To What We Know So Far About The Generalist - PersonalityTrainer.txt
+
+[#20] Recomendaciones de crecimiento para el tipo social 2
+Adquirir experiencia real de ventas y marketing (2 a 4 años); aprender del tipo social 3 a dejar que el propio trabajo hable por sí mismo mediante la especialización real en al menos un área, reduciendo la necesidad de vender constantemente; tomarse "temporadas bajas" al estilo de deportistas profesionales en vez de sostener un ritmo de trabajo continuo indefinidamente.
+Fuente: Resumen - Social Type #2 - The Complete Guide To What We Know So Far About The Generalist - PersonalityTrainer.txt
+
+[#21] Tipo social 3 ("Specialist"): rasgos generales
+Buscan especializarse en un área única, valoran rutina, seguridad y estabilidad, ego ligado a esa área específica, disfrutan premios y reconocimiento por su trabajo, alcanzan maestría alta en su nicho pero se niegan a ayudar fuera de esa área. Se motivan con refuerzo positivo. Correlacionado con el animal Blast.
+Fuente: Resumen - Social Type #3 - The Complete Guide To What We Know So Far About The Specialist - PersonalityTrainer.txt
+
+[#22] Saviors y demonios del tipo social 3
+Primer Savior: tipo 3 (especialización, rutina, equilibrio vida-trabajo, maestría de nicho). Segundo Savior: tipo 1 (estatus, ego, metas de identidad). Demonio menor: tipo 4 (amistad, cuidado de otros, familia). Demonio mayor: tipo 2 (independencia, responsabilidad amplia, "todólogo").
+Fuente: Resumen - Social Type #3 - The Complete Guide To What We Know So Far About The Specialist - PersonalityTrainer.txt
+
+[#23] Señales, desventajas y fortalezas del tipo social 3
+Señales: sostener el mismo rol por muchos años, vestirse bien o llamativamente, comodidad recibiendo dinero o regalos. Desventajas: vistos como poco colaborativos o egoístas por negarse a ayudar fuera de su área; se ofenden con facilidad y se quejan de jefes/compañeros; riesgo de quedar "sin salida" si su área se vuelve obsoleta. Fortaleza: nivel de excelencia sobresaliente en su área elegida. Lenguajes del amor probables: "regalos" y "palabras de afirmación".
+Fuente: Resumen - Social Type #3 - The Complete Guide To What We Know So Far About The Specialist - PersonalityTrainer.txt
+
+[#24] Ejemplos de tipo social 3: perfección en el oficio como constante estable en la vida
+Un pizzero reconocido internacionalmente describe su oficio como la única constante estable a lo largo de eventos personales muy difíciles (matrimonio, divorcio, pérdida de ambos padres), eligiendo perfeccionar un solo local en vez de expandirse. Anécdota personal: un guía turístico en Irán (tipo 3 con Sleep dominante) se quedó despierto toda la noche ayudando a Kendrick a encontrar una salida del país tras la cancelación de un vuelo, pese a que su turno ya había terminado.
+Fuente: Resumen - Social Type #3 - The Complete Guide To What We Know So Far About The Specialist - PersonalityTrainer.txt
+
+[#25] Recomendaciones de crecimiento para el tipo social 3
+Rotar temporalmente por otros departamentos de la propia organización al menos una vez al año para desarrollar empatía por el trabajo ajeno; aprender del tipo social 2 a asumir responsabilidad por otras áreas de la propia vida, no solo por el nicho de especialización; aplicar la regla 80/20 para no descuidar por completo el resto de las responsabilidades de la vida.
+Fuente: Resumen - Social Type #3 - The Complete Guide To What We Know So Far About The Specialist - PersonalityTrainer.txt
+
+[#26] Tipo social 4 ("Saviour Friends First"): rasgos generales
+Impulsados a conectar con otros y cuidar de amigos y familia, muy orientados a la comunidad, poco ambiciosos, centrados en disfrutar la vida junto a la gente cercana. Prefieren trabajos especializados; pueden cambiar de trabajo buscando el ambiente laboral ideal. Se motivan con refuerzo positivo. Correlacionado con el animal Play.
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#27] Saviors y demonios del tipo social 4
+Primer Savior: tipo 4 (amistad, cuidado de otros, familia). Segundo Savior: tipo 3 (especialización, rutina, maestría de nicho). Demonio menor: tipo 2 (independencia, "todólogo", emprendimiento/gestión). Demonio mayor: tipo 1 (estatus, ego, metas de identidad).
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#28] Señales, desventaja principal y fortaleza del tipo social 4
+Señales: poca ambición de fondo, vestir cómodo antes que elegante, comodidad recibiendo dinero o regalos. Desventaja principal: falta de ambición y tendencia al conformismo. Fortaleza: ser genuinamente cálidos y amables, con enorme capacidad de sostener amistades — posiblemente el tipo social más feliz de los cuatro según la evidencia sobre felicidad ligada a ayudar a otros. Lenguajes del amor probables: "tiempo de calidad" y "regalos".
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#29] Rasgo distintivo del tipo 4: tomar las interacciones sociales al pie de la letra
+A diferencia de los tipos 1, 2 y 3 (que suelen tener motivos ocultos al interactuar socialmente), el tipo 4 tiende a tomar las interacciones sociales al pie de la letra, sin sospechar de segundas intenciones, lo cual puede hacerlos parecer ingenuos.
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#30] Ejemplos de tipo social 4 "bueno" y "malo"
+Ejemplo positivo: un podcaster y comentarista deportivo que alcanzó el número uno en más de un área a la vez, interpretado como un tipo 4 que también desarrolló con éxito su tipo 1. Ejemplo "malo": un presentador de televisión nocturna señalado por un ambiente laboral tóxico, interpretado como alguien incómodo con el rol de "número uno" que termina auto-saboteándose.
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#31] Recomendaciones de crecimiento para el tipo social 4
+Ser más escépticos frente a las verdaderas intenciones ajenas (especialmente ante tipos intuitivos que puedan aprovecharse de su tendencia sensorial a tomar todo literalmente); aprender del tipo social 1 a elegir al menos un área de la vida donde competir y buscar destacar.
+Fuente: Resumen - Social Type #4 - The Complete Guide To What We Know So Far About Saviour Friends First - PersonalityTrainer.txt
+
+[#32] La verdadera rareza está en las modalidades sexuales, no en el tipo de 4 letras
+Los 16 tipos tradicionales de Myers-Briggs están distribuidos de forma relativamente pareja en la población; la percepción de que ciertos tipos son "raros" surge de mirar solo una variación de cada tipo, cuando existen 128 versiones distintas de cada uno de los 16 tipos dentro de OPS.
+Ver también: Apuntes Tipos - PersonalityTrainer.txt
+Fuente: Resumen - What is ACTUALLY the RAREST Personality Type - PersonalityTrainer.txt
+
+[#33] Teoría propia (no confirmada oficialmente) sobre cuál modalidad sexual sería la más rara
+Según los datos del equipo de OPS, la modalidad más común sería la doble femenina (menos conflictiva con la tribu), seguida de Audio/MF. Kendrick plantea, como teoría propia no confirmada, que la modalidad más rara sería Visual/FM: combina una función sensorial femenina (más insegura, menos "fuerte" físicamente en general) con una función tribal masculina (más agresiva y confrontativa), generando más conflictos sin necesariamente la contextura física para sostenerlos, a diferencia del tipo doblemente masculino (Kinestésico).
+Fuente: Resumen - What is ACTUALLY the RAREST Personality Type - PersonalityTrainer.txt
+
+[#34] La verdadera rareza no debería usarse como fuente de autoestima
+Aunque alguien resulte tener una modalidad efectivamente rara, no debería usarla como fuente de autoestima — el verdadero camino de crecimiento sigue siendo desarrollar la propia cuarta función y animal.
+Fuente: Resumen - What is ACTUALLY the RAREST Personality Type - PersonalityTrainer.txt

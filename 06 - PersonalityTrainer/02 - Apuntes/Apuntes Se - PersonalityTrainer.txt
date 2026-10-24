@@ -1,0 +1,39 @@
+APUNTES Se (Sensación Extravertida) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Se: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en ESFP y ESTP; inferior (demonio) en INFJ e INTJ; función "del medio" en ISFP, ISTP, ENTJ y ENFJ. Definida como función perceptiva (Observer) que reúne datos, hechos o experiencias concretas nuevas, orientada a interactuar con el mundo físico.
+Fuente: Resumen - Extroverted Sensing - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#2] Polaridad masculina/femenina de Se
+La versión masculina es más confiada, contundente y con mejor memoria; la femenina es más insegura, flexible y más propensa a olvidar números, hechos y detalles.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Sensing - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#3] Comparación Se/Ni: sobre-usar Se sin Ni impide profundidad de conocimiento
+(Comparación explícita con Ni.) Sobre-usar Se (ESTP, ESFP) alimentando la "adicción a consumir" sin procesarla puede llevar a quedarse sin dinero, perder el respeto propio y ajeno, o sentirse insatisfecho por un "subidón sucio" de consumo descontrolado. Sub-usar Se (INFJ, INTJ) implica "saltar a conclusiones" y cerrarse prematuramente sobre poca experiencia real, limitando la profundidad genuina de conocimiento en comparación con quienes sí viven activamente con su Se antes de sacar conclusiones abstractas.
+Ver también: Apuntes Ni - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Sensing - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#4] Tipos que mantienen Se relativamente equilibrada con Ni
+ENFJ, ENTJ, ISFP e ISTP mantienen Se relativamente equilibrada (~60/40) con Ni en el medio de su stack, aprovechando la experiencia vivida sin desperdiciarla, organizándola para mejorar su mundo interno y transmitir esa sabiduría a otros.
+Fuente: Resumen - Extroverted Sensing - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Se definida en el contexto de "SF Play"
+"Se (reunir y comparar hechos concretos, competitivo con los datos, vivir el momento, preferir variedad sensorial, asociado al caos del mundo físico)."
+Fuente: Resumen - INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play - PersonalityTrainer.txt
+
+[#6] Se definida en el contexto de "SF Consume"
+"Se (reunir y comparar hechos concretos, competitivo, vive el momento, prefiere variedad sensorial, cómodo con el caos físico)."
+Fuente: Resumen - INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last - PersonalityTrainer.txt
+
+[#7] Se definida en el contexto de "ST Play"
+"Se (reunir y comparar hechos, competitivo, vive el momento, prefiere variedad sensorial, cómodo con el caos físico)" — ejemplo: notar y comparar mentalmente electrodomésticos distintos al visitar la cocina de un amigo.
+Fuente: Resumen - INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te) - PersonalityTrainer.txt
+
+[#8] Comparación Ni/Se: sub-usar Se impide profundidad de conocimiento (visto desde Ni)
+(Comparación explícita con Ni, vista desde la Guía para principiantes de Ni — ver también la entrada #3 de este mismo archivo, registrada desde la Guía de Se, sobre el mismo eje.)
+Ver también: Apuntes Ni - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Intuition - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt

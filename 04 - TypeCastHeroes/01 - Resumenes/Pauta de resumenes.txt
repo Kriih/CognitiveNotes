@@ -1,0 +1,147 @@
+PAUTA DE RESÚMENES — TYPE CAST HEROES
+Proyecto: resúmenes no-verbatim de los videos de la playlist de cada uno
+de los 16 tipos + "Comparing the Functions", canal Type Cast Heroes
+Versión: 1.0 — 2026-09-11
+
+QUÉ ES EL CANAL
+--------------------
+Type Cast Heroes (https://www.youtube.com/@TypeCastHeroes) está llevado
+por dos presentadoras, Jessie y Amanda (ENFP e INFJ), que explican tipos
+y funciones cognitivas con ejemplos concretos. A diferencia de Skimmerlit
+(una sola persona, tono muy informal y anecdótico), acá son dos personas
+con una estructura de contenido mucho más planificada y sistemática: cada
+"posición" de cada función tiene su propio video dedicado, cubriendo
+siempre a los DOS tipos que comparten esa función en esa posición (p. ej.
+"ENTJ and ESTJ: Te Hero" cubre Te como función dominante tanto en ENTJ
+como en ESTJ). El canal usa su propia terminología para las 4 posiciones,
+equivalente a la de esta carpeta:
+  Hero = dominante | Parent = auxiliar | Child = terciaria |
+  Inferior = inferior
+(Esta equivalencia va en "Conceptos e ideas - TypeCastHeroes.txt" como
+aclaración terminológica cuando se llegue al Paso 2.)
+
+ALCANCE: 77 VIDEOS ÚNICOS
+--------------------------------------
+Las 18 playlists objetivo (las 16 de tipo + "Comparing the Functions" +
+"For Beginners--MBTI, Typology, and those 4 letters", esta última
+agregada el 2026-09-11) suman más de 150 entradas en total, pero muchos
+videos aparecen en más de una playlist porque cubren una función
+compartida entre dos tipos, o son el video introductorio de un tipo que
+también aparece listado en la playlist de "Comparing the Functions"
+cuando corresponde. Descontando duplicados, son 77 videos únicos (ver
+"_video_ids.txt" para el detalle completo y a qué playlists pertenece
+cada uno). El orden de procesamiento ("_orden_procesamiento.txt") ya está
+deduplicado: cada video se resume UNA sola vez, aunque aparezca en dos
+playlists de tipo.
+
+Los primeros 70 videos se agrupan, por su propio título, en cuatro
+familias:
+  a) "The 16 Personality Types: <Tipo>" (16 videos) — introducción general
+     a cada tipo.
+  b) "The Cognitive Functions: <Función>" (8 videos) — una función
+     explicada en general, con los 4 tipos que la tienen en cualquiera de
+     sus 4 posiciones mencionados en el título.
+  c) "The Definitive Video: <Función> vs. <Función>" (8 videos) —
+     comparación directa entre dos funciones que suelen confundirse.
+  d) "<Tipo> and <Tipo>: <Función> <Posición>" (34 videos) — el corazón
+     del canal: cada posición de cada función, para el par de tipos que
+     la comparten en esa posición.
+  e) "<Tipo> and Education: The Final Results" (4 videos, no cubre los
+     16 tipos) — un formato distinto, resultados de un proyecto/encuesta
+     del canal sobre tipología y educación; tratar como fuente de
+     "Conceptos e ideas", no de una función puntual, salvo que mencione
+     un mecanismo de función específico.
+
+Los 7 videos restantes vienen de la playlist "For Beginners" (agregada el
+2026-09-11) y forman una sexta familia:
+  f) Contenido introductorio general, sin cubrir una función ni un tipo
+     puntual: 4 videos "MBTI Break Down" (uno por cada eje de la
+     dicotomía: I/E, S/N, F/T, J/P) más "What Are Cognitive Functions?",
+     "What is the Cognitive Stack?" y un video crítico sobre las
+     limitaciones de los tests de MBTI. Todo este material va,
+     mayormente, a "Conceptos e ideas - TypeCastHeroes.txt" en el Paso 2
+     (no a los apuntes de una función puntual), salvo que mencione el
+     mecanismo de una función específica.
+
+CÓMO SE OBTIENE EL CONTENIDO DE CADA VIDEO
+------------------------------------------------
+Este canal no tiene transcripciones publicadas aparte; se usan los
+subtítulos automáticos de YouTube como único insumo de lectura:
+
+  1. Obtener los subtítulos automáticos en inglés del video (herramienta:
+     `python3 -m yt_dlp --write-auto-sub --sub-lang en --skip-download
+     --sub-format vtt -o "<archivo temporal>" "<URL del video>"`) hacia un
+     archivo TEMPORAL fuera de esta carpeta (scratchpad de la sesión, no
+     dentro de "Jung").
+  2. Leer ese archivo para entender las ideas, ejemplos y afirmaciones
+     puntuales del video.
+  3. Escribir el resumen en esta carpeta como PARÁFRASIS PROPIA, no como
+     transcripción ni como collage de fragmentos casi literales del
+     subtítulo — igual que se hizo con Skimmerlit, y por la misma razón:
+     los subtítulos son material con derechos de autor del canal, y este
+     proyecto no reproduce transcripciones, solo las resume.
+  4. Borrar el archivo de subtítulos temporal una vez escrito el resumen
+     (no debe quedar ninguna transcripción, ni completa ni parcial,
+     guardada en ninguna carpeta de este proyecto).
+
+FORMATO DE CADA RESUMEN
+----------------------------
+Un archivo de texto por video, nombrado exactamente como aparece en
+"_orden_procesamiento.txt" ("Resumen - <Título del video> -
+TypeCastHeroes.txt"), con esta estructura mínima:
+
+NOTA SOBRE CARACTERES EN EL NOMBRE DE ARCHIVO: varios títulos de este
+canal usan dos puntos (":"), por ejemplo "ENFJ and ESFJ: Fe Hero". Ese
+carácter es ilegal en nombres de archivo de Windows y rompe la
+sincronización en varias herramientas de nube (OneDrive, Dropbox, etc.),
+así que en el NOMBRE DE ARCHIVO se reemplaza siempre por " - " (como ya
+está reflejado en "_orden_procesamiento.txt"); dentro del contenido del
+archivo, en cambio, el título se cita tal cual aparece en YouTube, con
+sus dos puntos originales. Se detectó este problema recién después de
+escribir los primeros 3 resúmenes con el nombre original (con ":"), que
+no le aparecían al usuario en su explorador de archivos — ya se
+corrigieron. Aplicar este mismo criterio a cualquier otro carácter
+problemático que aparezca en un título (\ / : * ? " < > |).
+
+  RESUMEN: <Título del video>
+  Fuente: Type Cast Heroes — <URL del video>
+  ==============================================================
+
+  <3 a 8 párrafos breves en prosa, en paráfrasis propia, cubriendo: qué
+  función y qué posición trata el video (o qué comparación, si es un
+  "Definitive Video"); qué tipos se mencionan como ejemplo; los
+  mecanismos, ejemplos concretos y observaciones puntuales más citables
+  que ofrece el video sobre esa función/posición; cualquier matiz,
+  desacuerdo entre las dos presentadoras, o limitación que el propio
+  video reconozca.>
+
+  [Si el video incluye lenguaje deshumanizante hacia un tipo o
+  instrucciones de manipulación real — poco probable dado el tono
+  generalmente respetuoso del canal, pero a chequear igual — agregar acá
+  un aviso de contenido siguiendo el mismo criterio que en Skimmerlit: no
+  reproducir el encuadre hostil, solo el mecanismo funcional si lo hay.]
+
+PROCESO, PASO A PASO
+-------------------------
+1. Ir a "_orden_procesamiento.txt" y tomar el siguiente bloque de videos
+   sin procesar (de a 5, salvo que el usuario pida otra cantidad).
+2. Para cada video: obtener sus subtítulos automáticos (temporal), leerlos,
+   escribir el resumen parafraseado, borrar el archivo temporal.
+3. Al terminar el bloque, actualizar "_progreso.txt" con el nombre del
+   último video procesado.
+4. Avisar al usuario qué se procesó y preguntar si continuar con el
+   siguiente bloque (salvo que ya haya pedido seguir de forma automática).
+
+QUÉ NO HACER
+------------
+- No guardar transcripciones (completas ni parciales) en ningún archivo
+  de este proyecto — ni en "01 - Resumenes", ni en ninguna otra carpeta.
+- No escribir el resumen como una serie de oraciones casi idénticas al
+  subtítulo con solo algunas palabras cambiadas: debe ser una síntesis en
+  las propias palabras, igual que un resumen de un libro o un artículo.
+- No inventar contenido que el video no mencione.
+- No mezclar en un resumen contenido de dos videos distintos.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-11: versión inicial.

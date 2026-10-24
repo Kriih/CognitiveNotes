@@ -1,0 +1,83 @@
+APUNTES Se (Sensación Extravertida) — OBJECTIVE PERSONALITY
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Intuitivos dominantes tienen sensación (Se/Si) como demonio
+INTJ, INFJ, ENFP, ENTP tienen sensación garantizada como demonio (última posición); ISTJ, ISFJ, ESFP, ESTP tienen sensación garantizada como Savior; la mitad de los IP y la mitad de los EJ no tienen esto garantizado automáticamente por las cuatro letras (patrón alternativo 1ª+3ª).
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt, Apuntes Tipos - ObjectivePersonality.txt
+
+[#2] Sensación demonio: creer entender todo con uno o dos datos sueltos, falla "a escala"
+La persona cree entender de inmediato una situación completa a partir de apenas uno o dos datos ("ya sé lo que está pasando"), lo cual funciona rápido y entretenido cotidianamente pero falla sistemáticamente en campos que exigen precisión factual estricta (policía, fuerzas armadas, programación).
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#3] Ejemplo: entusiasmo por gadgets abstractos, fastidio por su mantenimiento concreto
+Ejemplo de patinetas de una rueda o drones: entusiasmo inmediato con la idea abstracta ("¡qué genial poner una cámara y volar!"), pero fastidio ante la necesidad concreta de mantenimiento (reparar, conseguir repuestos, trámites) — contraste con sensación Savior, para quien ese mantenimiento es obvio y natural.
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#4] Se como demonio: el mundo sensorial concreto se vive como caos constante
+Cuando Se está en posición demonio, la persona experimenta el mundo sensorial concreto como un caos constante ("tengo que arreglar esto, perseguir aquello otro") del cual preferiría desentenderse para quedarse en su mundo de ideas abstractas.
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+
+[#5] Principio general de funciones demonio: respetar sin necesidad de amar, para no sabotear la dominante
+No se trata de exigir que la persona ame su función sensorial débil, sino que la respete lo suficiente para no descuidarla por completo, porque ese descuido termina saboteando la posibilidad de disfrutar y sostener lo que sí apasiona (la función dominante). El desafío de los intuitivos dominantes es "anclar en la realidad" sus ideas y proyectos abstractos.
+Fuente: Resumen - Demon Sensing - ObjectivePersonality.txt
+Ver también: Apuntes Metodologia de Tipado - ObjectivePersonality.txt
+
+[#6] Se en el ejemplo de negocio: pura observación de hechos, sin conclusiones
+En el ejemplo del programa de análisis de negocios, la primera etapa es Se: llegar y simplemente observar todo sin sacar conclusiones ni hacer demasiadas preguntas, pura recolección de hechos concretos sin narrar ni enfocarse todavía en nada específico.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+
+[#7] Se en el ejemplo de crear un canal de YouTube: investigar el mercado exhaustivamente
+Primer paso: investigar el mercado anotando en un documento a todos los competidores relevantes y todo lo que se pueda averiguar de ellos — es, en su experiencia, el paso que más se suele saltar u omitir, sin importar el tipo de la persona.
+Fuente: Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+
+[#8] Descripciones de rasgos de carácter para Se/Si en foros son "barro" poco confiable
+(Comparación explícita Se vs Si.) Critica descripciones típicas como "Se: tomador de riesgos, solucionador táctico" y "Si: profundo sentido del deber, confiable" — se sienten ciertas intuitivamente pero se desmoronan al aplicarlas a casos reales (ejemplo: alguien con Si que no es dedicado ni confiable).
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#9] Se y Ne comparten "recolectar"; Se y Si comparten "lo concreto"
+Marco metodológico: Si y Ni comparten la cualidad de "organizar", Se y Ne comparten "recolectar"; Se/Si comparten lo concreto, Ne/Ni comparten lo abstracto — las cuatro funciones perceptivas deben verse como un sistema interconectado.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt, Apuntes Ne - ObjectivePersonality.txt, Apuntes Ni - ObjectivePersonality.txt
+
+[#10] El "sabor" de Se: comparación fáctica instantánea al entrar a un lugar nuevo
+Ilustración (no definición literal): notar de inmediato los muebles, el perro, el piso de la casa de un amigo, comparándolos mentalmente con lo propio — ese primer momento de comparación fáctica instantánea.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#11] Bajo presión, Se dominante quiere "chequear los hechos, buscarlos en internet"
+Señal clave de Savior real: alguien con Se dominante bajo presión busca salir a verificar hechos nuevos, a diferencia de Si dominante, que se aferra a su comprensión ya organizada.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#12] Advertencia: mucha habilidad con Se no garantiza que sea la función Savior real
+Ejemplo: un ISTP puede tener Se muy desarrollada pero en realidad como función demonio, revelado por su capacidad simultánea de organizar patrones (Ni), delatando que su verdadera dominante es otra.
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Ni - ObjectivePersonality.txt
+
+[#13] "Reportes sensoriales": Se presenta datos como "disparo de perdigones" desordenado
+Al observar a alguien recitando hechos bajo presión, Se tira los datos de forma desordenada para respaldar un patrón o concepto, y puede repetir información similar pero de forma menos estructurada cada vez (la extrae en bruto de la realidad cada vez que la necesita).
+Fuente: Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt
+
+[#14] Se en el checklist: investigación de mercado objetiva antes de decidir cualquier cosa
+Ejemplo del formato Shark Tank: lo primero que preguntan los inversores es establecer el panorama fáctico completo (mercado, qué hacen, hace cuánto) antes de opinar. Aplica a decisiones personales (carrera, mudanza, relación, trabajo): hace falta investigación de mercado genuinamente objetiva, no sesgada para confirmar lo que uno ya quiere.
+Fuente: Resumen - Se - What is the data - ObjectivePersonality.txt
+
+[#15] Incluso para Se dominante, este paso es difícil: los miedos internos interrumpen la investigación objetiva
+Apenas se empieza a reunir hechos, los propios miedos e inseguridades interrumpen el proceso, dificultando sostener la disciplina de investigación objetiva — incluso para quien tiene Se como Savior.
+Fuente: Resumen - Se - What is the data - ObjectivePersonality.txt
+
+[#16] Recomendación práctica: "volcar" toda la información cruda posible antes de filtrar
+No basta con uno o dos artículos; hay que acumular tantos datos y enlaces como sea posible en un documento (ej. Google Docs) sin filtrar ni organizar todavía, para no encontrarse con sorpresas evitables al pasar a la acción — hacerlo bien da una paz mental genuina.
+Fuente: Resumen - Se - What is the data - ObjectivePersonality.txt
+
+[#17] Límite de Se dentro del proceso: no organiza ni da sentido a la información, solo la recolecta
+Esa tarea de organización queda para el siguiente paso de la serie (Si); Se es solo el primer paso de recolección fáctica bruta, sin interpretación todavía.
+Fuente: Resumen - Se - What is the data - ObjectivePersonality.txt
+Ver también: Apuntes Si - ObjectivePersonality.txt

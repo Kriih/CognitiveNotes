@@ -1,0 +1,105 @@
+POR QUÉ LA GENTE SE AUTOTIPA MAL Y CÓMO VERIFICAR UN TIPO
+PERSONALITY TRAINER
+Basado en "Apuntes Metodologia de Tipado - PersonalityTrainer.txt"
+(entradas de "How People Mistype Themselves" y del tramo metodológico
+de "How to Use NT (Ne+Ti) Consume Last").
+==============================================================
+
+CUATRO RAZONES PARA AUTOTIPARSE MAL
+------------------------------------------
+Kendrick expone cuatro razones por las que la gente suele auto-tiparse
+de forma incorrecta, distinguiendo explícitamente las primeras dos como
+"perfectamente justificables" de las últimas dos, que considera, en sus
+propias palabras, "tristes y patéticas".
+
+La primera razón es identificarse con el propio "animal Sleep". Dado
+que todo el mundo tiene, en algún grado, las cuatro combinaciones
+posibles (NT, NF, ST, SF), la gente tiende a identificarse fuertemente
+con la que tiene en posición Sleep, porque la vive como parte íntima de
+su propio mundo interior. El ejemplo que da la fuente: un ESTP o ISTP
+que insiste en ser "NT" porque tiene Ni-Ti en su Sleep (igual que un
+ESFP con Ni-Fi en su Sleep insiste en ser "NF"), cuando su función
+dominante real es sensorial. La conclusión metodológica es que todos
+son, en distinta proporción, NT, NF, ST y SF a la vez, y que lo que
+determina el tipo real es la posición exacta de cada combinación en el
+stack, no la mera presencia de esa combinación en algún lugar de la
+psique.
+
+La segunda razón es tener un "animal doble masculino", que genera un
+tirón gravitacional hacia identificarse con esa combinación: la
+polaridad masculina de una función la vuelve "inamovible", y si la
+propia identidad (Fi, por ejemplo) es masculina, la persona puede
+rechazar o negar activamente su verdadero tipo incluso frente a
+evidencia clara. El propio caso de Kendrick sirve de ejemplo extendido
+de esta segunda razón (ver "Tipos/Jumpers, self above tribe y la
+multiplicación de configuraciones.txt" para el desarrollo completo de
+su rechazo inicial y aceptación posterior del patrón "jumper").
+
+La tercera razón (la primera de las "patéticas") es el deseo de
+pertenecer a un tipo "raro" o especial. Kendrick señala la ironía de
+que en la comunidad de Myers-Briggs casi todo el mundo quiere ser INFJ
+o INTJ (vistos popularmente como los tipos más raros), pero que
+justamente esos foros suelen estar dominados numéricamente por personas
+que en realidad son de tipos sensoriales (ESFP, ISTJ) que se
+autoperciben como esa "rara excepción". Argumenta que INFJ e INTJ no
+son en realidad tan raros, y que la verdadera forma de "distinguirse" no
+es adoptar una etiqueta que suene especial, sino desarrollar activamente
+la propia cuarta función y el propio cuarto animal —los más débiles—,
+que es lo que realmente diferencia a una persona del resto.
+
+La cuarta razón es la "arrogancia sin sustancia": el hábito de tipar a
+la gente solo por su "vibra" o apariencia superficial sin aplicar ningún
+método de verificación cruzada real, un patrón que la fuente llama
+"couch typing" o "vibe typing" (tipar desde el sillón, leyendo
+descripciones tipo horóscopo). Advierte que este método falla porque
+existen similitudes engañosas entre "tipos primos" y porque la doble
+activación de ciertos animales también puede hacer que alguien
+"parezca" un tipo distinto al real — de ahí la necesidad de un proceso
+riguroso de verificación cruzada como el de Objective Personality en vez
+de guiarse por el aspecto o la primera impresión.
+
+Cierra con un mensaje integrador: cada persona es, en algún grado, NF,
+NT, SF y ST a la vez, y esas son las cuatro "caras" propias que hay que
+aprender a respetar por igual —no solo las dominantes— para crecer de
+forma genuina, tanto en uno mismo como al observar y respetar esas
+mismas cuatro caras en los demás.
+
+POR QUÉ MUCHA GENTE EVITA VERIFICAR SUS PROPIAS CREENCIAS (NT CONSUME)
+-------------------------------------------------------------------------
+Un segundo tramo metodológico, desarrollado en el video sobre NT Consume
+débil, complementa este análisis desde otro ángulo: no se trata solo de
+tipar mal a otros o a uno mismo, sino de la resistencia más general a
+cuestionar las propias creencias con rigor. La fuente señala que los
+conceptos abstractos resultan difíciles para quien no tiene dominancia
+intuitiva, pero que la razón más profunda para evitar este tipo de
+verificación es el miedo a que investigar honestamente las propias
+creencias termine destruyendo la propia cosmovisión —y con ella, parte
+de la identidad y la aceptación social dentro del propio grupo
+cultural—, ya que cuestionar las creencias compartidas suele estar mal
+visto socialmente en muchas culturas. Kendrick ilustra esto con ejemplos
+familiares propios de prejuicio (racial y religioso) sostenidos sin
+respaldo lógico alguno, más allá de apelaciones a la tradición.
+
+QUÉ TIENEN EN COMÚN AMBOS TRAMOS
+--------------------------------------
+Los dos videos que alimentan este documento comparten un mismo
+argumento de fondo: la resistencia a un tipado o a una creencia
+correcta rara vez es puramente intelectual — casi siempre hay una
+identidad (personal o cultural) protegiéndose de tener que cambiar. La
+recomendación práctica que se desprende de ambos, puesta en un mismo
+lugar, es doble: aplicar siempre un método de verificación cruzada
+(como el "doble ciego" de OPS, ver "El sistema OPS explicado por
+PersonalityTrainer.txt") antes de aceptar un tipo o una creencia como
+definitiva, y estar dispuesto a sostener la incomodidad de un año
+completo de "maceración" (en palabras del propio Kendrick) antes de
+rechazar una conclusión que resulta incómoda para la propia identidad.
+
+LÍMITES
+-----------
+El tramo sobre las cuatro razones de autotipado erróneo está
+respaldado por un único video, aunque ricamente ilustrado con el propio
+caso de Kendrick. El tramo sobre NT Consume proviene de un video
+centrado principalmente en esa función y no en la metodología de tipado
+en general, así que su aporte a este documento es parcial y focalizado
+en un solo ángulo del problema (la resistencia cultural/identitaria), no
+un tratamiento completo de la verificación metodológica.

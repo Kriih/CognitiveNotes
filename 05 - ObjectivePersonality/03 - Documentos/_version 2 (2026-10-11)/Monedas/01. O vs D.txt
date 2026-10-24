@@ -1,0 +1,206 @@
+O vs D (OBSERVER / DECIDER) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes O vs D.txt", con apoyo en "Apuntes Di vs De.txt"
+y "Apuntes Metodologia.txt".
+
+1. QUÉ DECIDE ESTA MONEDA
+-------------------------
+Es la primera moneda de la "Elimination Tool" de "OPS traducido.pdf" y,
+según varios videos, la más importante. Pregunta en qué está "atascada"
+la persona:
+- Observer: atascado en la información y en los caminos, pero no en el
+  punto de vista de los demás.
+- Decider: atascado en las personas, los juicios y la equidad, pero no
+  en la información que falta.
+
+El nombre se refiere a qué tipo de función está en los polos del stack.
+En el Observer, las funciones de percepción (S y N) ocupan la 1ª y la 4ª
+posición, y las de juicio (T y F) quedan en el medio. En el Decider es
+al revés. Lo que está en los polos se vive con un desequilibrio de
+aproximadamente 90/10 y lo que está en el medio, con uno de 60/40 (ver
+"Tipos/Estructura del tipo.txt"). Por eso cada lado está atascado en lo
+que tiene en los polos y relativamente tranquilo con lo que tiene en el
+medio.
+
+La nomenclatura confunde al principio, porque cada lado tiene dos
+nombres:
+- Observer = Single Observer = Double Decider: los IJ y los EP de
+  Myers-Briggs (IxxJ, ExxP). Un solo par Observer arriba y abajo, y los
+  dos Deciders en el medio.
+- Decider = Single Decider = Double Observer: los IP y los EJ (IxxP,
+  ExxJ). Un solo par Decider en los polos, y los dos Observers en el
+  medio.
+
+El video "What is OPS" la describe como la moneda de la ola que más
+duele, la que dispara la sensación de estar atascado. "Snipe Typing"
+agrega que acertarla hace que el resto del tipo caiga rápido.
+
+2. EL OBSERVER: COSAS, CONTROL Y CAOS
+-------------------------------------
+La vida del Observer gira en torno a las cosas. "OPS traducido.pdf"
+enumera sus temas: cosas, caminos, hechos, información faltante,
+noticias, secretos, conspiraciones, ansiedad. Con una función de
+percepción enorme arriba y la opuesta mínima abajo, siempre está
+procesando control, caos y lo que le falta saber ("IxxJ, ExxP").
+
+En cambio, decide con relativa facilidad sobre sí mismo y sobre los
+demás. Aunque puede tener más problemas con personas que sus amigos
+Deciders, ve sin esfuerzo el punto de vista ajeno: "sí, fueron malos
+conmigo, pero yo haría lo mismo en su lugar". Lo que lo desborda son
+los papeles de la universidad, no la persona que lo trató mal. Su ola
+de vida, según el documento oficial, viene de la acumulación de
+información que falta sobre cosas, no sobre personas.
+
+Dave se pone como ejemplo de Observer. En sus videos alterna insultos y
+elogios a la tribu y a sí mismo sin que la gente le importe demasiado.
+Su crisis es la información que falta, porque necesita armar un gran
+sistema para entender la realidad.
+
+3. EL DECIDER: PERSONAS, JUSTICIA E IDENTIDAD
+---------------------------------------------
+La vida del Decider gira en torno a las personas. Sus temas, según el
+documento oficial, son personas, juicios, justicia, culpa, "mi manera y
+tu manera", drama y depresión. Con F y T en los polos, procesa siempre
+el "yo frente a la tribu": quién es, si lo tratan bien, si es justo
+("IxxP, ExxJ").
+
+Con la información está relativamente tranquilo. Se frustra con una
+actualización del teléfono o una reparación del auto como cualquiera,
+pero no lo vuelve el drama de su vida, y no se engancha con
+conspiraciones. Lo que le cuesta es ver cómo afectan sus actos a los
+demás. El ejemplo del documento oficial es alguien a quien le chocaron
+el auto: lo arreglarán, sí, pero lo que de verdad le importa es por qué
+el otro salió sin él y si lo quiere menos. Su ola viene de la falta de
+equilibrio y de flujo entre personas.
+
+Shannon, la co-creadora de OPS, es para Dave el ejemplo inverso al
+suyo: Observers tranquilos y crisis en torno a la identidad y la gente.
+
+Dentro del Decider hay dos variantes, que son la moneda siguiente
+(Di/De). El IP tiene la identidad como músculo dominante y descuida a la
+tribu. El EJ se vuelca a complacer a la tribu y se descuida a sí mismo.
+Ver "Monedas/02. Di vs De.txt".
+
+4. DOLOR Y MIEDO
+----------------
+El video "Deciders=Pain Observers=Fear" resume la moneda en dos
+palabras: a los Deciders los mueve el dolor y a los Observers, el miedo.
+Al registrar a unas mil personas, la vida de los Deciders aparece
+agrupada en torno al dolor (sobre sí mismos y la tribu), y la de los
+Observers en torno al miedo, la ansiedad y lo que falta saber. Son
+tendencias de grupo, no reglas para cada persona.
+
+El mismo video agrega una jerarquía: el dolor le gana al miedo. Que un
+padre le diga a un chico que no vale nada pesa más que el miedo a una
+araña bajo la cama. Por eso, cuando las funciones de juicio se alteran
+(la identidad o el lugar en la tribu están en riesgo), cualquier
+persona vive un "infierno de Deciders", sea del tipo que sea. Un IJ o
+un EP deprimido, con ideas suicidas, no está en ese momento atascado en
+el control y el caos: lo que está en juego es su identidad. Hay que
+leer cada caso en su contexto.
+
+"Saviors & Demons = Tidal Waves" describe cómo se ve esto en los cuatro
+grupos:
+- IJ: el caos. Conspiraciones, miedo al fin del mundo, ataques de
+  pánico, sensación de quedar atrapado.
+- EP: el control. Miedo a la policía, al "sistema", a que les impongan
+  reglas. Los EP con Se primero hablan todo el tiempo de ansiedad,
+  porque no ven lo que viene.
+- EJ: se agotan, se quedan sin identidad propia y se odian. Problemas
+  de autoestima.
+- IP: cuesta verlos porque son callados, pero están muy desconectados
+  de la realidad en cuanto a su identidad en la tribu.
+
+5. LA OLA Y LAS "DARK TIDAL WAVES"
+----------------------------------
+La ola de cada lado viene de lo que tiene en los polos: el Observer
+acumula información faltante sobre cosas, y el Decider, desequilibrio
+entre personas. Pero "The Dark Tidal Waves" plantea que lo doble, lo
+que se vive con soltura, también puede ser un problema, que tarda más
+en aparecer. Los Observers (double deciders) no se toman en serio los
+problemas con la gente, y los Deciders (double observers) no se toman
+en serio los problemas con las cosas.
+
+Dave lo ilustra con su propio caso: como Observer, le molesta tan poco
+la gente que eso le generó grandes problemas interpersonales.
+Minimizaba o manejaba las cosas a su manera, empeorándolas, porque los
+temas de personas no le daban miedo. Dice que esas olas sociales no las
+vio hasta cerca de los 50 años.
+
+6. CÓMO DECIDIRLA AL TIPAR
+--------------------------
+La pregunta de fondo es simple, y el material insiste en mantenerla
+simple: ¿esta persona habla de cosas o de personas? ¿La mueve el miedo
+a las cosas o el miedo a la gente? Se ve en sus videos, sus títulos, su
+habitación, su aspecto y su historia de vida, y lleva tiempo atravesar
+las capas ("Dave's non-fake Typing Tips").
+
+El criterio técnico es el equilibrio de las funciones del medio: si T y
+F se ven tranquilas y alternan, es Observer; si lo que está tranquilo
+son S y N, es Decider.
+
+Los errores típicos son de inversión:
+- Tiparse al revés por las funciones del medio. La mayoría percibe sus
+  funciones del medio y no sus polos. El Observer ve su doble Decider
+  (por ejemplo, "soy malo con la gente, tengo ansiedad social") y
+  concluye que es Decider. El Decider ve sus dos Observers y se cree
+  Observer ("Deciders=Pain Observers=Fear", "What is OPS").
+- La charla de café. En una conversación relajada el Decider habla
+  mucho de observaciones, porque ahí está equilibrado. Quien tipa por
+  estereotipos lo toma por Observer. Si se escucha lo suficiente,
+  termina apareciendo lo que de verdad lo angustia: él mismo y la tribu
+  ("IxxP, ExxJ").
+- El switcheroo del Observer. Algunos Observers, traumatizados por lo
+  material (sentirse atascados, la universidad, el papeleo), se quejan
+  sin vergüenza de la madre, la pareja o el jefe. Lo que les da
+  vergüenza es admitir que no se permiten cambiar de camino. Hay que
+  preguntarse si de verdad temen a la gente o la culpan para no mirar
+  eso.
+- El IxxP que solo muestra temas de Observer. Puede hablar solo de
+  control y caos y evitar los temas de la tribu, y un grupo lo tipa
+  como Observer. Hay que presionar sobre los patrones y sobre su Di.
+- Las quejas no se reparten limpio. Todos se quejan de personas y
+  también del gobierno. Hablar de gente no convierte a alguien en
+  Decider ("Snipe Typing").
+
+"You got fooled!" agrega que quienes se autotipan se equivocan de forma
+predecible: el IJ suele creerse EP, el IP se cree EJ y el EP se cree IJ.
+
+Hay dos herramientas más:
+- Compararse con el otro. Si uno es del mismo lado que la persona, sus
+  descargas lo contagian; si es del lado opuesto, lo aburren. El
+  hermano ENFP de Dave (Observer, como él) lo inquieta cuando habla del
+  caos del mundo, mientras que los temas de su familia de Deciders le
+  aburren ("Snipe Typing").
+- Verificar con las otras monedas. Si alguien es Observer, debería verse
+  calma con sí mismo y con la tribu. Si es Decider, calma con la
+  información.
+
+7. SU UTILIDAD MÁS ALLÁ DEL TIPADO
+---------------------------------
+Como cada uno tiene dos funciones equilibradas en el medio y dos polos
+desequilibrados, es probable que un amigo tenga la configuración
+inversa. El video "IxxP, ExxJ" propone aprender de él justamente lo que
+maneja con calma. Dave cuenta que, como Observer, miraba cómo los EJ y
+los IP atravesaban situaciones de control y caos (un aeropuerto, por
+ejemplo) sin angustiarse. Los Deciders, a su vez, pueden mirar cómo los
+Observers no se angustian por la identidad y la tribu.
+
+8. EJEMPLOS DE OPS
+------------------
+- Dave: Observer (Single Observer / Double Decider).
+- Shannon: Decider (Double Observer).
+- El hermano ENFP de Dave: Observer.
+Son tipificaciones del propio canal.
+
+9. LÍMITES DE LA FUENTE
+-----------------------
+Es la moneda con más material: tres videos dedicados ("Deciders=Pain
+Observers=Fear", "IxxJ, ExxP", "IxxP, ExxJ"), muchas menciones en otros
+videos y una definición oficial detallada. Las cifras (mil personas,
+90/10, 60/40) son estimaciones del presentador. La nomenclatura
+Single/Double se presta a confusión; este documento sigue la de los
+títulos de los videos y de "OPS traducido.pdf".
+
+Ver también: Monedas/01a. Observer.txt; Monedas/01b. Decider.txt; Monedas/02. Di vs De.txt; Monedas/03. Oi vs Oe.txt; Tipos/
+Estructura del tipo.txt; Metodologia/Tidal waves.txt

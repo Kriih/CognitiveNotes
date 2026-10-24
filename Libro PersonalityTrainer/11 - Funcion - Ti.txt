@@ -1,0 +1,103 @@
+PARTE 3 — LAS OCHO FUNCIONES
+CAPÍTULO 11 — Ti (PENSAMIENTO INTROVERTIDO)
+==============================================================
+
+DEFINICIÓN Y UBICACIÓN EN EL STACK
+-----------------------------------------
+Ti es una función de juicio de identidad interna: se usa para tomar
+decisiones personales con razones que se viven como propias, y funciona
+como la que determina las propias verdades internas. Se caracteriza por
+buscar consistencia lógica, resolver problemas, construir marcos de
+referencia para áreas u objetos específicos de interés, y maximizar la
+efectividad con el mínimo esfuerzo posible.
+
+Según el "Beginner's Guide" dedicado a esta función, Ti es dominante en
+INTP e ISTP; inferior —demonio— en ESFJ y ENFJ; y queda "del medio",
+relativamente equilibrada (~60/40) con Fe, en INFJ, ISFJ, ENTP y ESTP.
+
+TI COMO SAVIOR
+--------------------
+Ti aparece desarrollada con detalle en dos combinaciones. En "ST Sleep"
+(Si+Ti, típico de ENTP, ESFJ, INTP e ISFJ), funciona como la mitad que
+liga la propia identidad a la inteligencia lógica y a la consistencia:
+la persona procesa internamente siendo factualmente precisa, se siente
+"mecánica" por dentro, y busca la autosuficiencia — la fuente resume el
+resultado como "tener una mente y un cuerpo que funcionan". En "NT
+Sleep" (Ni+Ti, típico de INFJ, ENFJ, ISTP y ESTP), Ti aporta la
+capacidad de resolver "acertijos" de interés personal con el mínimo
+esfuerzo, tomar riesgos calculados una vez evaluados los datos, y crear
+simulaciones internas antes de actuar — la fuente presenta el método
+"Getting Things Done" (GTD) de David Allen como forma concreta de
+entrenar esta combinación. Ti aparece también como una de las dos
+funciones fuertes del caso de estudio de Jessica (INTP "jumper"), junto
+con Ne en su animal NT Consume: su identidad está ligada a mantenerse
+actualizada tecnológicamente y a resolver problemas por cuenta propia.
+
+TI COMO DEMONIO
+----------------------
+El "Beginner's Guide" de Ti advierte sobre el riesgo de sub-usarla en
+ESFJ y ENFJ: puede llevar a sentirse "tonto" o incompetente sin serlo
+realmente. La recomendación es tomarse el tiempo de aprender a construir
+o crear cosas por cuenta propia, ya que la autoconfianza depende de
+saber que se tiene esa capacidad, y procesar y decir la verdad con más
+frecuencia en vez de recurrir a una "positividad tóxica" impostada
+apoyada solo en Fe. La fuente aclara explícitamente que muchos ESFJ y
+ENFJ son en realidad muy inteligentes y competentes, y que todo depende
+de si están dispuestos a trabajar conscientemente su Ti.
+
+Un patrón "tóxico" asociado a un mal manejo de Ti —dentro de ST Sleep—
+es la rigidez extrema: "a mi manera o nada", típico de INTP según la
+fuente, y el miedo a pedir ayuda por no querer sentirse poco
+autosuficiente, típico de ESFJ e INTP, ligado a que su identidad depende
+de sentirse inteligentes. La fuente reconoce, con cierta ironía, que
+esta rigidez a veces coincide con el éxito de figuras muy ricas y
+exitosas, pero que también genera rechazo social evitable con algo más
+de flexibilidad. En el caso de Jessica (Ti masculina), esa rigidez se
+traduce en dificultad para pedir ayuda y en una forma de pensar las
+relaciones en blanco y negro —buen amigo/mal amigo— que Kendrick propone
+reemplazar por un sistema de categorías graduales, como un dimmer de luz
+en vez de un interruptor de encendido/apagado.
+
+POLARIDAD MASCULINA/FEMENINA
+------------------------------------
+La versión masculina de Ti es más confiada, pero también más propensa a
+volverse discutidora al creer con firmeza que casi siempre tiene razón,
+resultando más rígida; la versión femenina es más insegura, pero también
+más abierta y flexible.
+
+EQUILIBRIO CON Fe
+------------------------
+El "Beginner's Guide" de Ti señala a Fe como su contraparte de
+equilibrio. Sobre-usar Ti (INTP, ISTP) puede alejar a la persona de su
+propia meta real: crea algo —una app, un invento, una obra— esperando el
+aplauso o reconocimiento de la tribu al presentarlo, pero salvo que
+tenga suerte, la tribu suele no valorarlo automáticamente. La solución
+que da la fuente es usar primero Fe para preguntarle a la tribu qué es
+lo que realmente quiere, y recién entonces usar Ti para construirlo,
+logrando así el reconocimiento buscado; Fe también sirve para generar
+vínculo emocional sin necesidad de "probar el propio valor" primero con
+una creación genial. Los tipos que, según la fuente, mantienen Ti
+relativamente equilibrada con Fe en el medio de su stack son ENTP, ESTP,
+INFJ e ISFJ.
+
+LOS ANIMALES QUE FORMA
+-----------------------------
+Ti se combina con otras cuatro funciones, una por cuadrante: con Ni
+forma NT Sleep (resolver problemas personales de la forma más eficiente
+posible, planificar secuencias de pensamiento); con Se forma ST Consume
+(reunir datos concretos nuevos para uno mismo, proyectar una imagen de
+competencia); con Si forma ST Sleep (crear rutinas de salud efectivas,
+identidad ligada a la competencia propia); con Ne forma NT Consume
+(reunir información nueva para resolver problemas, proyectar
+inteligencia como imagen externa). Ver Parte 4 para el desarrollo
+completo de cada combinación.
+
+LÍMITES DE ESTE CAPÍTULO
+------------------------------
+El respaldo es sólido para las combinaciones ST Sleep y NT Sleep, cada
+una con un video propio y extenso, y algo más liviano para NT Consume y
+ST Consume, cuya definición de Ti aparece dentro de videos centrados en
+la otra función componente. El caso de Jessica aporta un ejemplo real
+adicional de Ti como Savior, pero es un único caso de estudio, no un
+patrón confirmado por varias fuentes independientes dentro de esta misma
+serie.

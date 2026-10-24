@@ -1,0 +1,282 @@
+PAUTA DE DOCUMENTOS — PERSONALITY TRAINER
+Versión: 1.0 — 2026-09-16
+Reemplaza a la versión anterior de este archivo ("Pauta de
+redaccion.txt", plantilla genérica de "8 funciones en 4 posiciones").
+Esta versión se escribió después de procesar completos los 45 resúmenes
+de "01 - Resumenes" y las 292 entradas de apuntes crudos de "02 -
+Apuntes" (ver "Pauta de apuntes.txt" de esa carpeta).
+
+POR QUÉ ESTA CARPETA SE LLAMA "03 - Documentos" Y NO
+"03 - Funciones Cognitivas" (Y POR QUÉ TIENE SUBCARPETAS)
+--------------------------------------------------------------------
+PersonalityTrainer (canal de Kendrick) no es una fuente independiente de
+tipología: enseña y aplica el mismo sistema Objective Personality (OPS)
+ya procesado en "05 - ObjectivePersonality" de este proyecto. Por esa
+razón, esta carpeta reproduce la misma decisión ya tomada para esa
+fuente hermana en "05 - ObjectivePersonality/03 - Documentos/Pauta de
+documentos.txt": OPS no organiza su contenido en 8 funciones repartidas
+en 4 posiciones fijas (dominante/auxiliar/terciaria/inferior) como
+Skimmerlit o Type Cast Heroes, sino en funciones "Savior"/"Demonio" más
+capas propias (Animales, Modalidades, Tipos Sociales, y una capa
+metodológica y otra de crecimiento personal) que no encajan bajo el
+nombre "Funciones Cognitivas". La carpeta se dividió en las mismas seis
+categorías que la fuente hermana, con los mismos nombres, para facilitar
+comparar o integrar ambas fuentes más adelante:
+
+  03 - Documentos/
+    Funciones/
+    Animales/
+    Modalidades y Tipos Sociales/
+    Tipos/
+    Metodologia de Tipado/
+    Crecimiento Personal/
+
+Cada documento parte de los apuntes crudos de "02 - Apuntes" (ver el
+criterio de clasificación ya aplicado en "Pauta de apuntes.txt" de esa
+carpeta) — no hace falta releer los 45 resúmenes originales salvo para
+verificar una cita puntual o resolver una ambigüedad que el apunte no
+alcance a aclarar.
+
+EN QUÉ SE DIFERENCIA ESTA FUENTE DE "05 - ObjectivePersonality" PARA
+ESTA ETAPA EN PARTICULAR
+-------------------------------------------------------------------------
+- PersonalityTrainer no tiene un "checklist de flujo de funciones" propio
+  (la serie de 8 videos Fi→Ti→Se→Si→Ne→Ni→Te→Fe que sí existe en el
+  canal original de OPS). En su lugar tiene una serie propia de 8
+  "Beginner's Guide" —uno por función— que es la fuente principal de
+  cada documento de función: ahí la propia fuente ya explica, para cada
+  función, su ubicación en el stack (dominante/inferior/"del medio"
+  ~60/40 según el tipo), su polaridad masculina/femenina, con qué otra
+  función de juicio/identidad conviene equilibrarla, y con qué dos
+  funciones se combina (una por cuadrante) para formar un "animal".
+- No hay contenido equivalente a "DECIDERS - Fi Fe Ti Te" ni a "Thinking
+  vs Feeling" (comparaciones genéricas T/F o J/P): las comparaciones
+  entre funciones en esta fuente vienen todas del propio "Beginner's
+  Guide" de cada función, ya registradas en los apuntes con "Ver
+  también" cruzado.
+- Tiene, en cambio, mucho más contenido que OPS de dos tipos que no
+  tienen equivalente allá: (a) la serie extensa "How to Use [Animal]
+  (Función+Función)" (~18 videos) dirigida a los cuatro tipos que
+  comparten esa combinación, con ejemplos de figuras públicas y
+  consejos prácticos concretos; y (b) los dos videos de estudio de caso
+  real (John, INFP; Jessica, INTP), con perfil técnico completo,
+  entrevista y recomendaciones de vida — usarlos como ejemplos
+  transversales en varios documentos (Funciones, Animales, Metodologia
+  de Tipado), no forzarlos dentro de uno solo.
+- No hay "Documentos" de referencia externos (FAQ, PDF traducido,
+  checklist) como en la carpeta homónima de OPS: la única fuente para
+  esta carpeta son los apuntes de "02 - Apuntes", derivados a su vez de
+  los 45 resúmenes de video.
+- 6 de los 45 resúmenes de esta fuente son "stub" sin contenido real
+  (ver la lista completa en "../02 - Apuntes/Pauta de apuntes.txt");
+  ninguno de ellos generó apuntes, así que ningún documento de esta
+  carpeta depende de contenido inventado para cubrir esos huecos.
+
+FUNCIONES/ — OCHO DOCUMENTOS (Fi, Ti, Ni, Si, Fe, Te, Ne, Se)
+------------------------------------------------------------------
+Igual que en OPS, acá NO se desarrollan las "cuatro posiciones"
+(dominante/auxiliar/terciaria/inferior) en el sentido de Myers/Beebe.
+Cada documento de función se arma a partir de su propio archivo de
+apuntes ("Apuntes <Función> - PersonalityTrainer.txt") más las entradas
+relevantes de "Apuntes Animales" (buscar por el nombre de la función:
+cada función aparece definida y combinada en varias entradas de ese
+archivo), y sigue esta estructura:
+
+  1. DEFINICIÓN Y UBICACIÓN EN EL STACK: qué tipo de información procesa
+     (percepción/Observer o juicio/Decider), su orientación
+     (extravertida/introvertida), la definición que da el propio
+     "Beginner's Guide" de esa función, y en qué tipos aparece dominante,
+     inferior ("demonio"), y "del medio" (~60/40) según ese mismo video.
+  2. LA FUNCIÓN BIEN DESARROLLADA (Savior): cómo se manifiesta cuando
+     está en posición fuerte, con ejemplos concretos de los apuntes
+     (tanto del propio "Beginner's Guide" como de los videos "How to
+     Use [Animal]" que la mencionan). Incluir, cuando exista, el
+     ejemplo autobiográfico de Kendrick.
+  3. LA FUNCIÓN DÉBIL (Demonio): riesgos de tenerla en posición débil,
+     con los consejos prácticos concretos que da la fuente para
+     desarrollarla — priorizar los consejos accionables por sobre la
+     sola advertencia del riesgo.
+  4. POLARIDAD MASCULINA/FEMENINA: cómo cambia el comportamiento de esta
+     función según sea masculina o femenina, tal como lo describe el
+     "Beginner's Guide" correspondiente; referencia cruzada a
+     "Modalidades y Tipos Sociales/" para el marco general de esa
+     polaridad.
+  5. equilibrio CON SU CONTRAPARTE: qué otra función de juicio/identidad
+     recomienda la fuente equilibrar con esta (el "Beginner's Guide" de
+     cada función ya trae esta comparación explícita: Te↔Fi, Fe↔Ti,
+     Ne↔Si, Se↔Ni), qué pasa al sobre-usar o sub-usar cada lado, y qué
+     tipos logran mantenerla relativamente equilibrada (~60/40) según la
+     propia fuente.
+  6. LOS ANIMALES QUE FORMA: con qué otras dos funciones se combina esta
+     función (una por cuadrante) para formar un "animal", nombrando cada
+     combinación resultante y remitiendo a "Animales/" para el
+     desarrollo completo de cada una — acá alcanza con explicar cuál es
+     el aporte específico de ESTA función a esa combinación, no repetir
+     el documento de animal entero.
+  7. LÍMITES: cuántos videos distintos respaldan el contenido de esta
+     función (el propio "Beginner's Guide" siempre; sumar cuántos videos
+     "How to Use [Animal]" la definen por separado además), y si algún
+     tramo depende de un solo video sin segunda fuente que lo confirme.
+
+  Extensión orientativa: 1400-2000 palabras por función (el "Beginner's
+  Guide" de cada función es más extenso que el material equivalente en
+  OPS, así que estos documentos pueden ser algo más largos que sus
+  equivalentes de la fuente hermana).
+
+ANIMALES/ — SEIS DOCUMENTOS
+---------------------------------
+Un documento por cada animal ("Sleep.txt", "Play.txt", "Consume.txt",
+"Blast.txt"), más "Info Dominante vs Energy Dominante.txt", más un sexto
+documento "Conflicto, armonía y cambio con la edad.txt" para el
+contenido de "Apuntes Animales" que no describe UN animal puntual sino
+la relación ENTRE los stacks de animales de dos personas (video "Animal
+Stack Conflict vs Harmony") o la evolución del propio stack con el paso
+del tiempo (video "Your OP Animals You Use Should Change as You Get
+Older" — recordar que ese video se presenta a sí mismo como ejercicio
+especulativo del presentador, no como doctrina oficial de OPS, y así
+debe consignarse en el documento).
+
+Cada documento de animal (Sleep/Play/Consume/Blast) cubre: qué
+combinaciones de dos funciones lo forman (esta fuente tiene contenido
+para las CUATRO variantes de cada animal — NT, NF, ST, SF — a
+diferencia de otras fuentes del proyecto; ver el listado de entradas
+cruzadas en "Apuntes Animales" para ubicar las cuatro), cómo se
+manifiesta en la conversación y en la vida cotidiana según los videos
+"How to Use", los consejos prácticos concretos que da cada video para
+desarrollarlo, y los ejemplos de figuras públicas y de casos de estudio
+del propio canal (John, Jessica, y los testimonios personales de
+Kendrick sobre su propio "Sleep Last" y "Consume" en tercera posición)
+que lo ilustran. El documento de Info/Energy Dominante explica esa
+distinción y los dos subtipos de riesgo que describe la fuente (Play
+Last vs. Sleep Last dentro de "Energy Dominant"; Consume Last vs. Blast
+Last dentro de "Info Dominant").
+
+MODALIDADES Y TIPOS SOCIALES/ — DOS DOCUMENTOS
+---------------------------------------------------
+"Modalidades sexuales y polaridad masculina-femenina.txt": basado en el
+video "Sexual Modalities Explained For Beginners" (única fuente
+dedicada de esta carpeta al tema) más las secciones de polaridad
+masculina/femenina de los ocho "Beginner's Guide" de función (ver
+"Funciones/", punto 4 de cada documento) y del video "What is ACTUALLY
+the RAREST Personality Type" (teoría propia de Kendrick, no confirmada
+oficialmente por OPS, sobre cuál modalidad sería la más rara — marcarla
+explícitamente como tal). Aclarar, como hace el propio material, que
+"masculino" y "femenino" acá no se refieren al género de la persona.
+
+"Tipos sociales (numero 1 a 4).txt": a diferencia de OPS (que solo tenía
+un video introductorio sobre el tema), esta fuente tiene UN VIDEO
+COMPLETO Y EXTENSO por cada uno de los cuatro tipos sociales —usar los
+cuatro como base, con una sección por tipo (rasgos, saviors/demonios
+dentro del propio sistema de tipos sociales, señales prácticas,
+ventajas/desventajas, ejemplos de figuras públicas "buenas" y "malas",
+recomendaciones de crecimiento) y una síntesis final que muestre cómo se
+relacionan los cuatro entre sí (cada uno tiene a los otros tres como
+Savior secundario, demonio menor o demonio mayor, formando un ciclo
+completo — ver las entradas de "Apuntes Modalidades y Tipos Sociales"
+para reconstruir ese ciclo con precisión antes de escribir la síntesis).
+
+TIPOS/ — UN DOCUMENTO
+--------------------------
+"Jumpers, self above tribe y la multiplicación de configuraciones.txt":
+a diferencia de OPS (que tuvo volumen suficiente para tres documentos
+separados en esta categoría), el material propio de PersonalityTrainer
+sobre jumpers, self above tribe/tribe above self, doble decisor/doble
+observador, recolectar vs. organizar, y la multiplicación de 16 a
+128/512/2048 configuraciones es más acotado (9 entradas de apuntes,
+concentradas sobre todo en el video "The Beginner's Guide to the
+Objective Personality System" y en los dos casos de estudio) — alcanza
+con un solo documento que cubra los cuatro sub-temas en secciones
+separadas, sin forzar una división en varios archivos que el volumen no
+sostiene. Si al escribirlo se advierte que alguna sección crece mucho
+más que las demás, se puede reconsiderar separarla — decidirlo en ese
+momento, no de antemano.
+
+METODOLOGIA DE TIPADO/ — DOS DOCUMENTOS
+--------------------------------------------
+"Por qué la gente se autotipa mal y cómo verificar un tipo.txt": basado
+principalmente en "How People Mistype Themselves" (las cuatro razones
+que expone, incluyendo el caso personal extendido de Kendrick aceptando
+su propio patrón "jumper" tras un año de proceso) y en el tramo
+metodológico de "How to Use NT (Ne+Ti) Consume Last" sobre por qué
+mucha gente evita practicar NT Consume (miedo a cuestionar la propia
+cosmovisión).
+
+"El sistema OPS explicado por PersonalityTrainer: origen, Saviors,
+Demonios y tidal waves.txt": basado principalmente en "The Beginner's
+Guide to the Objective Personality System" (el origen del método "doble
+ciego" de Dave y Shannon Renee, el concepto general de Saviors/Demonios,
+las "tidal waves" y la crisis de mediana edad, las reglas técnicas de
+construcción del stack) y en la crítica inicial de "What is ACTUALLY the
+RAREST Personality Type" al deseo de pertenecer a un tipo raro. Cerrar
+con la propia reflexión de cierre de Kendrick sobre las limitaciones
+filosóficas del sistema (¿es tan malo el caos, en realidad?) y su
+valoración general de la comunidad de OPS.
+
+CRECIMIENTO PERSONAL/ — UN DOCUMENTO BREVE
+------------------------------------------------
+"Recomendaciones de crecimiento según el cuadrante y cierre de un
+caso.txt": esta categoría quedó, como anticipaba la Pauta de apuntes,
+con muy pocas entradas (2) porque casi todo el contenido de crecimiento
+personal de esta fuente aparece incrustado dentro de un animal o una
+función específica (ver esos documentos para ese contenido: por ejemplo,
+"poner límites" está en "Animales/Sleep.txt", no acá). Este documento
+breve cubre únicamente lo que de verdad no tiene un ancla más
+específica: las recomendaciones de crecimiento por "cuadrante" de tipo
+(EP/IJ/IP/EJ) del cierre de "What is ACTUALLY the RAREST Personality
+Type", y la cita a David Goggins con la que cierra el análisis del caso
+de John. No expandir este documento inventando contenido que no está en
+los apuntes solo para igualar la extensión de los demás.
+
+CÓMO USAR LOS DOS CASOS DE ESTUDIO (JOHN Y JESSICA) A LO LARGO DE TODA
+LA CARPETA
+-------------------------------------------------------------------------
+Estos dos videos son la fuente más rica de ejemplos "de cuerpo entero"
+de esta fuente (perfil técnico completo, entrevista real, recomendación
+de vida) y aparecen repartidos en varios archivos de apuntes (Tipos,
+Animales, Metodologia de Tipado, Crecimiento Personal). Al escribir
+cualquier documento de esta carpeta, si el caso de John o Jessica aporta
+un ejemplo relevante a ese documento en particular (no solo al que ya
+lo tiene como foco principal), usarlo — son, junto con la biografía del
+propio Kendrick, los ejemplos más desarrollados de toda la fuente y
+conviene aprovecharlos en más de un lugar, con nota cruzada al documento
+donde se los use por primera vez con más detalle.
+
+TONO Y ESTILO (para todos los documentos de esta carpeta)
+----------------------------------------------------------------
+- Español neutro, directo.
+- Mantener siempre la separación honesta entre qué dice el material de
+  PersonalityTrainer (y, a través de él, de OPS) y qué es interpretación
+  propia de este proyecto.
+- PersonalityTrainer hereda de OPS la autopercepción de ser más
+  objetivo/científico que el resto de la tipología popular; este
+  proyecto no adopta esa autopercepción sin cuestionarla — la misma
+  salvedad ya aplicada en "05 - ObjectivePersonality/03 -
+  Documentos/Pauta de documentos.txt" aplica acá.
+- Cuando una idea, ejemplo o cifra provenga claramente de una opinión
+  personal de Kendrick presentada como tal (el orden de animales por
+  edad, la modalidad sexual más rara, algunas lecturas de figuras
+  públicas) marcarla explícitamente como tal, no como parte establecida
+  del sistema OPS.
+- Nunca inventar contenido para los 6 resúmenes "stub" de esta fuente
+  ni para huecos de los apuntes: si un documento queda corto en algún
+  punto por falta de material, decirlo en la sección de límites
+  correspondiente en vez de completarlo con inferencias.
+- Sin emojis, sin relleno motivacional vacío.
+
+QUÉ NO HACER
+------------
+- No forzar el contenido de esta fuente dentro del molde de "4
+  posiciones" que usan las pautas de Skimmerlit o Type Cast Heroes.
+- No mezclar el registro de notas crudas de "02 - Apuntes" dentro de
+  estos documentos: acá se escribe en prosa completa y elaborada.
+- No inventar contenido no respaldado por los apuntes o por los 45
+  resúmenes de "01 - Resumenes".
+- No presentar una opinión personal de Kendrick (theory crafting,
+  teorías no confirmadas) como si fuera parte establecida del sistema
+  OPS.
+
+HISTORIAL DE CAMBIOS
+---------------------
+- 2026-09-16: versión 1.0, reemplaza a "Pauta de redaccion.txt"
+  (plantilla genérica de 4 posiciones), escrita después de procesar los
+  45 resúmenes y las 292 entradas de "02 - Apuntes".

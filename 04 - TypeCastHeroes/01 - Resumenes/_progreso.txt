@@ -1,0 +1,69 @@
+PROGRESO DE PROCESAMIENTO — RESÚMENES TYPE CAST HEROES
+==================================================
+Total de videos únicos a procesar: 77 (ver "_orden_procesamiento.txt" y
+"_video_ids.txt"; 70 de las 16 playlists de tipo + "Comparing the
+Functions", más 7 de "For Beginners" agregados el 2026-09-11)
+
+Procesados: 77 / 77 — COMPLETO
+
+Tanda piloto (3 videos, para validar formato antes de seguir con el
+resto): ENFJ and ESFJ - Fe Hero; ENFP and Education - The Final Results;
+ENFP and ENTP - Ne Hero.
+
+Tanda 2 (5 videos, #4-8): ENFP and ESFP - Fi Parent; ENFP and ESFP - Te
+Child; ENTJ and Education - The Final Results; ENTJ and ENFJ - Ni
+Parent; ENTJ and ENFJ - Se Child.
+
+Tanda 3 (5 videos, #9-13): ENTJ and ESTJ - Fi Inferior; ENTJ and ESTJ -
+Te Hero; ENTP and ENFP - Si Inferior; ENTP and ESTP - Fe Child; ENTP and
+ESTP - Ti Parent.
+
+Tanda 4 (5 videos, #14-18): ESFJ and ENFJ - Ti Inferior; ESTJ and ESFJ -
+Ne Child; ESTJ and ESFJ - Si Parent; ESTP and ESFP - Ni Inferior; ESTP
+and ESFP - Se Hero.
+
+Tanda 5 (#19-23): ESTPs and Education; INFJ and INTJ - Ni Hero; INFJ and
+ISFJ - Fe Parent; INFJ and ISFJ - Ti Child; INFP and INTP - Ne Parent.
+
+Tanda 6 (#24-33): INFP and ISFP - Fi Hero; INFP and ISFP - Te Inferior;
+INFPs and Education; INTJ and INFJ - Se Inferior; INTJ and ISTJ - Fi
+Child; INTJ and ISTJ - Te Parent; INTP and Education; INTP and INFP -
+Si Child; INTP and ISTP - Fe Inferior; INTP and ISTP - Ti Hero.
+
+Método usado: subtítulos automáticos de YouTube obtenidos con yt-dlp
+hacia un archivo temporal fuera de esta carpeta, leídos una vez y
+borrados inmediatamente después de escribir cada resumen parafraseado
+(ver "Pauta de resumenes.txt").
+
+Tanda 7 (#34-43): ISFP and ISTP - Ni Child; ISFP and ISTP - Se Parent;
+ISTJ and ISFJ - Ne Inferior; ISTJ and ISFJ - Si Hero; ISTP and
+Education; MBTI Break Down (F vs T, I vs E, J vs P, S vs N); The 16
+Personality Types - ENFJ.
+
+Tanda 8 (#44-53): The 16 Personality Types - ENFP, ENTJ, ENTP, ESFJ,
+ESFP, ESTJ, ESTP, INFJ, INFP, INTJ.
+
+Tanda 9 (#54-63): The 16 Personality Types - INTP, ISFJ, ISFP, ISTJ,
+ISTP; The Cognitive Functions - Extroverted Feeling, Extroverted
+Intuition, Extroverted Sensing, Extroverted Thinking, Introverted
+Feeling.
+
+Tanda 10 (#64-73): The Cognitive Functions - Introverted Intuition,
+Introverted Sensing, Introverted Thinking; The Definitive Video - Fe vs
+Te, Fi vs. Fe, Fi vs Ti, Ne vs. Se, Ni vs. Ne, Ni vs Si, Si vs. Se.
+
+Tanda 11 (#74-77, cierre del proceso): The Definitive Video - Ti vs. Te;
+What Are Cognitive Functions?; What is the Cognitive Stack?; Why MBTI
+tests are tricky.
+
+Nota de verificación (2026-09-11): un chequeo posterior detectó que el
+archivo de "ISTP and Education" no se había escrito pese a figurar en
+la Tanda 7; ya fue completado y verificado mediante diff contra
+"_orden_procesamiento.txt", confirmando 77/77 archivos reales sin otros
+huecos.
+
+Los 77 resúmenes de "01 - Resumenes" están completos. Siguiente paso
+del proceso (ver "../../02 - Base (plantilla para nuevas fuentes)/
+README - Como usar esta base.txt"): Paso 2, extraer apuntes crudos por
+función a "02 - Apuntes" siguiendo "Pauta de apuntes.txt" de esa
+carpeta.

@@ -1,0 +1,282 @@
+PAUTA DE DESCRIPCIONES
+Proyecto: fichas descriptivas por pieza (funciones, animales,
+modalidades), escritas por contraste con su opuesta, sobre la base del
+cuerpo de conocimiento de "Libro+"
+Versión: 1.0 — 2026-10-05
+
+PROPÓSITO DE ESTA CARPETA
+-------------------------
+"Libro+" es un tratado: se lee de corrido, capítulo tras capítulo, y
+cada función, cada capa del sistema, se explica dentro de un recorrido
+más amplio. Esta carpeta ("descripciones") cumple otra función: es
+material de consulta. Cada archivo describe UNA sola pieza del sistema
+—una función cognitiva, un animal, una modalidad o un tipo social— de
+forma que pueda leerse suelto, sin haber leído el resto, y que sirva
+para reconocer esa pieza en uno mismo o en otra persona.
+
+Lo que distingue a estas fichas de los capítulos de "Libro+" no es el
+contenido de fondo (que es el mismo) sino el ángulo: acá cada pieza se
+describe siempre en contraste con su opuesta estructural —su
+"imbalance"—, porque en este sistema ninguna pieza fuerte existe sola:
+toda fortaleza deja, del otro lado, una pieza débil fija y predecible, y
+buena parte de lo que una persona vive como problema recurrente sale
+justamente de esa pareja.
+
+La carpeta tiene tres subcarpetas, cada una con su propia pauta
+específica:
+  - "Funciones/" — las ocho funciones cognitivas, cada una contrastada
+    con su función inferior.
+  - "Animales/" — los cuatro animales (Sleep, Play, Consume, Blast),
+    cada uno contrastado con el animal opuesto que queda último.
+  - "Modalidades/" — las cuatro modalidades sexuales (combinaciones de
+    polaridad masculina/femenina) y los cuatro tipos sociales, cada
+    pieza contrastada con su opuesta.
+
+Esta pauta general define lo que comparten las tres. Las pautas de cada
+subcarpeta definen la estructura exacta de sus archivos.
+
+SOBRE QUÉ BASE SE ESCRIBE: QUÉ SE TOMA DE "LIBRO+" Y QUÉ NO
+-----------------------------------------------------------------
+La base declarada de esta carpeta es "../Libro+/": su contenido, su voz
+y sus reglas de escritura. En la práctica, eso significa cosas distintas
+para cada subcarpeta, y hay que decirlo con precisión:
+
+  - FUNCIONES: "Libro+" ya tiene escritas las ocho funciones (capítulos
+    10 a 17, Parte 2) y el marco necesario para leerlas (capítulo 02,
+    las cuatro posiciones; capítulo 05, patrones transversales; capítulo
+    07, trabajo con la función menos desarrollada). Las fichas de
+    función se escriben leyendo completos esos capítulos —el de la
+    función descrita y el de su función inferior, siempre los dos— y
+    reorganizando ese contenido según los cuatro lentes y las tres
+    partes que define esta pauta. No se agrega material de otras
+    carpetas del proyecto salvo para resolver una duda puntual de
+    interpretación.
+
+  - ANIMALES Y MODALIDADES: la pauta de "Libro+" prevé estos temas en su
+    Parte 4 (capítulos 50-55 y 60-61), pero al momento de escribir esta
+    versión esos capítulos todavía no existen. Lo que sí existe en
+    "Libro+" es el nivel introductorio del vocabulario (capítulo 03,
+    Saviors, Demonios y jumpers; capítulo 06, polaridad masculina y
+    femenina). Por eso estas dos subcarpetas se escriben así: primero se
+    leen esos dos capítulos de "Libro+" para fijar el vocabulario y la
+    voz; después se leen completos los capítulos equivalentes de
+    "../Libro ObjectivePersonality/" (20-24, 30-31) y "../Libro
+    PersonalityTrainer/" (20-25, 30-31); y se escribe aplicando
+    exactamente las reglas que la pauta de "Libro+" fija para su Parte 4
+    (interpolar ambas fuentes, sin atribución, marcando como teoría no
+    confirmada lo que solo plantea una de ellas). En la práctica, estas
+    fichas funcionan como un adelanto de la Parte 4 de "Libro+" en
+    formato de consulta.
+
+  - Cuando "Libro+" escriba sus capítulos 50-61, estas fichas se revisan
+    para que no se contradigan con ellos (ver "Historial de cambios").
+
+LA IDEA CENTRAL: DESCRIBIR CADA PIEZA POR CONTRASTE
+--------------------------------------------------------
+Cada pieza del sistema tiene una opuesta fija, que no depende de la
+persona ni del gusto de quien escribe:
+
+  - Funciones: la función inferior es la que invierte a la vez la
+    actitud (extravertida/introvertida) y el tipo de función
+    (pensamiento con sentimiento, sensación con intuición): Te↔Fi,
+    Ti↔Fe, Se↔Ni, Si↔Ne.
+  - Animales: cada animal tiene un opuesto en su misma "moneda":
+    Sleep↔Play (moneda de energía), Consume↔Blast (moneda de
+    información). Cuando un animal ocupa el primer lugar de una persona,
+    su opuesto queda último.
+  - Modalidades sexuales: la combinación opuesta es la que invierte las
+    dos polaridades: doble femenina↔doble masculina, sensorial femenina
+    con tribal masculina↔sensorial masculina con tribal femenina.
+  - Tipos sociales: cada número tiene un "demonio mayor" fijo: 1↔4, 2↔3.
+
+Sobre esa base, todo archivo de esta carpeta tiene tres movimientos,
+siempre en este orden:
+
+  PARTE A — LA PIEZA EN SU POSICIÓN FUERTE. Cómo es la pieza cuando está
+  al frente de una persona (función dominante, primer animal,
+  modalidades dominantes, tipo social propio), descrita a través de los
+  cuatro lentes (ver abajo).
+
+  PARTE B — EL IMBALANCE. La misma persona de la Parte A, vista ahora
+  desde lo que le falta: qué significa que la opuesta de esta pieza
+  quede en el lugar más débil. Qué queda en el punto ciego, cómo irrumpe
+  esa pieza débil bajo presión, qué pasa cuando por fin se integra un
+  poco.
+
+  PARTE C — LA PIEZA EN SU POSICIÓN DÉBIL. Cómo se ve ESTA pieza cuando
+  le toca a ella ser la débil (función inferior, último animal,
+  modalidades inferiores, demonio mayor), en la persona que tiene a su
+  opuesta al frente. También se describe con los cuatro lentes, en
+  versión más breve.
+
+La diferencia entre la Parte B de un archivo y la Parte C del archivo
+opuesto es la que más cuidado exige, porque describen a la MISMA
+persona: la Parte B de Ne y la Parte C de Si hablan, ambas, de alguien
+con Ne dominante y Si inferior. No se repiten: la Parte B se cuenta
+desde la pieza fuerte (qué le cuesta a esa persona, qué no ve, cómo le
+llega lo que le falta); la Parte C se cuenta desde la pieza débil misma
+(cómo funciona esa función cuando vive arrinconada, qué forma toma, qué
+la despierta). Tienen que ser consistentes entre sí —mismos mecanismos,
+mismos extremos— pero no pueden ser el mismo párrafo copiado: se
+escriben como dos miradas distintas sobre la misma persona.
+
+LOS CUATRO LENTES DE CADA DESCRIPCIÓN
+--------------------------------------------
+Las Partes A y C se escriben siempre a través de cuatro lentes fijos, en
+este orden y con estos títulos:
+
+  1. DESCRIPCIÓN. Qué es la pieza y qué hace, en una definición
+  accesible para alguien sin formación previa, cerrada con al menos un
+  ejemplo cotidiano. Es el "qué".
+
+  2. MANIFESTACIÓN. Lo que se ve desde afuera: señales concretas y
+  observables que permiten reconocer la pieza en otra persona (gestos,
+  hábitos, formas de hablar, de ordenar el espacio, de reaccionar), sin
+  acceso a lo que pasa por dentro. Es el "cómo se nota".
+
+  3. PERCEPCIÓN. En dos direcciones, siempre las dos: cómo percibe el
+  mundo y a sí misma la persona que tiene esta pieza al frente (la
+  experiencia desde adentro), y cómo la perciben los demás (la imagen
+  que deja, incluidos los malentendidos más frecuentes). Es el "cómo se
+  vive y cómo se lee".
+
+  4. COMPORTAMIENTO. Lo que hace en la práctica: cómo decide, cómo
+  trabaja, cómo se vincula, cómo reacciona bajo presión. Es el "qué
+  hace". Se diferencia de la manifestación en que no describe señales
+  para reconocer la pieza, sino patrones de acción con sus
+  consecuencias.
+
+Cada lente necesita al menos un ejemplo concreto y generalizado. Una
+descripción abstracta correcta, sin ejemplo, no cumple el lente.
+
+REGLAS HEREDADAS DE "LIBRO+" (SIN CAMBIOS DE FONDO)
+--------------------------------------------------------
+  - Información, no atribución. Nada de "según tal canal", "como dice
+    tal video", ni nombres de presentadores, sistemas con nombre propio,
+    canales o figuras públicas. Los ejemplos que el material de origen
+    da con nombre y apellido (una figura pública, un familiar del
+    presentador) se generalizan: "un conferencista capaz de sostener
+    seminarios de muchas horas", no su nombre.
+
+  - Interpolar, no pegar. Ninguna ficha es un recorte de "Libro+" o de
+    los libros de origen con las frases movidas de lugar. Se lee todo lo
+    relevante y se escribe de cero, con la lógica de los cuatro lentes,
+    que no es la lógica de ningún capítulo de origen. Si un párrafo se
+    reconoce como el original con dos palabras cambiadas, se reescribe.
+
+  - Calibración en la propia prosa. Lo bien establecido, en tono
+    afirmativo; lo que aparece en una sola fuente, con matiz ("se ha
+    sugerido que...", "en algunos casos se observa..."); lo que una sola
+    fuente presenta como teoría personal, marcado como tal ("se ha
+    planteado, sin confirmación dentro de esta tradición, que..."). Esto
+    vale en particular para: el orden ideal de los animales según la
+    edad, la hipótesis sobre la modalidad sexual más rara, y los tipos
+    sociales en su conjunto (que su propio origen presenta como opinión
+    en desarrollo).
+
+  - Sin siglas de tipo de cuatro letras (ISTJ, ENFP, etc.) en ninguna de
+    las tres subcarpetas. Las personas se describen por la pieza que
+    tienen al frente ("quien tiene esta intuición al mando", "quien
+    tiene Sleep como primer animal") o por la combinación de funciones.
+    Las abreviaturas de función (Ne, Si, Te...) sí se usan, porque son
+    el objeto mismo de la descripción; los códigos FF/FM/MF/MM también,
+    en la subcarpeta de modalidades, porque son el nombre propio de esa
+    capa y se explican en cada archivo.
+
+  - Accesibilidad. Todo término técnico se explica en la misma frase
+    donde aparece por primera vez en cada archivo (cada ficha se lee
+    sola: no se asume que el lector abrió otra).
+
+  - No inventar. Todo lo que se afirma tiene que estar respaldado, en
+    alguna medida, por "Libro+" o por los libros de origen. Hay un solo
+    margen permitido, y solo en la Parte C cuando el material sea
+    escaso: una extrapolación por inversión directa de lo que sí está
+    documentado, marcada en la propia frase como extrapolación ("el
+    material no lo describe en detalle; por simple inversión de lo
+    anterior, cabe esperar que..."). Nunca sin esa marca.
+
+  - Ninguna pieza es mejor que otra. El contraste entre una pieza y su
+    opuesta no es una competencia: ambas son igual de valiosas, y la
+    débil no es un defecto de fábrica sino una etapa de un proceso que
+    dura toda la vida. Se evita cualquier juicio moral sobre una pieza o
+    sobre las personas que la tienen al frente.
+
+  - "Masculino" y "femenino", en la capa de polaridad, NO se refieren al
+    género de la persona. Se repite esta aclaración en cada archivo
+    donde aparezca la polaridad.
+
+  - Contenido excluido. Lo que se dejó afuera en cualquier libro del
+    proyecto (generalizaciones deshumanizantes, instructivos de
+    manipulación) sigue afuera acá.
+
+FORMATO
+-------
+  - Archivos .txt, en español neutro, con el mismo registro de "Libro+":
+    directo, afirmativo pero no dogmático, sin emojis ni relleno
+    motivacional.
+  - Líneas de hasta 72 caracteres, con el mismo estilo de encabezados
+    que el resto del proyecto (título en mayúsculas subrayado con "=",
+    secciones subrayadas con "-").
+  - Nombres de archivo numerados dentro de cada subcarpeta: "NN -
+    Nombre.txt", con un "00" introductorio por subcarpeta que explica
+    cómo leer las fichas.
+  - Extensión orientativa: fichas de función, entre 1.600 y 2.400
+    palabras; fichas de animal, entre 1.300 y 2.000; fichas de modalidad
+    o tipo social, entre 700 y 1.300 (el material de origen es mucho más
+    escaso en esa capa, y no se estira para emparejar).
+  - Cada ficha cierra con una sección breve "ALCANCE DE ESTA
+    DESCRIPCIÓN", que dice con honestidad qué partes están bien
+    respaldadas y cuáles son finas o extrapoladas, sin nombrar fuentes.
+
+ESTRUCTURA DE LA CARPETA
+------------------------
+  descripciones/
+    Pauta de descripciones.txt            (este archivo)
+    Funciones/
+      Pauta de funciones.txt
+      00 - Como leer estas descripciones.txt
+      01 - Te.txt   02 - Ti.txt   03 - Fe.txt   04 - Fi.txt
+      05 - Se.txt   06 - Si.txt   07 - Ne.txt   08 - Ni.txt
+    Animales/
+      Pauta de animales.txt
+      00 - Como leer estas descripciones.txt
+      01 - Sleep.txt   02 - Play.txt   03 - Consume.txt   04 - Blast.txt
+    Modalidades/
+      Pauta de modalidades.txt
+      00 - Como leer estas descripciones.txt
+      01 - FF.txt   02 - FM.txt   03 - MF.txt   04 - MM.txt
+      11 - Tipo social 1.txt   12 - Tipo social 2.txt
+      13 - Tipo social 3.txt   14 - Tipo social 4.txt
+
+  (Los números 05-10 de Modalidades quedan libres por si se suman piezas
+  de esa capa más adelante.)
+
+QUÉ NO HACER
+------------
+  - No escribir una ficha sin haber leído completos los capítulos de
+    origen de la pieza Y de su opuesta: el contraste exige conocer las
+    dos.
+  - No convertir la Parte B de un archivo en una copia de la Parte C del
+    archivo opuesto (ver arriba).
+  - No mezclar vocabularios sin aclararlos: "inferior" (modelo de cuatro
+    posiciones), "Demonio" (función o animal evitado en la otra rama) y
+    "demonio mayor" (tipos sociales) son términos de capas distintas; se
+    usa en cada subcarpeta el que corresponde y, si aparece otro, se
+    aclara.
+  - No tipar a nadie desde una ficha. Las fichas describen piezas, no
+    diagnostican personas; el material de origen insiste en que
+    reconocer una pieza exige observar el patrón completo en el tiempo,
+    no un incidente aislado, y esa advertencia se conserva.
+  - No nombrar fuentes, canales, presentadores ni figuras públicas.
+  - No usar siglas de tipo de cuatro letras.
+
+HISTORIAL DE CAMBIOS
+--------------------
+- 2026-10-05: versión 1.0. Se crea la carpeta con tres subcarpetas
+  (Funciones, Animales, Modalidades), una pauta general y una pauta por
+  subcarpeta. Funciones se basa en los capítulos 02, 05, 07 y 10-17 de
+  "Libro+". Animales y Modalidades se basan en los capítulos 03 y 06 de
+  "Libro+" (vocabulario) y en los capítulos equivalentes de "Libro
+  ObjectivePersonality" y "Libro PersonalityTrainer", porque los
+  capítulos 50-61 de "Libro+" todavía no están escritos; quedan
+  pendientes de revisión cuando lo estén.

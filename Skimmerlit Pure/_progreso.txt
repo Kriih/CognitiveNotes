@@ -1,0 +1,17 @@
+PROGRESO — SKIMMERLIT PURE
+==================================================
+LIBRO COMPLETO — 17 / 17 capítulos + Cierre.
+
+Hechos: 00 - Introduccion; 01-08 (los 8 bloques de "Lo que entendí sobre
+el modelo"); 10 - Te, 11 - Ti, 12 - Fe, 13 - Fi, 14 - Se, 15 - Si,
+16 - Ne, 17 - Ni; 99 - Cierre.
+
+Método usado en todo el libro: para cada capítulo, releer el capítulo
+equivalente de "../Libro Skimmerlit/" (y, para las funciones, también el
+documento base en "../03 - Skimmerlit/03 - Funciones Cognitivas/") y
+reescribirlo en primera persona siguiendo "Pauta del libro.txt" de esta
+carpeta — mismo contenido de fondo, mismas fuentes, misma honestidad
+sobre los límites, otra voz. El cierre (99) es la única excepción: no
+existe un "99 - Cierre.txt" en "Libro Skimmerlit" del cual partir, así
+que se escribió como síntesis original de los límites ya señalados en
+cada capítulo, sin agregar contenido factual nuevo.

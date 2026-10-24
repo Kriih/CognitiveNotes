@@ -1,0 +1,129 @@
+INTRODUCCIÓN
+==============================================================
+
+Hay un texto de partida único: "Descripción General de los Tipos", el
+capítulo en el que Carl Gustav Jung describe, en 1921, la actitud
+extravertida y la introvertida, y las cuatro funciones psicológicas
+básicas —pensamiento, sentimiento, sensación e intuición— combinadas con
+cada una de esas dos actitudes. Y hay, sobre ese único texto, más de un
+siglo de gente construyendo encima: primero un test con nombre y
+apellido, después comunidades enteras de internet, después sistemas
+propios con vocabulario propio. Este libro es un intento de contar todo
+eso como una sola historia, con una sola voz, sin detenerse cada dos
+frases a aclarar de qué rincón de internet salió cada idea.
+
+Esa decisión —contar todo como una sola cosa— tiene una razón de fondo
+que conviene explicar de entrada. El conocimiento popular sobre
+personalidad y funciones cognitivas no vive hoy en un solo lugar: vive
+repartido en canales, comunidades y sistemas que se citan entre sí, se
+corrigen entre sí, y muchas veces redescubren por su cuenta la misma
+idea con otro nombre. Tratarlo como una serie de citas aisladas —"esto
+lo dijo tal canal", "esto lo propuso tal otro"— es honesto en un
+sentido, pero también fragmenta algo que, leído en conjunto, se entiende
+mejor como un cuerpo de conocimiento en desarrollo: una tradición
+todavía en obra, con sus propias contradicciones internas, sus ramas que
+no siempre coinciden entre sí, y su propio criterio —cuando lo tiene—
+para no confundir una observación aislada con un patrón real. Este libro
+se escribe desde adentro de esa tradición, no desde afuera describiéndola.
+
+DE DÓNDE SALE ESTE LIBRO
+------------------------------
+Además del texto original de Jung, este libro se apoya en cuatro fuentes
+contemporáneas de tipología popular, cada una ya trabajada por separado
+en otra parte de este mismo proyecto: una persona compartiendo, en
+video, observaciones informales sobre patrones de conducta que fue
+notando en otros y en sí misma; un canal de dos presentadoras con una
+serie mucho más planificada, un video dedicado a cada rincón del modelo
+estándar; un sitio y canal llevado por dos tipadores que desarrollaron,
+a partir del mismo punto de partida junguiano, un sistema propio con
+vocabulario propio; y un canal que enseña y aplica ese mismo sistema con
+un acento marcadamente más personal y testimonial. Ninguna de las cuatro
+es un estudio clínico ni un cuerpo de investigación validado por pares:
+son, las cuatro, tipología popular —hecha con distinto grado de
+sistematicidad, y una de ellas reclamando para sí un estatus más
+cercano al método científico del que, por su propio reconocimiento
+interno, todavía no dispone—. Este libro trata a las cuatro con el mismo
+criterio de honestidad, ni desestimándolas por informales ni tratándolas
+como si fueran más de lo que son.
+
+DOS FORMAS DE MIRAR LO MISMO
+------------------------------------
+De esas cuatro fuentes salen, en los hechos, dos formas distintas de
+organizar la misma información. La primera —la más extendida en la
+tipología popular de internet— ordena las ocho funciones cognitivas en
+una jerarquía fija dentro de cada persona: una función dominante, una
+auxiliar, una terciaria y una inferior, cada una con su propio grado de
+consciencia, su propio momento de desarrollo, y su propio riesgo
+característico. La segunda —desarrollada por un sistema más reciente y
+heredada por quien lo enseña y aplica— no habla de posiciones fijas sino
+de funciones "Savior" (las que una persona prioriza y domina, casi sin
+esfuerzo) y funciones "Demonio" (las que evita), organizadas además en
+capas propias sin equivalente en la primera: combinaciones de dos
+funciones que forman patrones de comportamiento reconocibles, una
+polaridad de "masculino" y "femenino" en cada función que no tiene nada
+que ver con el género de la persona, variantes sexuales y sociales, y
+una metodología propia para detectar todo esto en la práctica.
+
+Estas dos formas de mirar coinciden en más de lo que a primera vista
+parece —la mayoría de las personas tiene su función Savior justo donde
+el modelo estándar ubicaría a la dominante y la auxiliar—, pero no son
+idénticas: una porción real de la población tiene su Savior en un lugar
+que el modelo estándar no predice, y ninguna cantidad de buena voluntad
+editorial puede fundir esa excepción en la regla general sin perder
+precisión. Este libro no lo intenta. Donde las dos miradas coinciden, se
+cuentan como una sola cosa. Donde no, se dice.
+
+CÓMO SE ESCRIBIÓ ESTE LIBRO
+------------------------------------
+De acá en más, este libro no dice "Jung describe esta función como..."
+ni "un canal explica que los ENTJ...": dice directamente "esta función
+se orienta hacia..." o "los ENTJ tienden a...". El conocimiento se
+presenta como el estado actual de lo que se entiende sobre el sistema,
+no como una serie de citas a personas, canales o videos puntuales. La
+única excepción es el primer capítulo, sobre la historia del modelo,
+donde sí hace falta nombrar a Jung, a quienes desarrollaron el MBTI, y
+a las dos grandes ramas posteriores de esta tradición —como hecho
+histórico, no como cita que respalda una afirmación puntual—.
+
+Eso no significa escribir con más seguridad de la que el material
+sostiene. Cuando una idea se repite de forma consistente entre varias
+fuentes, se presenta en tono directo y afirmativo. Cuando aparece en una
+sola fuente, o depende de una sola observación puntual, se marca con un
+matiz explícito en la propia frase —"se ha sugerido que...", "una
+lectura posible es..."—, sin necesidad de decir de dónde sale ni cuántas
+fuentes la respaldan. Dos ideas en particular se presentan siempre como
+lo que son —teoría personal de quien las propuso, sin confirmación del
+resto de esa misma tradición—: una hipótesis sobre cuál sería la
+variante sexual más infrecuente del sistema, y una propuesta sobre en
+qué orden convendría priorizar ciertos patrones de comportamiento según
+la etapa de la vida.
+
+Tampoco significa reproducir todo el material sin filtro. Una de las
+cuatro fuentes, en un puñado de sus observaciones, cruzó la línea entre
+opinión discutible y generalización deshumanizante hacia un tipo
+completo, o entre observación y manual de manipulación real. Ese
+contenido no está acá, ni en ninguna otra parte de este proyecto. Las
+otras tres fuentes no arrojaron material de ese tipo al revisarlas —dato
+honesto sobre ellas, no un criterio relajado para este libro.
+
+CÓMO ESTÁ ORGANIZADO
+---------------------------
+El libro tiene cuatro partes. La primera reúne el marco general: de
+dónde sale este cuerpo de conocimiento, qué implica que una función
+ocupe una posición u otra de la jerarquía (o sea Savior o Demonio de una
+persona), la terminología derivada que hay que conocer antes de seguir,
+los patrones que atraviesan varias funciones a la vez, y los límites
+metodológicos que conviene sostener de punta a punta. La segunda
+dedica un capítulo a cada una de las ocho funciones cognitivas,
+integrando ambas formas de mirarlas. La tercera arma, para cada uno de
+los dieciséis tipos, un perfil completo que junta su pila entera de
+funciones en un solo lugar —un aporte que solo una de las cuatro fuentes
+permite construir con este nivel de detalle—. La cuarta reúne las capas
+que dos de las cuatro fuentes agregan y las otras dos no tienen: los
+patrones de comportamiento que combinan pares de funciones, las
+variantes sexuales y sociales, la metodología de detección en
+profundidad, y el material de crecimiento personal.
+
+Se puede leer de corrido o consultar un capítulo suelto; cada uno
+intenta sostenerse por sí mismo, aunque leídos en orden se entienden
+mejor.

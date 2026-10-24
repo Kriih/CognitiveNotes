@@ -1,0 +1,164 @@
+PAUTA DE MODALIDADES
+Subcarpeta de "descripciones": las cuatro modalidades sexuales y los
+cuatro tipos sociales, cada pieza contrastada con su opuesta
+Versión: 1.0 — 2026-10-05
+
+QUÉ CUBRE ESTA SUBCARPETA
+-----------------------------
+Dos capas que "Libro+" agrupa en una misma sección de su Parte 4
+("Modalidades y Tipos Sociales", capítulos 60-61), y que por eso se
+agrupan también acá:
+
+  - MODALIDADES SEXUALES (archivos 01-04): las cuatro combinaciones de
+    polaridad masculina/femenina entre la función sensorial (Si o Se) y
+    la función de juicio extravertida o "tribal" (Te o Fe) de una
+    persona —doble femenina (FF), sensorial femenina con tribal
+    masculina (FM), sensorial masculina con tribal femenina (MF), doble
+    masculina (MM)—, con las modalidades de aprendizaje y memoria que
+    cada una deja al frente.
+  - TIPOS SOCIALES (archivos 11-14): los cuatro "números" sociales, del
+    1 al 4.
+
+Cada ficha describe la pieza cuando está al frente de una persona, el
+desequilibrio que eso genera con su pieza opuesta, y cómo se ve esta
+misma pieza cuando es ella la que queda en el lugar débil.
+
+Esta pauta se aplica junto con la pauta general ("../Pauta de
+descripciones.txt"), que define los cuatro lentes, las tres partes y las
+reglas heredadas de "Libro+".
+
+FUENTES DE CADA FICHA
+--------------------------
+"Libro+" todavía no tiene escritos sus capítulos 60-61. Para cada ficha,
+leer completos, antes de escribir:
+  - "../../Libro+/06 - Concepto - La polaridad masculina y femenina de
+    cada funcion.txt" (vocabulario, convención de nombres de las
+    modalidades, hipótesis de la modalidad más rara ya marcada como no
+    confirmada).
+  - Las secciones de polaridad de los capítulos de función de "Libro+"
+    (10-17) correspondientes a las funciones sensoriales y tribales.
+  - En "../../Libro ObjectivePersonality/" y "../../Libro
+    PersonalityTrainer/": los capítulos 30 (modalidades sexuales) y 31
+    (tipos sociales), completos.
+
+Y escribir aplicando la regla de "Libro+" para su Parte 4: interpolar,
+sin atribución, y marcando como no confirmado lo que solo una fuente
+plantea.
+
+LAS PAREJAS OPUESTAS
+------------------------
+  Modalidades sexuales: la opuesta invierte las dos polaridades a la
+  vez.
+    FF (doble femenina)            ↔ MM (doble masculina)
+    FM (sens. fem., tribal masc.)  ↔ MF (sens. masc., tribal fem.)
+  Con esa inversión, las dos modalidades de aprendizaje dominantes de
+  una combinación son exactamente las dos inferiores de su opuesta, y el
+  patrón de memoria se invierte (recordar patrones y olvidar la línea de
+  tiempo, o al revés).
+
+  Tipos sociales: cada número tiene un "demonio mayor" fijo, que es su
+  opuesto.
+    1 ↔ 4        2 ↔ 3
+  Cada número tiene además un "Savior secundario" y un "demonio menor",
+  que se mencionan pero no organizan la ficha.
+
+ESTRUCTURA FIJA — FICHAS DE MODALIDAD SEXUAL (01-04)
+----------------------------------------------------------
+Encabezado:
+  DESCRIPCIONES — MODALIDADES
+  [NN]. [NOMBRE] ([CÓDIGO])
+  Combinación: función sensorial [m/f] + función tribal [m/f]
+  En cadena: función intuitiva [m/f], función de identidad [m/f]
+  Al frente: [...] · Relegadas: [...]
+  Opuesta: [NOMBRE] ([CÓDIGO])
+  ==========
+
+Párrafo de entrada con la aclaración obligatoria: "masculino" y
+"femenino" no se refieren al género de la persona.
+
+PARTE A — LA COMBINACIÓN [CÓDIGO]
+  DESCRIPCIÓN (qué combina y qué cadena de polaridades arrastra) /
+  MANIFESTACIÓN / PERCEPCIÓN (cómo aprende, qué registra, qué recuerda y
+  qué olvida; cómo la leen los demás) / COMPORTAMIENTO (sobre todo con
+  el grupo y con la propia identidad, según la polaridad de la función
+  tribal y la de identidad).
+
+PARTE B — EL IMBALANCE: [CÓDIGO] FRENTE A [CÓDIGO OPUESTO]
+  LOS CANALES MÁS DÉBILES. Qué modalidades quedan relegadas y qué se
+  olvida.
+  LA POLARIDAD INVERTIDA. Qué tiene firme la opuesta que en esta
+  combinación es flexible, y viceversa, y qué costo práctico tiene.
+
+PARTE C — LOS CANALES DE [CÓDIGO] CUANDO SON LOS DÉBILES (en quien tiene
+[CÓDIGO OPUESTO])
+  Los cuatro lentes, muy breves. El material solo dice qué modalidades
+  quedan inferiores en cada combinación, sin describir cómo se ven; por
+  eso esta parte se escribe, en buena medida, por inversión directa de
+  lo documentado, y tiene que decirlo en la propia prosa. Lo único que
+  sí está documentado para esta parte es el patrón de memoria y la
+  polaridad.
+
+EL EJE EN POCAS LÍNEAS y ALCANCE DE ESTA DESCRIPCIÓN, como en el resto
+de la carpeta. El alcance de estas fichas siempre debe decir que todo el
+detalle de modalidades depende de un único documento de referencia, y
+que las asociaciones con profesiones y los ejemplos "evolutivos" son
+observaciones descriptivas del propio material, no hallazgos validados.
+
+ESTRUCTURA FIJA — FICHAS DE TIPO SOCIAL (11-14)
+-----------------------------------------------------
+Encabezado:
+  DESCRIPCIONES — MODALIDADES (TIPOS SOCIALES)
+  [NN]. TIPO SOCIAL [N] — [NOMBRE]
+  Savior secundario: [N] · Demonio menor: [N] · Demonio mayor: [N]
+  Animal correlacionado: [ANIMAL] (propuesta no confirmada)
+  ==========
+
+Párrafo de entrada con la advertencia obligatoria: esta capa se
+presenta, en su propio origen, como una hipótesis personal todavía en
+desarrollo, sin el nivel de validación que reclama el resto del sistema.
+
+PARTE A — EL TIPO SOCIAL [N] AL FRENTE: los cuatro lentes (las "señales
+prácticas" del material van en manifestación; ventajas y desventajas, en
+comportamiento).
+PARTE B — EL IMBALANCE: [N] FRENTE A SU DEMONIO MAYOR [N']: qué evita,
+qué le cuesta, qué propone el material aprender de ese número. Una frase
+sobre el Savior secundario y el demonio menor.
+PARTE C — EL TIPO [N] COMO DEMONIO MAYOR (en quien es número [N']): cómo
+se ve la ausencia de lo que este número tiene al frente, y qué se
+recomienda aprender de él.
+EL EJE EN POCAS LÍNEAS y ALCANCE.
+
+CRITERIOS ESPECÍFICOS
+-------------------------
+  - Repetir en cada ficha de modalidad que masculino/femenino no es
+    género, y que la relación de esta capa con la identidad, la
+    atracción o la orientación sexual se menciona en el material pero no
+    se desarrolla en ninguna fuente disponible (no desarrollarla acá).
+  - Nombres de las modalidades de aprendizaje: se usa la convención de
+    "Libro+" —Tester (gusto, olfato y vibración), Visual, Audio,
+    Kinestésica—, aclarando una vez, en el archivo 00, la equivalencia
+    con la otra convención (que nombra cada combinación por su par
+    dominante: "audio-kinestésica", etc.).
+  - La hipótesis sobre cuál combinación sería la más rara, y sobre cuál
+    la más común, se presenta como teoría propia no confirmada; nunca
+    como dato.
+  - Ejemplos de figuras públicas, positivos o negativos, se generalizan
+    o se omiten; los tipos sociales tienen versiones admirables y
+    versiones dañinas, y eso se dice sin nombrar a nadie.
+  - Ningún número social ni ninguna modalidad es mejor que otra; el
+    material insiste en que ni siquiera tener la combinación "más rara"
+    debería usarse como fuente de autoestima.
+  - "Demonio mayor" y "demonio menor" son vocabulario propio de esta
+    capa; se aclara la primera vez que no son la función inferior ni la
+    función demonio de la pila sombra clásica.
+
+HISTORIAL DE CAMBIOS
+------------------------
+- 2026-10-05: versión 1.0. Se agrupan modalidades sexuales y tipos
+  sociales en una misma subcarpeta, siguiendo la agrupación de "Libro+".
+  Escrita sobre los libros de origen porque los capítulos 60-61 de
+  "Libro+" todavía no existen; revisar cuando existan.
+- 2026-10-05 (segunda pasada): los archivos de modalidad sexual pasan
+  a nombrarse solo por su código ("01 - FF.txt", "02 - FM.txt", "03 -
+  MF.txt", "04 - MM.txt"); el nombre largo sigue en el encabezado de
+  cada archivo.

@@ -1,0 +1,158 @@
+PROGRESO DE PROCESAMIENTO — RESÚMENES OBJECTIVE PERSONALITY
+==================================================
+Total de videos únicos a procesar: 63 (playlist "NEW OPS PLAYLIST
+(2026)", ver "_orden_procesamiento.txt" y "_video_ids.txt")
+
+Procesados: 63 / 63 — COMPLETO
+
+REVISIÓN 2 (desde 2026-10-11): reescritura de los resúmenes en formato
+"punto por punto" (secciones numeradas que siguen el orden del video,
+en palabras propias, sin marcas de tiempo), corrigiendo errores de la
+versión anterior contra los subtítulos. Tandas de 5.
+  Revisión 2 — Tanda 1 (#1-5): ANIMALS Consume vs Blast; ANIMALS Sleep
+  vs Play; Becoming the Villain; Blast Last; Cold Reading. (Corregido
+  en Blast Last: la señal corporal de Consume Last es "ya tenemos
+  suficiente", no "falta más".)
+  Revisión 2 — Tanda 2 (#6-10): Consume Last; Dave's non-fake Typing
+  Tips; DECIDERS - Fi Fe Ti Te; Deciders=Pain Observers=Fear. SALTADO
+  por indicación del usuario: #7 CRYING (YouTube devolvió error 429;
+  conserva su versión anterior).
+  Revisión 2 — Tanda 3 (#11-20): Demon Feelings; Demon iNtuition; Demon
+  Sensing; Double Observers; Fe - Do people actually like this;
+  Feeling Overwhelmed (Maslow); Fi - What is valuable to me; Grow and
+  Give. Sin subtítulos (stub sin cambios): #14 Demon Thinking, #17
+  Feeling - Fe vs Fi.
+  Revisión 2 — Tanda 4 (#21-30): GROWTH vs FIXED Mindset; Hero's
+  Journey; How to tell which Middle Animal is a Savior; I HATE MY
+  TYPE!; Info Dominant vs Energy Dominant; Introverts & Extroverts (an
+  introduction); Intuition vs Sensory. SALTADOS (error 429, por
+  indicación del usuario): #27 Introverts vs Extroverts, #29 iNtuition
+  vs Sensing. Sin subtítulos: #28 Intuition - Ne vs Ni.
+  Revisión 2 — Tanda 5 (#31-40): IxxJ ExxP; IxxP ExxJ; Masculine &
+  Feminine Functions; Ne - What are the patterns; Ni or Ne; Ni - Which
+  pattern is best; OBSERVERS - Se Si Ne Ni; Play Last. SALTADO (error
+  429): #40 Saviors & Demons. Sin subtítulos: #38 Organize vs
+  Gather.
+  Revisión 2 — Tanda 6 (#41-50): Saviors & Demons = Tidal Waves; Se -
+  What is the data; Self vs Tribe; Sleep Last; Snipe Typing; Social
+  Types Intro; Stereotypes! (S vs N); STONEHENGE. SALTADOS (error
+  429): #44 Sensing - Se vs Si, #45 Si - How is the data organized.
+  Revisión 2 — Tanda 7 (#51-63, cierre): Te - Does this work for
+  everyone; Te or Fe; The Core of OPS - Triggers; The Dark Tidal Waves;
+  The Math of Introverts vs Extroverts; Thinking Te vs Ti; Typing
+  Services; What is OPS; You got fooled! (Peacocking). SALTADOS (error
+  429): #57 Thinking vs Feeling, #58 Ti - What works for me, #60
+  Website Walkthrough, #63 ZEN vs Idealism.
+  ESTADO FINAL REVISIÓN 2: 63/63 recorridos. 49 reescritos en formato
+  punto por punto. 10 saltados por error 429 de YouTube (conservan la
+  versión anterior): #7, #27, #29, #40, #44, #45, #57, #58, #60, #63.
+  4 sin subtítulos en YouTube (stub sin cambios): #14, #17, #28, #38.
+
+Tanda 13 (#61-63, cierre del proceso, formato detallado): What is OPS;
+You got fooled! (Peacocking); ZEN vs Idealism (fighting the Universe).
+
+Verificación final (2026-09-11): diff entre "_orden_procesamiento.txt"
+y los archivos reales confirma 63/63 sin huecos. En total, 5 videos
+tienen resúmenes en formato "stub" (sin poder generar resumen de
+contenido real) por falta de fuente utilizable: #14 Demon Thinking, #17
+Feeling: Fe vs Fi, #28 Intuition: Ne vs Ni, #38 Organize vs Gather (los
+4 sin subtítulos en YouTube), y #58 Ti: What works for me (subtítulos
+existían pero resultaron ininteligibles). Los 58 restantes tienen
+resúmenes extensos y detallados en palabras propias (formato revisado
+el 2026-09-11 tras indicación del usuario de maximizar detalle y
+procesar en tandas de 5).
+
+Siguiente paso del proceso (ver "../../02 - Base (plantilla para nuevas
+fuentes)/README - Como usar esta base.txt"): Paso 2, extraer apuntes
+crudos por función a "02 - Apuntes" siguiendo "Pauta de apuntes.txt" de
+esa carpeta.
+
+Tanda 12 (#56-60, formato detallado): Thinking Te vs Ti; Thinking vs
+Feeling; Ti - What works for me (subtítulos existían pero eran
+ininteligibles/no relacionados con el tema — stub); Typing Services;
+Website Walkthrough.
+
+Nota: 5 videos en total hasta ahora (#14, #17, #28, #38, #58) tienen
+resúmenes en formato stub (4 sin subtítulos en absoluto, 1 con
+subtítulos pero ininteligibles), documentando honestamente la ausencia
+de fuente utilizable sin inventar contenido.
+
+Tanda 11 (#51-55, formato detallado): Te - Does this work for everyone;
+Te or Fe (Which do you have); The Core of OPS - Triggers; The Dark
+Tidal Waves; The Math of Introverts vs Extroverts.
+
+Tanda 10 (#46-50, formato detallado): Sleep Last; Snipe Typing; Social
+Types Intro (MUST WATCH); Stereotypes! (S vs N); STONEHENGE - One inch
+at a time.
+
+Tanda 9 (#41-45, formato detallado): Saviors & Demons = Tidal Waves; Se
+- What is the data; Self vs Tribe; Sensing - Se vs Si; Si - How is the
+data organized.
+
+Tanda 8 (#36-40, formato detallado): Ni or Ne (Which do you have);
+OBSERVERS - Se Si Ne Ni; Organize vs Gather (SIN SUBTÍTULOS en YouTube
+— stub); Play Last; Saviors & Demons.
+
+Nota: 4 videos en total hasta ahora (#14, #17, #28, #38) no tienen
+subtítulos automáticos ni manuales en YouTube; sus resúmenes son stubs
+honestos que documentan la ausencia de fuente sin inventar contenido.
+
+Tanda 7 (#31-35, formato detallado): IxxJ, ExxP - Single Observers-
+Double Deciders; IxxP, ExxJ - Single Deciders-Double Observers;
+Masculine & Feminine Functions; Ne - What are the patterns in the data;
+Ni - Which pattern is best for me.
+
+Corrección de nombres de archivo (2026-09-11): los títulos originales
+#31 y #32 traían "/" (carácter ilegal también en Linux, rompe la ruta),
+que mi sanitización inicial no había cubierto (solo cubría : ? ").
+Corregido en "_orden_procesamiento.txt" y en "Pauta de resumenes.txt"
+reemplazando también "/" por " -". Los archivos ya se habían escrito
+con el nombre correcto desde el principio, sin necesidad de renombrar.
+
+Tanda 6 (#26-30, formato detallado): Introverts & Extroverts (an
+introduction); Introverts vs Extroverts; Intuition - Ne vs Ni (SIN
+SUBTÍTULOS en YouTube — stub); iNtuition vs Sensing; Intuition vs
+Sensory (when everyone can do both).
+
+Nota: 3 videos en total hasta ahora (#14 Demon Thinking, #17 Feeling:
+Fe vs Fi, #28 Intuition: Ne vs Ni) no tienen subtítulos automáticos ni
+manuales en YouTube; sus resúmenes son stubs honestos que documentan la
+ausencia de fuente sin inventar contenido.
+
+Tanda 5 (#21-25, formato detallado): GROWTH vs FIXED Mindset; Hero's
+Journey (becoming the Alpha); How to tell which Middle Animal is a
+Savior; I HATE MY TYPE!; Info Dominant vs Energy Dominant.
+
+Tanda 4 (#16-20, formato detallado): Fe - Do people actually like this;
+Feeling - Fe vs Fi (SIN SUBTÍTULOS en YouTube — stub); Feeling
+Overwhelmed - Maslow's Hierarchy of Needs; Fi - What is valuable to me;
+Grow and Give.
+
+Nota: 2 videos en total hasta ahora (Demon Thinking #14, Feeling: Fe vs
+Fi #17) no tienen subtítulos automáticos ni manuales en YouTube; sus
+resúmenes son stubs honestos que documentan la ausencia de fuente sin
+inventar contenido, pendientes de revisión manual si se necesita su
+contenido real.
+
+Tanda 3 (#11-15, formato detallado): Demon Feelings; Demon iNtuition;
+Demon Sensing; Demon Thinking (SIN SUBTÍTULOS en YouTube — stub
+honesto, sin inventar contenido); Double Observers - IxxP & ExxJ.
+
+Tanda 2 (#6-10, formato detallado): Consume Last; CRYING - Do you have a
+routine; Dave's non-fake Typing Tips; DECIDERS - Fi Fe Ti Te;
+Deciders=Pain Observers=Fear.
+
+Tanda 1 (#1-5, formato detallado nuevo): ANIMALS - Consume vs Blast;
+ANIMALS - Sleep vs Play; Becoming the Villain; Blast Last; Cold Reading
+(Barnum, Forer Effect).
+
+Nota (2026-09-11): se reinició el procesamiento. Los primeros 20
+resúmenes escritos eran demasiado breves; a partir de ahora cada
+resumen debe ser lo más detallado y extenso posible (parafraseando todo
+el contenido relevante del video, nunca copiando oraciones textuales),
+procesando en tandas de 5 videos en vez de 8-10.
+
+Método usado: subtítulos automáticos de YouTube obtenidos con yt-dlp
+hacia un archivo temporal fuera de esta carpeta, leídos una vez y
+borrados inmediatamente después de escribir cada resumen parafraseado
+(ver "Pauta de resumenes.txt").

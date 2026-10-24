@@ -1,0 +1,63 @@
+1	Resumen - ANIMALS - Consume vs Blast - ObjectivePersonality.txt
+2	Resumen - ANIMALS - Sleep vs Play - ObjectivePersonality.txt
+3	Resumen - Becoming the Villain - ObjectivePersonality.txt
+4	Resumen - Blast Last - ObjectivePersonality.txt
+5	Resumen - Cold Reading (Barnum, Forer Effect) - ObjectivePersonality.txt
+6	Resumen - Consume Last - ObjectivePersonality.txt
+7	Resumen - CRYING - Do you have a routine - ObjectivePersonality.txt
+8	Resumen - Dave's non-fake Typing Tips - ObjectivePersonality.txt
+9	Resumen - DECIDERS - Fi Fe Ti Te - ObjectivePersonality.txt
+10	Resumen - Deciders=Pain Observers=Fear - ObjectivePersonality.txt
+11	Resumen - Demon Feelings - ObjectivePersonality.txt
+12	Resumen - Demon iNtuition - ObjectivePersonality.txt
+13	Resumen - Demon Sensing - ObjectivePersonality.txt
+14	Resumen - Demon Thinking - ObjectivePersonality.txt
+15	Resumen - Double Observers - IxxP & ExxJ - ObjectivePersonality.txt
+16	Resumen - Fe - Do people actually like this - ObjectivePersonality.txt
+17	Resumen - Feeling - Fe vs Fi - ObjectivePersonality.txt
+18	Resumen - Feeling Overwhelmed - Maslow’s Hierarchy of Needs - ObjectivePersonality.txt
+19	Resumen - Fi - What is valuable to me - ObjectivePersonality.txt
+20	Resumen - Grow and Give - ObjectivePersonality.txt
+21	Resumen - GROWTH vs FIXED Mindset - ObjectivePersonality.txt
+22	Resumen - Hero’s Journey (becoming the Alpha) - ObjectivePersonality.txt
+23	Resumen - How to tell which Middle Animal is a Savior - ObjectivePersonality.txt
+24	Resumen - I HATE MY TYPE! - ObjectivePersonality.txt
+25	Resumen - Info Dominant vs Energy Dominant - ObjectivePersonality.txt
+26	Resumen - Introverts & Extroverts (an introduction) - ObjectivePersonality.txt
+27	Resumen - Introverts vs Extroverts - ObjectivePersonality.txt
+28	Resumen - Intuition - Ne vs Ni - ObjectivePersonality.txt
+29	Resumen - iNtuition vs Sensing - ObjectivePersonality.txt
+30	Resumen - Intuition vs Sensory (when everyone can do both) - ObjectivePersonality.txt
+31	Resumen - IxxJ, ExxP - Single Observers-Double Deciders - ObjectivePersonality.txt
+32	Resumen - IxxP, ExxJ - Single Deciders-Double Observers - ObjectivePersonality.txt
+33	Resumen - Masculine & Feminine Functions - ObjectivePersonality.txt
+34	Resumen - Ne - What are the patterns in the data - ObjectivePersonality.txt
+35	Resumen - Ni - Which pattern is best for me - ObjectivePersonality.txt
+36	Resumen - Ni or Ne (Which do you have) - ObjectivePersonality.txt
+37	Resumen - OBSERVERS - Se Si Ne Ni - ObjectivePersonality.txt
+38	Resumen - Organize vs Gather - ObjectivePersonality.txt
+39	Resumen - Play Last - ObjectivePersonality.txt
+40	Resumen - Saviors & Demons - ObjectivePersonality.txt
+41	Resumen - Saviors & Demons = Tidal Waves - ObjectivePersonality.txt
+42	Resumen - Se - What is the data - ObjectivePersonality.txt
+43	Resumen - Self vs Tribe - ObjectivePersonality.txt
+44	Resumen - Sensing - Se vs Si - ObjectivePersonality.txt
+45	Resumen - Si - How is the data organized - ObjectivePersonality.txt
+46	Resumen - Sleep Last - ObjectivePersonality.txt
+47	Resumen - Snipe Typing - ObjectivePersonality.txt
+48	Resumen - Social Types Intro (MUST WATCH) - ObjectivePersonality.txt
+49	Resumen - Stereotypes! (S vs N) - ObjectivePersonality.txt
+50	Resumen - STONEHENGE - One inch at a time - ObjectivePersonality.txt
+51	Resumen - Te - Does this work for everyone - ObjectivePersonality.txt
+52	Resumen - Te or Fe (Which do you have) - ObjectivePersonality.txt
+53	Resumen - The Core of OPS - Triggers - ObjectivePersonality.txt
+54	Resumen - The Dark Tidal Waves - ObjectivePersonality.txt
+55	Resumen - The Math of Introverts vs Extroverts - ObjectivePersonality.txt
+56	Resumen - Thinking Te vs Ti - ObjectivePersonality.txt
+57	Resumen - Thinking vs Feeling - ObjectivePersonality.txt
+58	Resumen - Ti - What works for me - ObjectivePersonality.txt
+59	Resumen - Typing Services - ObjectivePersonality.txt
+60	Resumen - Website Walkthrough - ObjectivePersonality.txt
+61	Resumen - What is OPS - ObjectivePersonality.txt
+62	Resumen - You got fooled! (Peacocking) - ObjectivePersonality.txt
+63	Resumen - ZEN vs Idealism (fighting the Universe) - ObjectivePersonality.txt

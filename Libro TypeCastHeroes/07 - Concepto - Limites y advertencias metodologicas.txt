@@ -1,0 +1,66 @@
+PARTE 1 — CONCEPTOS
+Límites y advertencias metodológicas
+==============================================================
+
+Antes de entrar en la Parte 2 de este libro —los capítulos dedicados a
+cada una de las ocho funciones— conviene reunir en un solo lugar los
+límites metodológicos que ya fuimos mencionando de a poco en los bloques
+anteriores, para no tener que repetirlos función por función.
+
+TYPE CAST HEROES NO ES UN ESTUDIO VALIDADO. Es un canal de dos personas,
+Jessie y Amanda, compartiendo un sistema de observación propio sobre
+tipología. Tiene una estructura de contenido mucho más planificada y
+sistemática que otras fuentes de tipología más anecdóticas (un video
+dedicado a cada posición de cada función, por ejemplo), pero eso no lo
+convierte en un estudio académico ni en un cuerpo de investigación con
+revisión de pares. El propio proyecto de entrevistas sobre tipología y
+educación, que resumimos en un bloque anterior, es transparente sobre
+esta limitación: son voluntarios autoseleccionados, no una muestra
+representativa en sentido estadístico, y las presentadoras lo dicen así
+de entrada en cada entrega. Un hallazgo interesante de ese proyecto
+—como que los ENTJ entrevistados mencionen "el bien mayor" con más
+frecuencia que otros tipos, o que los INTP respondan más rápido que
+cualquier otro grupo— describe un patrón real dentro de ese grupo
+concreto de encuestados, no una ley universal sobre todas las personas
+de ese tipo en el mundo.
+
+CORRELACIÓN NO ES CAUSACIÓN. Cuando el canal cita un estudio externo
+—por ejemplo, el que vincula la intuición dominante con una
+sobrerrepresentación entre niños identificados como "superdotados", o
+el que ubica a los ENTJ en una porción desproporcionada del liderazgo
+educativo— esos datos describen una correlación estadística encontrada
+por otra fuente, no una explicación causal de por qué ocurre ese
+patrón, y las presentadoras no la presentan como tal.
+
+NINGUNA FUNCIÓN NI NINGÚN TIPO ES INHERENTEMENTE BUENO, MALO, MÁS
+INTELIGENTE O MÁS MORAL. Ya lo vimos en el bloque sobre qué son y qué no
+son las funciones cognitivas: el propio canal rechaza explícitamente
+los debates de internet sobre si una función sería "más egoísta" que
+otra, calificando la pregunta misma de mal planteada. Este libro
+sostiene el mismo criterio en los ocho capítulos de función que siguen.
+
+LA VARIACIÓN INDIVIDUAL DENTRO DE UN MISMO TIPO PUEDE SER GRANDE. El
+propio canal lo reconoce de forma indirecta cada vez que aclara que la
+forma concreta en que una función se expresa hacia afuera depende mucho
+de la experiencia personal de cada quien, aunque el patrón de fondo sea
+compartido por todo el tipo.
+
+LAS FUNCIONES SOMBRA QUEDAN FUERA DEL ALCANCE DE ESTE LIBRO. Como ya
+señalamos, el canal reserva ese desarrollo para una etapa posterior de
+su propia serie que no forma parte de los 77 videos resumidos para este
+proyecto. Los ocho capítulos de función que siguen se limitan, entonces,
+a las cuatro posiciones conscientes (dominante, auxiliar, terciaria,
+inferior).
+
+UNA POSTURA EDITORIAL PROPIA DEL CANAL, NO UN HECHO OBJETIVO. La
+reivindicación explícita que hace Type Cast Heroes de ciertos tipos
+frente al resto de la comunidad de tipología online —desarrollada en el
+bloque anterior de este libro— es una posición tomada por sus
+presentadoras, no una medición objetiva de cómo trata la comunidad de
+tipología a cada tipo. Este libro la registra como un rasgo real y
+honesto de la fuente, sin adoptarla ni rechazarla por su cuenta.
+
+Con estos límites explícitos, y con los conceptos generales ya cubiertos
+en los bloques anteriores, el libro está en condiciones de entrar en la
+Parte 2: los ocho capítulos dedicados, uno por uno, a cada función
+cognitiva en sus cuatro posiciones.

@@ -1,0 +1,78 @@
+PARTE 1 — CONCEPTOS
+1. BREVE HISTORIA DEL MODELO: DE JUNG AL MBTI Y A LAS "OCHO FUNCIONES"
+==============================================================
+
+La cadena que lleva del consultorio de Jung a los videos de un canal de
+YouTube tiene tres eslabones bien distintos, y conviene tenerlos
+presentes porque cada uno agregó algo que el anterior no tenía —y, en el
+camino, también perdió precisión clínica a cambio de volverse más
+accesible.
+
+EL PRIMER ESLABÓN: JUNG
+----------------------------
+En 1921 Jung publica "Tipos Psicológicos", del cual "Descripción General
+de los Tipos" es el capítulo que tomamos como base para este proyecto.
+Ahí describe dos actitudes generales de la consciencia —extravertida,
+orientada por el objeto externo, e introvertida, orientada por el factor
+subjetivo— y cuatro funciones básicas que pueden combinarse con cualquiera
+de las dos: pensamiento, sentimiento, sensación e intuición. Es un texto
+clínico, nacido de años de observación de pacientes reales, no una teoría
+armada primero en el escritorio y aplicada después. Jung nunca organiza
+estas ocho combinaciones en una jerarquía fija dentro de una misma
+persona; describe ocho "tipos" relativamente completos, cada uno con su
+propia función dominante y su propio riesgo de desequilibrio si esa
+función se usa sin el contrapeso de su opuesta.
+
+EL SEGUNDO ESLABÓN: BRIGGS Y MYERS
+---------------------------------------
+La traducción práctica de esa teoría llega una generación después, de la
+mano de dos mujeres sin formación clínica formal: Katharine Cook Briggs y
+su hija Isabel Briggs Myers. Briggs había desarrollado por su cuenta un
+sistema propio de observación de personalidad antes de encontrarse con la
+obra de Jung; al leerlo, reconoció en su modelo una estructura mucho más
+sólida que la suya y dedicó buena parte de su vida a estudiarlo y
+difundirlo. Myers continuó ese trabajo y, durante la Segunda Guerra
+Mundial, desarrolló el instrumento que hoy lleva su nombre —el Indicador
+de Tipos Myers-Briggs (MBTI)— con un objetivo explícitamente práctico:
+ayudar a que las personas, y en particular las mujeres que entraban por
+primera vez en masa al mundo laboral industrial, pudieran identificar
+qué tipo de trabajo se ajustaba mejor a su forma natural de funcionar.
+De esa etapa vienen las cuatro letras (E/I, S/N, T/F, J/P) que hoy
+cualquiera reconoce, aunque no haya leído una sola línea de Jung.
+
+EL TERCER ESLABÓN: LA COMUNIDAD DE TIPOLOGÍA
+-------------------------------------------------
+El paso que más nos interesa para este libro es el más reciente y el
+menos formal de los tres: la elaboración, ya en el terreno de foros,
+blogs y finalmente canales de YouTube, del modelo de "ocho funciones
+cognitivas" ordenadas en una jerarquía fija dentro de cada tipo —
+dominante, auxiliar, terciaria e inferior, más cuatro funciones "de
+sombra" (que este libro trata en el bloque siguiente)—. Ese modelo,
+asociado sobre todo al psiquiatra junguiano John Beebe pero desarrollado
+y popularizado después por una comunidad mucho más amplia y anónima, es
+el que usa el canal Skimmerlit y el que estructura, a su vez, la Parte 2
+de este libro. Vale la pena remarcarlo una vez más: cuando en los
+próximos capítulos aparezcan palabras como "función terciaria", "función
+crítica" o "punto ciego", esas son piezas de este tercer eslabón, no del
+texto original de Jung.
+
+POR QUÉ IMPORTA LA CADENA COMPLETA
+----------------------------------------
+El propio canal que usamos como fuente es, en sí mismo, un ejemplo vivo
+de este tercer eslabón en construcción. Su autor explica en un video de
+actualización (documentado en el material de trabajo de este proyecto)
+que decidió reorientar su canal hacia la tipología después de comprobar,
+en su propia vida, que el marco le sirvió para mejorar amistades y
+relaciones de un modo que otro contenido no había logrado — y reconoce,
+sin demasiado rodeo, que también pesó una razón más pragmática: la
+tipología ya tenía una audiencia numerosa y activa en internet, en
+particular entre personas que se identifican como INFJ o INTP. Esa doble
+motivación —una genuina, otra de conveniencia— no invalida lo que el
+canal terminó produciendo, pero es un buen recordatorio de que este
+tercer eslabón de la cadena no es un cuerpo de conocimiento cerrado y
+validado: es una tradición todavía en obra, sostenida por entusiastas
+individuales que van agregando piezas, a veces con rigor y a veces sin
+él. Este libro hereda esa misma condición: usa el andamiaje que la
+comunidad de tipología construyó porque es útil y porque organiza bien
+la experiencia, pero no pretende que tenga el mismo estatus que la
+observación clínica original de Jung.

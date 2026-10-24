@@ -1,0 +1,228 @@
+PAUTA DE APUNTES — OBJECTIVE PERSONALITY
+Versión: 2.2 — 2026-10-11
+Reemplaza a la versión 1.0 (2026-09-16). La versión anterior, junto con
+los apuntes que se generaron con ella, quedó guardada sin cambios en la
+subcarpeta "_version 1 (2026-09-16)".
+
+QUÉ CAMBIA RESPECTO DE LA VERSIÓN 1.0
+-------------------------------------
+1. Fuente: los apuntes se rehacen a partir de los resúmenes de la
+   "Revisión 2" de "01 - Resumenes" (formato punto por punto, en el
+   orden de cada video, corregidos contra los subtítulos). Ver
+   "01 - Resumenes/_progreso.txt" y "01 - Resumenes/_pendientes.txt".
+2. Archivos nuevos por moneda binaria: además de la estructura temática
+   anterior (funciones, animales, modalidades, tipos, metodología,
+   crecimiento personal), hay un archivo por cada moneda binaria que
+   aparece en la "Elimination Tool" del documento "Documentos/OPS
+   traducido.pdf" (ver lista abajo).
+3. Se suma una fuente que no es un video: las definiciones oficiales de
+   cada moneda en "Documentos/OPS traducido.pdf", procesadas en una
+   tanda propia al final.
+4. Se marca la calidad del resumen de origen (ver "Calidad de la
+   fuente" abajo).
+
+CONCEPTOS DE OPS QUE ORGANIZAN ESTA CARPETA (resumen mínimo)
+------------------------------------------------------------
+- OPS no usa "dominante/auxiliar/terciaria/inferior", sino funciones
+  "Savior" (lo que la persona hace en exceso y de forma automática) y
+  "Demon" (lo que evita, culpa o exhibe con orgullo exagerado). La 1ª
+  función siempre es Savior y la 4ª siempre Demon. La 2ª y la 3ª se
+  reparten: en aproximadamente la mitad de la gente las Savior son la
+  1ª y la 2ª, y en la otra mitad la 1ª y la 3ª (los "jumpers").
+- Un tipo de OPS se arma respondiendo, de a una, preguntas de dos
+  opciones llamadas "monedas" (coins). Cada moneda tiene un lado Savior
+  y un lado Demon. Combinadas, las monedas llevan de 16 tipos a 128
+  (con animales) y 512 (con las variantes sexuales).
+- Capas propias sin equivalente en Jung: Animales (Sleep, Consume,
+  Blast, Play), modalidades sexuales y funciones masculinas/femeninas,
+  y Tipos Sociales (1 a 4).
+
+ARCHIVOS DE ESTA CARPETA (29 de apuntes)
+----------------------------------------
+Los nombres siguen la terminología de "Documentos/OPS traducido.pdf".
+Como "/" no se puede usar en nombres de archivo, las monedas se
+escriben con "vs": "O vs D" en lugar de "O/D".
+
+A) Ocho archivos de función:
+  - Apuntes Fi.txt, Apuntes Ti.txt, Apuntes Ni.txt, Apuntes Si.txt
+  - Apuntes Fe.txt, Apuntes Te.txt, Apuntes Ne.txt, Apuntes Se.txt
+
+B) Once archivos de moneda (en el orden de la "Elimination Tool"):
+  - Apuntes O vs D.txt            Observer / Decider (incluye Single y
+                               Double Observer/Decider)
+  - Apuntes Di vs De.txt          Decider introvertido / extravertido
+                               (Me-story / We-story)
+  - Apuntes Oi vs Oe.txt          Observer introvertido / extravertido
+                               (organizar / juntar)
+  - Apuntes N vs S.txt            Intuition / Sensory como letra
+  - Apuntes F vs T.txt            Feeling / Thinking como letra
+  - Apuntes Sleep vs Play.txt
+  - Apuntes Consume vs Blast.txt
+  - Apuntes Info vs Energy.txt    qué par de animales está en el medio
+  - Apuntes I vs E.txt            Introverted / Extroverted (definición por
+                               la ola de vida y el último animal)
+  - Apuntes Sensory M vs F.txt    sensorial masculina / femenina
+  - Apuntes De M vs F.txt         Decider extravertido masculino / femenino
+    (las dos monedas sexuales: según "OPS traducido.pdf", la
+    sexualidad de las funciones se decide por la función sensorial y
+    por el De)
+
+C) Seis archivos temáticos:
+  - Apuntes Animals.txt        qué es un animal, el orden de los cuatro,
+                               el último animal, doble activación,
+                               animales del medio
+  - Apuntes Sexuals.txt        funciones masculinas/femeninas como
+                               concepto general, modalidades Tester/
+                               Visual/Audio/Kinesthetic, FF/FM/MF/MM
+  - Apuntes Socials.txt        Social Types #1 a #4
+
+E) Cuatro archivos de modalidad (una por cada modalidad de "Sexuals"):
+  - Apuntes Tester.txt, Apuntes Visual.txt, Apuntes Audio.txt,
+    Apuntes Kinesthetic.txt
+    (definición, lugar que ocupa en cada grupo FF/FM/MF/MM, el grupo
+    donde es primera, y el tipo de memoria asociado. Hoy su única
+    fuente es "OPS traducido.pdf", página 5)
+  - Apuntes Tipos.txt          estructura del tipo: stack, jumpers,
+                               90/10 vs 60/40, de 16 a 128 y 512,
+                               gemelos de tipo
+  - Apuntes Metodologia.txt    Saviors/Demons como mecanismo, tidal
+                               waves, disparadores, cómo tipar,
+                               errores, qué es OPS
+  - Apuntes Crecimiento.txt    viaje del héroe, mentalidad fija/de
+                               crecimiento, Maslow, grow and give, etc.
+
+D) Archivos de control: "Pauta de apuntes.txt" y "_progreso.txt".
+
+CRITERIO DE CLASIFICACIÓN
+-------------------------
+Regla general: cada idea va al archivo más específico que la describe.
+Si encaja en más de uno, se duplica y se agrega "Ver también".
+
+a) Una MONEDA (definición de sus dos lados, cómo distinguirlos, señales
+   para detectarla, errores típicos al decidirla) → archivo de esa
+   moneda. Es el destino principal para todo lo que compare los dos
+   lados de una moneda.
+
+b) Una FUNCIÓN puntual (cómo se manifiesta como Savior o como Demon,
+   su paso en el "function flow", ejemplos) → archivo de esa función.
+   - Si la idea compara dos funciones (Ni vs Ne, Te vs Fe, Ti vs Te,
+     Se vs Si) → una entrada en cada archivo de función, con "Ver
+     también" cruzado. Si esa comparación coincide con una moneda (por
+     ejemplo, Ni vs Ne es una forma de Oi/Oe dentro de la intuición),
+     se agrega también al archivo de la moneda.
+
+c) Los ANIMALES en general (qué son, su orden, último animal, doble
+   activación, animales del medio) → Apuntes Animals.
+   - Si la idea define o distingue los dos lados de Sleep/Play,
+     Consume/Blast o Info/Energy → además al archivo de esa moneda.
+   - Si la idea usa el último animal para decidir introvertido/
+     extravertido → además a Apuntes I vs E.
+
+d) Funciones masculinas/femeninas como concepto general y modalidades
+   (Tester/Visual/Audio/Kinesthetic, FF/FM/MF/MM) → Apuntes Sexuals.
+   Si la idea es específica de la función sensorial o del De → además
+   a Apuntes Sensory M vs F o Apuntes De M vs F.
+   Si la idea describe una modalidad puntual (Tester, Visual, Audio,
+   Kinesthetic) → además al archivo de esa modalidad.
+   Social Types #1 a #4 → Apuntes Socials. Si la idea mezcla Sexuals y
+   Socials → en los dos.
+
+e) Estructura del tipo (stack, jumpers, 90/10 vs 60/40, combinación de
+   monedas, 16/128/512/2048, gemelos de tipo) → Apuntes Tipos.
+
+f) Método de tipado y conceptos transversales (Savior/Demon como
+   mecanismo, tidal waves, disparadores, cómo tipar, errores, qué es
+   OPS) → Apuntes Metodologia. Si el consejo es sobre cómo
+   decidir una moneda concreta → va a esa moneda (y solo se duplica en
+   Metodología si además enseña algo general del método).
+
+g) Crecimiento personal o filosofía de vida que no describe una
+   función, un animal ni una moneda → Apuntes Crecimiento.
+   - Excepción frecuente: los videos de crecimiento que sí atan la idea
+     a OPS (por ejemplo, "las áreas de mentalidad fija suelen coincidir
+     con los Demons") → entrada en Apuntes Crecimiento y otra en el
+     archivo de OPS que corresponda, con "Ver también".
+
+h) Ejemplos de famosos tipificados por OPS → se anotan donde ilustran
+   la idea, indicando siempre que es una tipificación de OPS.
+
+FORMATO DE CADA ENTRADA
+-----------------------
+  [#N] Tema breve (3 a 8 palabras)
+  Síntesis de la idea en una o pocas oraciones, en palabras propias,
+  tomada del resumen.
+  Fuente: Resumen - <Título exacto del archivo> - ObjectivePersonality.txt
+  Ver también: <otro archivo>   (solo si corresponde)
+
+- Numeración correlativa independiente por archivo, sin huecos.
+- La línea "Fuente" es obligatoria siempre.
+- Para la tanda de "OPS traducido.pdf", la línea es:
+  Fuente: Documentos/OPS traducido.pdf (página N)
+- Una idea por entrada (atómica). No volver a resumir el video entero.
+- Los términos de OPS se dejan en inglés (Savior, Demon, tribe, coin,
+  Blast, etc.), como en los resúmenes.
+
+CALIDAD DE LA FUENTE
+--------------------
+Los resúmenes de "01 - Resumenes" están en tres situaciones (ver
+"01 - Resumenes/_pendientes.txt"):
+
+1. Revisión 2 (49 resúmenes): fuente normal, sin marca.
+
+2. Versión 1, no revisada (9 resúmenes, saltados por el error 429 de
+   YouTube): tienen contenido real, pero no se verificaron contra los
+   subtítulos, y en la Revisión 2 se encontraron errores en otros
+   resúmenes de esa misma versión. Se procesan igual, agregando al
+   final de la línea "Fuente" la marca:  [resumen v1, no verificado]
+   Son: #7 CRYING, #27 Introverts vs Extroverts, #29 iNtuition vs
+   Sensing, #40 Saviors & Demons, #44 Sensing - Se vs Si, #45 Si,
+   #57 Thinking vs Feeling, #60 Website Walkthrough, #63 ZEN vs
+   Idealism.
+
+3. Stubs sin contenido (5 resúmenes): no generan entradas. No se
+   inventa ni se infiere contenido a partir del título. Son: #14 Demon
+   Thinking, #17 Feeling - Fe vs Fi, #28 Intuition - Ne vs Ni, #38
+   Organize vs Gather, #58 Ti - What works for me.
+
+PROCESAMIENTO EN TANDAS
+-----------------------
+- Tandas de 5 resúmenes, en el orden de
+  "01 - Resumenes/_orden_procesamiento.txt" (13 tandas).
+- Tanda final (14): "Documentos/OPS traducido.pdf", para registrar la
+  definición oficial de cada moneda en su archivo.
+- Al terminar cada tanda se actualiza "_progreso.txt" con los
+  resúmenes procesados y el conteo de entradas por archivo.
+
+QUÉ TENER EN CUENTA CON ESTA FUENTE
+-----------------------------------
+- OPS se presenta como más objetivo que Myers-Briggs, pero el propio
+  video "Cold Reading" reconoce sus límites científicos. Se anota lo
+  que dice la fuente, sin validarlo ni descartarlo.
+- Las afirmaciones fuertes (genética, salud, orientación sexual,
+  tipificaciones de famosos) se anotan con neutralidad, como dichos de
+  la fuente.
+- Las anécdotas personales de Dave se anotan cuando ilustran una idea,
+  sin tratarlas como prueba.
+
+QUÉ NO HACER
+------------
+- No interpretar ni conectar con Jung (eso corresponde a
+  "03 - Documentos").
+- No filtrar ideas por "válidas o no": se anota todo.
+- No inventar contenido para los stubs.
+- No copiar frases largas de los subtítulos: los apuntes salen de los
+  resúmenes, que ya están en palabras propias.
+- No dejar entradas sin línea "Fuente".
+
+HISTORIAL DE CAMBIOS
+--------------------
+- 2026-09-16: versión 1.0 (13 archivos temáticos y de función).
+- 2026-10-11: versión 2.0. Se rehacen los apuntes desde los resúmenes de
+  la Revisión 2, se agregan 11 archivos por moneda binaria, la tanda de
+  "OPS traducido.pdf" y la marca de calidad de la fuente.
+- 2026-10-11: versión 2.1. Nombres cortos según "OPS traducido.pdf"
+  (por ejemplo "Apuntes O vs D.txt") y división de "Modalidades y Tipos
+  Sociales" en "Apuntes Sexuals" y "Apuntes Socials" (25 archivos).
+- 2026-10-11: versión 2.2. Las monedas usan "vs" en el nombre ("Apuntes
+  O vs D.txt"). Se agregan cuatro archivos de modalidad: Apuntes
+  Tester, Visual, Audio y Kinesthetic (29 archivos).

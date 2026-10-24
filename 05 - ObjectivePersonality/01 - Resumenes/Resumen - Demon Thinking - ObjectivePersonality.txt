@@ -1,0 +1,24 @@
+RESUMEN: Demon Thinking
+Fuente: Objective Personality — https://www.youtube.com/watch?v=yeDzdXG4t38
+==============================================================
+
+NOTA METODOLÓGICA: este video no tiene subtítulos automáticos ni
+manuales disponibles en YouTube al momento de procesar esta fuente
+(verificado con "yt-dlp --list-subs"), por lo que, a diferencia del
+resto de los resúmenes de esta serie, no fue posible generar un
+resumen detallado del contenido real siguiendo el método habitual
+(lectura de subtítulos + parafraseo extenso en palabras propias). No se
+inventa contenido para rellenar este archivo.
+
+Por su título y su lugar en la serie de "funciones demonio" del canal
+(junto a "Demon Feelings", "Demon iNtuition" y "Demon Sensing", ya
+procesados), es razonable esperar que trate sobre Thinking (Ti/Te) como
+función inferior en personas con Feeling dominante, siguiendo la misma
+estructura que los demás videos de la subserie (mecanismo del miedo/
+evitación asociado a esa función, ejemplos ilustrativos, y consejo
+práctico de "darle permiso" a esa función débil). Esto es una
+inferencia razonable a partir del patrón de la serie, NO un resumen del
+contenido real del video, que permanece desconocido.
+
+Pendiente de revisión manual si se necesita el contenido exacto — ver
+la URL arriba.

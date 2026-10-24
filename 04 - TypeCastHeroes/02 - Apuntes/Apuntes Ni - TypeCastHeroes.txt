@@ -1,0 +1,515 @@
+APUNTES Ni (Intuición Introvertida) — TYPE CAST HEROES
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Ni "se gana" la etiqueta de filosófica (comparación con Ne)
+Igual que Ne se gana la etiqueta de "creativa", Ni se gana la de
+"filosófica" — descripción literal de lo que hace la función, no una
+superioridad frente a otras.
+Fuente: Resumen - ENFP and ENTP - Ne Hero (Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt
+
+[#2] Ni auxiliar + Te dominante explicarían el pensamiento "panorámico"
+El 80% de los ENTJ entrevistados terminó hablando del sistema educativo
+como un todo aun al describir su propia experiencia — la proporción más
+alta de pensamiento panorámico vista hasta el momento en el proyecto,
+atribuida a la combinación de Te dominante con Ni auxiliar.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#3] Distinción entre "intuición" cotidiana y la función técnica Ni
+Los ENTJ jóvenes dieron las respuestas más cortas de todos los tipos
+intuitivos sobre su relación con la intuición, y un 40% dijo confiar más
+en la lógica — se explica por la diferencia entre "intuición" en el
+sentido cotidiano (corazonada, instinto) y el sentido técnico de la
+función Ni, sobre todo en gente joven que todavía no apoya su proceso en
+su Fi inferior.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#4] Definición general de Ni
+Función centrada en teorías abstractas, en alejarse del foco para ver el
+panorama completo, en construir una visión de largo plazo.
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#5] Ni parent en ENTJ/ENFJ: "parentar" empujando al panorama completo
+Se traduce en la tendencia a empujar a otros a ver el panorama completo:
+pedirles que piensen en las implicancias de una decisión a diez años, o
+en las consecuencias de largo plazo, en vez de quedarse en lo inmediato
+(ejemplo: un padre ENTJ ayudando a su hija ENFP a poner en perspectiva
+ideas grandes y poco prácticas, preguntándole qué implicaría esa decisión
+a largo plazo).
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#6] Riesgo de proyección de Ni parent
+Asumir que alguien admirado o una figura parental también razona con una
+Ni desarrollada, cuando no siempre es así — ejemplo: alguien tipado
+erróneamente como intuitivo introvertido, que en realidad resultó ser
+ENFJ (Ni auxiliar, no dominante); ocurre de forma inconsciente, como
+sensación de afinidad hacia quien "parece pensar como uno".
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#7] Riesgo del "parent hipercrítico"
+Cuando, más avanzada la vida, un ENTJ o ENFJ empieza por fin a apoyarse
+con fuerza en su Ni auxiliar (poco usada antes por estar siempre en modo
+acción), puede volverse rígido e incluso agresivo al imponer su visión a
+otros ("esta es mi visión, ¿por qué no la ven?"), tratando su propio
+marco interno como el único válido — riesgo particular en estos tipos
+porque ya tienen dos funciones extravertidas (dominante y terciaria)
+empujando al control del entorno.
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#8] Costo de una Ni parent descuidada
+Priorizar siempre la función terciaria (más extravertida y "divertida")
+por sobre la Ni auxiliar deja una visión más estrecha, menos abierta a
+otras ideas.
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#9] ENTJ/ENFJ como "puente de percepción" entre Ni y Se
+Pueden apoyarse casi indistintamente en su Ni auxiliar o en su Se
+terciaria, alternando rápido entre ambas.
+Fuente: Resumen - ENTJ and ENFJ - Se Child (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#10] Riesgo de "looping" en Se child: falta de apoyo en Ni auxiliar
+Como Te/Fe (dominantes) ya reciben mucha validación social y requieren
+esa validación para sentirse bien, es fácil que ENTJ/ENFJ salten de su
+dominante directo a la Se terciaria (ambas extravertidas) sin pasar por
+su Ni auxiliar, quedando atrapados en el detalle concreto sin pensar en
+el panorama general ni en las consecuencias de sus acciones.
+Fuente: Resumen - ENTJ and ENFJ - Se Child (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#11] Recomendación: volver a la Ni auxiliar para dar contexto
+Un ENTJ o ENFJ que se sienta "atrapado en el detalle" (por su Se
+terciaria) debería volver a apoyarse en su Ni auxiliar para dar contexto
+y dirección a lo que hace, en vez de quedarse solo en la acción
+inmediata.
+Fuente: Resumen - ENTJ and ENFJ - Se Child (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#12] Definición de Ni pura (variante): orientación a lo abstracto
+Orientación hacia lo abstracto: marcos internos, significados profundos,
+patrones que atraviesan grandes períodos de tiempo.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#13] Ni inferior en ESTP/ESFP: dificultad con lo abstracto
+Al ser la función inferior de dos tipos con Se dominante (muy anclados al
+presente concreto), los conceptos abstractos sin aplicación práctica
+inmediata cuestan, y el futuro en sí mismo (por ser abstracto) tiende a
+sentirse poco tangible.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#14] Observación no comprobada: ESTP/ESFP como buenos "tipadores"
+ESTP y ESFP pueden ser particularmente buenos "tipando" a otras personas,
+porque reconocen el patrón de una función con solo verla actuar, sin
+necesidad del proceso más indagatorio que usaría un tipo Ni dominante.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#15] Riesgo de proyección/pensamiento conspirativo en Ni inferior
+Al sentirse inseguros respecto a su propia profundidad, pueden acusar a
+otros de ser superficiales, o —a la inversa— sentirse con una sabiduría
+oculta que nadie más entiende, lo cual puede derivar en un patrón de
+pensamiento un poco conspirativo: buscar significados ocultos que no
+están ahí, o sentir que otros conspiran en su contra.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#16] Activación tardía de Ni inferior con la edad
+Ejemplos personales: el padre (ESTP) de una presentadora, siempre volcado
+a lo físico, empezó recién pasados los 40 a interesarse por libros de
+autoayuda y por armar piezas de una historia por sí mismo; una compañera
+de trabajo (ESFP) desarrolló en sus 30 gusto por el misterio y por buscar
+motivaciones ocultas detrás de la conducta ajena. Descrito como una
+especie de "vacación" de la propia identidad habitual.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#17] Consejo de cierre sobre Ni inferior
+No subestimarse por tener esta función poco desarrollada: ESTP y ESFP
+también son capaces de profundidad filosófica o reflexiva cuando se lo
+permiten, aunque no sea su modo por defecto.
+Fuente: Resumen - ESTP and ESFP - Ni Inferior (Introverted Intuition) - TypeCastHeroes.txt
+
+[#18] Recomendación de balance para Se hero: practicar planificación (Ni inferior)
+Aunque planificar a futuro no les resulte natural a ESTP/ESFP (función
+poco desarrollada, concepto abstracto como "el futuro"), sí pueden
+hacerlo cuando la tarea lo exige explícitamente, y vale la pena
+practicarlo para no depender solo del presente inmediato.
+Fuente: Resumen - ESTP and ESFP - Se Hero (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#19] Definición de Ni hero
+Sistema interno de conceptos abstractos y filosóficos a través del cual
+se filtra automáticamente toda la información que entra, muchas veces sin
+que la persona sea del todo consciente de que ese filtro existe; cuando
+es dominante tiende a volverse un estilo de vida completo (ejemplo
+personal: haber sido vegana de forma muy estricta durante un tiempo,
+extendiendo esa convicción a cada aspecto cotidiano).
+Fuente: Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+
+[#20] Ni hero: percepción del tiempo y sobrecomplicación
+Perciben el tiempo como un concepto poco real o poco relevante, y
+tienden a "sobrecomplicar" cualquier tema buscando conexiones y
+significados ocultos que no siempre están ahí.
+Fuente: Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+
+[#21] Riesgo de "inflación heroica" en Ni hero
+Desconectarse de las normas sociales y de la acción concreta: quedarse
+pensando todo el día sin producir nada, o creer que las propias ideas
+internas son tan reales como la realidad misma, lo cual puede derivar en
+falta de motivación para actuar ("para qué, si ya lo pensé").
+Fuente: Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+
+[#22] Ni hero: frustración cuando otros no entienden una idea "obvia"
+Describen frustración cuando otros no entienden una idea que sienten como
+obvia y trabajada en profundidad, sin registrar que los tipos Ni
+dominante son una fracción muy pequeña de la población y que sus
+conexiones no siempre son intuitivas para el resto.
+Fuente: Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+
+[#23] Ni hero sana: producir ideas que nadie más generaría
+La sociedad necesita Ni dominante sana porque produce ideas filosóficas o
+visiones que nadie más generaría; consejo: validar ese pensamiento aunque
+no tenga aplicación práctica inmediata, y buscar una función auxiliar
+propia (o un compañero) que ayude a traducir esas ideas al mundo
+concreto, en vez de exigirse producir "cambios para el mundo" todo el
+tiempo.
+Fuente: Resumen - INFJ and INTJ - Ni Hero (Introverted Intuition) - TypeCastHeroes.txt
+
+[#24] Ni terciaria en ISFP/ISTP: jugar con patrones de sentido, con menos matiz
+Pueden jugar con ideas y patrones de sentido de forma amena, pero con
+menos matiz que un Ni dominante, por lo que se frustran si no logran
+hacerse entender; su Se auxiliar los "yanquea" de vuelta a lo práctico
+cuando se van demasiado a lo abstracto.
+Fuente: Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#25] Ni child: el futuro como amenaza y pensamiento cuasi-conspirativo
+El futuro puede sentirse amenazante por ser un concepto abstracto poco
+desarrollado, lo que puede derivar en pensamiento cuasi-conspirativo (ver
+significados donde no los hay).
+Fuente: Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+
+[#26] Riesgo de looping de Ni child: aislamiento y ansiedad ante el mundo
+Riesgo de looping (saltar de su juicio dominante a esta Ni, evitando su
+Se auxiliar), asociado a mayor aislamiento social y ansiedad ante el
+estado del mundo — ejemplo: una amiga ISTP que se alejó de las redes
+sociales por sentirse abrumada.
+Fuente: Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#27] Proyección de Ni child sobre tipos Ni dominante
+Proyectan esta función sobre tipos Ni dominante, viéndolos como "niños"
+que necesitan guía.
+Fuente: Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+
+[#28] Consejo: no saltear la Se auxiliar (Ni child)
+No saltear la función auxiliar (Se), que es la que trae sus visiones
+internas de vuelta a la realidad concreta y a la acción.
+Fuente: Resumen - ISFP and ISTP - Ni Child (Introverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#29] Riesgo de looping de Se auxiliar hacia Ni terciaria (comparación con Se)
+Sin la Se auxiliar bien desarrollada, ISFP/ISTP corren riesgo de looping
+hacia su Ni terciaria: parálisis por análisis y desconexión de lo
+práctico.
+Fuente: Resumen - ISFP and ISTP - Se Parent (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#30] Muchos ISFP/ISTP creen erróneamente ser intuitivos dominantes
+Muchos, sin saberlo, terminan sospechando (equivocadamente) que son tipos
+intuitivos dominantes por apoyarse demasiado en su Ni como función
+"child".
+Fuente: Resumen - ISFP and ISTP - Se Parent (Extroverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#31] Ejemplo de "la caja": Ni se distrae hacia conceptos abstractos
+Ni se distrae de la caja en sí para pensar en conceptos abstractos que la
+caja le evoca.
+Fuente: Resumen - MBTI Break Down - S vs N - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#32] Ni auxiliar en ENFJ: predecir hacia dónde va un grupo o persona
+Usan patrones abstractos para predecir hacia dónde va un grupo o una
+persona, viéndola no como es sino como "podría llegar a ser" — combinado
+con la Se terciaria (concreta, orientada al presente), de joven puede
+generar tensión entre vivir el momento y seguir la propia visión de
+largo plazo, con mayor vulnerabilidad a la presión de pares en la
+adolescencia. Con la edad, la Ni auxiliar termina imponiéndose y aporta
+capacidad real de planificación a futuro.
+Fuente: Resumen - The 16 Personality Types - ENFJ - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#33] Riesgo de proyección de la Ni auxiliar en ENFJ
+Proyectar en otros su propia visión de quién "podrían llegar a ser",
+generando presión no pedida.
+Fuente: Resumen - The 16 Personality Types - ENFJ - TypeCastHeroes.txt
+
+[#34] Ni auxiliar en ENTJ: visión de largo plazo casi obsesiva
+Visión de largo plazo casi obsesiva sobre un objetivo; muchos ENTJ se
+autodiagnostican como INTJ por la fuerza de esta visión sin notar que su
+motor real es la acción (Te), no la introspección.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+Ver también: Apuntes Te - TypeCastHeroes.txt
+
+[#35] Riesgo de looping Te-Se en ENTJ saltando la Ni auxiliar
+Riesgo de looping entre Te y su Se terciaria (ambas extravertidas),
+saltando la introspección de la Ni auxiliar, lo cual puede dejarlos sin
+saber bien qué valoran de fondo.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt; Apuntes Fi - TypeCastHeroes.txt
+
+[#36] Consejo de crecimiento ENTJ: no usar la Ni solo para metas de corto plazo
+No usar la Ni solo para metas de corto plazo; acercarse a la Fi de a
+poco, sin presión, sabiendo que es su punto más incómodo.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#37] Ni inferior en ESFP: el futuro como algo casi irreal
+Sienten el futuro como algo casi irreal o inimaginable, lo que puede
+leerse como incapacidad de planificar; con la edad desarrollan más esta
+función, aunque siempre puede sentirse incómoda — algunos compensan
+acercándose a astrología o tarot como forma de "aferrarse" a algo sobre
+el futuro.
+Fuente: Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+
+[#38] Ni inferior en ESTP: el futuro lejano se siente irreal
+El futuro lejano se siente irreal (les cuesta imaginar tres semanas por
+delante); exigirles un compromiso a largo plazo bajo presión genera
+estrés real, no capricho — con el tiempo y práctica pueden mejorar en
+esto.
+Fuente: Resumen - The 16 Personality Types - ESTP - TypeCastHeroes.txt
+
+[#39] Ni hero en INFJ: necesita un "problema" en el que trabajar
+Patrones abstractos que necesitan un "problema" en el que trabajar
+constantemente — sin uno, la propia Ni puede "atacar" generando ansiedad
+(rumiar sobre relaciones o el sentido de acciones cotidianas sin
+necesidad real).
+Fuente: Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+
+[#40] Ni hero en INFJ: no hace falta una "visión para salvar al mundo"
+Aclaran que no hace falta tener una "visión para salvar al mundo" para
+ser INFJ: puede ser una visión doméstica o profesional, igual de válida.
+Fuente: Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+
+[#41] Desmontan el mito de Ni como "leer mentes" o "predecir el futuro"
+Es reconocimiento de patrones acumulado, con margen real de error.
+Fuente: Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+
+[#42] Consejo de crecimiento INFJ: perseguir una visión propia
+Encontrar y perseguir una visión propia, por pequeña que sea, o el vacío
+de propósito puede sentirse como depresión.
+Fuente: Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+
+[#43] Ni hero en INTJ: puede "desconectarse" de la conversación social
+Pueden "desconectarse" de una conversación social mientras su mente sigue
+trabajando en otra cosa (ajedrez mental, un problema técnico). Sin un
+objetivo o visión activa, el propio Ni puede volverse autocrítico y
+generar ansiedad.
+Fuente: Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+
+[#44] Riesgo de looping Ni-Te en INTJ (saltando la Fi terciaria)
+Actuar de forma eficiente sin preguntarse qué les importa de fondo,
+generando una sensación de vacío o "disonancia cognitiva" cuando la Fi
+finalmente reclama atención — algo que en varones puede posponerse hasta
+los 30-40 años por presión social a no mostrar emoción.
+Fuente: Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#45] Consejo de cierre INTJ: no hace falta un propósito grandioso
+No hace falta un propósito grandioso — empezar hoy con algo pequeño (un
+proyecto personal, un libro pendiente) alcanza como punto de partida.
+Fuente: Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+
+[#46] Si hero en ISTJ puede parecer "intuición" (comparación con Ni)
+El archivo de experiencia propia tan extenso de un ISTJ puede, con la
+edad, parecer casi "intuición" al permitirles anticipar patrones —
+aclaran que a diferencia de Ni, un ISTJ siempre puede explicar el paso a
+paso detrás de esa lectura.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#47] Riesgo de looping Ti-Ni en ISTP (saltando la Se auxiliar)
+Parecer "intuitivos" por sus lecturas certeras de una situación, aunque
+el mecanismo real sea distinto al de un Ni dominante.
+Fuente: Resumen - The 16 Personality Types - ISTP - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#48] Combinación Ti+Se+Ni en ISTP: metas realistas con pasos concretos
+La combinación Ti+Se+Ni les permite fijarse metas realistas y
+alcanzarlas con pasos concretos — se resisten a la idea de que solo
+sirvan para oficios manuales.
+Fuente: Resumen - The 16 Personality Types - ISTP - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#49] Consejo de crecimiento ISFP: combinar Ni, Se y Te para un camino práctico
+Sus sueños no tienen por qué ser poco realistas — combinar Ni (visión),
+Se (anclaje concreto) y Te (organización) permite encontrar un camino
+práctico hacia ellos.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#50] Riesgo de looping Fi-Ni en ISFP (saltando la Se auxiliar)
+Buscar significados profundos de forma obsesiva, generando ansiedad — un
+patrón que puede confundirlos (y confundir a un test) con un tipo
+intuitivo dominante.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#51] Definición general de Ni: patrones abstractos construidos lentamente
+Al contrario de la fama de ser "rápida" o mágica; el propio proceso de
+llegar a una conclusión no siempre puede explicarse paso a paso, lo cual
+alimenta el mito de "leer el futuro" cuando en realidad es reconocimiento
+de patrones acumulado con margen real de error.
+Fuente: Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+
+[#52] Ni auxiliar (ENTJ, ENFJ): proyectar sistemas o cuidado hacia el futuro
+Al ser extravertidos y orientados a la acción (Te o Fe dominante), usan
+su Ni para proyectar sus sistemas o su cuidado de la gente hacia el
+futuro; el riesgo es sentirse con una identidad poco definida, ya que
+sus tres primeras funciones apuntan "hacia afuera" o hacia lo abstracto,
+dejando poco espacio para autoconocerse hasta más grandes.
+Fuente: Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+
+[#53] Ni hero (INTJ, INFJ): mistipeo mutuo y aislamiento por rareza estadística
+Dominan tanto su mundo interno que pueden mistiparse entre sí con
+facilidad y sentirse muy aislados por lo poco común de su combinación
+(juntos representarían menos del 3% de la población); necesitan tiempo
+real antes de compartir una idea ya "cocinada", y comunicar mal esa
+necesidad de espacio puede dañar vínculos si no se explicita.
+Fuente: Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+
+[#54] Desmontan estereotipo "robótico" de INTJ: sentirían más que un INFJ
+Según su experiencia, un INTJ de hecho sentiría más, no menos, que un
+INFJ, porque este último no siempre se da permiso de procesar sus
+propias emociones.
+Fuente: Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+
+[#55] Consejo de crecimiento sobre Ni: no jactarse de "predecir el futuro"
+No jactarse de predecir el futuro (no es magia), aceptar que la propia
+identidad tarda en consolidarse por lo abstracta que es esta función, y
+comunicar explícitamente la necesidad de espacio en vez de simplemente
+desaparecer sin explicación.
+Fuente: Resumen - The Cognitive Functions - Introverted Intuition (INFJ, INTJ, ENTJ, ENFJ) - TypeCastHeroes.txt
+
+[#56] Se auxiliar y su síntesis con Ni terciaria genera mistipeo (comparación con Se)
+La sobrecarga sensorial de la Se auxiliar en ISTP/ISFP, sumada a la
+síntesis rápida de datos concretos con su Ni terciaria, se parece desde
+afuera a una intuición dominante, generando mistipeo frecuente como
+INFJ/INTJ.
+Fuente: Resumen - The Cognitive Functions - Extroverted Sensing (ESTP, ESFP, ISTP, ISFP) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#57] Consejo de crecimiento: fortalecer la Ni sin reprimir la Se (comparación con Se)
+Fortalecer la Ni (para foco y balance) sin por eso reprimir la Se, que
+sigue siendo un aporte real e insustituible.
+Fuente: Resumen - The Cognitive Functions - Extroverted Sensing (ESTP, ESFP, ISTP, ISFP) - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt
+
+[#58] Si hero aprende de sus errores más fácil que un usuario de Ni (comparación con Si)
+La ventaja de la Si hero es una capacidad real de aprender de errores
+propios — algo que, dicen con humor autocrítico, a un usuario de Ni le
+cuesta mucho más.
+Fuente: Resumen - The Cognitive Functions - Introverted Sensing (ISTJ, ISFJ, ESTJ, ESFJ) - TypeCastHeroes.txt
+Ver también: Apuntes Si - TypeCastHeroes.txt
+
+[#59] Comparación Ni/Ne: marco fijo vs. sin marco
+Ambas son funciones de patrones abstractos que pueden parecer
+"introvertidas" desde afuera porque no interactúan mucho con el entorno
+inmediato. La diferencia clave: Ni construye, a lo largo del tiempo, un
+marco fijo y coherente de conceptos propios contra el cual filtra todo
+lo que percibe (si algo no encaja, se descarta); Ne no tiene ese marco —
+solo juega con conexiones e ideas sin necesidad de integrarlas a un
+sistema, y las suelta con facilidad. Advierten que Ni no es "más rápida"
+ni mágica, y que Ne no es "sensing plus" ni superior a Se.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#60] Comparación Ni/Ne: investigar un tema
+Ni ya tiene un marco y filtra la información nueva para ver si encaja
+(ejemplo: alguien con marco vegano relacionando hasta qué auto comprar
+con esa identidad); Ne consume información amplia y superficial,
+saltando de tema en tema sin comprometerse, y puede tener "50 pestañas
+abiertas" por miedo a perder información sin filtrar del todo.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#61] Comparación Ni/Ne: una idea nueva en el trabajo y malas noticias
+Ante una idea nueva, Ne la acepta con entusiasmo inmediato sin juicio
+previo; Ni la filtra primero por su marco existente antes de aceptarla.
+Ante malas noticias, Ni necesita días para procesarlas porque su función
+solo opera bien con calma externa; Ne las acepta de inmediato pero puede
+generar ansiedad saltando a posibilidades catastróficas antes de
+filtrarlas por otra función.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#62] Comparación Ni/Ne: necesitarse mutuamente
+Ambas presentadoras (una Ni, otra Ne, y "sombras" mutuas) reconocen
+necesitarse: una empuja a poner ideas en el mundo, la otra sostiene el
+enfoque necesario para llevarlas a cabo con profundidad — el propio
+proyecto del canal no existiría sin esa combinación.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#63] Comparación Ni/Ne: consejo de cierre
+Buscar en la propia vida a alguien del tipo opuesto y aprender a tolerar
+su ritmo (paciencia con Ni; menos juicio hacia la exploración de Ne), y
+revisar los ejes Se/Si de cada una si aún cuesta distinguirlas en uno
+mismo.
+Fuente: Resumen - The Definitive Video - Ni vs. Ne (Introverted Intuition vs. Extroverted Intuition) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Ne - TypeCastHeroes.txt
+
+[#64] Comparación Ni/Si: "álbum de fotos" vs. "libro de significados"
+Metáfora propia del canal: Si construye, con el tiempo, un "álbum de
+fotos" de impresiones concretas de experiencias repetidas (qué es
+"educación", qué es "matrimonio", en imágenes); Ni construye un "libro
+de significados" abstractos sobre esas mismas experiencias (qué
+representa la educación, qué representa el matrimonio). Ambas pueden
+parecer cerradas de mente porque cuestionarlas exige remover una
+estructura construida durante mucho tiempo — no es que se nieguen a
+razonar, es que se les pide abandonar gran parte de su propio archivo
+interno.
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#65] Comparación Ni/Si: qué desestabiliza a cada una ante un cambio
+Ante un cambio (ej. educación pasando a lo digital): Si se desestabiliza
+porque las nuevas experiencias no calzan con sus imágenes archivadas de
+"cómo se ve" algo; Ni se desestabiliza cuando cambia el significado que
+algo tenía para su propia identidad (dejar de ser "quien cuida a los
+hijos", por ejemplo), no por el cambio de forma en sí.
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#66] Comparación Ni/Si: ambas se alejan un paso de la realidad
+Si ve su propia impresión acumulada de un árbol, no el árbol; Ni ve el
+significado que le asigna, no el árbol — aunque rara vez lo perciben así
+de sí mismas.
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#67] Comparación Ni/Si: aprendizaje y arte
+Si necesita conectar lo nuevo a bloques ya construidos (aprendizaje
+secuencial); Ni necesita encontrarle sentido o propósito de fondo, sin
+lo cual pierde interés genuino. En el arte, Si vuelca impresiones
+concretas de experiencias vividas; Ni vuelca significados abstractos que
+espera que el espectador también perciba.
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#68] Comparación Ni/Si: crítica al estigma de Si "aburrida" o "cerrada"
+Rechazan con fuerza el estigma de que Si sea "aburrida" o "cerrada" —
+insisten en que muchos Si son igual de abiertos o viajeros que un Ne,
+solo que basado en experiencia propia, no en posibilidad—, y aclaran que
+ni Ni ni Si son inherentemente liberales o conservadoras en política.
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#69] Comparación Ni/Si: consejo de cierre, dejar de pelearlas entre sí
+Dejar de pelear estas dos funciones entre sí, ya que ambas aportan
+estabilidad genuina —distinta pero igual de valiosa— frente al riesgo de
+excesiva especulación sin base (Ne/Ni) o excesiva rigidez sin apertura
+(Se/Si).
+Fuente: Resumen - The Definitive Video - Ni vs Si (Introverted Intuition vs Introverted Sensing) - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt

@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Los Tipos Psicológicos de Jung — Edición comentada</title>
+<style>
+  @page {
+    size: A4;
+    margin: 2.4cm 2.2cm 2.6cm 2.2cm;
+    @bottom-center {
+      content: counter(page);
+      font-family: "Georgia", serif;
+      font-size: 9pt;
+      color: #666;
+    }
+  }
+  @page cover {
+    margin: 0;
+    @bottom-center { content: ""; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 11pt;
+    line-height: 1.55;
+    color: #1c1c1c;
+  }
+  h1, h2, h3, h4 { font-family: "Helvetica Neue", Arial, sans-serif; color: #1a1a2e; }
+
+  /* ---------- Portada ---------- */
+  .cover {
+    page: cover;
+    page-break-after: always;
+    height: 297mm;
+    width: 210mm;
+    background: linear-gradient(160deg, #1a1a2e 0%, #23234a 55%, #3a3a6b 100%);
+    color: #f2f0e6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 3cm;
+  }
+  .cover .kicker {
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-size: 10pt;
+    font-family: Arial, sans-serif;
+    color: #b8a9d9;
+    margin-bottom: 1.2cm;
+  }
+  .cover h1 {
+    font-family: "Georgia", serif;
+    color: #f2f0e6;
+    font-size: 32pt;
+    font-weight: normal;
+    line-height: 1.25;
+    margin: 0 0 0.6cm 0;
+  }
+  .cover .subtitle {
+    font-size: 13pt;
+    font-style: italic;
+    color: #d8d0ea;
+    margin-bottom: 2.5cm;
+  }
+  .cover .symbol {
+    font-size: 40pt;
+    color: #8a7ab8;
+    margin-bottom: 1.5cm;
+  }
+  .cover .footer-note {
+    position: absolute;
+    bottom: 1.8cm;
+    font-size: 9pt;
+    color: #9088ad;
+    font-family: Arial, sans-serif;
+  }
+
+  /* ---------- Portadillas de Parte ---------- */
+  .part-divider {
+    page-break-before: always;
+    page-break-after: always;
+    height: 250mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+  }
+  .part-divider .part-eyebrow {
+    font-family: Arial, sans-serif;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-size: 10pt;
+    color: #8a7ab8;
+    margin-bottom: 0.4cm;
+  }
+  .part-divider h1 {
+    font-size: 26pt;
+    margin: 0 0 0.5cm 0;
+    color: #1a1a2e;
+  }
+  .part-divider .part-desc {
+    font-size: 11pt;
+    font-style: italic;
+    color: #555;
+    max-width: 12cm;
+  }
+
+  h1.chapter-title {
+    page-break-before: always;
+    font-size: 20pt;
+    border-bottom: 2px solid #1a1a2e;
+    padding-bottom: 0.2cm;
+    margin-top: 0;
+  }
+  h2.section-title {
+    font-size: 15pt;
+    color: #3a3a6b;
+    margin-top: 1.2cm;
+    border-left: 4px solid #8a7ab8;
+    padding-left: 0.3cm;
+  }
+  h3.sub-title {
+    font-size: 12.5pt;
+    color: #1a1a2e;
+    margin-top: 0.9cm;
+  }
+
+  /* ---------- Bloques de definiciones ---------- */
+  .glossary-term {
+    margin-bottom: 0.55cm;
+    padding-left: 0.2cm;
+    border-left: 3px solid #b8a9d9;
+    padding-left: 0.4cm;
+  }
+  .glossary-term dt {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 11.5pt;
+    color: #1a1a2e;
+  }
+  .glossary-term dt .sigla {
+    font-weight: normal;
+    font-style: italic;
+    color: #8a7ab8;
+    font-size: 10pt;
+  }
+  .glossary-term dd {
+    margin: 0.15cm 0 0 0;
+    color: #2a2a2a;
+  }
+
+  /* ---------- Texto original (citas) ---------- */
+  .original-quote {
+    font-size: 10pt;
+    font-style: italic;
+    color: #4a4a4a;
+    background: #f7f5f0;
+    border-left: 3px solid #ccc;
+    padding: 0.35cm 0.5cm;
+    margin: 0.4cm 0 0.5cm 0;
+  }
+  .original-quote .cite {
+    display: block;
+    font-style: normal;
+    font-family: Arial, sans-serif;
+    font-size: 8.5pt;
+    color: #999;
+    margin-top: 0.2cm;
+    text-align: right;
+  }
+
+  /* ---------- Descripción accesible ---------- */
+  .accessible {
+    margin: 0.3cm 0 0.6cm 0;
+  }
+  .accessible p { margin: 0 0 0.4cm 0; text-align: justify; }
+
+  /* ---------- Interpretación ---------- */
+  .interpretation {
+    page-break-before: always;
+    background: #f4f1fa;
+    border: 1px solid #d9d2ec;
+    border-radius: 4px;
+    padding: 0.8cm 1cm;
+    margin-top: 0.6cm;
+  }
+  .interpretation-label {
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-size: 9pt;
+    color: #8a7ab8;
+    margin-bottom: 0.1cm;
+  }
+  .interpretation h2.section-title {
+    margin-top: 0;
+    border-left: 4px solid #6a5aa8;
+  }
+  .interpretation h4 {
+    font-size: 11pt;
+    color: #4a3a8a;
+    margin: 0.7cm 0 0.15cm 0;
+    font-family: Arial, sans-serif;
+  }
+  .interpretation p { text-align: justify; margin: 0 0 0.35cm 0; }
+  .interpretation ul, .interpretation ol { margin: 0.1cm 0 0.4cm 0; padding-left: 0.6cm; }
+  .interpretation li { margin-bottom: 0.15cm; }
+  .disclaimer {
+    font-size: 8.5pt;
+    color: #777;
+    font-style: italic;
+    border-top: 1px dashed #ccc;
+    margin-top: 0.6cm;
+    padding-top: 0.25cm;
+  }
+
+  .toc { page-break-after: always; }
+  .toc h1 { border-bottom: 2px solid #1a1a2e; }
+  .toc ul { list-style: none; padding-left: 0; }
+  .toc li { margin-bottom: 0.25cm; font-family: Arial, sans-serif; font-size: 10.5pt; }
+  .toc li.toc-part { font-weight: bold; margin-top: 0.4cm; color: #1a1a2e; }
+  .toc li.toc-sub { padding-left: 0.6cm; color: #444; }
+
+  .note-box {
+    background: #fbf8ee;
+    border: 1px solid #e6dcb8;
+    padding: 0.5cm 0.7cm;
+    margin: 0.4cm 0;
+    font-size: 10pt;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== PORTADA ===================== -->
+<div class="cover">
+  <div class="symbol">&#9791;</div>
+  <div class="kicker">Edición comentada</div>
+  <h1>Descripción General<br>de los Tipos</h1>
+  <div class="subtitle">Extraversión, introversión y las ocho funciones psicológicas<br>según C.&nbsp;G.&nbsp;Jung — con descripciones accesibles<br>e interpretaciones al final de cada parte</div>
+  <div class="footer-note">Basado en el capítulo "Descripción General de los Tipos" de<br><em>Tipos Psicológicos</em> (C. G. Jung) &middot; Compilación y comentarios: 2026</div>
+</div>
+
+<!-- ===================== NOTA PRELIMINAR ===================== -->
+<h1 class="chapter-title">Nota preliminar</h1>
+<p>Este libro toma como base el capítulo <em>"Descripción General de los Tipos"</em>,
+perteneciente a <em>Tipos Psicológicos</em> (1921) de Carl Gustav Jung — el texto donde
+introduce y desarrolla en detalle su distinción entre extraversión e introversión, y las
+ocho combinaciones posibles con las cuatro funciones psicológicas: pensamiento, sentimiento,
+sensación e intuición.</p>
+
+<p>Para cada parte del libro encontrarás tres tipos de contenido, claramente diferenciados
+por su formato:</p>
+
+<div class="note-box">
+<strong>Definiciones</strong> — los conceptos clave tal como Jung los usa en el texto
+(extraversión, introversión, función, actitud, inconsciente, arquetipo, etc.), explicados
+de forma breve y precisa antes de entrar en cada sección.<br><br>
+<strong>Descripción accesible</strong> — una reformulación en lenguaje cotidiano de lo que
+dice Jung en esa parte, siguiendo de cerca el material original (sin inventar ni añadir
+contenido que el texto no sostenga).<br><br>
+<strong>Interpretación</strong> — al final de cada Parte, una sección visualmente distinta
+(fondo lila) donde yo interpreto lo leído: vigencia actual, mecanismos psicológicos de fondo,
+señales de alarma, preguntas de autoconocimiento, límites del modelo y su relación con el
+resto del libro. Esta sección sigue una pauta explícita, guardada aparte en el archivo
+<em>"Pauta de interpretación.txt"</em>, que puedes editar cuando quieras para pedirme que
+ajuste el enfoque en una futura versión.
+</div>
+
+<p>El texto íntegro reflowed que sirvió de fuente está guardado en esta misma carpeta como
+<em>"Jung - Descripcion general de los tipos (texto original).txt"</em>, junto al PDF
+original que me entregaste.</p>
+
+<p class="disclaimer">Las interpretaciones son una lectura personal guiada por el material
+original; no son parte del texto de Jung ni pretenden ser la única lectura válida.</p>
+
+<!-- ===================== TABLA DE CONTENIDOS ===================== -->
+<div class="toc">
+<h1 class="chapter-title">Índice</h1>
+<ul>
+  <li class="toc-part">Glosario de definiciones fundamentales</li>
+
+  <li class="toc-part">Parte 0 — Introducción general a los tipos</li>
+  <li class="toc-sub">Descripción accesible</li>
+  <li class="toc-sub">Interpretación</li>
+
+  <li class="toc-part">Parte 1 — El tipo extravertido</li>
+  <li class="toc-sub">La actitud general de la consciencia</li>
+  <li class="toc-sub">La actitud del inconsciente</li>
+  <li class="toc-sub">Pensamiento extravertido (Te)</li>
+  <li class="toc-sub">Sentimiento extravertido (Fe)</li>
+  <li class="toc-sub">Resumen: los tipos racionales extravertidos</li>
+  <li class="toc-sub">Sensación extravertida (Se)</li>
+  <li class="toc-sub">Intuición extravertida (Ne)</li>
+  <li class="toc-sub">Resumen: los tipos irracionales extravertidos</li>
+  <li class="toc-sub">Interpretación de la Parte 1</li>
+
+  <li class="toc-part">Parte 2 — El tipo introvertido</li>
+  <li class="toc-sub">La actitud general de la consciencia</li>
+  <li class="toc-sub">La actitud del inconsciente</li>
+  <li class="toc-sub">Pensamiento introvertido (Ti)</li>
+  <li class="toc-sub">Sentimiento introvertido (Fi)</li>
+  <li class="toc-sub">Resumen: los tipos racionales introvertidos</li>
+  <li class="toc-sub">Sensación introvertida (Si)</li>
+  <li class="toc-sub">Intuición introvertida (Ni)</li>
+  <li class="toc-sub">Resumen: los tipos irracionales introvertidos</li>
+  <li class="toc-sub">Interpretación de la Parte 2</li>
+
+  <li class="toc-part">Parte 3 — Las funciones principal y auxiliar</li>
+  <li class="toc-sub">Descripción accesible</li>
+  <li class="toc-sub">Interpretación de la Parte 3</li>
+
+  <li class="toc-part">Cierre — Lectura de conjunto</li>
+</ul>
+</div>
+
+<!-- ===================== GLOSARIO ===================== -->
+<h1 class="chapter-title">Glosario de definiciones fundamentales</h1>
+<p>Estas definiciones están construidas a partir del uso que Jung hace de cada término
+<em>dentro de este mismo capítulo</em> (no son una traducción del capítulo de
+"Definiciones" que cierra <em>Tipos Psicológicos</em>, que no forma parte del texto que
+me entregaste). Sirven como referencia rápida antes de leer cada parte.</p>
+
+<dl>
+  <div class="glossary-term">
+    <dt>Libido</dt>
+    <dd>Para Jung, no es únicamente energía sexual (como en Freud), sino la energía
+    psíquica general: la "cantidad" de interés o atención vital que una persona invierte
+    en algo. Puede dirigirse hacia el objeto (extraversión) o retirarse hacia el sujeto
+    (introversión).</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Actitud</dt>
+    <dd>La orientación habitual de la libido: hacia dónde tiende a moverse el interés de
+    una persona por defecto. Jung distingue dos actitudes básicas —extraversión e
+    introversión— que son "tipos de actitud", en contraste con los "tipos de función".</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Extraversión / Extravertido</dt>
+    <dd>Actitud en la que las decisiones y la conducta están determinadas
+    principalmente por condiciones objetivas (el objeto, el mundo exterior, las
+    demandas del entorno) y no por visiones subjetivas. El objeto "gana" siempre al
+    final sobre la vida interior.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Introversión / Introvertido</dt>
+    <dd>Actitud en la que el factor decisivo es subjetivo: la persona interpone su
+    propia disposición interna entre la percepción del objeto y su reacción. No niega
+    el mundo exterior, pero no le concede la última palabra.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Función psicológica</dt>
+    <dd>Una de las cuatro formas básicas en que la psique procesa la experiencia:
+    <strong>pensamiento</strong> (juzgar por lógica), <strong>sentimiento</strong>
+    (juzgar por valor), <strong>sensación</strong> (percibir por los sentidos, lo
+    concreto) e <strong>intuición</strong> (percibir posibilidades y relaciones no
+    evidentes). "Tipo de función" es la clasificación que resulta de cuál de estas
+    cuatro domina en una persona, cruzada con su actitud (extra/introvertida).</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Función racional / irracional</dt>
+    <dd>Pensamiento y sentimiento son <strong>racionales</strong> porque implican
+    juicio (evaluar, decidir, comparar según una norma). Sensación e intuición son
+    <strong>irracionales</strong> porque son formas de percepción pura: registran lo que
+    ocurre sin evaluarlo. "Irracional" aquí no significa "ilógico", sino "anterior al
+    juicio".</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Función superior / función inferior</dt>
+    <dd>La función superior (o "más diferenciada") es la que una persona usa de forma
+    consciente, voluntaria y desarrollada — es el eje de su personalidad consciente. La
+    función inferior es su opuesta directa (pensamiento↔sentimiento,
+    sensación↔intuición): permanece poco desarrollada, en buena parte inconsciente, y
+    se manifiesta de forma infantil, impulsiva o "fuera de control" —lo que a uno
+    simplemente le "sucede" en vez de algo que uno hace.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Función auxiliar</dt>
+    <dd>Una segunda función, de naturaleza distinta pero no opuesta a la función
+    superior (p. ej. intuición o sensación junto a pensamiento), que la asiste sin
+    competir con ella. Jung la introduce en la última sección del capítulo como matiz
+    necesario: nadie funciona con una sola función "pura".</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Factor subjetivo / factor objetivo</dt>
+    <dd>El factor objetivo es lo que el objeto (persona, cosa, hecho externo) aporta por
+    sí mismo. El factor subjetivo es lo que el propio sujeto —su disposición,
+    su historia, su estructura psíquica— aporta a esa misma percepción. Ninguna
+    percepción humana es enteramente objetiva: ambos factores participan siempre; los
+    tipos se diferencian por a cuál de los dos le dan la última palabra.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Consciencia / Inconsciente</dt>
+    <dd>La consciencia es todo aquello de lo que la persona se da cuenta y controla
+    voluntariamente. El inconsciente, en el modelo de Jung, no es un simple depósito de
+    material reprimido: tiene su propia "actitud", que actúa de forma
+    <strong>compensatoria</strong> —contrapesa lo unilateral de la actitud consciente—.
+    Cuanto más extremo es el tipo consciente, más arcaico, primitivo e infantil es el
+    contenido que se acumula en su inconsciente.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Compensación</dt>
+    <dd>El mecanismo por el cual el inconsciente equilibra lo que la consciencia deja de
+    lado. Un extravertido extremo desarrolla, sin saberlo, un inconsciente marcadamente
+    introvertido, infantil y egocéntrico; un introvertido extremo desarrolla un
+    inconsciente extravertido primitivo, ligado de forma casi mágica a los objetos.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Ego / Sí-mismo <span class="sigla">(Selbst)</span></dt>
+    <dd>El ego es el centro de la consciencia: el "yo" que uno reconoce como propio. El
+    sí-mismo es una totalidad mucho más amplia que incluye también el inconsciente. Jung
+    advierte que confundir el ego con el sí-mismo —creerse el centro absoluto de la
+    propia psique— es un error característico (y peligroso) del introvertido cuando su
+    actitud se exagera.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Inconsciente colectivo</dt>
+    <dd>La capa del inconsciente que no es personal ni fruto de la experiencia
+    individual, sino heredada: el sedimento psíquico común a toda la humanidad,
+    acumulado a lo largo de su historia como especie.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Arquetipo / Imagen primordial</dt>
+    <dd>Un patrón universal e innato de comprensión psíquica —una "forma" heredada que
+    organiza la experiencia— que reside en el inconsciente colectivo. No es un contenido
+    concreto sino un molde que se llena de contenido según la época y la persona.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Rapport</dt>
+    <dd>Sentimiento de acuerdo o de conexión psíquica entre dos personas, aun
+    reconociendo sus diferencias. Jung lo usa para explicar por qué tipos racionales e
+    irracionales tienden a malinterpretarse mutuamente.</dd>
+  </div>
+
+  <div class="glossary-term">
+    <dt>Notación Te / Fe / Se / Ne / Ti / Fi / Si / Ni</dt>
+    <dd>Abreviaturas —ya presentes en el índice del propio capítulo— para las ocho
+    combinaciones posibles de actitud y función: la letra indica la función
+    (Thinking/Pensamiento, Feeling/Sentimiento, Sensation/Sensación, iNtuition/Intuición)
+    y el superíndice minúsculo la actitud (extravertida o introvertida). Es la misma
+    lógica de notación que más tarde popularizarían los tests derivados del MBTI, aunque
+    Jung no pensaba en "tests" sino en tipos clínicos observados en consulta.</dd>
+  </div>
+</dl>
+
+<!-- ===================== PARTE 0 ===================== -->
+<div class="part-divider">
+  <div class="part-eyebrow">Parte 0</div>
+  <h1>Introducción general a los tipos</h1>
+  <div class="part-desc">Por qué existen dos actitudes básicas, y por qué Jung cree que
+  su origen no es una elección consciente sino algo cercano a lo biológico.</div>
+</div>
+
+<h1 class="chapter-title">Parte 0 — Introducción general a los tipos</h1>
+
+<h2 class="section-title">Descripción accesible</h2>
+<div class="accessible">
+<p>Jung abre el capítulo anunciando el plan de todo lo que sigue: primero describirá los
+dos "tipos de actitud" —introvertido y extravertido—, y después los "tipos de función",
+que surgen quando una de las cuatro funciones psicológicas (pensamiento, sentimiento,
+sensación, intuición) se vuelve dominante dentro de cada actitud.</p>
+
+<p>La diferencia entre ambas actitudes es, para Jung, de una nitidez casi física: el
+introvertido tiende constantemente a retirar su interés (su "libido") del objeto, como si
+temiera que el objeto ganara poder sobre él; el extravertido, al contrario, no deja nunca
+de afirmar la importancia del objeto, y su vida entera gira en relación con él. Cualquiera
+reconoce este contraste en la calle: personas reservadas, difíciles de descifrar, frente a
+personas abiertas, sociables, que se relacionan con todo el mundo de una forma u otra.</p>
+
+<p>Lo llamativo, dice Jung, es que esta diferencia no depende de la clase social, la
+educación, el sexo ni el entorno familiar. Aparece igual entre campesinos que entre las
+personas más cultas, igual entre mujeres que entre hombres, y —el dato que más le
+convence— aparece ya en la primera infancia: dos hijos de la misma madre, criados en la
+misma casa, pueden mostrar actitudes opuestas desde muy temprano, sin que haya cambiado en
+nada la actitud materna. Para Jung esto descarta que sea un asunto de elección consciente
+o de puro aprendizaje: tiene que tratarse de algo instintivo, con una base biológica.</p>
+
+<p>Ahí propone una analogía tomada de la biología: en la naturaleza hay dos estrategias
+para asegurar la supervivencia de una especie. Una consiste en una altísima tasa de
+fertilidad con poca defensa individual y vida corta (expandirse, multiplicarse); la otra,
+en dotar a cada individuo de fuertes medios de autopreservación, a costa de una fertilidad
+baja (protegerse, conservar). Jung sugiere que el extravertido replica psicológicamente el
+primer modo —se expande, se multiplica en relaciones, "prolífico"— y el introvertido el
+segundo —se retrae, se protege, conserva su energía, "devorador" en el sentido de que
+concentra en sí mismo lo que consume—. Ninguna de las dos estrategias es superior: ambas
+funcionan, cada una a su manera.</p>
+
+<p>Con todo, Jung matiza: esto vale para el desarrollo normal. Si la actitud de la madre (o
+del entorno) es extrema, puede forzar en el niño una actitud que no es la suya —lo que
+llama una "falsificación de tipo"—, violentando su disposición natural. Cuando esto ocurre,
+el individuo suele volverse neurótico más adelante, y solo puede curarse recuperando la
+actitud que le es propia. Cierra la introducción con una observación clínica: invertir el
+propio tipo —actuar sistemáticamente contra la propia naturaleza— tiende a ser
+extremadamente dañino para el organismo, y suele producir un agotamiento agudo.</p>
+</div>
+
+<div class="interpretation">
+<div class="interpretation-label">Interpretación</div>
+<h2 class="section-title">Lo que esta introducción deja planteado</h2>
+
+<h4>1. Idea central</h4>
+<p>Jung no está describiendo un rasgo de personalidad más entre muchos: está afirmando que
+la dirección del interés psíquico —hacia el objeto o hacia el sujeto— es una polaridad tan
+básica que aparece antes de que exista educación, cultura o decisión consciente que la
+explique. Por eso empieza el libro entero por aquí: todo lo que sigue son variaciones sobre
+este eje.</p>
+
+<h4>2. Vigencia hoy</h4>
+<p>Cien años después, esta distinción sigue siendo la columna vertebral de casi todos los
+tests de personalidad populares —del MBTI a los cuestionarios de "16 personalidades" que
+circulan en redes sociales— y también de un rasgo tomado en serio por la psicología
+académica actual: la extraversión, uno de los cinco factores del modelo Big Five. Se
+reconoce en cosas muy concretas: quién llega agotado y quién llega cargado de energía
+después de una fiesta; quién rinde mejor en oficina abierta y quién necesita una puerta que
+cierre; el padre que insiste en que su hijo callado "socialice más" sin preguntarse si ese
+niño simplemente procesa el mundo de otra manera.</p>
+
+<h4>3. El mecanismo psicológico de fondo</h4>
+<p>La pieza más interesante de esta introducción no es la etiqueta ("soy introvertido/a")
+sino el concepto de <strong>falsificación de tipo</strong>: la idea de que una presión
+externa sostenida puede empujar a una persona a vivir en el modo contrario al suyo, y que
+eso —no la introversión ni la extraversión en sí— es lo que genera sufrimiento psíquico más
+adelante. El problema nunca es el tipo; es la incongruencia entre el tipo real y el que la
+persona se ve forzada a representar.</p>
+
+<h4>4. Riesgos y señales de alarma</h4>
+<p>Jung lo dice sin rodeos: "revertir" el propio tipo de forma sostenida suele traducirse en
+agotamiento agudo. Hoy tenemos una palabra muy cercana a eso: burnout, y también el
+concepto de <em>masking</em> (enmascaramiento) que se usa en contextos de neurodivergencia
+para describir el costo de actuar permanentemente un rol social que no corresponde a la
+disposición real de alguien. La señal de alarma no es "sentir que cuesta socializar" ni
+"sentir que cuesta estar solo": es el desgaste crónico de sostener, año tras año, una
+actitud que no es la propia porque el entorno (familia, trabajo, pareja) la exige.</p>
+
+<h4>5. Preguntas para el autoconocimiento</h4>
+<ul>
+<li>¿De qué actividades salgo con más energía de la que tenía al empezar, y de cuáles salgo
+vaciado, aunque me hayan "ido bien"?</li>
+<li>¿Hay alguna versión de mí que sostengo principalmente porque se espera de mí, más que
+porque me sea natural?</li>
+<li>Si pienso en mi infancia: ¿mi familia celebraba o corregía mi forma natural de
+relacionarme con la gente y con las cosas?</li>
+<li>¿El agotamiento que siento en ciertos contextos es proporcional a la exigencia real, o
+parece desproporcionado —como si estuviera nadando contracorriente de algo más profundo?</li>
+</ul>
+
+<h4>6. Mirada crítica / límites del modelo</h4>
+<p>La analogía biológica de Jung —extravertido como estrategia "prolífica", introvertido
+como estrategia "devoradora", calcada de la ecología de poblaciones— es más una imagen
+sugerente que una hipótesis verificable, y la ciencia contemporánea no la sostiene en esos
+términos. Lo que sí sostiene la investigación en personalidad es que la extraversión tiene
+un componente genético apreciable (estudios de gemelos ubican su heredabilidad en torno al
+40-60%) y correlatos neurobiológicos identificables (por ejemplo, diferencias en la
+sensibilidad del sistema de recompensa dopaminérgico). Pero un matiz importante: la
+evidencia actual describe la extraversión-introversión como un <strong>espectro
+continuo</strong>, con la mayoría de las personas ubicadas en algún punto intermedio
+("ambivertidos"), y no como dos categorías puras y opuestas. El propio Jung, hay que
+decirlo, ya lo advierte más adelante en el libro: los tipos puros son raros; son
+"retratos de familia" que exageran rasgos comunes para hacerlos visibles, no fotografías de
+individuos reales.</p>
+
+<h4>7. Hilo con el resto del libro</h4>
+<p>Todo lo que viene —pensamiento, sentimiento, sensación e intuición, cada uno en su
+versión extravertida e introvertida— es esta misma polaridad aplicada a una función
+psicológica distinta. Entender bien esta introducción es entender el eje sobre el que gira
+el resto del libro; sin ella, las ocho descripciones que siguen parecerían ocho tipos
+sueltos en vez de cuatro pares construidos sobre una misma tensión.</p>
+
+<p class="disclaimer">Interpretación elaborada según la pauta definida en "Pauta de
+interpretación.txt" — editable a pedido.</p>
+</div>
+
+<!-- ===================== PARTE 1 ===================== -->
+<div class="part-divider">
+  <div class="part-eyebrow">Parte 1</div>
+  <h1>El tipo extravertido</h1>
+  <div class="part-desc">Cómo se ve la consciencia, el inconsciente, y cada una de las
+  cuatro funciones psicológicas cuando el objeto manda.</div>
+</div>
+
+<h1 class="chapter-title">Parte 1 — El tipo extravertido</h1>
+
+<h2 class="section-title">La actitud general de la consciencia</h2>
+<div class="accessible">
+<p>El extravertido piensa, siente y actúa en función directa de las condiciones objetivas:
+lo que decide una acción no es una visión personal sino lo que el entorno pide. Jung lo
+compara con Epimeteo, el personaje de la mitología (y de la obra de Spitteler que cita
+reiteradamente) cuya vida interior queda subordinada a la necesidad externa. El
+extravertido sí tiene visiones subjetivas, pero pesan menos que las condiciones objetivas;
+por eso nunca espera encontrar "verdades absolutas" dentro de sí mismo —las únicas verdades
+que reconoce están afuera—.</p>
+
+<p>Esto tiene una consecuencia importante que Jung se toma el trabajo de aclarar: ajustarse
+bien al entorno no es lo mismo que estar adaptado a la vida en un sentido más amplio. Un
+extravertido puede encajar perfectamente en una situación objetiva que, vista desde más
+arriba, es anormal —y entonces se hundirá junto con ella cuando esa situación colapse—.
+La verdadera adaptación exige atender también leyes más universales que las simples
+condiciones del momento.</p>
+
+<p>El punto débil de este tipo, dice Jung, es precisamente el hecho más "obvio" de todos: su
+propio cuerpo. Al estar tan orientado hacia afuera, el cuerpo —que no es suficientemente
+"objetivo" para captar su atención— queda desatendido, y termina por manifestarse mediante
+síntomas físicos o nerviosos que fuerzan una restricción involuntaria. Jung da varios
+ejemplos clínicos —un cantante de éxito repentino que pierde la voz, un empresario que
+enferma justo cuando su negocio se dispara— que interpreta como intentos del cuerpo (y del
+inconsciente) de frenar una extraversión que se ha vuelto excesiva. Cierra identificando a
+la histeria como la neurosis característica de este tipo: relación exagerada con quienes lo
+rodean, necesidad de causar impresión, sugestionabilidad y, en los cuadros más marcados,
+fantasía patológicamente intensificada como compensación desde el inconsciente.</p>
+</div>
+
+<h2 class="section-title">La actitud del inconsciente</h2>
+<div class="accessible">
+<p>Aquí Jung introduce una idea que atraviesa todo el libro: el inconsciente no es un simple
+almacén pasivo, sino que tiene su propia "actitud", y esa actitud es <strong>compensatoria</strong>
+—hace de contrapeso a lo que la consciencia deja fuera—. Si la consciencia extravertida
+sacrifica el factor subjetivo por el objeto, el inconsciente concentrará ahí, en lo
+subjetivo, toda la libido que la vida consciente le ha negado.</p>
+
+<p>El resultado es que el inconsciente del extravertido tiene un carácter marcadamente
+egocéntrico, infantil y primitivo —justo lo opuesto de la fachada adaptada y generosa que
+esa misma persona muestra al mundo—. Cuanto más extrema es la extraversión consciente, más
+arcaico será ese trasfondo. Jung llega a decir que ahí puede encontrarse "en plena
+floración" el deseo incestuoso del que habla Freud —no como rasgo patológico automático,
+sino como ejemplo del tipo de contenido primitivo que la represión del factor subjetivo deja
+acumulándose—. Mientras la extraversión consciente no sea extrema, todo esto permanece
+oculto; pero si se exagera, el inconsciente sale a la luz en forma de síntomas, y puede
+terminar en catástrofe: objetiva (el ejemplo del impresor que arruina su negocio floreciente
+al canalizar hacia él una vieja pasión infantil por el dibujo) o subjetiva (colapso nervioso,
+adicción, en los casos extremos suicidio).</p>
+
+<p>El capítulo cierra esta sección con una precisión clave: nadie es 100% extravertido en
+todo momento. La función más diferenciada de una persona se emplea de manera extravertida,
+pero sus funciones menos desarrolladas quedan introvertidas y escapan en buena parte al
+control consciente —de ahí que a veces "se nos escape" un comentario hiriente o un gesto que
+no cuadra con la imagen que creemos proyectar—.</p>
+</div>
+
+<h2 class="section-title">Pensamiento extravertido &mdash; introducción</h2>
+<div class="accessible">
+<p>El pensamiento extravertido se orienta por datos objetivos: puede tratarse de hechos
+concretos o de ideas, pero en ambos casos su criterio de verdad viene de afuera —de la
+tradición, de lo generalmente aceptado, de lo observable—. Jung distingue con cuidado esto
+del pensamiento introvertido (que adelanta brevemente aquí y retoma en la Parte 2): lo que
+importa no es si el pensamiento trata sobre objetos concretos, sino en qué dirección fluye
+la conclusión —¿vuelve al objeto, o se dirige hacia una convicción puramente subjetiva?</p>
+
+<p>Cuando este pensamiento se subordina en exceso a los datos objetivos, se empobrece: se
+convierte en mero "pensamiento posterior" —repetir o inventariar lo que ya estaba a la
+vista, sin ir más allá—. El ejemplo que da Jung es la mentalidad estrictamente materialista.
+Cuando, en cambio, se apoya demasiado en una idea prestada de segunda mano, ocurre lo
+contrario: acumula hechos sin digerirlos alrededor de un punto de vista estrecho.</p>
+</div>
+
+<h3 class="sub-title">Te — El tipo de pensamiento extravertido</h3>
+<div class="accessible">
+<p>Este es el tipo que convierte una fórmula intelectual objetivamente orientada en
+principio rector de su vida y, en la medida de lo posible, de la vida de quienes lo rodean.
+Todo se mide contra esa fórmula: lo que encaja está bien, lo que la contradice está mal.
+Jung advierte que esto no nace de mala voluntad —muchas veces al contrario, de un sentido
+genuino de justicia y verdad—, pero cuanto más rígida es la fórmula, más termina la persona
+convertida en "ordenancista" o "mojigato" que quiere forzar a todos en el mismo molde.</p>
+
+<p>El costo lo pagan primero quienes están más cerca —pareja, hijos—, porque son quienes
+reciben sin filtro los efectos de esa exigencia. Y, dado que ninguna fórmula intelectual
+puede abarcar toda la riqueza de la vida, las funciones que quedan fuera de ella (sobre todo
+el <strong>sentimiento</strong>, la función más opuesta al pensamiento) se reprimen y
+reaparecen distorsionadas: susceptibilidad secreta, rencores mezquinos, sospecha de mala fe
+en cualquiera que cuestione la fórmula. En los casos más marcados, la propia fórmula se
+vuelve un dogma casi religioso —una "superstición intelectual"— y el inconsciente reacciona
+con una contraposición igual de extrema (racionalismo consciente compensado por
+irracionalidad supersticiosa, por ejemplo). Jung cierra distinguiendo un pensamiento
+positivo y productivo (cuando ocupa el lugar central en la vida psíquica) de uno negativo,
+"nada-más-que", que reduce cualquier fenómeno a una banalidad para despojarlo de su
+significado propio —ejemplifica con el materialismo reduccionista y, en las antípodas, con
+cierto pensamiento teosófico igual de reductor a su manera—.</p>
+</div>
+
+<h2 class="section-title">Sentimiento extravertido &mdash; introducción y Fe</h2>
+<div class="accessible">
+<p>El sentimiento extravertido se ajusta a valores objetivos y a estándares tradicionales o
+generalmente aceptados, más que a una reacción íntima y personal. Decir que un cuadro es
+"hermoso" porque es lo que se espera decir en esa situación social no es, para Jung,
+hipocresía: es un acto genuino de ajuste. Este tipo de sentimiento sostiene buena parte de
+la vida social —teatros, modas, instituciones filantrópicas— y es, en su justa medida, tan
+valioso como el pensamiento extravertido.</p>
+
+<p>El tipo de sentimiento extravertido (predominantemente femenino, según la observación
+clínica de Jung) sigue su sentimiento como guía de vida, y ese sentimiento está en
+consonancia con lo socialmente esperado —la elección de pareja "adecuada" según edad,
+posición, ingresos, respetabilidad—. Para que el sentimiento fluya "correctamente" el
+pensamiento debe mantenerse a raya, porque nada perturba tanto al sentimiento como pensar
+demasiado; de ahí la frase que Jung cita textualmente de una paciente: <em>"No puedo pensar
+lo que no siento."</em> Cuando el objeto gana demasiada importancia, el sentimiento pierde
+su cualidad personal, se disocia en estados de ánimo contradictorios, y aparecen
+demostraciones efusivas que sofocan más de lo que convencen —"la dama protesta demasiado"—.
+El pensamiento reprimido reaparece entonces en el inconsciente en forma infantil y
+negativa, produciendo ideas obsesivas que atacan justamente los objetos que el sentimiento
+consciente más valora.</p>
+</div>
+
+<h3 class="sub-title">Resumen: los tipos racionales extravertidos</h3>
+<div class="accessible">
+<p>Jung llama "racionales" al pensamiento y al sentimiento extravertidos porque ambos
+implican juicio. Pero aclara una honestidad metodológica importante: describe estos tipos
+desde la psicología consciente del propio individuo (lo único de lo que él puede dar cuenta
+con autoridad), no desde el observador externo —que, mirando solo el comportamiento, podría
+juzgarlos como bastante irracionales por lo mucho que "les sucede" desde el inconsciente—.
+Ambos tipos reprimen en alguna medida sensación e intuición, las funciones perceptivas, que
+reaparecen de forma primitiva y compulsiva.</p>
+</div>
+
+<h2 class="section-title">Sensación extravertida &mdash; introducción y Se</h2>
+<div class="accessible">
+<p>La sensación extravertida está condicionada por el objeto: es la percepción sensorial
+pura, orientada hacia lo concreto y tangible. El tipo de sensación extravertido es, según
+Jung, el más realista de todos los tipos humanos: acumula experiencias concretas, disfruta
+de ellas al máximo, y desconfía profundamente de todo lo que "viene de adentro" —lo
+considera mórbido o sospechoso—. En su versión sana es una compañía agradable, de buen
+gusto, con una moral propia centrada en el disfrute concreto sin caer necesariamente en la
+grosería o la sensualidad barata.</p>
+
+<p>El problema aparece cuando la sensación se vuelve absoluta y el sujeto desaparece detrás
+de ella: entonces el objeto se explota sin escrúpulos, solo como estímulo, y la persona
+degenera en un buscador crudo de placer o en un esteta sin escrúpulos. Reprimida, la
+<strong>intuición</strong> —su función opuesta— reaparece en el inconsciente como
+proyecciones: sospechas salvajes, celos, fobias, rituales supersticiosos "mágicos". Jung
+describe esto como una "parodia patológica" en la que la razón se vuelve pedantería, la
+moral se vuelve farisaísmo, y la intuición —el don más noble del ser humano, dice— se rebaja
+a entrometimiento mezquino.</p>
+</div>
+
+<h2 class="section-title">Intuición extravertida &mdash; introducción y Ne</h2>
+<div class="accessible">
+<p>La intuición, como función de percepción inconsciente, capta posibilidades e imágenes
+que ninguna otra función puede transmitir. En su versión extravertida está dirigida hacia
+afuera: no se conforma con lo tangible ni con lo ya establecido, sino que olfatea
+constantemente qué es lo nuevo, lo que aún está por nacer. Para funcionar, necesita
+suprimir en buena medida la sensación —el detalle concreto se convierte en obstáculo para
+ver "más allá"—.</p>
+
+<p>El tipo intuitivo extravertido nunca se instala en los valores de realidad ya aceptados;
+toda situación estable termina por asfixiarlo. Se lanza sobre una posibilidad nueva con
+entusiasmo real, para abandonarla —sin remordimiento aparente— en cuanto deja de ofrecer
+algo por descubrir. Jung lo describe como el tipo del emprendedor, el especulador, el
+promotor de causas nuevas: capaz de encender entusiasmo en otros y de "hacer hombres"
+diagnosticando su potencial, pero incapaz de quedarse a cosechar lo que siembra. El costo lo
+pagan quienes quedan atrás —proyectos abandonados, personas usadas como escalón hacia la
+siguiente posibilidad—, y finalmente el propio intuitivo, que puede terminar con las manos
+vacías. El pensamiento y el sentimiento, reprimidos, reaparecen en el inconsciente como
+vínculos compulsivos hacia personas claramente inadecuadas, y como fobias e hipocondrías
+que Jung interpreta como la "venganza" del objeto ignorado.</p>
+</div>
+
+<h3 class="sub-title">Resumen: los tipos irracionales extravertidos</h3>
+<div class="accessible">
+<p>Sensación e intuición son "irracionales" porque no seleccionan la experiencia mediante
+un juicio previo: registran lo que ocurre, sin más. Esto les da una ventaja —están abiertos
+a la experiencia pura— y una desventaja simétrica: su juicio (relegado al inconsciente) es
+primitivo, infantil, y puede aparecer en forma de decisiones aparentemente frías y
+calculadoras que sorprenden incluso a quien las toma. Jung cierra esta parte con una
+reflexión sobre el <strong>rapport</strong> —la relación psíquica— entre tipos racionales e
+irracionales: cada uno tiende a considerar al otro "deshumanizado" a su manera —el racional
+ve al irracional como un ser a la deriva del azar; el irracional ve al racional como alguien
+que estrangula la vida con juicios—. La mayoría de las veces el entendimiento entre ambos se
+sostiene, sin que ninguno lo sepa, sobre una proyección mutua: cada quien asume que el otro
+piensa como él.</p>
+</div>
+
+<div class="interpretation">
+<div class="interpretation-label">Interpretación</div>
+<h2 class="section-title">Lo que el tipo extravertido revela — y de qué avisa</h2>
+
+<h4>1. Idea central</h4>
+<p>El extravertido no es simplemente "el sociable": es alguien cuya brújula interna apunta
+sistemáticamente hacia afuera, en cada una de sus cuatro funciones. Eso lo hace
+extraordinariamente eficaz para adaptarse a lo que el mundo pide en cada momento, y
+simultáneamente ciego a lo único que el mundo no le puede mostrar: lo que ocurre dentro de
+sí mismo. Jung dedica más espacio en esta parte a describir los <em>costos</em> de la
+extraversión que sus virtudes —no porque la desprecie, sino porque las virtudes son
+evidentes a simple vista y los costos no.</p>
+
+<h4>2. Vigencia hoy</h4>
+<p>Esta parte se lee casi como un manual de agotamiento contemporáneo. El fundador que
+sacrifica salud, familia y sueño a un negocio "en expansión constante" (el ejemplo del
+impresor de Jung podría ser hoy cualquier historia de burnout de startup); el ejecutivo cuyo
+cuerpo "avisa" con somatizaciones —insomnio, gastritis, arritmias— mucho antes de que su
+mente admita que algo anda mal; el influencer o vendedor cuyo sentimiento extravertido
+(el que sostiene "relaciones" con audiencias enteras) se vacía de contenido personal hasta
+sonar performático; la persona que confunde "estar todo el tiempo generando cosas nuevas"
+(intuición extravertida) con tener una vida, cuando en realidad nunca se queda a cosechar
+nada. En todos los casos, el patrón es el mismo que describe Jung: el objeto —el negocio, la
+audiencia, la próxima oportunidad— termina absorbiendo al sujeto por completo.</p>
+
+<h4>3. El mecanismo psicológico de fondo</h4>
+<p>El concepto que sostiene toda esta parte es la <strong>compensación inconsciente</strong>:
+cuanto más unilateral es la vida consciente, más extremo —y más infantil— es el contenido
+que se acumula del lado opuesto, en la sombra. No es una simple metáfora poética: Jung lo
+usa clínicamente para explicar sus casos (el espasmo de esófago del hombre enamorado, la
+pérdida de voz del cantante exitoso). El síntoma físico o nervioso no es un fallo aleatorio:
+es el único lenguaje que le queda al factor reprimido para hacerse notar. Entender esto
+cambia la pregunta que uno se hace frente a un síntoma persistente: no es solo "¿qué está
+mal en mi cuerpo?" sino "¿qué parte de mí no está teniendo voz en mi vida consciente?"</p>
+
+<h4>4. Riesgos y señales de alarma</h4>
+<p>Jung nombra explícitamente la histeria como la neurosis típica de este tipo, un término
+que hoy suena anticuado y cargado, pero que describía un patrón reconocible: necesidad
+constante de causar impresión, sugestionabilidad alta, fantasía que se dispara para
+compensar una vida demasiado pegada a la superficie. Traducido a un lenguaje actual, valdría
+la pena prestar atención a: dependencia de la validación externa para sostener el estado de
+ánimo; dificultad para identificar lo que uno mismo siente o quiere fuera del contexto
+social inmediato; síntomas corporales recurrentes sin causa médica clara que aparecen
+justo cuando la vida "hacia afuera" se acelera; sentir que el propio entusiasmo por algo
+nuevo dura exactamente hasta que dejó de ser nuevo.</p>
+
+<h4>5. Preguntas para el autoconocimiento</h4>
+<ul>
+<li>Cuando algo me entusiasma, ¿sigo con eso incluso cuando ya no es "nuevo", o necesito
+que constantemente aparezca la próxima novedad?</li>
+<li>¿Puedo nombrar lo que siento o lo que pienso sin referirlo primero a lo que otros
+esperan que sienta o piense?</li>
+<li>¿Hay señales de mi cuerpo —cansancio, dolores, insomnio— que llevo tiempo ignorando
+porque "no son tan importantes" comparadas con lo que tengo que resolver afuera?</li>
+<li>¿Alguna vez una convicción mía se volvió tan rígida que dejé de poder escuchar
+cualquier objeción sin sentirla como un ataque personal?</li>
+</ul>
+
+<h4>6. Mirada crítica / límites del modelo</h4>
+<p>Jung construye estos retratos a partir de su práctica clínica en Zúrich a comienzos del
+siglo XX, con un sesgo evidente de clase, época y género (nótese cómo asigna el "tipo
+sentimiento" casi exclusivamente a mujeres, y explica esa asignación por roles sociales de
+su tiempo, no por observación libre de sesgo). La psicología empírica actual no valida la
+existencia de "tipos" discretos y puros de este estilo: los grandes estudios de rasgos
+(Big Five, HEXACO) muestran dimensiones continuas y parcialmente independientes entre sí
+—una persona puede ser alta en extraversión y alta en "apertura" (parecida a la intuición) o
+alta en "amabilidad" (con ecos del sentimiento) en cualquier combinación—, no encajonada en
+una de ocho casillas. Los cuadros clínicos que Jung usa como ejemplo (histeria como
+categoría diagnóstica) tampoco se sostienen en la psiquiatría actual en esos términos. Lo
+que sí resulta duradero, y por eso este libro se sigue leyendo, es la intuición estructural
+de fondo: que la unilateralidad psíquica tiene un costo, y que ese costo se paga en el
+cuerpo o en el vínculo cuando no se paga en la consciencia.</p>
+
+<h4>7. Hilo con el resto del libro</h4>
+<p>Todo lo descrito aquí es el espejo exacto —invertido— de lo que viene en la Parte 2. Cada
+riesgo del extravertido (perderse en el objeto) tiene su riesgo simétrico en el
+introvertido (perderse en el sujeto), y ambos comparten el mismo mecanismo de fondo: lo que
+se reprime en la consciencia no desaparece, se acumula en el inconsciente y vuelve
+distorsionado. Leer la Parte 2 justo después de esta es la mejor forma de notar que Jung no
+está a favor de un tipo y en contra del otro —está describiendo dos formas igualmente
+parciales, y por tanto igualmente vulnerables, de estar en el mundo.</p>
+
+<p class="disclaimer">Interpretación elaborada según la pauta definida en "Pauta de
+interpretación.txt" — editable a pedido.</p>
+</div>
+
+<!-- ===================== PARTE 2 ===================== -->
+<div class="part-divider">
+  <div class="part-eyebrow">Parte 2</div>
+  <h1>El tipo introvertido</h1>
+  <div class="part-desc">El espejo exacto de la Parte 1: qué ocurre cuando el factor
+  subjetivo, y no el objeto, tiene la última palabra.</div>
+</div>
+
+<h1 class="chapter-title">Parte 2 — El tipo introvertido</h1>
+
+<h2 class="section-title">La actitud general de la consciencia</h2>
+<div class="accessible">
+<p>El introvertido también percibe las condiciones externas —Jung insiste en que sería un
+error pensar que vive de espaldas al mundo—, pero selecciona como decisivo el factor
+subjetivo: lo que la impresión sensorial "constela" dentro de él, más que lo que el objeto
+aporta por sí mismo. Dos personas pueden ver exactamente el mismo objeto y "recibirlo" de
+forma radicalmente distinta según su disposición interna.</p>
+
+<p>Jung dedica un tramo largo a defender a este tipo de una acusación que, según dice,
+domina el sentido común de su época (y podría decirse que también del nuestro): la de que
+la introversión es una forma de egoísmo, vanidad o "filautía" (amor de sí mismo). Su
+respuesta es contundente: toda percepción humana tiene, inevitablemente, un componente
+subjetivo —no existe un conocimiento puramente objetivo, "sin sujeto"—, así que reconocer
+el peso de ese factor no es más egoísta que ignorarlo. Aquí introduce una distinción capital
+que atraviesa el resto del libro: el <strong>ego</strong> no es lo mismo que el
+<strong>sí-mismo</strong> (das Selbst). El ego es apenas el centro de la consciencia; el
+sí-mismo es una totalidad mucho mayor que incluye al inconsciente y a la estructura
+psíquica heredada —lo que Jung ya empieza a llamar aquí el <strong>inconsciente
+colectivo</strong>, y los <strong>arquetipos</strong> o imágenes primordiales que lo
+componen—. El error característico del introvertido, cuando su actitud se exagera, es
+confundir su ego con ese sí-mismo mucho más amplio, inflando el primero hasta un
+"egocentrismo fatuo" que Jung ejemplifica, sin medias tintas, con ciertos excesos de
+Nietzsche.</p>
+</div>
+
+<h2 class="section-title">La actitud del inconsciente</h2>
+<div class="accessible">
+<p>Así como en el extravertido el objeto está sobrevalorado en la consciencia, en el
+introvertido está devaluado —y esa devaluación se paga, por compensación, con un refuerzo
+inconsciente de la influencia del objeto sobre él—. Cuanto más el ego se esfuerza por
+mantenerse independiente y superior, más termina esclavizado, sin saberlo, a datos
+objetivos: la opinión pública lo intimida, la dependencia económica lo humilla, y su deseo
+de dominar termina, dice Jung con ironía, en "un lamentable deseo de ser amado".</p>
+
+<p>El resultado es un miedo al objeto que no tiene relación con ningún peligro real: los
+objetos —personas, lugares, situaciones nuevas— adquieren para el inconsciente del
+introvertido cualidades casi mágicas y amenazantes. Cualquier novedad despierta desconfianza,
+como si ocultara peligros desconocidos; su ideal, dice Jung en una imagen muy citada, es una
+isla solitaria donde nada se mueve salvo lo que él mismo permite. La forma de neurosis
+característica de este tipo es la <strong>psicastenia</strong>: sensibilidad extrema
+combinada con propensión al agotamiento crónico y a la fatiga.</p>
+</div>
+
+<h2 class="section-title">Pensamiento introvertido &mdash; introducción</h2>
+<div class="accessible">
+<p>El pensamiento introvertido no parte del objeto ni vuelve a él: parte del sujeto y
+regresa al sujeto, por lejos que llegue a explorar la realidad concreta en el camino. No le
+interesa tanto establecer hechos nuevos como abrir perspectivas nuevas; los hechos le sirven
+como ilustración de una idea, nunca como fin en sí mismos. Jung reconoce el riesgo simétrico
+al del pensamiento extravertido: así como este último puede quedar prisionero de una
+acumulación estéril de datos, el introvertido puede perder de vista los hechos por completo y
+derivar hacia la pura fantasía, hacia una idea tan subjetiva que ya no dice nada sobre el
+mundo compartido —lo que Jung describe como una idea de "veta mitológica"—.</p>
+</div>
+
+<h3 class="sub-title">Ti — El tipo pensante introvertido</h3>
+<div class="accessible">
+<p>Jung usa a Kant como ejemplo de este tipo (frente a Darwin como ejemplo del pensador
+extravertido): mientras uno abarca el campo entero de la realidad objetiva, el otro se
+restringe a una crítica del propio conocimiento. Este tipo busca intensidad, no extensión.
+Su relación con los objetos —incluidas las personas— es fría y distante casi por defecto: no
+porque sienta hostilidad, sino porque el objeto simplemente le importa menos que la
+estructura interna de su pensamiento. Es notablemente poco práctico: puede construir ideas
+sin ningún miedo a que resulten peligrosas o heréticas, pero le angustia profundamente
+tener que convertirlas en algo concreto y público.</p>
+
+<p>Su punto ciego, según Jung, es casi cómico en su consistencia: es completamente incapaz
+de ver cuándo alguien se está aprovechando de él en la práctica, porque la evaluación
+objetiva de sus propios productos es justo lo que no le interesa. Es mal maestro, porque
+mientras enseña su mente sigue ocupada con el problema teórico, no con quien tiene delante.
+Cuando su tipo se intensifica, sus convicciones se vuelven cada vez más rígidas, se aísla
+cada vez más de su círculo amplio de conocidos, y las influencias que rechazó "desde
+afuera" lo atacan "desde adentro" —desde el inconsciente— en forma de susceptibilidad y
+represalias personales ante cualquier crítica, por justificada que sea.</p>
+</div>
+
+<h2 class="section-title">Sentimiento introvertido &mdash; introducción y Fi</h2>
+<div class="accessible">
+<p>El sentimiento introvertido es, según la propia confesión de Jung, extremadamente
+difícil de describir, porque casi nunca sale a la superficie de forma reconocible: se
+manifiesta sobre todo negativamente, devaluando el objeto en vez de celebrar algo
+positivamente. No busca ajustarse al objeto sino, al contrario, realizar una imagen interna
+que en realidad nunca ha existido afuera —una imagen que solo se "adivina" o se intuye,
+nunca se capta del todo—.</p>
+</div>
+
+<h3 class="sub-title">Fi — El tipo sentimiento introvertido</h3>
+<div class="accessible">
+<p>Jung encuentra este tipo sobre todo entre mujeres: "las aguas quietas corren profundo".
+Silenciosas, difíciles de entender, a menudo escondidas detrás de una máscara infantil o
+banal, dan una impresión de calma que puede leerse desde afuera como frialdad o
+indiferencia. Pero, aclara Jung, no es que no sientan: su sentimiento es intensivo, no
+extensivo —se desarrolla en profundidad en vez de expresarse hacia afuera—, y por eso una
+simpatía profunda puede pasar completamente inadvertida para quien la provoca, o
+manifestarse de golpe en un acto extravagante, casi heroico, que nadie a su alrededor
+sabe conectar con su causa real.</p>
+
+<p>Mientras el ego permanece subordinado a algo más amplio que él mismo, este tipo es
+normal y, según Jung, ejerce una influencia silenciosa pero real —incluso fascinante para
+un extravertido, porque toca su propio inconsciente—. El riesgo aparece cuando el ego se
+identifica con ese poder profundo del sentimiento: entonces se transforma en un deseo
+banal de dominar, en vanidad y despotismo, produciendo —dice Jung sin suavizarlo— "un tipo
+de mujer notoria por su ambición sin escrúpulos y crueldad maliciosa". El pensamiento
+reprimido, arcaico, reaparece proyectado en sospechas de que "los demás están tramando
+algo", alimentando rivalidades e intrigas hasta el agotamiento —cuadro que Jung asocia con
+la neurastenia más que con la histeria—.</p>
+</div>
+
+<h3 class="sub-title">Resumen: los tipos racionales introvertidos</h3>
+<div class="accessible">
+<p>El juicio de ambos tipos es tan racional como el de sus contrapartes extravertidas —solo
+que orientado por el factor subjetivo en vez de por el objetivo—. Jung señala algo que
+suena casi contemporáneo: el introvertido vive en franca minoría frente "al estilo general
+de los tiempos", que solo reconoce como válido lo visible y tangible; por eso tiende a
+infravalorar su propio principio, lo que alimenta sentimientos de inferioridad y una
+psicología de "desvalido" frente a quienes —aparentemente sin esfuerzo— encajan en el
+molde extravertido dominante de la época.</p>
+</div>
+
+<h2 class="section-title">Sensación introvertida &mdash; introducción y Si</h2>
+<div class="accessible">
+<p>La sensación introvertida no reproduce el objeto tal cual: se apoya predominantemente en
+el componente subjetivo de la percepción. Jung lo ilustra con un ejemplo muy visual: varios
+pintores frente al mismo paisaje producirán cuadros distintos no solo por habilidad técnica,
+sino porque cada uno "ve" algo distinto —y eso distinto no está en el paisaje sino en quien
+lo mira—. Este tipo de sensación, dice Jung en una de las imágenes más bellas del capítulo,
+capta el objeto como si lo mirara "una consciencia de un millón de años": lo ve aparecer y
+desaparecer simultáneamente con su existencia presente.</p>
+
+<p>El tipo sensación introvertido resulta, visto desde afuera, tranquilo, pasivo, hasta
+autocontrolado —justo lo opuesto de lo que en realidad es, un tipo profundamente irracional
+guiado por reacciones subjetivas imprevisibles ante los estímulos—. Sin una salida artística
+para expresarlas, esas impresiones se hunden y quedan atrapadas, dejando a la persona
+extraordinariamente difícil de entender —incluso, dice Jung, para sí misma—. Reprimida, la
+intuición reaparece de forma arcaica: no como el "buen olfato" de la intuición sana, sino
+como un flair inquietante para todo lo ambiguo, sombrío o amenazante que acecha detrás de
+las intenciones de los demás, lo que puede derivar en un cuadro compulsivo con rasgos
+histéricos enmascarados por agotamiento.</p>
+</div>
+
+<h2 class="section-title">Intuición introvertida &mdash; introducción y Ni</h2>
+<div class="accessible">
+<p>La intuición introvertida está dirigida al "objeto interior": los contenidos del
+inconsciente, y en particular del inconsciente colectivo. Jung da un ejemplo clínico muy
+concreto para explicar la diferencia con la sensación introvertida: ante un ataque de
+vértigo psicógeno, la sensación se detiene en las cualidades físicas del mareo mismo; la
+intuición, en cambio, "se asoma detrás de escena" y percibe la imagen interior que dio
+origen al síntoma —en su ejemplo, la imagen de un hombre que se tambalea atravesado por una
+flecha—. Es una función que trata las imágenes internas con la misma nitidez con la que la
+sensación extravertida trata los objetos externos.</p>
+</div>
+
+<h3 class="sub-title">Ni — El tipo intuitivo introvertido</h3>
+<div class="accessible">
+<p>Cuando esta función domina, produce, dice Jung, "el soñador místico y vidente por un
+lado, el artista y el excéntrico por el otro". El artista se detiene en la percepción misma
+y le da forma; el visionario místico, en cambio, queda atrapado y determinado por su propia
+visión. Una diferenciación algo mayor del juicio convierte la percepción de puramente
+estética en moral: entonces el intuitivo empieza a preguntarse qué significa su visión para
+él o para el mundo, y siente que debe transformar su propia vida en función de ella —aunque
+eso lo vuelva casi incomprensible para los demás, porque su lenguaje "se ha vuelto demasiado
+subjetivo"—. Jung cierra con una frase que resume bien la ambivalencia de este tipo: "solo
+puede profesar o proclamar (...) es la voz de uno que clama en el desierto".</p>
+
+<p>Lo que este tipo reprime con más fuerza es la sensación del objeto, y esa represión
+alimenta un inconsciente extravertido primitivo, hecho de instintividad y dependencia
+extrema de impresiones sensoriales concretas —lo que, dice Jung, evita que el intuitivo se
+"sublime" del todo y termine flotando por completo fuera de la realidad—. Si la actitud
+consciente se exagera aún más, esto pasa a la oposición abierta: sensaciones compulsivas,
+hipocondría, hipersensibilidad sensorial, vínculos obsesivos hacia personas u objetos
+particulares.</p>
+</div>
+
+<h3 class="sub-title">Resumen: los tipos irracionales introvertidos</h3>
+<div class="accessible">
+<p>Jung cierra esta sección con una defensa explícita de estos dos tipos, los más
+incomprendidos de los ocho porque son, casi por definición, los menos capaces de explicarse
+a sí mismos ante el mundo. Lo que tienen para ofrecer no se transmite bien en palabras —su
+comunicación es fragmentaria, episódica, y suele sonar áspera sin que lo pretendan—, pero
+Jung insiste en que son "evidencia viviente de que este mundo rico y variado (...) no es
+puramente externo, sino que también existe dentro". Termina con una reflexión sobre la
+educación que sorprende por su vigencia: lo que realmente forma a un niño o a un alumno no
+son las palabras ni el método, sino la vida misma de quien enseña —un maestro inferior,
+dice, puede ocultar su carencia detrás de un método brillante, pero eso no educa a nadie de
+verdad—.</p>
+</div>
+
+<div class="interpretation">
+<div class="interpretation-label">Interpretación</div>
+<h2 class="section-title">Lo que el tipo introvertido revela — y de qué avisa</h2>
+
+<h4>1. Idea central</h4>
+<p>Si la Parte 1 mostraba a alguien que puede perderse por completo en el objeto, esta
+parte muestra el peligro inverso, y en cierto modo más difícil de detectar desde afuera:
+alguien que puede perderse por completo en sí mismo, hasta el punto de que el objeto real
+—la otra persona, la situación concreta— deja de tener peso propio. Jung dedica un esfuerzo
+inusual, para lo directo que es en el resto del libro, a defender a este tipo de la
+acusación de egoísmo; probablemente porque sabe que es la lectura más fácil e injusta que se
+hace de la introversión, entonces y ahora.</p>
+
+<h4>2. Vigencia hoy</h4>
+<p>La distinción ego / sí-mismo que Jung introduce aquí anticipa, casi palabra por palabra,
+discusiones actuales sobre el narcisismo: no es lo mismo tener una vida interior rica que
+inflar el propio ego hasta creerse el centro de todo. El "pensador introvertido" (Ti) que
+construye sistemas de ideas cada vez más aislados de la realidad práctica se reconoce hoy en
+ciertos perfiles técnicos o académicos brillantes en su campo y notablemente torpes para la
+política de oficina o para notar cuándo alguien se aprovecha de su trabajo. El "sentimiento
+introvertido" (Fi) que Jung describe —leal a una imagen interna de lo que está bien, más que
+a la norma social— se parece mucho a lo que hoy se llama tener "valores personales muy
+firmes"; y su sombra, la mujer (o el hombre) que confunde esa lealtad interior con el
+derecho a manipular a los demás, sigue siendo reconocible. La sensación introvertida (Si)
+—alguien que reacciona ante estímulos de forma desproporcionada a lo que "objetivamente"
+ocurrió, y que resulta muy difícil de leer desde afuera— es hoy terreno fértil para hablar de
+sensibilidad al procesamiento sensorial, sin necesidad de patologizarla.</p>
+
+<h4>3. El mecanismo psicológico de fondo</h4>
+<p>El mecanismo espejo de la Parte 1 aparece aquí con una variante importante: en el
+extravertido, lo reprimido busca objeto (deseo incestuoso, apego infantil); en el
+introvertido, lo reprimido <em>teme</em> al objeto. La compensación no siempre añade lo que
+falta —a veces amplifica exactamente lo que la consciencia más rechaza—. Vale la pena
+retener la idea de la "isla solitaria" de Jung: no como metáfora poética sino como
+diagnóstico preciso de hacia dónde tiende, sin corrección, una introversión que ya no
+distingue protegerse de aislarse.</p>
+
+<h4>4. Riesgos y señales de alarma</h4>
+<p>La psicastenia que describe Jung —sensibilidad extrema combinada con fatiga crónica— se
+lee hoy con facilidad como ansiedad generalizada con agotamiento asociado: la energía que
+no se gasta relacionándose hacia afuera termina consumida en la vigilancia interna,
+anticipando amenazas que el entorno real no plantea. Otras señales que menciona el texto y
+siguen siendo reconocibles: evitar hacer valer la propia opinión "para no darle más poder"
+a una situación o a otra persona; sentir que cualquier cambio o novedad es, de entrada, una
+amenaza antes que una oportunidad; rodearse de rutinas y "medidas de defensa" cada vez más
+elaboradas para no tener que enfrentar lo desconocido.</p>
+
+<h4>5. Preguntas para el autoconocimiento</h4>
+<ul>
+<li>¿Hay una idea, un proyecto o una convicción mía que llevo tiempo sin someter al
+contacto real con el mundo —por miedo a que el contacto la estropee?</li>
+<li>Cuando alguien nuevo entra en mi vida, ¿mi primera reacción suele ser curiosidad o
+desconfianza?</li>
+<li>¿Confundo alguna vez "tener razón en mi cabeza" con "haber verificado que tengo razón
+en el mundo"?</li>
+<li>¿Reconozco en mí el patrón de aislarme más justo cuando más necesitaría el contacto que
+temo?</li>
+</ul>
+
+<h4>6. Mirada crítica / límites del modelo</h4>
+<p>El sesgo de género que Jung muestra al asignar el "tipo sentimiento" casi por completo a
+mujeres es, otra vez, un producto de su época y su consultorio clínico, no un hallazgo
+universal —hoy no hay evidencia de que estas funciones se distribuyan por sexo de esa
+manera—. También vale la pena notar una tensión filosófica en el propio texto: Jung, que en
+otras partes del libro reivindica el valor científico de sus observaciones clínicas, aquí
+se apoya en categorías (arquetipo, inconsciente colectivo) que son, por diseño, imposibles
+de falsar empíricamente —no hay experimento que pueda demostrar ni refutar la existencia de
+un arquetipo—. Esto no invalida su valor como lenguaje simbólico o herramienta terapéutica
+—de hecho ha demostrado ser muy fértil en ese terreno—, pero conviene leerlo como eso:
+un marco interpretativo con enorme poder descriptivo, no como una teoría verificada con el
+mismo estatus que, por ejemplo, la heredabilidad genética de la extraversión mencionada en
+la Parte 0.</p>
+
+<h4>7. Hilo con el resto del libro</h4>
+<p>Puesta junto a la Parte 1, esta parte completa el cuadro: cuatro funciones, dos
+actitudes, ocho variantes, y en cada una el mismo patrón exacto —lo que la consciencia
+excluye no desaparece, se acumula del lado contrario y presiona por salir—. La Parte 3, que
+sigue, es la que finalmente matiza esta simetría algo esquemática: nadie es un tipo puro de
+los ocho descritos; todos combinan su función dominante con una auxiliar que amortigua estos
+extremos.</p>
+
+<p class="disclaimer">Interpretación elaborada según la pauta definida en "Pauta de
+interpretación.txt" — editable a pedido.</p>
+</div>
+
+<!-- ===================== PARTE 3 ===================== -->
+<div class="part-divider">
+  <div class="part-eyebrow">Parte 3</div>
+  <h1>Las funciones principal y auxiliar</h1>
+  <div class="part-desc">El matiz que evita que los ocho retratos anteriores se lean como
+  jaulas: nadie funciona con una sola función pura.</div>
+</div>
+
+<h1 class="chapter-title">Parte 3 — Las funciones principal y auxiliar</h1>
+
+<h2 class="section-title">Descripción accesible</h2>
+<div class="accessible">
+<p>Jung cierra el capítulo con una advertencia importante: los ocho tipos descritos hasta
+aquí casi no existen en estado puro en la vida real. Los compara con los "retratos de
+familia" de Francis Galton —esas fotografías compuestas que superponen varios rostros para
+resaltar el parecido común, borrando en el proceso los rasgos individuales—. Son útiles
+para ver el patrón con claridad, pero ninguna persona real coincide del todo con el retrato.</p>
+
+<p>La razón es que, junto a la función dominante y consciente, casi siempre opera una
+<strong>función auxiliar</strong>, de naturaleza distinta pero no opuesta a la principal, que
+matiza y completa el cuadro. Jung es preciso sobre qué combinaciones son posibles y cuáles
+no: el sentimiento nunca puede ser auxiliar del pensamiento (ni viceversa), porque ambas son
+funciones racionales que compiten por el mismo terreno —el juicio— y una tendría que
+imponerse sobre la otra. En cambio, sensación e intuición —las funciones perceptivas,
+irracionales— pueden asistir perfectamente a un pensamiento o a un sentimiento dominante,
+porque no compiten con él por el mismo rol: le aportan material, no un juicio alternativo.
+De ahí combinaciones reconocibles como "pensamiento práctico" (pensamiento + sensación),
+"pensamiento especulativo" (pensamiento + intuición), o "intuición artística" (intuición +
+sentimiento, que selecciona y da forma a las imágenes percibidas).</p>
+
+<p>Esto tiene, además, una implicación clínica que Jung señala explícitamente: si un
+terapeuta intenta desarrollar de golpe, directamente desde el inconsciente, la función más
+reprimida y opuesta a la dominante de un paciente, el intento suele fracasar o generar una
+dependencia dañina hacia el propio terapeuta. El camino más seguro para ampliar la propia
+psique no es un salto directo al extremo opuesto, sino un desarrollo progresivo que pasa
+primero por la función auxiliar —el puente natural hacia lo menos desarrollado—.</p>
+</div>
+
+<div class="interpretation">
+<div class="interpretation-label">Interpretación</div>
+<h2 class="section-title">Por qué esta es, en realidad, la parte más importante del libro</h2>
+
+<h4>1. Idea central</h4>
+<p>Después de dos partes enteras describiendo ocho retratos nítidos y algo extremos, Jung
+hace algo poco común: desarma parcialmente su propio esquema. Advierte, con sus propias
+palabras, que son "retratos familiares" —herramientas para ver un patrón, no fotografías de
+personas reales—. La función auxiliar es lo que explica por qué ninguna persona que conoces
+encaja del todo en ninguno de los ocho tipos anteriores.</p>
+
+<h4>2. Vigencia hoy</h4>
+<p>Esta es, probablemente, la sección que más directamente sobrevivió hasta el presente: es
+la base técnica de por qué el MBTI y sus derivados hablan de "pila de funciones" (function
+stack) en vez de un único rasgo aislado —una persona con pensamiento dominante extravertido
+no es simplemente "Te", es "Te con Ni de apoyo" o "Te con Se de apoyo", combinaciones que
+producen perfiles bastante distintos entre sí aunque compartan la función principal—. Fuera
+del lenguaje de los tests, la idea práctica es sencilla y útil: alguien puede ser
+predominantemente "de sentimiento" en sus decisiones y aun así tener una intuición
+auxiliar sólida que le permite leer posibilidades a futuro, sin que eso lo convierta en un
+tipo "intuitivo" según el esquema anterior.</p>
+
+<h4>3. El mecanismo psicológico de fondo</h4>
+<p>El punto técnico central —que sentimiento y pensamiento jamás pueden convivir como
+dominante y auxiliar, porque ambos son funciones de juicio y competirían por el mismo
+rol— es más que un detalle de clasificación: es una hipótesis fuerte sobre cómo se organiza
+la economía psíquica. Sugiere que la mente no tolera dos "jueces" simultáneos con la misma
+autoridad, pero sí un juez apoyado por dos formas distintas de reunir información
+(sensación e intuición). Es, en esencia, una división del trabajo interno entre juzgar y
+percibir.</p>
+
+<h4>4. Riesgos y señales de alarma</h4>
+<p>La advertencia clínica de Jung sobre el terapeuta que fuerza el desarrollo directo de la
+función más reprimida sigue siendo relevante fuera del consultorio: cualquier intento —propio
+o ajeno— de "arreglar" de golpe el punto más débil de alguien (el pensador frío al que se le
+exige "conectar con sus emociones" sin transición, el sensible al que se le exige "ser más
+racional" de un día para otro) tiende a generar rechazo, dependencia de quien empuja el
+cambio, o un colapso del punto de apoyo que la persona sí tenía. El desarrollo psíquico
+sostenible parece requerir un puente, no un salto.</p>
+
+<h4>5. Preguntas para el autoconocimiento</h4>
+<ul>
+<li>Si mi función dominante es la que más domino, ¿cuál es la que uso "en segundo plano"
+para apoyarla —datos concretos, posibilidades futuras, valores, lógica?</li>
+<li>¿Qué pasa cuando alguien (un jefe, una pareja, un terapeuta) me pide que desarrolle
+justo lo que menos domino, y de golpe? ¿Lo vivo como ayuda o como amenaza?</li>
+<li>¿Puedo identificar en mí una combinación de dos funciones que conviven bien, en vez de
+una sola etiqueta?</li>
+</ul>
+
+<h4>6. Mirada crítica / límites del modelo</h4>
+<p>Esta sección es, a la vez, el momento de mayor honestidad metodológica de Jung en el
+capítulo y el que menos desarrolla en extensión —apenas seis párrafos frente a los cientos
+dedicados a los ocho tipos "puros"—. Vale la pena notar la asimetría: un modelo que dedica
+el 90% de su espacio a describir extremos y el 10% a advertir que esos extremos casi no
+existen corre el riesgo de que el lector se quede con la simplificación y olvide el matiz.
+Es, de hecho, exactamente lo que ocurrió con la popularización posterior del esquema
+junguiano en tests de personalidad masivos: la función auxiliar sobrevivió en la letra
+técnica pero se perdió en buena parte de la lectura popular, donde "soy INTJ" o "soy
+introvertido de sentimiento" se usa a menudo como una casilla fija y no como el punto de
+partida matizado que Jung mismo propone aquí.</p>
+
+<h4>7. Hilo con el resto del libro</h4>
+<p>Esta parte funciona como corrección de lectura para todo lo anterior: si te reconociste
+con fuerza en alguno de los ocho retratos de las Partes 1 y 2, esta parte es la que te
+recuerda que probablemente no encajas del todo en ninguno, sino en una combinación —y que
+esa combinación específica es información tan valiosa como la función dominante misma.</p>
+
+<p class="disclaimer">Interpretación elaborada según la pauta definida en "Pauta de
+interpretación.txt" — editable a pedido.</p>
+</div>
+
+<!-- ===================== CIERRE ===================== -->
+<h1 class="chapter-title">Cierre — Lectura de conjunto</h1>
+<div class="accessible">
+<p>Puestas una al lado de la otra, las tres partes de este capítulo cuentan una sola
+historia con tres movimientos: primero, que existe una polaridad básica —hacia el objeto o
+hacia el sujeto— que no elegimos y que probablemente tiene raíces biológicas; segundo, que
+esa polaridad, cruzada con las cuatro funciones psicológicas, produce ocho maneras
+reconocibles de estar en el mundo, cada una con su virtud y su costo simétrico; y tercero,
+que ninguna de esas ocho maneras existe jamás en estado puro, porque siempre hay una función
+auxiliar suavizando los bordes.</p>
+
+<p>El hilo que sostiene las tres partes —y que probablemente sea el aporte más duradero de
+Jung, más allá de si sus categorías específicas resisten o no la evidencia empírica actual—
+es la idea de <strong>compensación</strong>: la consciencia nunca puede desarrollarlo todo a
+la vez, y lo que deja fuera no desaparece, se acumula del lado contrario y presiona por
+volver, generalmente en el momento y de la forma menos convenientes. Leído así, este no es
+un libro sobre "qué tipo eres", sino sobre qué le pasa a cualquier persona cuando desarrolla
+una parte de sí misma a costa de ignorar el resto.</p>
+</div>
+
+</body>
+</html>

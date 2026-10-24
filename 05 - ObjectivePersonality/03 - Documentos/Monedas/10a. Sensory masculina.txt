@@ -1,0 +1,54 @@
+10a. SENSORY MASCULINA — OBJECTIVE PERSONALITY
+==============================================================
+Lado "masculino" de la moneda 10 (Sensory M vs F). La comparación entre
+los dos lados está en "Monedas/10. Sensory M vs F.txt". Apuntes base:
+"Apuntes Sensory M vs F.txt". Hay muy poco material propio: lo
+específico viene de la página 5 de "OPS traducido.pdf" y de una
+observación de un resumen en versión 1.
+
+1. QUÉ ES
+---------
+Es tener la función sensorial (Si o Se, esté donde esté en el stack) en
+su versión masculina. Por la estructura de pares, eso implica que la
+intuición es femenina. Recordar que "masculino" en OPS no se refiere al
+sexo ni al género de la persona (ver "Sexuals/Sexuals.txt").
+
+Según el documento oficial, las funciones masculinas son inflexibles,
+agresivas, impositivas y persistentes. Según "Masculine & Feminine
+Functions", son las firmes y difíciles de mover, las que siempre creen
+tener razón. Aplicado a lo sensorial, es una relación firme y poco
+negociable con los hechos y lo concreto.
+
+2. LO QUE SE LE ATRIBUYE
+------------------------
+- Combinaciones sexuales: aparece en MF ("Audio") y en MM ("Double
+  Masculine").
+- Modalidades: sus modalidades dominantes son Audio y Kinesthetic, y
+  las inferiores, Tester y Visual. Con De femenino el orden es Audio,
+  Kinesthetic, Tester, Visual; con De masculino, Kinesthetic, Audio,
+  Visual, Tester.
+- Memoria: según el documento oficial, recuerda la línea de tiempo de
+  los eventos y olvida los patrones.
+- Dentro de la letra S/N: según el documento oficial, quien tiene la
+  sensación masculina al frente del stack usa mucho menos su intuición
+  que quien la tiene femenina en el medio.
+- Masculinidad general: según "Masculine & Feminine Functions", si las
+  dos Savior son masculinas, la persona tiende a resultar más masculina,
+  sobre todo si una de ellas es la función sensorial.
+
+3. EL CASO TRAMPOSO
+-------------------
+Según el resumen (v1) de "iNtuition vs Sensing", cuando la sensación
+masculina está en posición Demon y muy marcada, la persona puede jugar
+el "juego sensorial" de forma obsesiva y convincente, y parecer
+sensorial sin serlo. Ante un ENFP así, Dave prefiere no forzar la
+moneda S/N y buscar otra señal.
+
+4. LÍMITES
+----------
+Muy poco material. El documento oficial solo describe la función
+sensorial masculina dentro de las combinaciones MF y MM. No hay un
+procedimiento propio para detectarla.
+
+Ver también: Monedas/10. Sensory M vs F.txt; Monedas/10b. Sensory
+femenina.txt; Sexuals/Audio.txt; Sexuals/Kinesthetic.txt

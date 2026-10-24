@@ -1,0 +1,137 @@
+PAUTA DE FUNCIONES
+Subcarpeta de "descripciones": las ocho funciones cognitivas, cada una
+contrastada con su función inferior
+Versión: 1.0 — 2026-10-05
+
+QUÉ CUBRE ESTA SUBCARPETA
+-----------------------------
+Ocho fichas, una por función, en el mismo orden que usa "Libro+": Te, Ti
+(pensamiento), Fe, Fi (sentimiento), Se, Si (sensación), Ne, Ni
+(intuición). Cada ficha describe la función cuando está al mando de una
+persona, el desequilibrio que eso genera con su función inferior, y cómo
+se ve esa misma función cuando es ella la que ocupa el lugar inferior.
+
+Esta pauta se aplica junto con la pauta general ("../Pauta de
+descripciones.txt"), que define los cuatro lentes (descripción,
+manifestación, percepción, comportamiento), las tres partes (A, B, C) y
+las reglas heredadas de "Libro+". Acá se fija solo lo específico de las
+funciones.
+
+FUENTES DE CADA FICHA
+--------------------------
+Para escribir la ficha de una función X cuya inferior es Y, leer
+completos, antes de escribir una sola línea:
+  - El capítulo de X en "../../Libro+/" (10 a 17).
+  - El capítulo de Y en "../../Libro+/" — en particular su párrafo de
+    posición dominante y su narración realista, porque la Parte C de
+    esta ficha describe a X en alguien que tiene Y al mando.
+  - Los capítulos 02 (las cuatro posiciones conscientes), 05 (patrones
+    transversales: identidad frente a tribu) y 07 (trabajo con la
+    función menos desarrollada) de "Libro+", que dan el marco general de
+    la posición inferior: menor control, irrupción bajo estrés,
+    vergüenza, posición aspiracional, desarrollo gradual.
+
+Las posiciones auxiliar y terciaria NO se desarrollan en estas fichas:
+ya están en "Libro+" y esta subcarpeta trata solo el eje extremo
+dominante/inferior. Se pueden mencionar en una frase si hace falta para
+aclarar algo (por ejemplo, que el desarrollo de la inferior suele pasar
+primero por la auxiliar), nunca con párrafo propio.
+
+LAS OCHO PAREJAS
+--------------------
+La función inferior de cada función dominante es la que invierte a la
+vez la actitud y el tipo de función. Las parejas son fijas y simétricas:
+
+  Te dominante → Fi inferior        Fi dominante → Te inferior
+  Ti dominante → Fe inferior        Fe dominante → Ti inferior
+  Se dominante → Ni inferior        Ni dominante → Se inferior
+  Si dominante → Ne inferior        Ne dominante → Si inferior
+
+Por esa simetría, cada persona descrita aparece dos veces en la
+subcarpeta: alguien con Ne dominante y Si inferior es el protagonista de
+la Parte A y B de la ficha de Ne, y de la Parte C de la ficha de Si.
+Ambas descripciones tienen que coincidir en los mecanismos (ver la pauta
+general sobre cómo diferenciar Parte B y Parte C sin repetir).
+
+ESTRUCTURA FIJA DE CADA FICHA
+-----------------------------------
+Encabezado:
+  DESCRIPCIONES — FUNCIONES
+  [NN]. [X] ([NOMBRE COMPLETO EN MAYÚSCULAS])
+  Pareja inferior: [Y] ([nombre completo])
+  ==========
+
+Un párrafo de entrada, breve (tres a cinco líneas), que ubica la función
+en una frase (de juicio o de percepción, hacia afuera o hacia adentro) y
+anuncia el eje que recorre la ficha.
+
+PARTE A — [X] COMO FUNCIÓN DOMINANTE
+  Cuatro secciones, una por lente, con estos títulos exactos:
+    DESCRIPCIÓN
+    MANIFESTACIÓN
+    PERCEPCIÓN
+    COMPORTAMIENTO
+  Uno o dos párrafos por lente. La percepción siempre en sus dos
+  direcciones (cómo ve el mundo y cómo se ve a sí misma; cómo la ven los
+  demás). Al menos un ejemplo concreto por lente, tomado de los muchos
+  que trae "Libro+" y reescrito.
+
+PARTE B — EL IMBALANCE: [X] DOMINANTE, [Y] INFERIOR
+  Cuatro secciones:
+    POR QUÉ [Y] Y NO OTRA. Un párrafo corto: qué se invierte (actitud y
+    tipo), y qué significa en términos concretos que lo más ajeno a X
+    sea justamente Y.
+    LO QUE QUEDA EN EL PUNTO CIEGO. Qué le cuesta reconocer o valorar a
+    quien tiene X al mando, con ejemplo.
+    CUANDO LA INFERIOR IRRUMPE. Cómo aparece Y bajo estrés, cansancio o
+    amenaza a X: los extremos que "Libro+" documenta para esa función en
+    posición inferior (no inventar un polo que el material no describe).
+    CUANDO SE INTEGRA. Qué cambia cuando Y gana un poco de terreno de
+    forma gradual (nunca de golpe), y los pasos concretos que el
+    material propone.
+
+PARTE C — [X] COMO FUNCIÓN INFERIOR (en quien tiene [Y] dominante)
+  Los mismos cuatro lentes, en versión breve (un párrafo cada uno),
+  contados desde la función X misma: cómo funciona X cuando vive en el
+  lugar menos consciente de la persona. Después:
+    LOS DOS EXTREMOS. Los dos polos que el material documenta para X en
+    posición inferior (el más común y el menos frecuente), o uno solo si
+    el material solo describe uno, diciéndolo.
+    CAMINO DE DESARROLLO. Cómo se acerca esa persona, de a poco, a esta
+    función que le es ajena.
+
+EL EJE EN POCAS LÍNEAS
+  Cuatro pares de líneas, uno por lente, contrastando "como dominante" y
+  "como inferior" en una frase cada uno. Es un resumen de consulta
+  rápida, no contenido nuevo.
+
+ALCANCE DE ESTA DESCRIPCIÓN
+  Un párrafo: qué tramos están bien respaldados y cuáles son finos o
+  extrapolados, retomando lo que dice la sección equivalente del
+  capítulo de "Libro+" para X y para Y (por ejemplo, Ti inferior no
+  tiene respaldo directo en el material y es extrapolación teórica del
+  marco general).
+
+CRITERIOS ESPECÍFICOS
+-------------------------
+  - El vocabulario de esta subcarpeta es el del modelo de cuatro
+    posiciones (dominante, inferior). No se usa el vocabulario de
+    Saviors, Demonios, jumpers ni animales dentro de las fichas de
+    función, igual que en la Parte 2 de "Libro+": esas capas están en
+    las otras dos subcarpetas. Tampoco se desarrolla la polaridad
+    masculina/femenina (está en "Modalidades/").
+  - "Grip", agarrón o secuestro —la irrupción de la inferior bajo
+    estrés— se puede nombrar, explicándolo en la misma frase.
+  - La Parte C nunca se escribe como si la inferior fuera "ausencia" de
+    la función: el material insiste en que tener una función en posición
+    débil no significa no tenerla, sino tenerla con menos control y
+    menos infraestructura para usarla.
+  - Cuando el capítulo de "Libro+" de una función trae un dato que solo
+    vale para un subgrupo de quienes la tienen dominante (por ejemplo,
+    según cuál sea la función auxiliar que la acompaña), se dice como
+    matiz, sin siglas de tipo.
+
+HISTORIAL DE CAMBIOS
+------------------------
+- 2026-10-05: versión 1.0. Se definen las ocho parejas, la estructura de
+  tres partes con cuatro lentes y el resumen "el eje en pocas líneas".

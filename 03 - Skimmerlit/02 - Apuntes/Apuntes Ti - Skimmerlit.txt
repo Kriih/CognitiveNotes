@@ -1,0 +1,230 @@
+APUNTES Ti (Pensamiento Introvertido) — SKIMMERLIT
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Imagen mental idiosincrática para Ti: "vampiro inmóvil"
+El autor visualiza Ti como una figura que "todo lo sabe y nunca puede ser
+destruida" — asociación personal para pensar la función, no un sistema
+que pretenda que otros la adopten literalmente.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+
+[#2] Ti + Ne combinadas: experiencia subjetiva de "nube analítica"
+Describe el uso conjunto de Ti (dominante) y Ne (auxiliar) como una
+especie de "nube" mental sobre la que proyecta impresiones sensoriales
+para poder analizarlas; solo logra activarla de forma deliberada y en
+ciertos entornos, no en cualquier momento.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ne - Skimmerlit.txt
+
+[#3] Definición resumida de Ti (video introductorio)
+"una lógica interna de tipo 'si esto, entonces aquello' que prioriza la
+coherencia interna del propio razonamiento por sobre la autoridad externa
+o la evidencia ajena."
+Fuente: Resumen - Cognitive Functions Explained (INTP) - Skimmerlit.txt
+
+[#4] Ti dominante como refugio ante un problema (ejemplo hipotético INFJ)
+En el marco de explicar cómo consolar a un introvertido, se menciona el
+caso de un INFJ recurriendo a "su propio Ti" para intentar organizar y
+encontrar comodidad en la lógica propia ante un problema, antes de que
+algo inesperado rompa esa estructura lógica y dispare la crisis real.
+Fuente: Resumen - Consoling Introverts (INTP) - Skimmerlit.txt
+
+[#5] INTJ "posturea" a Ti como imagen de sí mismo, pese a ser su función
+crítica
+"los INTJ tendrían Ti (Pensamiento Introvertido) como función crítica
+—la atacan activamente en otros— pero al mismo tiempo, sin proponérselo,
+proyectarían hacia afuera una imagen de sí mismos como pensadores
+profundamente lógicos e introspectivos, que es justamente el estilo que
+dicen despreciar." (Terminología de "función crítica" es propia del
+sistema del canal, no de Jung.)
+Fuente: Resumen - Critic Posturing (INTP) - Skimmerlit.txt
+Ver también: Conceptos e ideas - Skimmerlit.txt
+
+[#6] Ti multiplica variables hasta sentir que capturó la complejidad
+(comparación con Te)
+"Ti multiplica variables y sistemas hasta sentir que capturó la
+complejidad real de algo (aunque parta de información limitada)" — ante
+un desacuerdo, seguiría empujando la pregunta hacia atrás indefinidamente
+en vez de aceptar una respuesta cerrada.
+Fuente: Resumen - Differentiating Ti and Te (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt; Conceptos e ideas -
+Skimmerlit.txt
+
+[#7] Ti y Fi como funciones "de identidad" (comparación con Te/Fe)
+Ti y Fi cumplirían un rol equivalente entre sí: ambas son las funciones
+que "resuelven" el problema puertas adentro para su tipo (dan una noción
+firme de identidad), mientras Te y Fe solo ejecutan esa resolución hacia
+afuera.
+Fuente: Resumen - Differentiating Ti and Te (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt; Apuntes Te - Skimmerlit.txt;
+Apuntes Fe - Skimmerlit.txt; Conceptos e ideas - Skimmerlit.txt
+
+[#8] Ti/Fi como "función identitaria": la posición en la jerarquía
+determina qué tan resuelta se siente la identidad
+Cuando Ti o Fi está cerca del frente de la jerarquía (auxiliar en los
+EP), da una identidad sólida pero sin saber qué hacer con ella a largo
+plazo. Cuando queda relegada al fondo (terciaria, como en INFJ/INTJ), la
+identidad queda menos desarrollada y más expuesta — más fácil de "tocar"
+o desestabilizar si alguien la cuestiona directamente, a diferencia de
+los EJ, que pueden usar su función de juicio extravertida (Te/Fe) al
+frente como escudo.
+Fuente: Resumen - EJ vs. EP (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt; Conceptos e ideas -
+Skimmerlit.txt
+
+[#9] Ti vs Fi ante un hecho difícil (ver Apuntes Fi para la cita
+completa)
+Ver también: Apuntes Fi - Skimmerlit.txt; Conceptos e ideas -
+Skimmerlit.txt
+Fuente: Resumen - Experiencing Demon Functions (INTP) - Skimmerlit.txt
+
+[#10] Ti motivado por "¿qué causó esto?" (no por actuar de inmediato)
+Ti estaría motivado por reconstruir el proceso detrás de algo que
+funciona, no por usarlo de inmediato (eso sería más Te). Esa
+reconstrucción nunca se siente como certeza total sino como
+"probablemente esto es así", lo cual genera fricción social porque suena
+a especulación sin fundamento hasta que los hechos la confirman.
+Fuente: Resumen - How Ti Feels (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#11] Ti: mejor detectando qué está mal que afirmando qué es correcto
+"nunca vas a poder decirle a alguien qué debería hacer, pero sí le
+podés decir mil cosas que no debería hacer" — una especie de detector de
+inconsistencias más rápido y confiable que la capacidad de generar una
+respuesta correcta desde cero. Señal de alarma: alguien que parece tener
+"una respuesta lista para todo" probablemente está proyectando más
+seguridad de la que realmente siente, porque así no se experimenta
+genuinamente el pensamiento introvertido.
+Fuente: Resumen - How Ti Feels (INTP) - Skimmerlit.txt
+
+[#12b] Ti integra el error en su "teoría de todo" (comparación con Fi);
+el "piso más bajo" como referencia permanente
+Un tipo Fi diría algo incorrecto sin que eso encaje en ningún sistema
+lógico; un tipo Ti integra el error dentro de su "teoría de todo"
+personal, lo que resulta más vergonzoso cuando se lo señalan porque
+revela un agujero en un sistema del que la persona se siente orgullosa.
+Idea relacionada del mismo video: el punto más bajo que una persona haya
+tocado en su vida no desaparece con el tiempo — queda como referencia
+permanente contra la cual se sigue evaluando el mundo, consciente o
+inconscientemente.
+Fuente: Resumen - INTP Contextual Frameworks (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt
+
+[#12c] Reacción emocional de Ti/Ne dominante ante una atracción romántica
+inesperada
+Para un tipo con Ti y Ne dominantes, acercarse a alguien nuevo empieza
+casi siempre como investigación de interés neutral (reunir información,
+poner a prueba ideas), lo que funciona como distancia protectora
+inconsciente hasta que el interés se revela como atracción genuina —algo
+desestabilizador, porque Si y Fe (más reprimidas en esta jerarquía)
+permanecen "fuera de modo de detección" hasta que ya es tarde para evitar
+la sorpresa.
+Fuente: Resumen - INTP Crush (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ne - Skimmerlit.txt; Apuntes Si - Skimmerlit.txt;
+Apuntes Fe - Skimmerlit.txt
+
+[#12d] Identidad de un tipo Ti/Ne: capas superpuestas, no una esencia fija
+(comparación con Fi)
+Para un INTP, "quién sos" no sería una esencia fija (como esperaría un
+Fi) sino capas superpuestas: conocimiento e intereses acumulados; la
+versión de sí mismo que emerge según cada persona (adaptar la conducta
+no sería una máscara sobre un "yo real" sino parte legítima de la
+identidad); y rasgos tomados prestados de otras personas que se
+sostienen en el tiempo. Lo más "central" y estable no estaría en lo que
+sabe sino en sus inseguridades de fondo.
+Fuente: Resumen - INTP Self (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt
+
+[#12e] Ti/Ne necesita calibrar su intuición con experiencia real, o
+arriesga certeza sin base
+La "intuición" de detectar que algo no encaja sin poder explicar por qué
+no es un don fijo: se calibra con exposición repetida a la realidad y a
+la gente. Sin esa exposición, la misma capacidad genera conclusiones que
+se sienten igual de certeras pero desconectadas de los hechos. Ciclo de
+desarrollo en tres etapas: actuar por suposición y fallar por falta de
+experiencia; volverse desconfiado de las propias corazonadas (dudar,
+investigar); y, con suficiente exposición sostenida, volver a confiar en
+las corazonadas ya calibradas con datos reales.
+Fuente: Resumen - INTPs Need Experience (INTP) - Skimmerlit.txt
+
+[#12f] Fe inferior busca validación social sin sustancia real (Ti/Ne
+dominantes)
+Hablar mucho de una cualidad que se admira (disciplina, inteligencia)
+sin hacer nada concreto por desarrollarla vendría de una Fe inferior y
+un Te reprimido buscando validación externa sin sustancia real para
+sostenerla — un patrón más visible para los demás de lo que la propia
+persona cree, por el "punto ciego" que impide notar la inconsistencia.
+Fuente: Resumen - INTPs Are Useless (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt; Apuntes Te - Skimmerlit.txt
+
+[#11b] Ti dominante (INTP): "camaleón" de una sola máscara a la vez
+(comparación con Ni/Fe shapeshifting)
+El INTP puede camalonear bien a un individuo o grupo pequeño, pero se
+"desarma" notoriamente al mezclar grupos o personas distintas, porque
+solo sostiene bien una máscara a la vez — a diferencia de un tipo con Ni
+dominante y Fe (INFJ), que integraría distintas versiones de sí mismo sin
+que se note la costura. La forma más efectiva de "enganchar" a un INTP
+sería un hipotético absurdo y sin consecuencias prácticas.
+Fuente: Resumen - Meeting INTPs (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ni - Skimmerlit.txt; Apuntes Fe - Skimmerlit.txt
+
+[#11c] Ti auxiliar (ENTP): "poner a prueba" a la gente en vez de analizarla
+con calma (comparación con Ti dominante)
+En vez de hacer preguntas o comparar información (más estilo Ti
+dominante), un ENTP tantearía rápido qué tipo de persona parece ser
+alguien y la confrontaría directamente para ver si esa impresión se
+sostiene — estilo directo que genera buena parte de su mala fama, aunque
+rara vez con mala intención de fondo.
+Fuente: Resumen - Observations on ENTPs (INTP) - Skimmerlit.txt
+
+[#11d] Ti como función de identidad (paralelo con Fi): construye
+identidad con cadenas causales, no convicción moral
+Así como Fi da a la persona un código de valores propio, Ti cumpliría el
+mismo rol de identidad pero mediante cadenas de razonamiento causal
+("si esto, entonces aquello") que la persona necesita sentir coherentes.
+En el INTJ (Ti dominante), esa identidad está más entrenada y es más
+difícil de desestabilizar; en el INFJ (Ti terciaria), la función es
+importante para la identidad pero poco desarrollada, por lo que sería
+mucho más reactivo a cualquier cuestionamiento de su lógica interna,
+incluso si nadie más se entera.
+Fuente: Resumen - Ti Is an Identity Function (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt
+
+[#11e] Ti vs Fi como funciones de identidad: "válido/inválido" vs
+"correcto/incorrecto"; formación y ruptura de convicciones
+Fi piensa en términos morales (correcto/incorrecto); Ti en términos
+lógicos (válido/inválido) — categorías distintas que cumplen un rol casi
+idéntico como ancla de identidad. Formación de un valor Ti: obsesionarse
+con un tema puntual, entender su funcionamiento, y (paso más
+problemático) asumir que esa comprensión puntual revela una verdad
+universal, sometiéndola recién al final al contacto con la realidad.
+Ante un desafío a la convicción, Fi tiende a defenderla activamente y
+confrontar; Ti tiende a evitar la confrontación, intuyendo que su
+convicción "podría estar mal". Cambiar de opinión en Fi se ve como un
+quiebre repentino y visible; en Ti, como un proceso lento e
+imperceptible incluso para la propia persona.
+Fuente: Resumen - Ti Values (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fi - Skimmerlit.txt
+
+[#11f] Te defiende el orden aceptado ante una anomalía; Ti revisa el
+marco cuando la evidencia no encaja
+Ante una anomalía que contradice reglas conocidas, Te la trataría como
+algo que "no debería" existir y debe eliminarse para preservar el orden
+ya aceptado; Ti trataría la anomalía como evidencia de que el
+entendimiento previo es incompleto y debe corregirse. Ambos serían
+"fundamentalistas" a su manera: uno defiende la interpretación existente
+sobre la evidencia, el otro la evidencia sobre la interpretación. Ti no
+busca una respuesta última y unificada, sino que acumula respuestas
+parciales y a veces contradictorias entre sí.
+Fuente: Resumen - Te vs Ti in Elden Ring (INTP) - Skimmerlit.txt
+Ver también: Apuntes Te - Skimmerlit.txt
+
+[#12] Ti al explicar algo: salta de la premisa a la conclusión sin pasos
+intermedios
+Al explicar algo por escrito, Ti tiende a ir directo de la premisa a la
+conclusión sin desarrollar los pasos intermedios, porque para la persona
+esos pasos "ya deberían ser evidentes" — lo que puede hacer que sus
+explicaciones parezcan incompletas aunque internamente sientan
+coherencia total.
+Fuente: Resumen - How Ti Feels (INTP) - Skimmerlit.txt

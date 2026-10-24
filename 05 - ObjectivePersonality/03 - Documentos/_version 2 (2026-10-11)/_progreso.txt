@@ -1,0 +1,48 @@
+PROGRESO — PASO 3 (DOCUMENTOS), VERSIÓN 2 — OBJECTIVE PERSONALITY
+Pauta: "Pauta de documentos.txt" versión 2.0 (2026-10-11)
+Versión anterior guardada en "_version 1 (2026-09-16)".
+==============================================================
+
+Plan: 34 documentos en 8 tandas (ver la pauta).
+
+Tanda 1 — 2026-10-11 (3 documentos):
+  - Metodologia/Saviors y Demons.txt
+  - Tipos/Estructura del tipo.txt
+  - Animals/Animals.txt
+
+Tanda 2 — 2026-10-11 (4 documentos):
+  - Monedas/01. O vs D.txt
+  - Monedas/02. Di vs De.txt
+  - Monedas/03. Oi vs Oe.txt
+  - Monedas/09. I vs E.txt
+
+Tanda 3 — 2026-10-11 (5 documentos):
+  - Monedas/04. N vs S.txt
+  - Monedas/05. F vs T.txt
+  - Monedas/06. Sleep vs Play.txt
+  - Monedas/07. Consume vs Blast.txt
+  - Monedas/08. Info vs Energy.txt
+
+Tanda 4 — 2026-10-11 (4 documentos): Funciones/Fi, Ti, Fe, Te.
+Tanda 5 — 2026-10-11 (4 documentos): Funciones/Ni, Si, Ne, Se.
+Tanda 6 — 2026-10-11 (8 documentos): Sexuals/Sexuals, Tester, Visual,
+  Audio, Kinesthetic; Monedas/Sensory M vs F, De M vs F; Socials/Socials.
+Tanda 7 — 2026-10-11 (4 documentos): Metodologia/Tidal waves, Como
+  tipar, Errores al tipar, Que es OPS.
+Tanda 8 — 2026-10-11 (2 documentos): Crecimiento/El viaje del heroe,
+  Herramientas para crecer.
+
+ESTADO: COMPLETO. 34/34 documentos (unas 44.000 palabras en total).
+Verificado: los 34 archivos existen y todos los "Ver también" apuntan a
+documentos que existen.
+
+2026-10-11 — Pauta 2.1: monedas renumeradas del 01 al 11 según "OPS
+traducido.pdf", y 22 documentos nuevos, uno por lado de cada moneda
+(01a. Observer, 01b. Decider, ... 11b. De femenino). Total: 56
+documentos. Referencias cruzadas actualizadas y verificadas.
+
+Pendiente para una revisión futura: cuando se reprocesen los 9
+resúmenes en versión 1 (ver "01 - Resumenes/_pendientes.txt"), revisar
+los pasajes marcados como "resumen (v1)" en los documentos. Los más
+afectados son Funciones/Si, Monedas/04 (N vs S), Monedas/05 (F vs T) y sus lados,
+Metodologia/Saviors y Demons y Metodologia/Que es OPS.

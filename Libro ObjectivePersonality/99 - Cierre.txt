@@ -1,0 +1,115 @@
+CIERRE
+==============================================================
+
+Este no es un capítulo de contenido nuevo. No agrega una categoría más
+al sistema ni una conclusión final que redondee lo anterior con una
+moraleja. Es, simplemente, el lugar donde conviene reunir en un solo
+texto los límites que ya se fueron señalando a lo largo del libro, parte
+por parte, para que quien llegó hasta acá los tenga juntos y no dispersos
+en seis secciones distintas.
+
+QUÉ ES ESTE LIBRO Y QUÉ NO
+------------------------------
+Este libro combina cuatro capas de material con estatus muy distinto
+entre sí. La primera es el texto de Jung de 1921, una obra clínica que
+describe la actitud extra/introvertida y las cuatro funciones básicas sin
+ninguno de los vocabularios que estructuran el resto de este libro. La
+segunda es Objective Personality: un sitio y canal de YouTube llevado por
+Dave y Shan, que construyeron sobre esa base un sistema propio —Saviors y
+Demons, "necesidades humanas", animales, tidal waves, "monedas"
+genéticas—, presentado con un lenguaje deliberadamente más parecido al
+científico que el del resto de la tipología, pero que el propio material
+reconoce, en más de un video, que no cumple con el método científico
+real. La tercera son las dos piezas de referencia oficial usadas junto a
+los videos: el FAQ del sitio y el documento de definiciones oficiales
+—ambos, afirmaciones del propio equipo sobre su propio sistema, no
+estudios revisados por terceros—. La cuarta es el trabajo de organización
+propio de este proyecto: 63 videos resumidos, clasificados en notas
+atómicas por tema, elaborados después en 21 documentos completos, e
+integrados finalmente en los capítulos que forman este libro. En ningún
+momento estas cuatro capas deberían confundirse entre sí, y el libro trató
+de marcar, cada vez que correspondía, cuál es cuál.
+
+LOS LÍMITES QUE YA SE SEÑALARON, REUNIDOS ACÁ
+--------------------------------------------------
+Primero: de las tres fuentes ya procesadas por este proyecto (Skimmerlit,
+Type Cast Heroes y esta), Objective Personality es la que reclama para sí
+el estatus más "objetivo" y cercano a la ciencia —dos tipadores
+independientes, checklists de nueve "monedas" binarias, porcentajes de
+consistencia, un "Objective Challenge" público a sistemas rivales—. Este
+libro reportó ese lenguaje con el mismo detalle que las afirmaciones de
+las otras fuentes, pero no lo adoptó sin cuestionarlo: el propio video
+"Cold Reading" de esta fuente reconoce que no cumple los tres requisitos
+que él mismo describe como mínimos para hablar de ciencia (definiciones
+precisas, falsabilidad, revisión por pares externos), y las cifras más
+fuertes del sistema (90% de consistencia, correlaciones con rasgos
+físicos, salud y orientación sexual) son autorreportadas por el propio
+equipo, sin publicación ni auditoría externa.
+
+Segundo: Objective Personality no organiza su contenido alrededor del
+modelo de "cuatro posiciones conscientes" (dominante/auxiliar/terciaria/
+inferior) que sí usaron los libros de Skimmerlit y Type Cast Heroes de
+este mismo proyecto. Por eso este libro tiene una estructura distinta a
+la de esos dos —seis partes en vez de dos—, siguiendo las categorías
+propias que ya organizó "Pauta de documentos.txt" de esta fuente en el
+trabajo de base: Conceptos y Metodología, Tipos, Funciones, Animales,
+Modalidades y Tipos Sociales, Crecimiento Personal.
+
+Tercero, y es un rasgo propio de esta fuente que vale la pena repetir
+acá: a diferencia de Skimmerlit, y en línea con lo ya observado en Type
+Cast Heroes, en la revisión completa de los 58 resúmenes con contenido
+real de esta fuente no apareció material que ameritara excluirlo por
+generalizaciones deshumanizantes o instrucciones de manipulación real.
+Esto no es indiferencia del criterio de exclusión —que se mantuvo activo
+en todo momento—, sino un dato honesto sobre el tono de esta fuente en
+particular.
+
+Cuarto: esta fuente tiene, además, cinco resúmenes "stub" —videos sin
+contenido real recuperable— que dejaron huecos concretos y desiguales
+entre sí: la comparación directa Fe vs Fi, la comparación directa Ne vs
+Ni, la propia definición en video de Ti, la función Te como demonio (solo
+cubierta de forma indirecta), y el eje "Organize vs Gather". Cada capítulo
+de la Parte 3 señaló estos huecos explícitamente en su propia sección de
+límites, en vez de inventar contenido para disimularlos o presentar una
+cobertura pareja donde no la hay.
+
+Quinto: varias piezas de esta fuente se presentan a sí mismas con un
+estatus deliberadamente más bajo que el resto del sistema. Los "tipos
+sociales" (capítulo 31) son, según el propio presentador, una opinión
+personal en desarrollo, no una conclusión validada por el equipo —este
+libro sostuvo esa misma distancia en todo el capítulo. Las cinco piezas
+de la Parte 6 (Crecimiento Personal) son testimonios autobiográficos y
+consejos prácticos de un presentador de YouTube, no terapia ni
+investigación, y se leyeron y reportaron como tales.
+
+Sexto: buena parte de las cifras y proporciones citadas a lo largo de
+este libro —cien personas de muestra, cien horas de observación, la
+proporción 90/10 frente a 60/40, el "40-60% de esfuerzo mínimo" por
+animal, las cinco personas para triangular un patrón propio— son
+estimaciones orientativas del propio equipo, comunicadas en un tono
+numérico que puede sonar más preciso de lo que en realidad es. Este libro
+las cita porque son parte real del vocabulario de la fuente, no porque
+este proyecto las haya verificado de forma independiente.
+
+QUÉ NO CAMBIÓ RESPECTO DE LOS OTROS DOS LIBROS DE ESTE PROYECTO
+--------------------------------------------------------------------------
+Este proyecto ya había procesado antes dos fuentes distintas —Skimmerlit y
+Type Cast Heroes—, cada una con su propio libro. Las diferencias entre
+las tres fuentes se desarrollaron en detalle en la Introducción y en la
+Parte 1 de este libro. Lo que no cambió de un libro al otro es el
+compromiso de fondo: separar siempre con claridad qué es de Jung, qué es
+de la fuente informal en cuestión, y qué es interpretación propia de este
+proyecto; no tratar ninguna función, animal o tipo como inherentemente
+mejor, peor, más inteligente o más íntegro que otro; y ser honestos sobre
+qué tan sólido —o qué tan delgado— es el respaldo real detrás de cada
+afirmación concreta, declarándolo así en vez de parejo cuando no lo es.
+
+Si algo de este libro ayuda a alguien a pensar con más matiz sobre sí
+mismo o sobre las personas que tiene cerca, mejor. Si en cambio se usa
+para encasillar a otro, para tratarlo peor por encajar en una categoría,
+o para adoptar sin más las afirmaciones más fuertes de esta fuente sobre
+rasgos físicos, salud u orientación sexual como si fueran hechos
+establecidos, entonces está siendo usado exactamente al revés de para qué
+se escribió.
+
+Con esto termina.

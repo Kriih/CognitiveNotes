@@ -1,0 +1,122 @@
+PARTE 1 — HISTORIA Y MARCO GENERAL
+1. BREVE HISTORIA DEL MODELO: DE JUNG A LAS DOS RAMAS DE HOY
+==============================================================
+
+Del consultorio de un psiquiatra suizo a los canales de video que hoy
+enseñan tipología hay varios eslabones bien distintos, y conviene
+separarlos con cuidado porque cada uno agregó algo que el anterior no
+tenía, perdiendo en el camino algo de precisión clínica a cambio de
+volverse más accesible.
+
+EL PRIMER ESLABÓN: JUNG
+----------------------------
+En 1921 Carl Gustav Jung publica "Tipos Psicológicos", del que
+"Descripción General de los Tipos" es la síntesis final. Ahí describe
+dos actitudes generales de la consciencia —extravertida, orientada por
+el objeto externo, e introvertida, orientada por el factor subjetivo— y
+cuatro funciones básicas que pueden combinarse con cualquiera de las
+dos: pensamiento, sentimiento, sensación e intuición. Es un texto
+clínico, nacido de años de observación de pacientes reales, no una
+teoría armada primero en el escritorio. Y acá viene lo que más sorprende
+a quien lo lee por primera vez esperando encontrar el modelo popular
+de hoy: Jung nunca organiza estas ocho combinaciones en una jerarquía
+fija dentro de una misma persona. Describe ocho tipos relativamente
+completos, cada uno con su propia función dominante y su propio riesgo
+de desequilibrio si esa función se usa sin el contrapeso de su opuesta.
+Nada de dominante-auxiliar-terciaria-inferior, nada de Saviors ni
+Demonios. Todo eso vino después.
+
+EL SEGUNDO ESLABÓN: EL TEST CON NOMBRE PROPIO
+--------------------------------------------------
+La traducción práctica de esa teoría llega una generación después, de
+la mano de dos mujeres sin formación clínica formal: Katharine Cook
+Briggs y su hija Isabel Briggs Myers. Briggs había desarrollado por su
+cuenta un sistema propio de observación de personalidad antes de
+encontrarse con la obra de Jung; al leerlo, reconoció en su modelo una
+estructura mucho más sólida que la suya. Myers continuó ese trabajo y,
+durante la Segunda Guerra Mundial, desarrolló el instrumento que hoy
+lleva su nombre —el Indicador de Tipos Myers-Briggs (MBTI)— con un
+objetivo práctico: ayudar a que las personas, y en particular las
+mujeres que entraban por primera vez en masa al mundo laboral
+industrial, identificaran qué tipo de trabajo se ajustaba mejor a su
+forma natural de funcionar. De ahí vienen las cuatro letras (E/I, S/N,
+T/F, J/P) que cualquiera reconoce hoy sin haber leído una sola línea de
+Jung —y de ahí viene también una premisa que gran parte de la tipología
+popular actual rechaza explícitamente: que el tipo psicológico pudiera
+predecir con precisión la carrera ideal de una persona. Esa promesa no
+se sostiene, y usar un test corto sin investigar más, quedándose solo
+con la etiqueta de cuatro letras, puede alejar a alguien de un
+autoconocimiento genuino en vez de acercarlo: si no se reconoce en los
+estereotipos superficiales de una plataforma de test popular, puede
+concluir erróneamente que "el sistema no le sirve", cuando el problema
+real está en la calidad de la fuente consultada. La letra J/P en
+particular merece una aclaración que se pierde con frecuencia: tal como
+la diseñó Myers, describe específicamente cómo una persona interactúa
+con el mundo externo —apoyada en una función de juicio o en una de
+percepción—, no necesariamente cuál es su función dominante en términos
+absolutos. Leer mal esa letra puede desarmar toda la jerarquía de
+funciones que se le atribuye a alguien, más que cualquier otra letra del
+código.
+
+EL TERCER ESLABÓN: LA JERARQUÍA DE OCHO FUNCIONES
+-------------------------------------------------------
+El paso más reciente y menos formal de los tres es la elaboración, ya en
+foros, blogs y canales de video, del modelo de "ocho funciones
+cognitivas" ordenadas en una jerarquía fija dentro de cada tipo:
+dominante, auxiliar, terciaria e inferior, más cuatro funciones "de
+sombra" adicionales. Ese modelo se asocia sobre todo al analista
+junguiano John Beebe —con un antecedente importante en las observaciones
+de Marie-Louise von Franz sobre la función menos desarrollada de una
+persona—, aunque fue después una comunidad mucho más amplia y anónima la
+que lo popularizó y le fue sumando piezas propias. Es el modelo que
+organiza buena parte de este libro, y conviene remarcarlo desde ya:
+"función terciaria", "función crítica", "punto ciego", "hero", "parent",
+"child" —cada tradición le puso su propio nombre a las mismas cuatro
+posiciones— son piezas de este tercer eslabón, no del texto original de
+Jung.
+
+UNA CUARTA RAMA: SAVIORS, DEMONIOS Y LAS CAPAS PROPIAS
+--------------------------------------------------------------
+Más recientemente, y por un camino algo distinto, otra parte de esa
+misma comunidad de tipología construyó un sistema propio que usa el
+mismo vocabulario de base de Jung —pensamiento, sentimiento, sensación,
+intuición, cada uno en su versión extravertida e introvertida— pero lo
+organiza con una lógica diferente: en vez de una jerarquía fija de
+cuatro posiciones, habla de funciones "Savior" (las que una persona
+prioriza y domina, casi sin esfuerzo) y funciones "Demonio" (las que
+evita), sin asumir que esas dos primeras siempre coincidan con la
+dominante y la auxiliar del modelo estándar. Sobre esa base agrega capas
+propias sin equivalente en el tercer eslabón: combinaciones de dos
+funciones que forman patrones de comportamiento reconocibles, una capa
+de variantes sexuales y sociales, y una metodología de tipado propia que
+se presenta a sí misma como más cercana al método científico que el
+resto de la tipología popular —una autopercepción que, como se
+desarrolla en el capítulo 8, el propio material reconoce no poder
+sostener del todo—. Ese sistema nació de un equipo reducido de personas
+tipando de forma independiente y comparando resultados; con el tiempo,
+otros divulgadores lo tomaron, lo enseñaron y lo aplicaron a su manera,
+sumando sobre todo un acento más personal y testimonial —comparten su
+propio progreso trabajando sus funciones más débiles, entrevistan casos
+reales con nombre y apellido de pila— sin modificar la arquitectura de
+fondo del sistema original.
+
+POR QUÉ IMPORTA LA CADENA COMPLETA
+----------------------------------------
+Ninguna de las dos ramas que llegan hasta hoy —la de la jerarquía de
+cuatro posiciones y la de Saviors/Demonios— es un cuerpo de conocimiento
+cerrado y validado: son tradiciones todavía en obra, sostenidas por
+entusiastas individuales que van agregando piezas, a veces con rigor y a
+veces sin él. Quienes las difunden en video suelen ser explícitos, en
+mayor o menor medida, sobre esta condición: hay quien reconoce
+abiertamente que decidió dedicarse a este tema después de comprobar en
+su propia vida que el marco le sirvió para mejorar relaciones, sin
+esconder que también pesó una razón más pragmática —la tipología ya
+tenía una audiencia numerosa y activa en internet—; hay quien aclara de
+entrada, en su propia serie introductoria para principiantes, que la
+terminología que usa no es de Jung sino de un teórico posterior, y que
+otras escuelas de tipología usan otros nombres para las mismas cuatro
+posiciones. Este libro hereda esa misma condición: usa el andamiaje que
+esta tradición construyó porque organiza bien la experiencia y ofrece un
+vocabulario más preciso que "soy introvertido" o "soy racional", pero en
+ningún momento pretende que tenga el mismo estatus que la observación
+clínica original de Jung.

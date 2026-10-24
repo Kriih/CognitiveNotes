@@ -1,0 +1,119 @@
+APUNTES Si (Sensación Introvertida) — SKIMMERLIT
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Si inferior y la falta de "retentiva" (ENFP)
+"sin la retentiva (Si) para notar que ya repitió este ciclo muchas veces
+antes" — la Si inferior le impide al ENFP notar que el ciclo de
+entusiasmo-abandono (ligado a su Ne dominante) ya ocurrió antes, varias
+veces.
+Fuente: Resumen - Are ENFPs Fake (INTP) - Skimmerlit.txt
+
+[#2] Imagen mental idiosincrática para Si: "armadura vacía en movimiento
+a través del tiempo"
+Asociación personal del autor para visualizar Si, no un sistema que
+pretenda que otros la adopten literalmente.
+Fuente: Resumen - Cognitive Functions Are Magic (INTP) - Skimmerlit.txt
+
+[#3] Definición resumida de Si (video introductorio)
+"una función que construye 'casos' a partir de sensaciones y
+experiencias repetidas, tanto físicas (comida, rutinas) como
+conceptuales (agrupar experiencias parecidas en una idea general),
+priorizando la eficiencia sobre el detalle de cada caso puntual."
+Fuente: Resumen - Cognitive Functions Explained (INTP) - Skimmerlit.txt
+
+[#4] Si baja contribuye a profecías autocumplidas (ENTJ, junto con Fi
+inferior y Ni)
+Ver también: Apuntes Fi - Skimmerlit.txt; Apuntes Ni - Skimmerlit.txt
+(cita completa ahí)
+Fuente: Resumen - ENTJs are Delicate (INTP) - Skimmerlit.txt
+
+[#4b] Dominar una habilidad con Si es un problema de selección, no de
+técnica
+Para un tipo Si, dominar una habilidad depende sobre todo de elegir bien
+qué cultivar ("¿podría verme haciendo esto a largo plazo incluso sin
+ningún resultado?"), no de una técnica para mejorar: una vez elegido
+correctamente, volverse bueno es casi inevitable con el tiempo; si la
+selección fue mala, el esfuerzo será enorme para resultados mínimos.
+Desde afuera, repetir lo mismo se ve aburrido; desde adentro se siente
+gratificante ("empaparse del proceso" sin pensarlo activamente). Si es,
+según el autor, la función dominante o muy alta más común
+estadísticamente, por ser extremadamente útil para sobrevivir y
+progresar de forma sostenida.
+Fuente: Resumen - Mastering Skills with Si (INTP) - Skimmerlit.txt
+
+[#4c] Si resuelve con soluciones ya probadas ("promedio estadístico");
+Ni diseña desde cero para cada caso
+Si resuelve problemas nuevos aplicando soluciones que ya funcionaron en
+el pasado (un "promedio" de lo que suele funcionar); Ni trata cada
+problema como genuinamente nuevo, dedicando más tiempo a una solución
+específica — más lenta, pero con mayor margen de acierto o error
+extremo. Si va de lo específico a lo general (cataloga detalles hasta
+poder generalizar); Ni va de lo general a lo específico (percibe el
+conjunto primero, entra en detalle después). En la memoria: Si archiva
+la información dentro de un patrón general y deja de requerir atención
+consciente; en Ni, algo permanece "activo" en la memoria mientras el
+problema siga sin resolverse.
+Fuente: Resumen - Ni Problem Solving (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ni - Skimmerlit.txt
+
+[#5] Vista externa de Ni sin marco de referencia (comparación, ver
+Apuntes Ni para la cita completa)
+Ver también: Apuntes Ni - Skimmerlit.txt
+Fuente: Resumen - How Ni Looks (INTP) - Skimmerlit.txt
+
+[#6] Te dominante con baja Si cambia de inmediato sin medir costo social
+(ver Apuntes Te para la cita completa)
+Ver también: Apuntes Te - Skimmerlit.txt
+Fuente: Resumen - ENTJs Are Not Machiavellian (INTP) - Skimmerlit.txt
+
+[#7] Si auxiliar (ESTJ): aprende por copia consciente de estrategias
+ajenas, no por comprensión intuitiva
+Los tipos Si pueden adoptar una estrategia ajena que vieron funcionar,
+sin entender del todo su lógica interna, aplicándola al principio "sin
+sutileza" (como "usar artillería para todo") y ajustándola con el tiempo
+al propio estilo. Ejemplo: un ESTJ puede aprender, observando a tipos
+Fe, a replicar comportamientos socialmente hábiles sin la misma conexión
+emocional genuina — construyendo un conjunto de "herramientas"
+aprendidas en vez de una sensibilidad innata.
+Fuente: Resumen - Si Adaptive Learning (INTP) - Skimmerlit.txt
+Ver también: Apuntes Fe - Skimmerlit.txt
+
+[#8] Si terciaria (INTP): solo "activa" la atención cuando algo demuestra
+efecto real sobre la continuidad de la vida
+Si terciaria no ignora la realidad por incapacidad: solo activa la
+atención sobre algo cuando ese algo demuestra tener efecto real sobre la
+continuidad de la vida de la persona (metáfora de "un tanque avanzando
+por un pantano"). Tras un "despertar" puntual (notar un efecto antes
+ignorado), sobreviene sobrecarga —sospechar que muchos otros detalles
+podrían tener el mismo peso oculto— y la respuesta natural es "volver al
+tanque": refugiarse de nuevo en lo ya conocido.
+Fuente: Resumen - Si Doesn't Pay Attention (INTP) - Skimmerlit.txt
+
+[#9] Si tiene un lado físico/motor, distinto del aprendizaje de Se
+Además de rutinas y hábitos mentales, Si tendría un lado físico concreto:
+el cuerpo aprende un movimiento repetido comparando "esto funcionó/esto
+no" hasta un punto de quiebre ("clic") donde el movimiento se vuelve
+automático y deja de sentirse como habilidad practicada. Un tipo Se, al
+dominar una habilidad física, se vuelve más presente y consciente en el
+momento; un tipo Si lo vive más "desde afuera", como observar el propio
+cuerpo ejecutar algo automático.
+Fuente: Resumen - Si Physicality (INTP) - Skimmerlit.txt
+Ver también: Apuntes Se - Skimmerlit.txt
+
+[#10] Si dominante/terciaria + juicio introvertido: procesar todo a
+través del propio archivo de experiencias pasadas
+Estos tipos procesarían el mundo casi exclusivamente a través de sus
+propias experiencias pasadas, tratándolas como universalmente valiosas y
+compartibles — lo que puede parecer egocentrismo sin ser esa la
+intención. Serían especialmente sensibles cuando alguien cuestiona una
+experiencia personal significativa (más que un desacuerdo abstracto), y
+corren riesgo de aislamiento si evitan el contacto con la realidad por
+miedo a que sus conclusiones internas sean cuestionadas. A diferencia de
+Ni (donde una anécdota apoya un argumento o una imagen) y de Se (donde
+los recuerdos quedan "guardados" y solo emergen si algo del presente los
+activa), en Si la anécdota misma sería el punto central, casi un
+"monumento a la propia identidad".
+Fuente: Resumen - Si Self-Centeredness (INTP) - Skimmerlit.txt
+Ver también: Apuntes Ni - Skimmerlit.txt; Apuntes Se - Skimmerlit.txt

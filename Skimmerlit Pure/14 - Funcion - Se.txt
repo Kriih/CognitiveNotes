@@ -1,0 +1,230 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Se — SENSACIÓN EXTRAVERTIDA
+==============================================================
+
+1. QUÉ ENTIENDO POR ESTA FUNCIÓN
+----------------------------------
+Se es una función de percepción orientada hacia afuera: capta el mundo
+sensorial concreto, presente y cambiante, tal como es en el momento, sin
+filtrarlo demasiado por experiencia pasada ni por patrones abstractos.
+Como ya dije, la distribución de esta función en cuatro posiciones fijas
+es un aporte posterior a Jung; mi lectura del texto original va en la
+sección 5.
+
+Me pareció importante distinguir esta función de algo con lo que suele
+confundirse: buena parte de lo que se atribuye popularmente a Se
+(atención a lo físico y material) pertenecería en realidad a un aspecto
+de Te cuando se combina con una función de percepción, una especie de
+"cálculo visual" orientado a un objetivo concreto. Se por sí misma, en
+cambio, se acerca a lo material por el placer de la experiencia en sí
+misma, sin necesidad de un fin — busca la experiencia física por su
+propio valor, no como insumo para otra cosa (ya desarrollé esta
+comparación completa en mi capítulo de Te).
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (ESTP, ESFP)
+   Un video describe esta posición como una capacidad de observación muy
+   directa y detallada de la realidad —su autor la compara con el
+   oficio del periodismo, "conseguir los detalles exactos"— que se
+   activa sin necesidad de distancia ni análisis previo, con un control
+   total sobre la atención inmediata al entorno. Se consolida desde la
+   infancia. El mismo video contrasta esto con un tipo intuitivo, que
+   procesaría una incoherencia social como un patrón abstracto desde
+   cierta distancia; el tipo Se dominante la absorbe de forma total e
+   inmediata, sin ese margen — la observación directa no es una
+   herramienta que se activa, es la forma misma de estar en el mundo. El
+   esfuerzo es mínimo para captar el detalle inmediato; otro video
+   agrega que estos tipos actuarían de inmediato ante lo repentino "de
+   forma intuitiva y estratégica en el momento, casi como una secuencia
+   de movimientos encadenados sin necesidad de planearla
+   conscientemente" — la acción fluye directo de la percepción, sin el
+   paso intermedio de planificar. El riesgo, la unilateralidad, es una
+   "ansiedad de fondo característica de este tipo, aun cuando no sea
+   evidente hacia afuera", derivada de esa misma falta de margen para
+   procesar una incoherencia a distancia — absorber todo de forma total
+   e inmediata deja poco espacio para el descanso interpretativo que sí
+   tendría un tipo intuitivo.
+
+b) AUXILIAR (ISTP, ISFP)
+   Al servicio de una función de juicio introvertida dominante (Ti en
+   ISTP, Fi en ISFP), se convierte en una herramienta de observación muy
+   afinada puesta al servicio de esa función. Un video describe lo que
+   llama el "samurai ISTP": una maestría intuitiva y muy entrenada de
+   una habilidad concreta, con un "ojo" para detalles físicos que la
+   propia persona no siempre puede explicar (el ejemplo extenso que da
+   es el de una madre entrenando caballos y detectando potencial en el
+   cuerpo y los gestos del animal — me pareció una imagen hermosa,
+   sinceramente). Madura en la adolescencia, y se vive como una destreza
+   real y valorada, pero puesta al servicio de un dominio técnico
+   específico, no como una apertura constante a cualquier estímulo del
+   entorno. El esfuerzo es bajo dentro del área de destreza entrenada;
+   otro video reconoce, desde una perspectiva externa (un usuario de
+   Ti+Ne), que hay un aspecto de esta Se que "no logra explicar del
+   todo", distinto tanto de lo que atribuye a Te como a Ni en estos
+   tipos — una honestidad metodológica que me pareció que vale la pena
+   señalar. El riesgo, la subordinación completa, es que al estar puesta
+   al servicio de un dominio técnico o de una convicción interna (Fi en
+   el caso del ISFP), esta Se puede pasar inadvertida como capacidad
+   general, reconocida solo dentro del área específica donde se entrenó.
+
+c) TERCIARIA (ENFJ, ENTJ)
+   Un video me dio la cita más directa que encontré para esta posición:
+   afirma explícitamente que los ENTJ "tienen Se terciaria" y que, junto
+   con la Ni auxiliar, les permite hacer predicciones más amplias y
+   certeras que un INTJ o un INFJ, que no la tienen disponible de la
+   misma forma — un control real y útil, aunque no organiza la
+   totalidad de la vida del sujeto como en la posición dominante. Madura
+   en la adultez temprana, y aporta datos concretos del entorno
+   inmediato que alimentan la capacidad de anticipación del tipo, sin
+   ser el centro de la personalidad. El esfuerzo es bajo como apoyo a la
+   función auxiliar (Ni); el mismo video sostiene que esta combinación
+   volvería al ENTJ "menos paranoico" que un INTJ o INFJ, precisamente
+   por tener más datos sensoriales concretos disponibles para
+   contrastar sus predicciones internas. El riesgo, la sobrecompensación
+   ingenua, es que al ser una fuente de datos reales pero secundaria,
+   puede llevar a sobreestimar cuán "conectado con la realidad
+   inmediata" está el tipo en general, cuando el eje real de su
+   personalidad sigue siendo la síntesis interna (Ni) y la acción
+   organizada (Te).
+
+d) INFERIOR (INFJ, INTJ)
+   Un video describe a los INFJ (y, por extensión en el mismo video, a
+   los INTJ) como "ciegos a la posibilidad" — la forma más clara que
+   encontré de nombrar el bajo control sobre el detalle concreto e
+   inmediato del entorno, apoyándose en cambio en una sola
+   interpretación intuitiva construida de antemano. Según la cronología
+   general del modelo, maduraría recién en la mediana edad, y de forma
+   parcial; se viviría como un punto ciego genuino, no como una elección
+   consciente de ignorar lo concreto. El esfuerzo es alto y forzado
+   cuando se intenta compensar. Otro video ilustra justamente esto desde
+   otro ángulo: describe un patrón de auto-tipado erróneo en el que una
+   persona INTJ infla artificialmente su Se (junto con su Ti) "por el
+   deseo de sentirse... espontáneo, más que por preferencia real" — una
+   compensación defensiva de la baja Se real, no la función misma
+   funcionando bien. El riesgo, el desborde primitivo, conecta esta
+   ceguera directamente con la "profecía autocumplida": al no procesar
+   bien los datos sensoriales inmediatos que contradicen una lectura
+   previa, la persona termina actuando como si su interpretación ya
+   fuera un hecho, incluso cuando la realidad concreta dice lo contrario
+   (desarrollo el resto de esta idea, centrado en la Ni dominante, en mi
+   capítulo de Ni).
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+En control: total e inmediato sobre el detalle del entorno (dominante)
+→ alto pero limitado a un área de destreza entrenada (auxiliar) → real
+pero secundario a la síntesis interna (terciaria) → bajo, con
+compensaciones defensivas cuando se fuerza (inferior). En desarrollo:
+niñez → adolescencia → adultez temprana → mediana edad. En identidad:
+"el mundo entra tal cual es, sin distancia" → "mi ojo entrenado para
+esto en particular" → "un dato más que alimenta mis predicciones" → "un
+punto ciego que no reconozco como tal". En esfuerzo: mínimo (dominante)
+→ bajo dentro del área entrenada (auxiliar) → bajo como apoyo
+(terciaria) → alto y forzado si se compensa (inferior). Y en riesgo:
+absorber todo sin margen de distancia, generando ansiedad de fondo
+(dominante) → la destreza pasa inadvertida fuera de su área (auxiliar)
+→ sobreestimar cuán conectado con lo concreto está el tipo (terciaria)
+→ profecías autocumplidas por ceguera a la evidencia inmediata
+(inferior).
+
+3. EJEMPLOS QUE ENCONTRÉ EN EL MATERIAL DE SKIMMERLIT
+------------------------------------------------------------
+Dominante (ESTP/ESFP): "ESTPs Are Cool", "ISTP Advice and Immediate
+Action" (mención comparativa). Auxiliar (ISTP/ISFP): "ISTPs are
+Interesting", "Te and Visual Calculus + Se Observations". Terciaria
+(ENFJ/ENTJ): "ENTJs are Delicate" (única fuente que encontré para ENTJ;
+sin ejemplo directo para ENFJ). Inferior (INFJ/INTJ): "Sorts of INFJs",
+"ISTP INTJ Mistypes". Y como concepto transversal: "Cognitive Functions
+Explained" (definición general).
+
+4. LOS LÍMITES QUE LE VEO A ESTE MATERIAL
+-------------------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. No hay
+un video dedicado a ESFP como tema central (aparece solo mencionado de
+pasada), y la posición terciaria en ENFJ tampoco tiene respaldo directo.
+De las ocho funciones de este libro, Se es la que menos material propio
+recibió del canal: buena parte de lo poco disponible aparece mencionado
+al pasar dentro de videos centrados en otra función (Te, Ni), no en
+videos dedicados a Se en sí misma. Es, de las ocho, el capítulo que más
+me costó escribir por esa misma razón.
+
+5. QUÉ ENCONTRÉ EN JUNG SOBRE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "S: Sensación
+/ Se: El Tipo de Sensación Extravertido", dentro de "EL TIPO
+EXTRAVERTIDO" (párrafos [606] a [609] aproximadamente).
+
+Hacia dónde se orienta: Jung es categórico: "ningún otro tipo humano
+puede igualar al tipo de sensación extravertido en realismo. Su sentido
+para los hechos objetivos está extraordinariamente desarrollado" [606].
+Describe su objetivo como "disfrute concreto", con "su propia moralidad
+especial, su propia moderación y legalidad, su propio altruismo y
+disposición a hacer sacrificios" [606] — aclarando que esto no lo vuelve
+"solo sensual o grosero", ya que puede "diferenciar su sensación hasta
+el tono más fino de pureza estética" [606].
+
+Rasgos de carácter y de vida práctica: "en los niveles inferiores, este
+tipo es el amante de la realidad tangible... usualmente es un tipo
+alegre, y a veces un esteta refinado" [607]. Jung nota una credulidad
+llamativa hacia lo físico y un escepticismo hacia lo psíquico:
+"conectará sin vacilar un síntoma psicógeno con una caída en el
+barómetro, mientras que... la existencia de un conflicto psíquico le
+parece imaginación mórbida" [607]. Esta última frase me hizo sonreír, la
+verdad — se me ocurren varias personas así.
+
+Riesgo o patología cuando se vuelve unilateral: "mientras más predomina
+la sensación... menos agradable se vuelve este tipo. Se desarrolla en un
+buscador crudo de placer, o... degenera en un esteta sin escrúpulos,
+afeminado" [608] (esta última expresión, fechada en su época, se lee hoy
+como un juicio de valor superado). Jung describe cómo "las intuiciones
+reprimidas comienzan a afirmarse en forma de proyecciones: las
+sospechas más salvajes surgen" [608], derivando en fobias y "síntomas de
+compulsión" con "un carácter marcadamente irreal, con una veta moral o
+religiosa frecuente" [608]. El desenlace neurótico toma la forma de
+"compulsión", más difícil de tratar por medios racionales porque las
+funciones de juicio de este tipo están poco diferenciadas [609].
+
+6. CÓMO ME IMAGINO QUE SE SENTIRÍA TENERLA AL MANDO
+-------------------------------------------------------
+Tenerla al mando sería vivir con las manos siempre abiertas hacia lo que
+está pasando ahora mismo: la temperatura del aire, el tono exacto de una
+voz, el peso de un objeto en la palma. Nada de eso necesitaría
+traducirse a una idea para importar — importaría porque está ahí,
+ocurriendo, y bastaría con estar completamente presente para que la
+vida se sienta llena. El instante no sería un escalón hacia otra cosa:
+sería, por derecho propio, el lugar donde se vive.
+
+7. CÓMO ME IMAGINO QUE SE VIVIRÍA, SIN IDEALIZARLO
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: la misma capacidad de absorber el instante con
+plenitud total tendría, sospecho, una contracara poco visible desde
+afuera: al no existir el margen de distancia que le permitiría a otro
+tipo procesar una incomodidad antes de que le afecte de lleno, podría
+acumular una ansiedad de fondo real que rara vez se traduce en una queja
+explícita —porque nombrar ese malestar en abstracto no sería mi
+fuerte—, y que en cambio se descargaría a través de la acción
+inmediata, a veces antes de que yo mismo termine de entender qué me
+estaba inquietando.
+
+RELACIONES: hacia afuera, imagino que generaría una sensación de
+vitalidad y disfrute genuino que atrae compañía con facilidad — sería
+buena compañía casi por definición, atento al detalle concreto de lo
+que la otra persona necesita en el momento. La dificultad aparecería
+cuando el vínculo exigiera sostener algo más allá del presente
+inmediato: promesas de largo plazo, procesar un conflicto que no se
+resuelve en la conversación del momento, o acompañar a alguien en una
+angustia abstracta que no tiene un correlato físico concreto sobre el
+cual actuar.
+
+AUTOPERCEPCIÓN: sospecho que subestimaría cuánto me cuesta lo que no
+puedo tocar, ver o resolver de inmediato. Un malestar psicológico propio
+—no físico, no accionable— tendería a leerse, de mi parte, como
+exageración o como algo ajeno, hasta que se manifestara en el cuerpo de
+alguna forma concreta (cansancio, una molestia física, un síntoma) que
+finalmente sí encajaría en mi forma habitual de procesar la realidad.
+Reconocer que algo me afecta "solo por dentro", sin ningún correlato
+inmediato en el mundo, sería probablemente de las cosas más difíciles
+de admitirme a mí mismo.

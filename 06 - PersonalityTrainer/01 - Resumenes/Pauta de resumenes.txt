@@ -1,0 +1,73 @@
+PAUTA DE RESÚMENES — PERSONALITY TRAINER (canal PersonalityTrainer)
+========================================================================
+
+FUENTE
+------
+Canal: https://www.youtube.com/@PersonalityTrainer
+Playlist procesada: "Explainer Videos - MBTI, Objective Personality"
+https://www.youtube.com/playlist?list=PLKVpuhWj-e4d_1I-eGloLNrL_K_89lX1L
+45 videos únicos (ver "_video_ids.txt" y "_orden_procesamiento.txt").
+
+SOBRE EL CANAL
+---------------
+Personality Trainer es un canal centrado en tipología MBTI y,
+especialmente, en el sistema Objective Personality (OPS) — igual que la
+fuente "05 - ObjectivePersonality" de este proyecto, así que comparte
+buena parte de su terminología propia: "Saviors/Demons", "Animals"
+(Consume/Blast/Sleep/Play), "Info Dominant/Energy Dominant", "Social
+Types" (numerados 1-4), etc. Ver la Pauta de resúmenes de esa fuente
+("../../05 - ObjectivePersonality/01 - Resumenes/Pauta de
+resumenes.txt") para el glosario completo de esos términos y sus
+equivalencias con el modelo estándar del proyecto — no repetirlo aquí,
+solo remitir a él cuando un video use esa terminología.
+
+La playlist "Explainer Videos" en particular mezcla: (a) videos
+explicativos "Beginner's Guide" sobre cada una de las 8 funciones
+cognitivas individuales; (b) videos sobre combinaciones específicas de
+dos funciones activadas en distintos "animales" (Consume/Blast/Sleep/
+Play) para grupos de 4 tipos a la vez; (c) videos sobre los "Social
+Types" 1-4; (d) videos de reflexión/testimonio personal del presentador
+sobre su propio progreso (ej. "My Demon... Progress For The Last 3
+Years"); (e) videos generales sobre errores de tipado, tipos raros, y
+la guía general de introducción a OPS.
+
+MÉTODO (igual al resto del proyecto)
+-------------------------------------
+1. Obtener subtítulos automáticos en inglés con yt-dlp hacia un archivo
+   temporal FUERA de la carpeta del proyecto (scratchpad de la sesión).
+2. Limpiar el .vtt (quitar cabeceras, timestamps, tags inline, líneas
+   duplicadas consecutivas) para lectura eficiente.
+3. Leer el texto limpio UNA vez.
+4. Escribir un resumen ORIGINAL, DETALLADO y EXTENSO, en palabras
+   propias (nunca copiar oraciones textuales de la transcripción —
+   riesgo de derechos de autor), cubriendo el contenido del video punto
+   por punto en la medida de lo posible, no solo una síntesis breve.
+5. Borrar inmediatamente los archivos temporales (.vtt y .clean.txt) al
+   terminar cada tanda. Nunca dejar transcripciones guardadas en ningún
+   archivo del proyecto.
+6. Procesar en tandas de 5 videos (no más), según lo establecido para
+   esta fase del proyecto.
+7. Si un video no tiene subtítulos disponibles (ni automáticos ni
+   manuales) o si los subtítulos automáticos resultan ininteligibles,
+   escribir un resumen tipo "stub" que documente honestamente esa
+   ausencia (sin inventar contenido), siguiendo el mismo formato usado
+   en la fuente "05 - ObjectivePersonality" para esos casos.
+
+FORMATO DE CADA RESUMEN
+------------------------
+Título, línea "Fuente: Personality Trainer — <URL>", separador, y
+desarrollo extenso y detallado del contenido real del video en palabras
+propias, siguiendo su orden expositivo cuando sea posible. Indicar
+cuándo el video usa terminología propia de OPS.
+
+NOMBRES DE ARCHIVO — REGLA DE SEGURIDAD
+-----------------------------------------
+Un solo título de esta playlist trae "?" ("What is ACTUALLY the RAREST
+Personality Type?"), carácter ilegal en Windows. Ya sanitizado en
+"_orden_procesamiento.txt" (eliminado). Ver la regla general en
+"../../02 - Base (plantilla para nuevas fuentes)/README - Como usar
+esta base.txt".
+
+PROGRESO
+--------
+Ver "_progreso.txt" para el estado de avance por tandas.

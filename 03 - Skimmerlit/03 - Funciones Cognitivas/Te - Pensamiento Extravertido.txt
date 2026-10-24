@@ -1,0 +1,225 @@
+Te — PENSAMIENTO EXTRAVERTIDO
+Las 4 posiciones de una misma función, contrastadas
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Te es una función de juicio orientada hacia afuera: organiza el mundo
+externo (personas, tareas, sistemas) según criterios objetivos,
+verificables y orientados a un resultado concreto. Le importa que algo
+funcione y sea eficiente en el mundo real, no que sea internamente
+elegante. Como en el resto de esta carpeta, la distribución de esta
+función en cuatro posiciones fijas es un aporte posterior a Jung (Myers,
+Beebe); la lectura independiente del texto original se desarrolla en la
+sección 5.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (ESTJ, ENTJ)
+   - Consciencia y control: organiza toda la vida en torno a metas,
+     productividad y resultados medibles, con un grado de control muy
+     alto sobre la propia acción. "ENTJ Self-Perception" describe cómo,
+     mientras el ENTJ mantenga una autopercepción de capacidad, "puede
+     hacer cualquier cosa"; la acción no espera a sentirse lista, se
+     activa directamente.
+   - Momento de desarrollo: primera función en consolidarse, desde la
+     infancia.
+   - Relación con la identidad: se vive como la vía natural de estar en
+     el mundo — "cuando quiere algo, lo consigue", según describen
+     "ENTJs are Delicate" y "Meeting ENTJs".
+   - Esfuerzo: mínimo para actuar y generar impulso; "ENTJs Aren't
+     Planners" señala, sin embargo, un matiz importante: ese impulso
+     puede confundirse con planificación sostenida cuando en realidad es
+     más un talento para "abrir camino" y generar movimiento, distinto
+     de sostener una estructura ya construida en el tiempo (una tarea
+     que ese mismo video atribuye más al ESTJ, orientado a "defender lo
+     ya establecido").
+   - Riesgo característico (unilateralidad): "ENTJs Aren't Planners"
+     describe el uso de herramientas de organización (calendarios,
+     notas) más como gesto simbólico para sentirse organizado que como
+     organización real — una base frágil que queda expuesta recién
+     cuando el impulso inicial se detiene o es sometida a escrutinio
+     sostenido en el tiempo.
+
+b) AUXILIAR (ISTJ, INTJ)
+   - Consciencia y control: aquí Te está al servicio de una percepción
+     introvertida dominante (Si en ISTJ, Ni en INTJ): ejecuta lo que esa
+     percepción interna ya determinó como válido, en vez de generar la
+     meta por sí misma.
+   - Momento de desarrollo: madura en la adolescencia, después de la
+     función dominante.
+   - Relación con la identidad: opera de forma más discreta que en la
+     posición dominante — "Sorts of INFJs" menciona, de pasada, que el
+     INTJ en conflicto con un INFJ termina "usando esa Te" de forma más
+     brusca y directa que en su funcionamiento cotidiano, consistente con
+     una función auxiliar que se activa con más fuerza bajo presión
+     puntual pero que normalmente pasa desapercibida.
+   - Esfuerzo: bajo mientras acompaña a la función dominante; no se
+     encontró, tras una búsqueda ampliada, un video dedicado
+     específicamente a esta posición en ISTJ.
+   - Riesgo característico (subordinación completa): al no ser el eje
+     de la personalidad, la capacidad organizativa de estos tipos puede
+     pasar inadvertida frente a la fuerza más visible de su función
+     dominante introvertida, incluso cuando es real y considerable.
+
+c) TERCIARIA (ESFP, ENFP)
+   - Consciencia y control: "Are ENFPs Fake?" es la fuente más clara de
+     esta posición: describe cómo el ENFP necesita sentir que una idea
+     está "respaldada por un movimiento colectivo real" para sentirla
+     como válida, a diferencia de sostener una convicción completamente
+     propia y aislada — un uso de Te disfrutado pero dependiente de un
+     marco externo, no autogenerado con el rigor de un Te dominante o
+     auxiliar.
+   - Momento de desarrollo: madura en la adultez temprana.
+   - Relación con la identidad: se vive como una faceta que da sentido y
+     dirección a un entusiasmo, no como el centro organizador de la
+     personalidad (ese lugar lo ocupan Ne y Fi).
+   - Esfuerzo: bajo mientras exista ese respaldo colectivo; sin él, la
+     convicción pierde fuerza con facilidad.
+   - Riesgo característico (sobrecompensación ingenua): al necesitar
+     validación de un movimiento externo para sentir que algo vale la
+     pena, el ENFP terciario puede sobreestimar cuán sólida y propia es
+     una convicción que en realidad depende en buena medida de que otros
+     sigan compartiéndola.
+
+d) INFERIOR (ISFP, INFP)
+   - Consciencia y control: "Meeting INFPs" señala que "la Te inferior
+     les da el gusanito organizativo": incluso alguien desordenado en su
+     vida personal puede volverse notablemente organizado cuando el
+     contexto lo exige puntualmente (una entrevista, un evento formal) —
+     la capacidad existe, pero se activa solo bajo necesidad concreta, no
+     como hábito.
+   - Momento de desarrollo: según la cronología general del modelo,
+     recién en la mediana edad, y de forma parcial.
+   - Relación con la identidad: no se vive como parte central de quién
+     es la persona, sino como un recurso de último momento.
+   - Esfuerzo: alto y consciente. "Interpreting Sakinorva Results"
+     confirma este patrón desde otro ángulo: muchos INFP sobre-representan
+     su Te en tests de funciones justo cuando están trabajando de forma
+     activa y deliberada en desarrollarla, un comportamiento típico de
+     una función inferior en desarrollo forzado, no de un rasgo natural.
+   - Riesgo característico (desborde primitivo): cuando se fuerza esta
+     función sin la práctica suficiente, el resultado puede ser una
+     organización rígida y desproporcionada para la situación, más que
+     una gestión eficiente y calibrada.
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+- Control: total sobre la acción inmediata, aunque no siempre sobre la
+  estructura sostenida (dominante, "ENTJs Aren't Planners") → discreto,
+  se intensifica solo bajo presión (auxiliar, "Sorts of INFJs") →
+  dependiente de un respaldo colectivo externo (terciaria, "Are ENFPs
+  Fake?") → esporádico y solo ante necesidad puntual (inferior, "Meeting
+  INFPs").
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad.
+- Identidad: "actúo, luego existo" → "ejecuto lo que ya decidí por
+  dentro" → "esto vale porque otros también lo creen" → "esto es un
+  recurso de emergencia, no quién soy".
+- Esfuerzo: mínimo para arrancar, alto para sostener en el tiempo
+  (dominante) → bajo (auxiliar) → bajo mientras dure el respaldo externo
+  (terciaria) → alto y consciente (inferior).
+- Riesgo: base frágil que se expone al detenerse (dominante) →
+  capacidad real que pasa inadvertida (auxiliar) → sobreestimar una
+  convicción prestada (terciaria) → organización rígida y forzada
+  (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE SKIMMERLIT
+------------------------------------------
+- Dominante (ESTJ/ENTJ): "ENTJ Self-Perception", "ENTJs are Delicate",
+  "Meeting ENTJs", "ENTJs Aren't Planners".
+- Auxiliar (ISTJ/INTJ): "Sorts of INFJs" (mención tangencial; sin un
+  segundo video independiente dedicado a esta posición).
+- Terciaria (ESFP/ENFP): "Are ENFPs Fake?".
+- Inferior (ISFP/INFP): "Meeting INFPs", "Interpreting Sakinorva
+  Results".
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. La
+posición auxiliar (ISTJ/INTJ) es la más débilmente respaldada: no hay un
+video dedicado a ISTJ, y el INTJ solo aparece de forma tangencial, casi
+siempre en contraste con INFJ.
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "T:
+Pensamiento / Te: El Tipo de Pensamiento Extravertido", dentro de "EL
+TIPO EXTRAVERTIDO" (párrafos [585] a [594] aproximadamente).
+
+Hacia dónde se orienta: Jung describe a este tipo como alguien que "eleva
+la realidad objetiva, o una fórmula intelectual objetivamente orientada,
+al principio rector no solo para sí mismo sino para todo su ambiente. Por
+esta fórmula se miden el bien y el mal" [585]. Cuando la fórmula es
+amplia, "puede jugar un papel muy útil en la vida social como reformador
+o fiscal público... o como propagador de innovaciones importantes"; pero
+"mientras más rígida la fórmula, más se desarrolla en un ordenancista, un
+sofista, y un mojigato" [585].
+
+Rasgos de carácter y de vida práctica: Jung nota que "su mejor aspecto
+debe encontrarse en la periferia de su esfera de influencia", mientras
+que "mientras más profundo penetramos en su propia provincia de poder,
+más sentimos los efectos desfavorables de su tiranía", siendo "los
+parientes más cercanos quienes tienen que probar las consecuencias
+desagradables" [586]. Jung también describe el pensamiento de este tipo
+como "positivo, es decir, productivo": "lleva al descubrimiento de nuevos
+hechos... nunca es absolutamente depreciativo o destructivo, ya que
+siempre sustituye un valor fresco por el destruido" [592] — mientras
+mantenga el lugar principal en la consciencia; si lo pierde, "pierde la
+cualidad de una actividad positiva, vital" y se vuelve "epimeteico,
+plagado de ideas tardías" [592].
+
+Riesgo o patología cuando se vuelve unilateral: Jung dedica varios
+párrafos al sentimiento reprimido de este tipo, que se vuelve "extremadamente
+personal y sobre-sensible", generando "una disposición... a
+malinterpretar cualquier oposición a su fórmula como mala voluntad
+personal" [589]. La fórmula misma "se vuelve rígidamente dogmática": "ya
+no se permite que la verdad hable por sí misma; se identifica con el
+sujeto" [590], y en casos extremos "la fórmula se convierte en una
+religión" y "una superstición intelectual" [591], generando fanatismo
+como sobrecompensación de la duda reprimida.
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es caminar sosteniendo una regla que mide todo lo que se
+cruza en el camino: esto sirve, esto no; esto avanza el proyecto, esto
+sobra. El mundo se ordena en tareas y resultados con una claridad que no
+necesita pausas para dudar de sí misma, y cada obstáculo se convierte,
+casi de inmediato, en el siguiente paso a ejecutar. No hay tiempo para
+preguntarse si la regla es la correcta mientras haya algo enfrente que
+todavía no encaja en su medida.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: el problema de fondo no es la falta de impulso —eso
+sobra— sino la confusión entre generar movimiento y sostener una
+estructura real en el tiempo. Esta persona puede lanzar un proyecto, un
+hábito o una relación con una energía y una convicción genuinas, y
+sostenerlas con solidez mientras haya algo nuevo que construir; pero en
+cuanto la etapa de arranque termina y lo que queda es simplemente
+mantener lo ya logrado, esa misma energía puede no encontrar dónde
+apoyarse, dejando expuesta una base más frágil de lo que parecía desde
+afuera durante el impulso inicial.
+
+RELACIONES: hacia el exterior, contagia una seguridad que atrae
+colaboradores y genera confianza rápida — la gente se sube al proyecto
+porque el impulso es real y convincente. El costo aparece con el tiempo y
+de cerca: quienes están más próximos —pareja, familia, colaboradores
+directos— son quienes más sienten el peso de sostener lo que esa energía
+inicial dejó a medio construir, o de convivir con una exigencia de
+resultados que no siempre se aplica primero a la propia persona. Cuando
+alguien señala con calma y de forma sostenida en el tiempo una
+inconsistencia entre lo que esta persona dice sostener y lo que en
+realidad sostiene, la reacción inmediata rara vez es una revisión
+tranquila.
+
+AUTOPERCEPCIÓN: la brecha entre "sentirme organizado" y "estar organizado
+de verdad" suele pasar inadvertida durante mucho tiempo, en parte porque
+usar herramientas de organización (agendas, planillas, sistemas) puede
+confundirse, incluso para la propia persona, con estar efectivamente
+organizado. La confrontación directa rara vez ayuda a que esto se note;
+lo que sí parece funcionar, según el propio patrón que describe esta
+posición, es la exposición gradual y sostenida a resultados concretos a
+lo largo del tiempo — ahí es donde la diferencia entre impulso y
+estructura real se vuelve imposible de seguir ignorando.

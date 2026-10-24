@@ -1,0 +1,104 @@
+APUNTES METODOLOGIA DE TIPADO — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado. Incluye por qué la gente se
+autotipa mal, el método "doble ciego", Saviors/Demonios como concepto
+general, las "tidal waves"/crisis de mediana edad, fragmentos reales de
+sesiones de tipado, y la estructura general del sistema.
+==============================================================
+
+[#1] Fragmento real de sesión de tipado (Dave y Shan) con un entrevistado
+"Dave le comenta a Kendrick que, a diferencia de lo que esperaba de su perfil (siempre extrovertido y 'a toda máquina' en su canal), le sorprendió gratamente ver ese lado emocional más procesado y auténtico, señalando que su capacidad de identificar y trabajar sus propias emociones parecía más desarrollada que la de otras personas con el mismo patrón de Sleep Last que ha conocido."
+Ver también: Apuntes Animales - PersonalityTrainer.txt
+Fuente: Resumen - ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last - PersonalityTrainer.txt
+
+[#2] Cuatro razones por las que la gente se autotipa mal
+Kendrick expone cuatro razones: las primeras dos "perfectamente justificables" (el propio animal Sleep, tener un "animal doble masculino"), y las últimas dos consideradas "tristes y patéticas" (deseo de pertenecer a un tipo raro, "arrogancia sin sustancia").
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#3] Primera razón de autotipado erróneo: identificarse con el propio "animal Sleep"
+Dado que todo el mundo tiene en algún grado las cuatro combinaciones (NT, NF, ST, SF), la gente tiende a identificarse fuertemente con la combinación que tiene en posición Sleep, porque la vive como parte íntima de su propio mundo interior — ejemplo: ESTP/ISTP que insisten en ser "NT" porque tienen Ni-Ti en su Sleep, igual que un ESFP con Ni-Fi en su Sleep insiste en ser "NF", cuando su función dominante real es sensorial.
+Ver también: Apuntes Animales - PersonalityTrainer.txt
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#4] Conclusión sobre la posición exacta del stack, no la mera presencia de una combinación
+Todos son, en distinta proporción, NT, NF, ST y SF a la vez; la posición exacta de cada combinación en el stack es lo que determina el tipo real, no la mera presencia de esa combinación en algún lugar de la psique.
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#5] Segunda razón de autotipado erróneo: tener un "animal doble masculino"
+La polaridad masculina de una función la vuelve "inamovible": si la propia identidad (Fi, por ejemplo) es masculina, la persona puede rechazar o negar activamente su verdadero tipo incluso frente a evidencia clara, porque esa identidad no cede con facilidad.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#6] Caso personal extendido: Kendrick rechazó ser tipado como "jumper" durante un año
+Cuando el equipo de Objective Personality lo tipó por primera vez como ENFP "jumper" (Ne-Te dominantes, no el patrón estándar), rechazó esa conclusión durante un año entero, precisamente por tener Fi masculina (identidad muy inamovible). Al repetir el tipado de forma independiente ("doble ciego") al año siguiente, llegaron a la misma conclusión; esta vez decidió darse un año completo para "dejarlo macerar" antes de aceptarlo o rechazarlo, y terminó aceptándolo plenamente, usándolo como base para su propio crecimiento personal.
+Ver también: Apuntes Tipos - PersonalityTrainer.txt (jumpers)
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#7] Tercera razón (patética): el deseo de pertenecer a un tipo "raro" o especial
+Señala la ironía de que en la comunidad de Myers-Briggs casi todo el mundo quiere ser INFJ o INTJ (vistos popularmente como los tipos más raros), pero que los foros de internet dedicados a esos tipos suelen estar dominados numéricamente por personas que en realidad son de tipos sensoriales (ESFP, ISTJ) que se autoperciben como esa "rara excepción". La verdadera forma de "distinguirse" no es adoptar una etiqueta que suene especial, sino desarrollar activamente la propia cuarta función y el propio cuarto "animal".
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#8] Cuarta razón: la "arrogancia sin sustancia" ("couch typing" / "vibe typing")
+Tipar a la gente solo por su "vibra" o apariencia superficial sin aplicar ningún método de verificación cruzada real, leyendo descripciones tipo horóscopo. Falla porque existen similitudes engañosas entre "tipos primos" y porque la doble activación de ciertos animales también puede hacer que alguien "parezca" un tipo distinto al real — de ahí la necesidad de un proceso riguroso de verificación cruzada como el de Objective Personality.
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#9] Mensaje integrador: respetar las cuatro "caras" propias por igual, no solo las dominantes
+Cada persona es, en algún grado, NF, NT, SF y ST a la vez, y estas son las cuatro "caras" propias que hay que aprender a respetar por igual para crecer de forma genuina — tanto en uno mismo como al observar y respetar esas mismas cuatro caras en los demás.
+Ver también: Apuntes Animales - PersonalityTrainer.txt
+Fuente: Resumen - How People Mistype Themselves - PersonalityTrainer.txt
+
+[#10] Método de análisis de caso real: identificar primero el animal más débil verdadero
+Aunque a primera vista pareciera que ST Blast es el mayor problema de John (caso INFP), Kendrick analiza también su SF Sleep antes de sacar conclusiones, evaluando cuál de las dos funciones/animales débiles toca realmente la función más "gatillante" (Te) de la persona.
+Ver también: Apuntes Animales - PersonalityTrainer.txt
+Fuente: Resumen - I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS - PersonalityTrainer.txt
+
+[#11] Modelo del "iceberg emocional" aplicado en sesión real de entrevista
+Al principio de la entrevista John no sabía identificar qué emociones profundas sentía más allá de la desesperanza, pero a medida que la conversación avanzó logró reconocerlas con más claridad: desesperanza (ligada a la inacción sostenida), enojo (que bajo el modelo del "iceberg emocional" se revela como resentimiento hacia su padre) y miedo.
+Fuente: Resumen - I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS - PersonalityTrainer.txt
+
+[#12] Argumento autobiográfico contra el determinismo racial en el comportamiento
+Kendrick comparte su propio contexto biográfico (nacido en Filipinas, ascendencia china, criado en Canadá) para argumentar, desde su experiencia multicultural, que las personas son básicamente iguales más allá de su origen racial, y que las diferencias observadas responden más a la experiencia cultural que a la raza en sí.
+Fuente: Resumen - ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last - PersonalityTrainer.txt
+
+[#13] Por qué mucha gente evita practicar NT Consume: miedo a destruir la propia cosmovisión
+Los conceptos abstractos son difíciles para quien no tiene dominancia intuitiva, pero la razón más profunda es el miedo a que investigar honestamente las propias creencias termine destruyendo la propia cosmovisión —y con ella, parte de la identidad y la aceptación social dentro del propio grupo cultural—.
+Ver también: Apuntes Ne - PersonalityTrainer.txt, Apuntes Ti - PersonalityTrainer.txt
+Fuente: Resumen - ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last - PersonalityTrainer.txt
+
+[#14] Crítica a los tests de personalidad online tradicionales
+Comparte anécdotas de personas autotipándose de forma evidentemente incorrecta (una compañera muy emocional que se identificaba como "pensadora" rechazando sentir emociones; una practicante certificada de Myers-Briggs que afirmaba haber "cambiado" de introvertida a extravertida, lo cual Kendrick considera conceptualmente erróneo: se puede crecer dentro del propio tipo, pero no cambiar de tipo).
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#15] Recorrido personal de Kendrick dentro de la tipología
+Tipado como ENFP en la universidad mediante un test tradicional, descubrió después el contenido de Dave sobre las funciones cognitivas como base más sólida, y pasó años trabajando conscientemente su Fi al notar que en la práctica sentía su Te más desarrollada.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#16] Origen de OPS: el método "doble ciego" de Dave y Shannon Renee
+Dave, junto a su pareja Shannon Renee, desarrollaron un método de "doble ciego" (dos tipadores trabajando por separado y comparando resultados) como forma de acercarse a la objetividad, aunque reconoce que, al involucrar personas, nunca puede ser 100% objetivo — "lo más cercano a la objetividad que tenemos, y eso ya es mejor que nada".
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#17] "Saviors y Demonios": primera/segunda función = Savior, tercera/cuarta = demonio
+Primera y segunda función/animal = Savior (automático, inconsciente, cómodo); tercera y cuarta = demonio (requiere esfuerzo consciente). La primera función tiende a ser sobre-usada y "sensible"; la segunda más equilibrada; la tercera es un hobby o habilidad aprendida; la cuarta es la "misión de vida" a desarrollar para evitar problemas crecientes con la edad.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#18] "Olas" (Tidal Waves) y la crisis de la mediana edad
+Sobre-usar las funciones Savior y descuidar las demonio genera, tarde o temprano, un reequilibrio forzado por la vida —más suave si se trabaja conscientemente el cuarto animal, más brusco si no—. Solo una fracción de la población (estima un 20%) llega a resolver esto, típicamente hacia los 40 años, en lo que suele describirse como "crisis de la mediana edad".
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#19] Ejemplos de riesgo de no trabajar la propia cuarta función/animal (figuras públicas)
+Una cantante conocida (EP) cuya falta de autocontrol resultó en que un familiar tomara control legal de su vida y finanzas; un fundador tecnológico conocido (IJ) que habría rechazado consejo médico oportuno por resistencia a aceptar información nueva; una presentadora y empresaria muy conocida (EJ) señalada por dar consejos sin necesariamente encarnarlos en su propia vida, lo cual puede generar percepción de hipocresía.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#20] Reglas técnicas de construcción del stack de animales
+El primer animal debe corresponder a la primera y tercera función; el segundo animal no puede ser el opuesto del primero.
+Ver también: Apuntes Tipos - PersonalityTrainer.txt
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#21] Reflexión de cierre: el sistema es práctico pero cuestionable filosóficamente
+Valora el sistema como muy práctico y accionable (saber exactamente en qué trabajar ahorra tiempo de "adivinar"), reconociendo al mismo tiempo la ironía de que el propio mensaje central del sistema —prevenir el caos de las "olas"— podría cuestionarse filosóficamente (¿es tan malo el caos, en realidad?); valora positivamente a la comunidad de OPS en general, con la salvedad de un pequeño porcentaje de personas problemáticas.
+Fuente: Resumen - The Beginner's Guide to the Objective Personality System - PersonalityTrainer.txt
+
+[#22] Crítica inicial al deseo de pertenecer a un "tipo raro"
+Abre con un tono deliberadamente confrontativo hacia quienes desean pertenecer a un "tipo raro" solo para sentirse especiales, calificando esa motivación como una forma de inseguridad — la verdadera forma de destacar no es una etiqueta rara, sino desarrollar activamente la propia cuarta función y cuarto animal.
+Ver también: entrada #7 de este archivo (mismo tema, "How People Mistype Themselves")
+Fuente: Resumen - What is ACTUALLY the RAREST Personality Type - PersonalityTrainer.txt

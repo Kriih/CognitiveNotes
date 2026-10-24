@@ -1,0 +1,82 @@
+PARTE 1 — CONCEPTOS
+Reivindicación de tipos subestimados
+==============================================================
+
+Ya lo adelantamos en la introducción de este libro: Type Cast Heroes
+tiene una postura editorial declarada de reivindicar a los tipos que
+percibe como subestimados, caricaturizados o directamente maltratados en
+el resto de la comunidad de tipología online. Esta postura aparece con
+más claridad en la serie "The 16 Personality Types", los dieciséis
+videos introductorios que el canal dedica a cada tipo por separado, y
+vale la pena reunirla en un bloque propio porque atraviesa varios de
+esos videos de forma explícita, no como una idea aislada de un solo
+episodio.
+
+El caso más marcado es el de INTP: las presentadoras abren ese video
+señalando directamente que las comunidades de tipología suelen ser
+especialmente duras con este tipo, y que ese trato puede llevar a
+muchos INTP a esconder ideas valiosas por miedo al rechazo. Con INFP
+ocurre algo similar: el video abre reconociendo que este tipo suele ser
+blanco de burlas dentro de esas mismas comunidades, y pide
+explícitamente más comprensión hacia él.
+
+Con ISFP, el problema que señalan es distinto: no tanto burla directa
+como invisibilización y mistipeo. Según el canal, se los caricaturiza
+poco en comparación con otros tipos, pero se los mistipa con frecuencia
+como INFJ o INFP, por sobrevalorar equivocadamente algunos de sus rasgos
+como si fueran de intuición cuando no lo son.
+
+El video sobre ISFJ apunta a otro tipo de injusticia: la sobrecarga sin
+reconocimiento. Señalan que a este tipo se lo suele cargar de trabajo
+emocional y logístico —organizar reuniones familiares, cuidar a otros,
+enseñar— sin el reconocimiento correspondiente, dándolo por sentado; el
+video pide de forma explícita agradecerles ese trabajo, y no exigirles
+todavía más encima sin ninguna reciprocidad.
+
+El caso de ISTJ es, según describen las propias presentadoras, el más
+deliberadamente reivindicativo de toda la serie: presentan el video
+directamente como una reivindicación, señalando que la comunidad de
+MBTI suele descuidar y menospreciar a este tipo, tratándolo como poco
+interesado en el autoconocimiento —algo que dicen no haber encontrado
+cierto en la práctica, a partir de su propia experiencia entrevistando
+gente de este tipo—. Cierran ese video con un reconocimiento explícito y
+cálido, subrayando que las ideas de una persona ISTJ, filtradas por
+tanta experiencia real acumulada, suelen ser más sólidas de lo que
+habitualmente se les reconoce.
+
+Esta misma línea reivindicativa se extiende, de forma más general, a
+todos los tipos con sensación dominante como grupo: ya lo mencionamos en
+el bloque anterior, a propósito de la entrega del proyecto de educación
+sobre ISTP, donde el video aprovecha para señalar que los tipos
+sensores en conjunto reciben, en general, peor trato dentro de las
+comunidades de tipología que los tipos intuitivos —una idea que conecta
+directamente con el rechazo, que ya vimos en el bloque sobre las letras
+del MBTI, a la creencia difundida de que los tipos intuitivos serían
+más "creativos" o "especiales" que los sensores—.
+
+No todos los videos de la serie introductoria tienen este tono
+reivindicativo: varios se limitan a ofrecer, junto con la descripción
+general del tipo, un consejo relacional puntual y sin ese marco de
+"corrección a la comunidad". Por ejemplo, sobre ENFJ recomiendan a quien
+convive con una persona de este tipo agradecerle y no interponerse en
+sus proyectos, y a los propios ENFJ, respetar cuando alguien más está
+conforme con quién ya es; sobre INFJ, sugieren que no sirve de mucho
+intentar "arreglar" la relación de una persona de este tipo con su
+propio pasado apelando a que "antes las cosas estaban bien" —apelar a su
+lógica, dicen, suele funcionar mejor—; y sobre ENTJ, mencionan, sin
+mayor desarrollo crítico, que las fuentes externas que citan lo ubican
+como el tipo estadísticamente más raro de los dieciséis.
+
+Vale la pena aclarar, como ya hicimos en la introducción de este libro,
+que esta postura editorial de Type Cast Heroes es un rasgo real de la
+fuente, no una conclusión que este libro adopte o valide por su cuenta.
+La registramos acá con el mismo criterio con el que se registra
+cualquier otro contenido de esta fuente: como observación de dos
+presentadoras concretas, no como hecho establecido sobre cómo trata la
+comunidad de tipología a cada tipo en general.
+
+Fuentes: "The 16 Personality Types: ENFJ", "The 16 Personality Types:
+ENTJ", "The 16 Personality Types: INFJ", "The 16 Personality Types:
+INFP", "The 16 Personality Types: INTP", "The 16 Personality Types:
+ISFJ", "The 16 Personality Types: ISFP", "The 16 Personality Types:
+ISTJ", "ISTP and Education: The Final Results".

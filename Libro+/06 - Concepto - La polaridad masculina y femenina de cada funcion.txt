@@ -1,0 +1,143 @@
+PARTE 1 — HISTORIA Y MARCO GENERAL
+6. LA POLARIDAD MASCULINA Y FEMENINA DE CADA FUNCIÓN
+==============================================================
+
+Esta capa es enteramente propia de la rama de Saviors y Demonios: no
+tiene equivalente en el modelo estándar de cuatro posiciones, y por lo
+tanto no aparece en dos de las cuatro fuentes de este libro. Antes que
+nada, una aclaración que el propio material remarca sin rodeos:
+"masculino" y "femenino", en este eje, NO se refieren al género de la
+persona. Hay personas "masculinas" en este sentido que no son varones, y
+personas "femeninas" que no son mujeres — quienes desarrollaron este
+concepto reconocen incluso que la elección de estos dos términos no es
+la más cuidadosa posible, pero la mantienen porque describe con
+precisión cómo el lenguaje cotidiano entiende intuitivamente ambas
+palabras aplicadas a un rasgo de carácter, no a una identidad.
+
+ORIGEN DEL CONCEPTO
+------------------------
+La idea surgió de un problema práctico de tipado: al trabajar de forma
+independiente sobre las mismas personas, dos tipadores en habitaciones
+separadas llegaban a resultados sistemáticamente distintos para algunos
+casos —el ejemplo que se cita es una misma persona tipada una vez como
+ENFP y otra vez como ESTJ—. Investigar esa discrepancia llevó a notar
+que dos personas podían compartir exactamente la misma función y sin
+embargo comportarse de manera muy distinta entre sí. La explicación
+propuesta es que cada una de las ocho funciones cognitivas tendría, en
+realidad, una variante "masculina" y una "femenina", y que el sistema de
+16 tipos por sí solo no capturaba esa variación real.
+
+CÓMO SE REPARTE EN CADA PERSONA
+--------------------------------------
+Cada persona tiene dos funciones masculinas y dos femeninas, repartidas
+en pares opuestos, igual que el resto de las variables binarias de este
+sistema: si la función sensorial de alguien es masculina, su función
+intuitiva será femenina (y viceversa); si su función de juicio
+extravertida (Te o Fe) es femenina, su función de identidad
+correspondiente (Ti o Fi) será masculina (y viceversa). No se asigna
+masculino o femenino función por función de manera independiente: queda
+determinado en pares, según la combinación completa de cada persona. De
+las ocho funciones, dos resultan particularmente decisivas para leer
+esta polaridad: la función sensorial (Si o Se) y la función de juicio
+extravertida (Te o Fe) — son estas dos las que determinan la
+combinación general (femenina-femenina, femenina-masculina,
+masculina-femenina o masculina-masculina) y, con ella, la de las otras
+dos.
+
+QUÉ IMPLICA QUE UNA FUNCIÓN SEA MASCULINA O FEMENINA
+-------------------------------------------------------------
+Una función masculina es firme, segura de sí misma, difícil de mover o
+convencer, poco dispuesta a ceder, inflexible, persistente, incluso
+agresiva o impositiva. Una función femenina es incierta, dudosa,
+flexible, fácil de mover o convencer, tranquila, no confrontacional,
+olvidadiza. Aplicado a las dos funciones de juicio/identidad en
+particular: alguien con identidad (Ti o Fi) femenina puede sentirse
+vulnerable internamente pero actuar de forma agresiva hacia la tribu con
+su función tribal (Te o Fe) masculina —por percibir erróneamente que la
+tribu lo ataca primero—, y suele sufrir más crisis de identidad al no
+lograr fijar con claridad quién es, aunque también puede aprovechar esa
+flexibilidad adoptando distintos roles según la etapa de su vida.
+Alguien con identidad masculina es más argumentativo o más rígido con
+sus propios valores —llegando a rebelarse activamente contra normas
+sociales que no le resuenan—, pero suele tener más estabilidad interna y
+menos crisis de identidad, salvo que esa función de identidad esté en
+última posición de su stack. De forma simétrica, quienes tienen su
+función tribal femenina son más flexibles y sumisos ante la tribu;
+quienes la tienen masculina son más agresivos imponiendo lo que
+"funciona" o lo socialmente correcto, lo cual puede sentirse invasivo
+para quienes tienen su identidad introvertida. El mismo patrón general
+—mayor firmeza y mejor memoria en la versión masculina, mayor
+inseguridad y flexibilidad en la femenina— se repite en las funciones
+sensoriales e intuitivas, aplicado a la memoria de hechos y de patrones
+respectivamente.
+
+Un ejemplo aplicado, útil para no fiarse de estereotipos simples: dos
+personas del mismo tipo de cuatro letras pueden verse muy distintas
+según esta polaridad —una con identidad doblemente masculina puede
+encajar con el estereotipo popular de alguien autoritario, mientras que
+otra del mismo tipo con polaridad doblemente femenina se muestra
+amigable y sociable en la superficie—, pero ambas comparten, por debajo
+de esa diferencia visible, el mismo problema estructural de fondo si su
+función de identidad ocupa el mismo lugar débil en su stack.
+
+LAS CUATRO MODALIDADES SENSORIALES
+----------------------------------------
+Sobre esta misma base se describe un sistema paralelo de cuatro
+modalidades de aprendizaje y memoria, determinadas por la combinación
+de polaridad entre la función sensorial y la función tribal de cada
+persona: una modalidad más sensible a vibraciones, texturas, olores y
+sabores del entorno; una más visual, que convierte historias en
+imágenes mentales; una más auditiva, que convierte lo escrito en
+sonidos y recuerda con facilidad música y palabras; y una más
+kinestésica, con conciencia espacial, de peso e impulso, que ordena los
+recuerdos en una línea de tiempo antes que en patrones. Estas cuatro
+modalidades no se combinan al azar: cada una de las cuatro
+combinaciones de polaridad (femenina-femenina, femenina-masculina,
+masculina-femenina, masculina-masculina) deja dos modalidades dominantes
+y dos menos desarrolladas, con un patrón de memoria consistente —quienes
+tienen la función sensorial masculina tienden a recordar la secuencia
+temporal de los eventos pero olvidan los patrones generales; quienes la
+tienen femenina, lo inverso—.
+
+Vale la pena una aclaración de vocabulario entre las dos ramas que
+desarrollan esta capa: una de ellas nombra las cuatro modalidades como
+categorías sueltas —una centrada en el registro sensorial más amplio
+(vibraciones, olores, texturas), otra visual, otra auditiva, otra
+kinestésica—; la otra las nombra combinando el par de modalidades
+dominante en cada combinación (por ejemplo, llamando "audio-kinestésica"
+a la combinación cuya sensorial es masculina y su tribal femenina). No
+es una contradicción de fondo —ambas describen la misma estructura de
+cuatro combinaciones con las mismas dos modalidades dominantes cada
+una—, sino dos convenciones de nombre distintas para lo mismo; este
+libro usa la primera, más simple, y aclara la equivalencia acá para
+quien se encuentre con la otra convención en otro lado.
+
+UNA HIPÓTESIS PERSONAL, NO CONFIRMADA: LA MODALIDAD MÁS RARA
+-------------------------------------------------------------------
+Quien enseña y aplica hoy este sistema plantea, explícitamente como
+teoría propia sin confirmación oficial del resto de esta tradición, una
+hipótesis sobre cuál de las cuatro combinaciones sería la más
+infrecuente. Según los datos disponibles, la combinación doblemente
+femenina sería la más común —por resultar menos conflictiva con la
+tribu, gracias a su mayor flexibilidad—, seguida de la combinación con
+sensorial masculina y tribal femenina. La hipótesis, no confirmada,
+es que la combinación con sensorial femenina y tribal masculina sería la
+más rara: combina una función sensorial insegura y físicamente menos
+"fuerte" en general con una función tribal agresiva y confrontativa,
+generando más conflictos con el entorno sin necesariamente la
+contextura física para sostenerlos —a diferencia de la combinación
+doblemente masculina, que sí suele tener un físico más robusto para
+respaldar su propia agresividad—. Se insiste, y este libro conserva esa
+insistencia, en que ni siquiera tener efectivamente la combinación más
+rara debería usarse como fuente de autoestima: el verdadero camino de
+crecimiento sigue siendo desarrollar la propia función y el propio
+patrón de comportamiento más débiles, no una etiqueta de rareza.
+
+LÍMITES
+-----------
+El desarrollo técnico de esta polaridad depende, en ambas ramas que la
+cubren, de un documento de referencia y un solo video dedicado, sin una
+segunda fuente completamente independiente que lo confirme o lo amplíe.
+La relación de esta polaridad con la identidad sexual, la atracción y la
+orientación de cada persona se menciona en el material de origen pero no
+se desarrolla en ninguna de las fuentes disponibles para este libro.

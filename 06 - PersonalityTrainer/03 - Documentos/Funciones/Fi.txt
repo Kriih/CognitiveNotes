@@ -1,0 +1,122 @@
+Fi (SENTIMIENTO INTROVERTIDO) — PERSONALITY TRAINER
+Basado en "Apuntes Fi - PersonalityTrainer.txt" y en las entradas
+correspondientes de "Apuntes Animales - PersonalityTrainer.txt".
+==============================================================
+
+1. DEFINICIÓN Y UBICACIÓN EN EL STACK
+-------------------------------------------
+Fi es una función de juicio (un "Decider" en el vocabulario de Objective
+Personality): se usa para tomar decisiones emocionales para uno mismo y
+para construir un sistema de valores propio que permita mantenerse lo
+más auténtico posible. A diferencia de Fe, que mide los valores del
+grupo, Fi prioriza lo que importa a uno mismo por sobre lo que la tribu
+espera o valora, aunque pueda ver con claridad el espectro completo de
+valores ajenos. Una de sus manifestaciones más citadas en esta fuente es
+la capacidad de detectar inconsistencias en el comportamiento de otros
+—notar cuándo alguien actúa distinto a su patrón habitual— y el desgaste
+genuino que le produce a quien tiene Fi tratar con personas que percibe
+como poco auténticas.
+
+Según el "Beginner's Guide" dedicado a esta función, Fi es dominante en
+INFP e ISFP; inferior (función "demonio") en ENTJ y ESTJ; y queda en
+posición "del medio", relativamente equilibrada (~60/40) con Te, en
+ENFP, INTJ, ISTJ y ESFP.
+
+2. LA FUNCIÓN BIEN DESARROLLADA (SAVIOR)
+---------------------------------------------
+Cuando Fi está en posición fuerte, la persona sostiene un sistema de
+valores propio y lo usa activamente como filtro de vida. Kendrick, que
+tiene Fi como su segunda función cognitiva (stack Ne-Fi), la describe
+combinada con Ne para "consumir" (observar) patrones de comportamiento y
+motivación ajenos, filtrando esa información a través de lo que él
+mismo valora; comparte como ejemplo concreto sus propios valores
+personales: crecimiento, autenticidad, honestidad y coraje.
+
+La fuente desarrolla en detalle dos combinaciones donde Fi aparece como
+animal Savior o cercano a serlo. En "NF Sleep" (Ni+Fi, típico de INTJ,
+ENTJ, ESFP e ISFP), Fi permite procesar patrones emocionales recurrentes
+y, sobre todo, construir un "mantra" o código personal propio que sirva
+de filtro antes de decisiones importantes —la fuente recopila varios
+ejemplos reales de este tipo de códigos, desde "vivir la propia vida en
+los propios términos" hasta "crecer y dar" (asociado a Dave, del canal
+Objective Personality)—. En "SF Sleep" (Si+Fi, típico de ENFP, ESTJ,
+ISTJ e INFP), Fi es la mitad responsable de procesar emociones profundas
+e identificar cuáles generan más conflicto interno, apoyada en el
+concepto del "iceberg emocional" (una emoción superficial, como el
+enojo, suele esconder una más específica debajo, como sentirse
+irrespetado).
+
+3. LA FUNCIÓN DÉBIL (DEMONIO)
+------------------------------------
+El caso más desarrollado de Fi débil en esta fuente es "NF Consume"
+(Ne+Fi) para ISTJ y ESTJ, presentado como sumamente raro de encontrar
+débil en ENFP o INFP. Quienes tienen ST Blast dominante (típico de
+ISTJ/ESTJ) tienden a sostener el mismo camino de vida convencional sin
+cuestionarlo —la fuente lo compara con escalar un edificio entero para
+recién en la cima descubrir que era el edificio equivocado—. La
+recomendación central es dedicar tiempo genuino a explorar la propia
+vida mediante experiencias nuevas (Ne) filtradas por lo que realmente
+hace feliz o infeliz a la persona (Fi), en vez de apurarse a seguir el
+camino convencional (estudiar, trabajar, casarse, tener hijos) sin
+haberlo elegido de verdad. Kendrick ilustra esto con su propio año de
+viaje (2016-2017) por varios continentes como forma concreta de esa
+exploración. Como recurso práctico para empezar a trabajar Fi débil, la
+fuente recomienda los libros y audiolibros de Brené Brown, aclarando que
+la propia autora tendría esta función en posición demonio.
+
+A nivel más general, el "Beginner's Guide" de Fi advierte que sub-usarla
+(en ENTJ y ESTJ, donde es inferior en el sentido estándar) puede generar
+auto-desprecio o resentimiento acumulado por no atender las propias
+emociones ni cumplir las promesas que uno se hace a sí mismo —la
+recomendación es tomarse en serio esas emociones internas, lo cual
+también facilita que la tribu se conecte mejor con la persona.
+
+4. POLARIDAD MASCULINA/FEMENINA
+-------------------------------------
+La versión masculina de Fi es más confiada y tiene mejor memoria
+emocional, pero tiende a guardar rencor o aferrarse demasiado tiempo a
+emociones negativas. La versión femenina es más insegura, con crisis de
+identidad más frecuentes, y sus emociones se activan con más facilidad
+—pero también se liberan y se olvidan antes de volverse tóxicas—. La
+fuente vincula esta polaridad con el resto de las modalidades sexuales
+del sistema (ver "Modalidades y Tipos Sociales/").
+
+5. EQUILIBRIO CON SU CONTRAPARTE (Te)
+--------------------------------------------
+El propio "Beginner's Guide" de Fi señala a Te como su contraparte
+natural de equilibrio. Sobre-usar Fi (INFP, ISFP) puede generar rechazo
+social real, porque la tribu valora el trabajo conjunto y nadie quiere
+colaborar con alguien percibido como demasiado egoísta para ceder; la
+recomendación es usar Te para entender qué necesita la tribu y
+aportarlo, ganando reconocimiento como buen compañero o amigo. En el
+otro extremo, sobre-usar Te sin este equilibrio puede resultar
+abrumador para otros, que a veces no necesitan ayuda práctica no
+solicitada sino simplemente ser escuchados. Los tipos que, según la
+fuente, logran mantener Fi relativamente equilibrada (~60/40) con Te en
+el medio de su stack son ENFP, INTJ, ISTJ y ESFP.
+
+6. LOS ANIMALES QUE FORMA
+--------------------------------
+Fi se combina con otras cuatro funciones, una por cuadrante, para formar
+cuatro animales distintos:
+  - Fi+Ne (cuadrante Delta) = NF Consume: reunir conceptos y experiencias
+    nuevas que generan sentido y propósito de vida.
+  - Fi+Si (cuadrante Delta) = SF Sleep: procesar emociones profundas,
+    sostener rutinas de salud, organizar el propio sistema de valores.
+  - Fi+Se (cuadrante Gamma) = SF Consume: reunir experiencias de interés
+    personal en el presente (entretenimiento, tendencias, hobbies).
+  - Fi+Ni (cuadrante Gamma) = NF Sleep: procesar patrones emocionales
+    recurrentes y construir un código o mantra personal.
+Ver "Animales/Consume.txt" y "Animales/Sleep.txt" para el desarrollo
+completo de cada una de estas cuatro combinaciones.
+
+7. LÍMITES
+--------------
+El respaldo de este documento es sólido: además del "Beginner's Guide"
+dedicado a Fi, cuatro videos distintos de la serie "How to Use [Animal]"
+definen esta función por separado antes de combinarla (los que cubren
+SF Sleep, SF Consume y NF Sleep, más el testimonio personal de Kendrick
+sobre NF Consume). El único tramo con una sola fuente es el ejemplo de
+"NF Consume" débil en ISTJ/ESTJ, que depende casi por completo de un
+único video dedicado — no hay, en esta fuente, un segundo video
+independiente que confirme ese mismo patrón con otro ejemplo de tipo.

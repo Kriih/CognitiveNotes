@@ -1,0 +1,90 @@
+INTRODUCCIÓN
+==============================================================
+
+Este libro es la puesta en orden de un trabajo que se armó en capas, a lo
+largo de varias semanas, sobre un mismo texto de partida: "Descripción
+General de los Tipos", el capítulo de Carl Gustav Jung en el que describe
+por primera vez, en 1921, la actitud extravertida y la introvertida, y
+las cuatro funciones psicológicas básicas —pensamiento, sentimiento,
+sensación e intuición— combinadas con cada una de esas dos actitudes.
+
+A ese texto se le sumaron después dos fuentes más. La primera es un canal
+de YouTube, Skimmerlit, dedicado a la tipología derivada del MBTI y de la
+teoría de las "ocho funciones cognitivas" que la comunidad de tipología
+online construyó, con el correr de las décadas, sobre la base que dejó
+Jung. La segunda es el propio trabajo de este proyecto: 127 videos de ese
+canal resumidos y organizados, primero en documentos completos por
+función, después en notas sueltas clasificadas tema por tema, y ahora,
+en este libro, reunidos en un solo texto legible de principio a fin.
+
+Antes de entrar en materia hace falta dejar tres cosas claras, porque el
+resto del libro las va a dar por sabidas.
+
+QUÉ ES DE JUNG Y QUÉ NO
+---------------------------
+El texto de Jung que usamos como base describe la actitud
+extravertida/introvertida y las cuatro funciones básicas, pero no usa el
+modelo de "ocho funciones en cuatro posiciones conscientes" (dominante,
+auxiliar, terciaria, inferior, más cuatro funciones "de sombra") que
+organiza buena parte de este libro y que hoy es el lenguaje estándar de
+la tipología popular. Ese modelo de pila de funciones es un desarrollo
+posterior, elaborado primero por Isabel Myers —la creadora, junto a su
+madre Katharine Briggs, del test que lleva su nombre— y después,
+sobre todo en lo que hace a las cuatro funciones "de sombra" (némesis,
+crítica, punto ciego, demonio), por teóricos y por la propia comunidad
+de tipología que floreció en internet, incluido el canal que usamos
+como fuente. A lo largo del libro vamos a señalar, cada vez que
+corresponda, qué idea es textualmente de Jung y qué idea es una capa
+agregada después — no porque una valga más que la otra, sino porque
+mezclarlas sin avisar sería deshonesto con las dos.
+
+QUÉ ES SKIMMERLIT Y QUÉ NO
+------------------------------
+Skimmerlit es un canal de una sola persona (que se identifica a sí misma
+como INTP) compartiendo, en formato de video, observaciones informales y
+anecdóticas sobre tipología: lo que notó mirando a otros creadores, lo
+que le contaron sus espectadores, lo que vivió en sus propias relaciones.
+No es un estudio clínico ni un cuerpo de investigación validado. El
+propio autor del canal explica en uno de sus videos cuál es, según él,
+la forma responsable de construir una observación así: mirar el patrón
+desde afuera, contrastarlo con gente real, y no tratarlo como válido
+hasta que se repite en al menos tres casos independientes — lo que en
+este libro llamamos, siguiendo su propio término, la "regla de tres".
+Tratamos de sostener ese mismo estándar acá: cuando una idea aparece en
+un solo video, se dice así explícitamente; cuando se repite en varias
+fuentes independientes, se presenta con más confianza, aunque siempre
+como observación de un aficionado entusiasta, no como hecho establecido.
+
+QUÉ SE DEJÓ AFUERA
+----------------------
+Entre los 127 videos que se resumieron para este proyecto, un puñado
+contenía algo más que opiniones fuertes o generalizaciones discutibles:
+generalizaciones deshumanizantes hacia un tipo de personalidad completo,
+o directamente instructivos paso a paso para manipular o dañar
+psicológicamente a otra persona real, presentados bajo el lenguaje de la
+tipología. Ese material no está reproducido en este libro, ni en las
+notas de trabajo que lo sostienen. Cuando el mecanismo psicológico de
+fondo de esos videos tenía algún valor descriptivo real, se rescató esa
+idea despojada de su encuadre hostil o de sus pasos operativos; cuando no
+lo tenía, directamente se dejó afuera. El criterio completo, video por
+video, está documentado en el material de trabajo de este proyecto para
+quien quiera revisarlo con detalle; acá alcanza con saber que la omisión
+fue deliberada y no un olvido.
+
+CÓMO ESTÁ ORGANIZADO ESTE LIBRO
+------------------------------------
+El libro tiene dos partes. La Parte 1, Conceptos, cubre todo lo que hace
+falta entender antes de leer sobre una función en particular: de dónde
+sale este modelo, qué implica que una función sea dominante o inferior,
+qué es una función "de sombra", qué patrones se repiten entre varias
+funciones a la vez, y qué límites hay que tenerle a todo esto. La Parte
+2, Las ocho funciones, dedica un capítulo a cada una —pensamiento,
+sentimiento, sensación e intuición, cada una en su versión extravertida
+e introvertida— con la misma estructura en los ocho: qué es la función,
+cómo cambia según el lugar que ocupa en la jerarquía de una persona, qué
+dice el material de Skimmerlit al respecto, qué dice Jung en el texto
+original, y una narración final —primero poética, después realista— de
+lo que implica tenerla como función dominante.
+
+Se puede leer de corrido o consultar un capítulo suelto; cada uno intenta
+sostenerse por sí mismo, aunque leídos en orden se entienden mejor.

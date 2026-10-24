@@ -1,0 +1,39 @@
+APUNTES Ti (Pensamiento Introvertido) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Ti definida en el contexto de "ST Sleep"
+"Ti como función de identidad interna, verdades y razones personales, enfocada en consistencia lógica, resolución de problemas, creación de marcos de referencia para áreas u objetos específicos, y maximizar efectividad con el mínimo esfuerzo."
+Fuente: Resumen - ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep - PersonalityTrainer.txt
+
+[#2] Comparación Fe/Ti: la tribu no confía del todo en Fe sin respaldo de verdades propias (Ti)
+(Comparación explícita con Fe, vista desde la Guía para principiantes de Fe.) Fe conecta emocionalmente con la tribu, pero esta no confiará del todo si no se respalda también con verdades y razones propias (Ti) — usar ambas funciones en conjunto genera más simpatía y más confianza.
+Ver también: Apuntes Fe - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#3] Ti definida en el contexto de "NT Sleep"
+"Ti (función de identidad interna, verdades y razones personales, consistencia lógica, resolución de problemas, marcos de referencia, maximizar efectividad con mínimo esfuerzo)."
+Fuente: Resumen - INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep - PersonalityTrainer.txt
+
+[#4] Ti: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en INTP e ISTP; inferior (demonio) en ESFJ y ENFJ; función "del medio" en INFJ, ISFJ, ENTP y ESTP. Definida como función de juicio (decisor) usada para tomar decisiones personales con razones que se viven como propias, y como función de identidad que determina las propias verdades internas.
+Fuente: Resumen - Introverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Polaridad masculina/femenina de Ti
+La masculina es más confiada pero también más propensa a volverse discutidora, al creer con firmeza que casi siempre tiene razón, resultando más rígida; la femenina es más insegura, pero también más abierta y flexible.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Comparación Ti/Fe: por qué es importante equilibrar Ti con Fe (visto desde Ti)
+(Comparación explícita con Fe.) Sobre-usar Ti (INTP, ISTP) puede alejar a la persona de su propia meta real: crea algo esperando el aplauso de la tribu, pero salvo que tenga suerte, la tribu suele no valorarlo automáticamente — la solución es usar primero Fe para preguntarle a la tribu qué es lo que realmente quiere, y recién entonces usar Ti para construirlo. Sub-usar Ti (ESFJ, ENFJ) puede llevar a sentirse "tonto" o incompetente sin serlo realmente — la recomendación es aprender a construir o crear cosas por cuenta propia y procesar y decir la verdad con más frecuencia en vez de recurrir a una "positividad tóxica" impostada.
+Ver también: Apuntes Fe - PersonalityTrainer.txt
+Fuente: Resumen - Introverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#7] Tipos que mantienen Ti relativamente equilibrada con Fe
+ENTP, ESTP, INFJ e ISFJ mantienen Ti relativamente equilibrada (~60/40) con Fe en el medio de su stack, manteniendo el balance entre sí mismos y la tribu.
+Fuente: Resumen - Introverted Thinking - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#8] Ti definida en el contexto de "NT Consume"
+"Ti (identidad interna, razones y verdades propias, consistencia lógica, marcos de referencia para áreas de interés personal, maximizar efectividad con mínimo esfuerzo)."
+Fuente: Resumen - ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last - PersonalityTrainer.txt

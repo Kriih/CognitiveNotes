@@ -1,0 +1,155 @@
+ESTRUCTURA DEL TIPO — OBJECTIVE PERSONALITY
+==============================================================
+Cómo se arma un tipo en OPS, desde las letras hasta los 512 tipos. El
+mecanismo de Savior y Demon está en "Metodologia/Saviors y Demons".
+
+1. DE LAS LETRAS A LOS 16 TIPOS
+-------------------------------
+OPS parte del mismo material que la tipología popular: las letras
+(Thinking, Feeling, Sensing, iNtuition) y la distinción entre Observer
+(funciones de percepción: S y N) y Decider (funciones de juicio: T y F).
+A cada letra se le agrega una orientación, introvertida o extravertida,
+y así salen las ocho funciones: F más extraversión da Fe, T más
+introversión da Ti, y así sucesivamente.
+
+Un tipo se arma combinando un Observer Savior y un Decider Savior. Por
+ejemplo, Fi más Se da ISFP. De todas las combinaciones posibles salen los
+16 tipos de Myers-Briggs. Hasta acá, OPS coincide con el modelo
+estándar; las diferencias empiezan en cómo se ordenan las funciones.
+
+2. EL STACK Y LA REGLA DE LOS POLOS
+-----------------------------------
+Cada tipo tiene un stack de cuatro funciones. En OPS, la 1ª función es
+siempre Savior y la 4ª siempre Demon. Entre la 1ª y la 4ª el
+desequilibrio es enorme, en una proporción del orden de 90/10. Esa es la
+raíz de las "tidal waves", las crisis que se repiten en la vida: hay un
+lado de la realidad que la persona prácticamente no ve.
+
+Las dos funciones del medio, en cambio, están relativamente
+equilibradas, en una proporción del orden de 60/40. Esto tiene una
+consecuencia importante: lo que alguien tiene en el medio funciona como
+su estándar "normal", tan equilibrado que no lo nota. La gente mira solo
+sus polos: presume de su 4ª función y no ve lo abusiva que es con la 1ª.
+
+Los puntos ciegos de cada uno son justamente la 1ª y la 4ª función, y lo
+que sí se ve son las funciones del medio. De ahí sale uno de los errores
+de tipado más comunes: tomar las funciones del medio por las
+principales y tiparse al revés (ver "Monedas/01. O vs D").
+
+Cada persona favorece solo dos de las ocho funciones: un Decider Savior
+y un Observer Savior. Eso deja seis zonas del tablero que no mira de
+forma natural. Como cada uno tiene un solo Decider Savior, se entusiasma
+con lo suyo (sus gustos, sus razones, o las razones o valores de la
+tribu) y deja vacíos en los otros tres.
+
+3. LOS JUMPERS: SAVIOR EN 1ª Y 3ª POSICIÓN
+------------------------------------------
+Uno de los hallazgos más constantes del sistema es que la 2ª y la 3ª
+función son "negociables". La tipología tradicional describe la 1ª como
+la más consciente y la 2ª como una especie de copiloto. Según OPS, eso
+solo vale para la mitad de la gente. En la otra mitad, las dos Savior
+son la 1ª y la 3ª, y a esas personas se las llama "jumpers". Por lo
+mismo, los Demons no son siempre la 3ª y la 4ª: a veces son la 2ª y la
+4ª.
+
+La explicación que propone el sistema es que la mente solo exige tener
+un Observer Savior y un Decider Savior, sin importar si son introvertidos
+o extravertidos. Un jumper puede quedar con dos Savior introvertidas,
+dos extravertidas, o una de cada una.
+
+Algunas consecuencias:
+- No se puede deducir la moneda Di/De de las letras: hay EJ con Di
+  Savior y EP con De Savior.
+- Muchos casos atribuidos al "loop" (INFJ o INTJ callados y deprimidos,
+  supuestamente atrapados en un bucle) serían en realidad personas
+  cuyas Savior son, por ejemplo, Ni y Ti. No es un INFJ en un mal
+  momento, sino su forma normal de ser.
+- Hay ESFJ con Fe y Se como Savior, en lugar del Fe-Ni esperado, y
+  personas con las dos Savior introvertidas que viven volcadas a
+  preservar su información y su energía.
+
+4. CÓMO SE COMBINAN LAS MONEDAS
+-------------------------------
+En OPS un tipo se construye respondiendo, de a una, preguntas de dos
+opciones llamadas "monedas" (coins). Se deciden en este orden:
+Observer/Decider, Di/De, Oi/Oe, N/S, F/T, Sleep/Play, Consume/Blast,
+Info/Energy e introvertido/extravertido. A eso se suman las dos monedas
+sexuales. Cada moneda tiene un lado Savior y un lado Demon, y cada una
+tiene su documento en Monedas.
+
+Las monedas no son independientes: se verifican unas con otras. Si
+alguien parece INTP, deberían verse cuatro cosas al mismo tiempo: calma
+consigo mismo y con la tribu (los Deciders están en el medio), un
+desequilibrio fuerte en la información, la N arriba como recolección (Ne
+Savior) y el vacío del Si Demon abajo (rechazo a organizar y controlar
+lo sensorial). Si una de esas piezas no encaja, hay que revisar.
+
+El orden de trabajo es primero lo genético y después lo biográfico:
+Observer/Decider, Di/De, las funciones y los animales, hasta llegar al
+tipo completo. Recién con el tipo establecido tiene sentido mirar la
+crianza o los traumas.
+
+5. DE 16 A 32, 128 Y 512 TIPOS
+------------------------------
+Las capas propias de OPS multiplican los 16 tipos:
+- Los animales (Sleep, Consume, Blast, Play). Con una variante Sleep y
+  otra Play para cada tipo se llega a 32; con el orden completo de los
+  cuatro animales, a 128. Hay una tabla que cruza los animales, los 16
+  órdenes posibles y los pares de funciones Savior.
+- Las variantes sexuales. Los 128 tipos se multiplican por cuatro
+  versiones sexuales (FF, FM, MF y MM), y se llega a 512. Cada persona
+  tiene dos funciones masculinas y dos femeninas, en pares (ver
+  "Sexuals/Sexuals").
+- También se menciona un nivel de mayor detalle, de 2048 tipos.
+
+Con tantos tipos, la pregunta obvia es cómo se puede seguirlos. La
+respuesta del sistema es que nadie piensa en 512 ni en 16: se piensa
+siempre en dos opciones, se responde una moneda y recién entonces se
+pasa a la siguiente. Basta con acertar un poco más de la mitad de las
+veces en cada paso. Por eso, a quien aprende a tipar se le pide ganarse
+cada moneda de a una.
+
+Los animales resultan incluso más fáciles de rastrear que las funciones
+puras, y son los que permiten pasar de 16 a 32, 64 y 128 variantes
+reconocibles.
+
+6. LA CAMPANA DENTRO DE UN MISMO TIPO
+-------------------------------------
+Un mismo tipo no produce personas idénticas. Dentro de cada tipo hay una
+campana de Gauss. Entre cien personas del mismo tipo, las más cercanas a
+uno se le parecen muchísimo; otras se ven muy distintas. La diferencia
+la explica una "segunda lista" de factores que vienen después de lo
+genético: traumas, orden de nacimiento, cultura, género, e incluso lo que
+describen los manuales de diagnóstico psiquiátrico. Así, un político muy
+polémico puede ser poco representativo de su tipo: la mayoría de quienes
+comparten su tipo exacto pueden ser personas muy distintas, y lo
+diferente en él se explicaría por esa segunda lista.
+
+También hay que distinguir el tipo del rendimiento. Quien está en un
+estado de alto rendimiento (un "estado alfa") usa todas sus funciones:
+un creador de contenido muy exitoso puede ser mejor en lo extravertido
+que la mayoría de los extravertidos y mejor en lo introvertido que la
+mayoría de los introvertidos. Por eso no sirve preguntar si alguien
+"puede" hacer algo. Y el rendimiento cambia con el tiempo: alguien puede
+pasar una década con problemas de personas y otra solo con problemas
+materiales. Hay que tipar el mecanismo (el vaivén 90/10 frente al
+60/40), no el desempeño de una época.
+
+7. GEMELOS DE TIPO Y PROBABILIDADES
+-----------------------------------
+En OPS se sostiene que las personas con el mismo tipo exacto se parecen
+de forma notable. La experiencia de partida es común: cruzarse con
+alguien idéntico a un conocido, no solo en el aspecto sino en los
+gestos, la forma de hablar, los gustos o las ideas políticas. Para el
+sistema, probablemente se trate de un "gemelo de tipo".
+
+Se ha observado que dos tipadores que trabajan por separado pueden
+llegar al mismo tipo entre los 512, y que las personas con el mismo tipo
+exacto comparten preferencias sexuales, problemas de salud y rasgos
+físicos. El sistema aclara que no tipa por la cara, y que a veces lo
+hace solo por la voz. Con unos cien casos registrados de un mismo tipo
+exacto, se sostiene que se pueden dar porcentajes de probabilidad sobre
+miedos, crianza, ideas políticas, salud u orientación sexual.
+
+Ver también: Metodologia/Saviors y Demons.txt; Monedas/01. O vs D.txt;
+Animals/Animals.txt; Sexuals/Sexuals.txt

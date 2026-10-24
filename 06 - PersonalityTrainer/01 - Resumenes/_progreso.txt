@@ -1,0 +1,93 @@
+PROGRESO DE PROCESAMIENTO — RESÚMENES PERSONALITY TRAINER
+==================================================
+Total de videos únicos a procesar: 45 (playlist "Explainer Videos -
+MBTI, Objective Personality", ver "_orden_procesamiento.txt" y
+"_video_ids.txt")
+
+Procesados: 45 / 45 — COMPLETO
+
+Tanda 9 (#41-45, cierre del proceso): Social Type #3 - The Specialist;
+Social Type #4 - Saviour Friends First; The Beginner's Guide to the
+Objective Personality System; What is ACTUALLY the RAREST Personality
+Type; Your OP Animals You Use Should Change as You Get Older.
+
+Verificación final (2026-09-11): diff entre "_orden_procesamiento.txt"
+y los archivos reales confirma 45/45 sin huecos. En total, 7 videos
+tienen resúmenes en formato "stub" por falta de subtítulos disponibles
+en YouTube (sin inventar contenido): #6, #14, #19, #23, #24, #26, #38.
+Los 38 restantes tienen resúmenes extensos y detallados en palabras
+propias, sin reproducir en ningún caso letras de canciones, diálogos,
+chistes ni fragmentos textuales de las fuentes citadas (entrevistas,
+libros, discursos) — solo parafraseo original respetando derechos de
+autor de terceros.
+
+Siguiente paso del proceso (ver "../../02 - Base (plantilla para nuevas
+fuentes)/README - Como usar esta base.txt"): Paso 2, extraer apuntes
+crudos por función a "02 - Apuntes" siguiendo "Pauta de apuntes.txt" de
+esa carpeta.
+
+Tanda 8 (#36-40): Pitfalls of Being Energy Dominant; Pitfalls of Being
+Info Dominant; Sexual Modalities Explained For Beginners; Social Type
+#1 - The Achievers; Social Type #2 - The Generalist.
+
+Tanda 7 (#31-35): ISFP and INFP - How To Use Extroverted Thinking (Te);
+ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In
+A Demon State; ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume
+Last; ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast; NF vs NT vs
+SF vs ST Consume.
+
+Tanda 6 (#26-30): Introverted Intuition (Ni) Planning vs Extroverted
+Intuition (Ne) Planning (SIN SUBTÍTULOS — stub); Introverted Intuition
+- A Beginner's Guide...; Introverted Sensing - A Beginner's Guide...;
+Introverted Thinking - A Beginner's Guide...; ISFJ, ESFJ, INTP, ENTP -
+How to Use NT (Ne+Ti) Consume Last.
+
+Nota: 7 videos en total hasta ahora tienen resúmenes en formato stub
+por falta de subtítulos utilizables (sin inventar contenido).
+
+Tanda 5 (#21-25): INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep;
+INTJ, ESFP, ENTJ, and ISFP - How ST Play Works; INTP, ENTP, ESFJ, ISFJ
+- How To Use NF (Ne+Fe) Play (SIN SUBTÍTULOS — stub); Introverted
+Feeling (Fi) - What To Do When You're Feeling Bad (SIN SUBTÍTULOS —
+stub); Introverted Feeling - A Beginner's Guide...
+
+Nota: 6 videos en total hasta ahora tienen resúmenes en formato stub
+por falta de subtítulos utilizables (sin inventar contenido).
+
+Tanda 4 (#16-20): I Analyze the INTP Weakness And Found An Unexpected
+Solution; INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep; INFJ,
+ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play; INFJ, ENFJ, ISTP, ESTP -
+How to Use ST (Se+Ti) Consume Last or Demon (subtítulos existían pero
+ininteligibles — stub); INTJ and ENTJ - How to Use SF (Se+Fi) Consume
+Last.
+
+Nota: 4 videos en total hasta ahora tienen resúmenes en formato stub
+(#6 sin subtítulos, #14 y #19 con subtítulos ininteligibles) más el
+pendiente de #6.
+
+Tanda 3 (#11-15): Extroverted Sensing - A Beginner's Guide...;
+Extroverted Thinking - A Beginner's Guide...; How People Mistype
+Themselves; How To Get Positive Tidal Waves (subtítulos existían pero
+ininteligibles — stub); I Analyze the INFP Personality Type's Biggest
+WEAKNESS and Found SOLUTIONS.
+
+Nota: 2 videos en total hasta ahora (#6 sin subtítulos, #14 con
+subtítulos ininteligibles) tienen resúmenes en formato stub.
+
+Tanda 2 (#6-10): ENFPs and INFPs - How to Use Te, Si, and ST Blast (SIN
+SUBTÍTULOS en YouTube — stub); ENTP, ESFJ, INTP, ISFJ - How To Use ST
+(Si+Ti) Sleep; ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast;
+Extroverted Feeling - A Beginner's Guide...; Extroverted Intuition - A
+Beginner's Guide...
+
+Tanda 1 (#1-5): Animal Stack Conflict vs Harmony; ENFP - My Demon NF
+(Ne+Fi) Consume Progress For The Last 3 Years; ENFP - My Demon SF
+(Si+Fi) Sleep Last Progress For The Last 3 Years; ENFP, ESTJ, ISTJ,
+INFP - How to Use NT (Ne+Te) Play; ENFP, ESTJ, ISTJ, INFP - How To Use
+SF (Si+Fi) Sleep Last.
+
+Método usado: subtítulos automáticos de YouTube obtenidos con yt-dlp
+hacia un archivo temporal fuera de esta carpeta, leídos una vez y
+borrados inmediatamente después de escribir cada resumen parafraseado,
+detallado y extenso (ver "Pauta de resumenes.txt"). Procesamiento en
+tandas de 5 videos.

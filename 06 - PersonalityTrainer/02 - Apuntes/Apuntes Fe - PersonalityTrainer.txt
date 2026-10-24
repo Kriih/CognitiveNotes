@@ -1,0 +1,38 @@
+APUNTES Fe (Sentimiento Extravertido) — PERSONALITY TRAINER
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Fe definida en el contexto de "SF Blast"
+"Fe como función de juicio orientada a la tribu, valores compartidos, compartir emociones, buscar aceptación social, priorizar la armonía por sobre la autenticidad individual, 'si te sientes bien, funciona'."
+Fuente: Resumen - ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast - PersonalityTrainer.txt
+
+[#2] Fe: ubicación en el stack y definición general (Beginner's Guide)
+Dominante en ESFJ y ENFJ; inferior (demonio) en INTP e ISTP; función "del medio" (~60/40) en INFJ, ISFJ, ENTP y ESTP. Definida como función de juicio orientada a la tribu: usa las emociones para tomar decisiones que no se sienten "personales", mide en un espectro los valores del grupo, generalmente sabe qué conducta es socialmente aceptable, y conecta emocionalmente con otros miembros de la tribu.
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#3] Polaridad masculina/femenina de Fe
+La versión masculina es más directa y agresiva (resultado de percibir a la tribu como agresiva, aunque paradójicamente sea la propia persona la que actúa con agresividad y confianza); la versión femenina es más indirecta y cuidadosa (percibe a la tribu como frágil y evita herir sentimientos ajenos), y tiende a "ir con la corriente" con más facilidad.
+Ver también: Apuntes Modalidades y Tipos Sociales - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#4] Comparación Fe/Ti: por qué es importante equilibrar Fe con Ti
+(Comparación explícita con Ti.) Fe conecta emocionalmente con la tribu, pero esta no confiará del todo si no se respalda también con verdades y razones propias (Ti) — usar ambas funciones en conjunto genera más simpatía y más confianza.
+Ver también: Apuntes Ti - PersonalityTrainer.txt
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#5] Riesgo de sobre-usar Fe (ESFJ, ENFJ)
+Si solo comparten cosas emocionales/sociales sin mostrar su trabajo o sus verdades internas, la tribu puede empezar a percibirlos como poco competentes o poco inteligentes, dañando su autoestima (la identidad de un ESFJ suele estar ligada a sentirse competente, y la de un ENFJ a sentirse inteligente o capaz de resolver problemas) — la solución es desarrollar conscientemente su Ti, construir habilidades reales y compartir su trabajo con otros.
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#6] Riesgo de sub-usar Fe (INTP, ISTP)
+Al enfocarse tanto en sus propios proyectos, apps o creaciones, corren el riesgo real de descuidar amistades y familia hasta el punto de ser vistos como malos amigos o familiares — la recomendación es programar deliberadamente tiempo para compartir experiencias con la tribu usando Fe, sin necesidad de que ese tiempo social sirva para "demostrar" su valor mediante Ti.
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#7] Tipos que mantienen Fe relativamente equilibrada con Ti
+INTP, ENTP, INFJ, ISFJ, ESTP y ESFJ mantienen Fe relativamente equilibrada (~60/40) con Ti en el medio de su stack, logrando un diálogo constante entre ambas funciones que evita tanto el resentimiento interno como el rechazo social.
+Fuente: Resumen - Extroverted Feeling - A Beginner's Guide to What We Know So Far About This Cognitive Function - PersonalityTrainer.txt
+
+[#8] Fe definida en el contexto de "SF Play"
+"Fe (función de juicio orientada a la tribu, valores compartidos, compartir emociones, buscar aceptación social, priorizar armonía por sobre autenticidad, 'si te sientes bien, funciona')."
+Fuente: Resumen - INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play - PersonalityTrainer.txt

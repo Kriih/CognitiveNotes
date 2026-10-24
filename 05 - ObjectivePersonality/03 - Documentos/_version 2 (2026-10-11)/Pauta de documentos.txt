@@ -1,0 +1,289 @@
+PAUTA DE DOCUMENTOS — OBJECTIVE PERSONALITY
+Versión: 2.1 — 2026-10-11
+Reemplaza a la versión 1.0 (2026-09-16). La versión anterior y los
+documentos escritos con ella quedaron guardados sin cambios en la
+subcarpeta "_version 1 (2026-09-16)".
+
+QUÉ ES ESTE PASO
+----------------
+Paso 3 del proceso: convertir los apuntes crudos de "02 - Apuntes" en
+documentos redactados, ordenados y legibles de corrido. Un documento
+no es una lista de apuntes: integra las entradas sobre un mismo tema en
+un texto con secciones, elimina repeticiones y deja clara la diferencia
+entre lo que dice OPS y lo que agrega este proyecto.
+
+QUÉ CAMBIA RESPECTO DE LA VERSIÓN 1.0
+-------------------------------------
+1. Fuente: los apuntes versión 2 (pauta de apuntes 2.2, 29 archivos,
+   757 entradas), hechos desde los resúmenes de la Revisión 2.
+2. Se agrega una carpeta de documentos por moneda, igual que en los
+   apuntes.
+3. Se agregan documentos por modalidad (Tester, Visual, Audio,
+   Kinesthetic) y se separan Sexuals y Socials.
+4. Los cuatro animales ya no tienen un documento cada uno: sus dos
+   lados se explican en los documentos de moneda Sleep vs Play y
+   Consume vs Blast (ver "Decisión sobre los animales", abajo).
+5. Metodología se divide en cinco documentos, porque sus apuntes
+   tienen 152 entradas.
+
+FUENTES DE CADA DOCUMENTO
+-------------------------
+- Principal: los apuntes de "02 - Apuntes" que corresponden al tema
+  (ver la tabla de cada carpeta abajo), incluidos los que llegan por
+  "Ver también".
+- Para verificar o completar contexto: el resumen original en
+  "01 - Resumenes" (la línea "Fuente" de cada apunte dice cuál).
+- Material de referencia: "Documentos/OPS traducido.pdf" (ya volcado en
+  los apuntes), "Documentos/FAQ - Objective Personality" y
+  "Documentos/checklist.pdf", que se releen directamente cuando el
+  documento lo necesita.
+- No se usan los subtítulos ni se vuelve a los videos.
+
+ESTRUCTURA DE LA CARPETA (56 documentos)
+----------------------------------------
+  03 - Documentos/
+    Funciones/      8 documentos
+    Monedas/       33 documentos (11 monedas + 22 lados)
+    Animals/        1 documento
+    Sexuals/        5 documentos
+    Socials/        1 documento
+    Tipos/          1 documento
+    Metodologia/    5 documentos
+    Crecimiento/    2 documentos
+
+Los nombres de archivo siguen a los apuntes: "Ni.txt", "O vs D.txt",
+"Tester.txt", etc. (con "vs" porque "/" no se puede usar en nombres de
+archivo).
+
+FUNCIONES/ — 8 DOCUMENTOS
+-------------------------
+Fi.txt, Ti.txt, Ni.txt, Si.txt, Fe.txt, Te.txt, Ne.txt, Se.txt
+Apuntes base: "Apuntes <función>.txt".
+
+Estructura:
+  1. DEFINICIÓN: qué hace la función, con la definición oficial de
+     "OPS traducido.pdf" (qué descarta, qué miedo la mueve, qué vacío
+     deja en los demás, su mayor miedo).
+  2. COMO SAVIOR: cómo se manifiesta cuando la persona la usa en exceso
+     y sin verla; ejemplos de los videos.
+  3. COMO DEMON: cómo se manifiesta cuando la persona la evita o la
+     exhibe con orgullo exagerado; consejos que da el material. Si el
+     video del Demon correspondiente es un stub (Demon Thinking), se
+     dice y se usa solo lo que aportan otros videos.
+  4. EN EL FUNCTION FLOW: qué pregunta responde en la secuencia
+     (Fi: ¿lo amo? → Ti: ¿me funciona? → Se: ¿qué dicen los hechos? →
+     Si: ¿cómo se ordena? → Ne: ¿qué patrones lo conectan? → Ni: ¿qué
+     camino elijo? → Te: ¿funciona para todos? → Fe: ¿le gusta a la
+     tribu?) y qué pasa cuando se salta ese paso.
+  5. FRENTE A SU PAR Y A SUS MONEDAS: comparación con la función que
+     más se le parece (Ti/Te, Fi/Fe, Ni/Ne, Si/Se) y remisión a las
+     monedas donde participa (por ejemplo Ni → Oi vs Oe y N vs S).
+     Si el video comparativo es un stub (Fe vs Fi, Ne vs Ni), se dice.
+  6. LÍMITES: cuántos videos la tratan, si depende de un stub o de un
+     resumen v1.
+  Extensión orientativa: 1000-1600 palabras.
+
+MONEDAS/ — 33 DOCUMENTOS (11 MONEDAS Y 22 LADOS)
+-----------------------------------------------
+Las monedas se numeran según el orden de la "Elimination Tool" de la
+página 1 de "OPS traducido.pdf"; las dos monedas sexuales, que el
+documento lista aparte, van al final (10 y 11). Cada moneda tiene un
+documento general (por ejemplo "01. O vs D.txt") y un documento por
+cada lado ("01a. Observer.txt", "01b. Decider.txt"):
+
+  01. O vs D              01a. Observer            01b. Decider
+  02. Di vs De            02a. Di                  02b. De
+  03. Oi vs Oe            03a. Oi                  03b. Oe
+  04. N vs S              04a. Intuition           04b. Sensory
+  05. F vs T              05a. Feeling             05b. Thinking
+  06. Sleep vs Play       06a. Sleep               06b. Play
+  07. Consume vs Blast    07a. Consume             07b. Blast
+  08. Info vs Energy      08a. Info                08b. Energy
+  09. I vs E              09a. Introverted         09b. Extroverted
+  10. Sensory M vs F      10a. Sensory masculina   10b. Sensory femenina
+  11. De M vs F           11a. De masculino        11b. De femenino
+
+El documento general compara los dos lados y explica cómo decidir la
+moneda. El documento de cada lado explica solo ese lado: qué es (con su
+definición oficial), cómo es la persona, cómo habla, su ola, cómo
+reconocerlo y sus límites. Extensión de cada lado: 400-1000 palabras,
+según el material disponible.
+
+Documento general de cada moneda.
+Apuntes base: "Apuntes <moneda>.txt".
+
+Estructura:
+  1. QUÉ DECIDE ESTA MONEDA: la pregunta binaria, su definición oficial
+     de la "Elimination Tool" y su lugar en el orden de esa
+     herramienta.
+  2. UN LADO: cómo es la persona con ese lado Savior (en la vida, en la
+     conversación, en la tribu).
+  3. EL OTRO LADO: lo mismo para el lado opuesto.
+  4. LA OLA: qué se acumula con los años en cada lado y qué la resuelve.
+  5. CÓMO DECIDIRLA AL TIPAR: señales, preguntas, verificaciones
+     cruzadas con otras monedas y errores típicos (por ejemplo, ver las
+     funciones del medio y tiparse al revés).
+  6. EJEMPLOS DE OPS: famosos y casos citados, siempre aclarando que son
+     tipificaciones de OPS.
+  7. LÍMITES: cuánto material hay y de qué calidad.
+  Extensión orientativa: 900-1600 palabras. Info vs Energy, Sensory
+  M vs F y De M vs F tienen menos material: 500-900 palabras, sin
+  rellenar.
+
+Casos particulares:
+  - Sleep vs Play y Consume vs Blast: incluyen además una sección
+    "CUANDO UN LADO ES EL ÚLTIMO ANIMAL", con lo de los videos "Sleep
+    Last", "Play Last", "Consume Last" y "Blast Last".
+  - I vs E: incluye los tres criterios de OPS (la ola de vida, el orden
+    de los animales y el último animal).
+  - O vs D: incluye Single/Double Observer y Single/Double Decider, y
+    la idea de "dolor vs. miedo".
+
+DECISIÓN SOBRE LOS ANIMALES
+---------------------------
+En la versión 1.0 había un documento por animal. Ahora los dos lados
+de cada par ya se explican en los documentos de moneda, así que un
+documento por animal repetiría casi todo. Por eso:
+  - Animals/Animals.txt: el sistema en general (qué es un animal, las
+    dos monedas de animales y para qué sirve cada una, el orden de los
+    cuatro, la doble activación, los animales del medio, el último
+    animal como herramienta, la tabla de órdenes de "OPS traducido").
+    Remite a Monedas/ para el detalle de cada animal.
+    Apuntes base: "Apuntes Animals.txt".
+    Extensión: 1200-1800 palabras.
+
+SEXUALS/ — 5 DOCUMENTOS
+-----------------------
+  - Sexuals.txt: funciones masculinas y femeninas como concepto
+    general, las dos monedas que deciden la sexualidad, las cuatro
+    combinaciones FF/FM/MF/MM, y la aclaración de que no se refiere al
+    sexo ni al género de la persona.
+    Apuntes base: "Apuntes Sexuals.txt". Extensión: 900-1400 palabras.
+  - Tester.txt, Visual.txt, Audio.txt, Kinesthetic.txt: un documento
+    corto por modalidad (definición, lugar en cada grupo, grupo donde
+    es primera, memoria asociada).
+    Apuntes base: "Apuntes <modalidad>.txt". Extensión: 350-600
+    palabras. Advertir al inicio que la única fuente es "OPS
+    traducido.pdf" (página 5) y que ningún video las desarrolla.
+
+SOCIALS/ — 1 DOCUMENTO
+----------------------
+  - Socials.txt: los Social Types #1 a #4. Abrir aclarando que el propio
+    Dave los presenta como hipótesis personal en desarrollo.
+    Apuntes base: "Apuntes Socials.txt". Extensión: 900-1400 palabras.
+
+TIPOS/ — 1 DOCUMENTO
+--------------------
+  - Estructura del tipo.txt: el stack de cuatro funciones, la regla
+    "1ª siempre Savior, 4ª siempre Demon", los jumpers (Savior en 1ª y
+    3ª), 90/10 en los polos y 60/40 en el medio, cómo se combinan las
+    monedas, de 16 a 128 y 512 tipos, gemelos de tipo y probabilidades
+    por tipo exacto.
+    Apuntes base: "Apuntes Tipos.txt". Extensión: 1200-1800 palabras.
+
+METODOLOGIA/ — 5 DOCUMENTOS
+---------------------------
+Los 152 apuntes de "Apuntes Metodologia.txt" se reparten así:
+  - Saviors y Demons.txt: el mecanismo central (definición oficial,
+    responsabilidad y no gusto, adicción a las Savior, orgullo por la
+    4ª función, la relación con el Demon a lo largo de la vida).
+  - Tidal waves.txt: las olas, las dark tidal waves, los disparadores
+    genéticos, el "aprobado" del universo (60/40) y los resultados como
+    indicador.
+  - Como tipar.txt: el proceso (Elimination Tool, una moneda por vez,
+    líneas de base, verificaciones cruzadas, refutar la propia
+    hipótesis, escuchar la energía, snipe typing, tipado por video,
+    aprender con el archivo de famosos).
+  - Errores al tipar.txt: anécdotas y "liar talk", cold reading y
+    efecto Barnum, peacocking, estereotipos, autotipado y tiparse al
+    revés, tipar por desempeño.
+  - Que es OPS.txt: qué propone el sistema y qué no, ciencia y sus
+    límites (incluido lo que reconoce el video "Cold Reading"), el uso
+    de IA, gemelos de tipo, afirmaciones fuertes del sistema (genética,
+    salud, orientación sexual), y los servicios comerciales.
+  Extensión orientativa: 1200-2000 palabras cada uno.
+
+CRECIMIENTO/ — 2 DOCUMENTOS
+---------------------------
+  - El viaje del heroe.txt: el viaje del héroe, el origen del villano,
+    la mentalidad fija y de crecimiento, y cómo OPS los conecta con los
+    Demons.
+  - Herramientas para crecer.txt: Maslow y el desborde, grow and give,
+    Stonehenge, la rutina de llorar, zen vs. idealismo, el
+    acompañamiento mensual.
+  Apuntes base: "Apuntes Crecimiento.txt". Extensión: 1500-2200 palabras
+  cada uno.
+
+FORMATO DE CADA DOCUMENTO
+-------------------------
+  TÍTULO EN MAYÚSCULAS — OBJECTIVE PERSONALITY
+  ==============================================================
+  Una línea con los apuntes base y, si corresponde, avisos de fuente.
+
+  1. SECCIÓN
+  ----------
+  Texto corrido en párrafos.
+
+- Texto en párrafos, no en viñetas, salvo listas cortas que ganen
+  claridad (por ejemplo, los pasos de un método).
+- Cuando una idea viene de un video concreto, nombrarlo en el texto
+  (por ejemplo: según "Blast Last", ...). No hace falta citar cada
+  frase.
+- Términos de OPS en inglés, como en los apuntes (Savior, Demon, tribe,
+  coin, Blast...), explicados la primera vez que aparecen en cada
+  documento.
+- Remisiones cruzadas al final de la sección o del documento: "Ver
+  también: Monedas/01. O vs D.txt".
+
+CALIDAD DE LA FUENTE
+--------------------
+- Las ideas que vienen solo de un resumen v1 (apuntes con la marca
+  [resumen v1, no verificado]) pueden usarse, pero se dice en el texto
+  ("según un resumen todavía no verificado...") y se menciona en la
+  sección LÍMITES.
+- Los 5 stubs no aportan nada: no se infiere su contenido por el
+  título.
+
+TONO Y ESTILO
+-------------
+- Español neutro, directo, sin emojis ni relleno motivacional.
+- Separar siempre lo que dice OPS de la interpretación propia.
+- OPS se presenta como más objetivo que el resto de la tipología; este
+  proyecto lo registra como postura de la fuente, no como un hecho.
+- Las tipificaciones de famosos y las afirmaciones fuertes se presentan
+  como dichos de OPS.
+- No conectar con Jung ni con otras fuentes del proyecto en esta etapa,
+  salvo cuando el propio material de OPS lo hace.
+
+PROCESAMIENTO EN TANDAS
+-----------------------
+  Tanda 1: Metodologia/Saviors y Demons, Tipos/Estructura del tipo,
+           Animals/Animals (la base que usan todos los demás)
+  Tanda 2: Monedas/O vs D, Di vs De, Oi vs Oe, I vs E
+  Tanda 3: Monedas/N vs S, F vs T, Sleep vs Play, Consume vs Blast,
+           Info vs Energy
+  Tanda 4: Funciones/Fi, Ti, Fe, Te
+  Tanda 5: Funciones/Ni, Si, Ne, Se
+  Tanda 6: Sexuals/ (los 5), Monedas/Sensory M vs F, De M vs F,
+           Socials/Socials
+  Tanda 7: Metodologia/Tidal waves, Como tipar, Errores al tipar,
+           Que es OPS
+  Tanda 8: Crecimiento/ (los 2)
+Al terminar cada tanda se actualiza "_progreso.txt" en esta carpeta.
+
+QUÉ NO HACER
+------------
+- No usar el molde de "4 posiciones" de otras fuentes.
+- No pegar los apuntes como lista: hay que redactar.
+- No inventar contenido que no esté en los apuntes, los resúmenes o los
+  documentos de referencia.
+- No copiar frases largas de los videos.
+
+HISTORIAL DE CAMBIOS
+--------------------
+- 2026-09-16: versión 1.0 (24 documentos en 6 carpetas).
+- 2026-10-11: versión 2.0 (34 documentos en 8 carpetas, desde los
+  apuntes v2).
+- 2026-10-11: versión 2.1. Monedas numeradas según "OPS traducido.pdf"
+  (01 a 11) y un documento por cada lado de cada moneda (01a, 01b...).
+  56 documentos.

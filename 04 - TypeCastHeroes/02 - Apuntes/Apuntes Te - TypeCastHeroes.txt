@@ -1,0 +1,424 @@
+APUNTES Te (Pensamiento Extrovertido) — TYPE CAST HEROES
+Notas crudas extraídas resumen por resumen. Ver "Pauta de apuntes.txt" en
+esta carpeta para el criterio de armado.
+==============================================================
+
+[#1] Te terciaria y necesidad de "rendir" (hipótesis sobre ENFP en la escuela)
+Hipótesis especulativa: el ENFP rendiría mejor en el sistema educativo
+que otros tipos con Ne dominante (ej. INTP) porque, al ser extravertido y
+sin razón fuerte para haberse vuelto introvertido temprano, tiende a
+desarrollar antes su Te terciaria que su Fi auxiliar; esa Te terciaria
+—asociada a una necesidad de "rendir" y ser reconocido como bueno en lo
+que hace, patrón que dicen observar en cualquier tipo con Te en posición
+temprana— encajaría bien con la estructura y el desempeño que exige un
+aula tradicional.
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#2] Definición de Te (según Jung, según el canal)
+Función que regula, planifica y aplica sistemas lógicos en el mundo
+externo: ordena el entorno, lo hace más eficiente.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#3] Te child en ENFP/ESFP: alivio al ordenar el entorno físico
+Alivio genuino al poner orden en el entorno físico o en una tarea
+concreta (ejemplo: organizar el placard o el espacio de trabajo de forma
+meticulosa, tan satisfactorio como tachar ítems de una lista larga);
+tendencia a convertir la organización en un juego.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#4] Te child necesita validación externa
+Le gusta que le digan que es eficiente o efectiva; puede reaccionar con
+enojo (más que tristeza) si se le hace sentir ineficiente o si alguien le
+dice cómo hacer mejor algo que ya considera bajo control; le cuesta
+tolerar sentir que "pierde el tiempo" si percibe que no se le presta
+atención.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#5] Riesgo de proyección de Te child hacia tipos con Te dominante/auxiliar
+Antes de conocer el modelo, tiende a ver en tipos con Te dominante o
+auxiliar (ESTJ, ENTJ) la misma inmadurez de su propia Te terciaria, sin
+notar que la de ellos está mucho más desarrollada — ejemplo: una
+presentadora ENFP sintiendo el impulso de "tomar de la mano" a personas
+ESTJ/ENTJ que en realidad se manejaban bien solas.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#6] Riesgo de "looping" entre función dominante y Te terciaria
+ENFP y ESFP, al ser extravertidos, pueden saltar de su función dominante
+(Ne o Se) directo a la Te terciaria (ambas extravertidas) sin pasar por
+su Fi auxiliar introvertida, quedando atrapados en pura acción sin
+detenerse a preguntarse qué significa esa acción para ellos — puede
+generar una crisis existencial tardía tras haber hecho muchas cosas
+eficientes sin conectarlas con un propósito propio.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#7] Efecto del looping Te: parecer "más pensador" de lo que se es
+El looping entre función dominante y Te terciaria puede hacer que alguien
+se perciba a sí mismo (o sea percibido por otros) como más "pensador" de
+lo que realmente es.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#8] Recomendación ante el looping Te: reconectar con la Fi
+Un ENFP o ESFP que note el patrón de looping (sentirse eficiente y "en
+control" pero sin saber bien para qué) debería revisar si lo que está
+organizando y perfeccionando con tanto esmero realmente conecta con algo
+que le importa de verdad, apoyándose de nuevo en su Fi.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#9] Te dominante + Ni auxiliar explicarían el pensamiento "panorámico"
+El 80% de los ENTJ entrevistados terminó hablando del sistema educativo
+como un todo aun al describir su propia experiencia — la proporción más
+alta de pensamiento panorámico vista hasta el momento, atribuida a la
+combinación de Te dominante con Ni auxiliar.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#10] Te dominante y vulnerabilidad al perfeccionismo en la niñez
+Un niño ENTJ, con Te dominante orientada a controlar el entorno y
+necesitada de validación externa, es vulnerable al perfeccionismo: una
+primera nota que no sea perfecta puede sentirse como un golpe fuerte a
+la autoestima si su autopercepción viene mayormente de su desempeño.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#11] Definición de Te hero (según Jung, según el canal)
+Aplicación activa de sistemas lógicos al mundo externo: organizar,
+regular y exigir eficiencia sobre el entorno, en tiempo real y con
+capacidad de planificación a largo plazo.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#12] Comparación Te/Ti: Te no está apegada a una idea particular
+A diferencia de Ti, Te no está tan apegada a una idea en particular, sino
+que se adapta rápido al contexto para resolver problemas de forma
+práctica.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt
+
+[#13] Riesgo de "inflación heroica" en Te hero
+Intentar aplicar la lógica y la eficiencia a situaciones donde
+simplemente no funcionan (ejemplo: un vínculo romántico, donde el
+enfoque introspectivo de la otra persona no responde bien a un abordaje
+puramente lógico); tendencia a descartar como "ineficiente" el arte o
+los sentimientos ajenos, o a pasar por encima de las personas con tal de
+cumplir un objetivo.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#14] Fricción de Te hero con tipos Ti (comparación con Ti)
+En estado de "inflación heroica" cuesta más "jugar con ideas" sin un
+objetivo inmediato, lo cual genera fricción con tipos Ti.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt
+
+[#15] Ejemplo laboral de Te hero pisoteando el proceso grupal
+En un grupo donde todos aportan ideas, un Te hero puede tomar la primera
+opción que le parece suficientemente eficiente y avanzar de inmediato,
+sin registrar cuánto esfuerzo puso cada persona en ser escuchada — puede
+sentirse, para el resto, como si los pisotearan, incluso sin mala
+intención.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#16] Patrón de desarrollo de Te hero relacionado con la edad
+Alguien mayor de 40 años probablemente ya valore el equilibrio entre
+funciones, pero en la juventud es común quedarse enfocado casi
+exclusivamente en Te porque "funciona" y no parece necesario mirar hacia
+adentro.
+Fuente: Resumen - ENTJ and ESTJ - Te Hero (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#17] Interés tardío por temas antes ignorados (Te dominante resiste)
+Con la edad puede aparecer un interés tardío por temas antes ignorados
+(religión, romance, identidad) al que la Te dominante suele resistirse
+por considerarlo "una pérdida de tiempo".
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#18] Te inferior: confundir razonar-desde-Fi con ser lógico
+Al sentir la presión social de "ser lógicos", INFP/ISFP pueden
+convencerse de que ya lo son, sin el vocabulario para notar que en
+realidad razonan desde Fi — dificulta el autoconocimiento.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#19] Te inferior y "monomanía obsesiva" de la función inferior (von Franz)
+Citan a Marie-Louise von Franz y su idea de "monomanía obsesiva" de la
+función inferior: aferrarse a un puñado reducido de datos o hechos como
+si fueran toda la evidencia necesaria, sin verificarlos, y sentirse
+"eficiente" por eso.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Conceptos e ideas - TypeCastHeroes.txt
+
+[#20] Te inferior: apego rígido a una rutina fija
+Tienden a un apego rígido a una rutina fija, con dificultad para
+adaptarse si esa rutina se rompe.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#21] Te inferior sana: traducir la "brújula moral" en resultados concretos
+La sociedad necesita esta Te sana porque INFP/ISFP funcionan como
+"brújula moral", pero solo logran traducir sus valores en resultados
+concretos si desarrollan esta función de acción; usarla bien puede
+sentirse, además, como una vacación de la propia introspección constante.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#22] Consejo de crecimiento: empezar por tareas simples de organización
+Empezar por tareas simples de organización (una lista, una rutina
+básica) como punto de partida accesible para desarrollar la Te inferior.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#23] Fi child y Te auxiliar en tensión (comparación con Fi)
+Como toda función child, la Fi terciaria de INTJ/ISTJ es volátil: un día
+juega con ideas y creencias, otro día se presenta como terquedad ("no
+tengo ganas de hacer esto") enfrentada a la propia Te auxiliar, que
+empuja a ser eficiente.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#24] Recomendación: apoyarse en Te auxiliar ante la Fi child caprichosa
+Apoyarse más en la Te auxiliar cuando la Fi child se pone caprichosa, sin
+reprimirla del todo.
+Fuente: Resumen - INTJ and ISTJ - Fi Child (Introverted Feeling) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#25] Te auxiliar en INTJ/ISTJ: equilibra la tendencia introvertida
+Equilibra su fuerte tendencia introvertida (Ni/Si dominante) empujándolos
+a actuar y organizar el entorno externo; sin ella, corren riesgo de
+looping hacia su Fi terciaria y quedar en "parálisis por análisis".
+Fuente: Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#26] Te parent: imponer el propio sistema de eficiencia
+Al cuidar o aconsejar a otros, tienden a imponerles su propio sistema de
+eficiencia, lo cual puede sentirse bossy o agresivo pese a la buena
+intención de fondo (ejemplo: ordenar la casa de alguien sin que se lo
+pidan).
+Fuente: Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#27] Riesgo de proyección y de hipercrítica en Te parent
+Proyectan esta función sobre personas admiradas, asumiendo que también
+son igual de eficientes —lo que puede generar decepción si no lo son—; y
+riesgo de volverse hipercríticos con quienes ven como ineficientes.
+Fuente: Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#28] Te parent sana: sistemas y soluciones más organizadas
+La sociedad necesita esta Te sana porque INTJ/ISTJ, cuando la
+desarrollan, ofrecen sistemas y soluciones más organizadas para todos.
+Consejo de crecimiento: no saltear esta función auxiliar por más
+incómoda que sea comparada con la Fi terciaria, ya que es la que
+efectivamente traduce sus valores e ideas en resultado concreto.
+Fuente: Resumen - INTJ and ISTJ - Te Parent (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#29] Comparación Ti/Te: sistemas lógicos objetivos vs. lógica propia subjetiva
+Distinguen Te (sistemas lógicos aplicados afuera, objetivos) de Ti
+(lógica propia, subjetiva) — "objetivo/subjetivo" en sentido técnico
+junguiano, no como juicio de valor.
+Fuente: Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Conceptos e ideas - TypeCastHeroes.txt
+
+[#30] Te hero en ENTJ: organizar sistemas y ser eficiente
+Acción orientada a organizar sistemas y ser eficiente, ya sea liderando
+una empresa o gestionando la vida doméstica — "ser líder" no es un
+requisito del tipo, solo una tendencia estadística.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+
+[#31] Desmontan estereotipos de ENTJ (robóticos, crueles)
+Te no es "leer la mente" de nadie, es interpretación propia de sistemas
+externos.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+
+[#32] Riesgo de looping ENFP hacia Te terciaria, pareciendo ENTJ (comparación con Fi)
+Riesgo de looping hacia su Te terciaria (saltando la Fi): pueden parecer
+ENTJ, tomando el control de una situación de forma muy eficiente sin
+haber chequeado antes si eso realmente les importa.
+Fuente: Resumen - The 16 Personality Types - ENFP - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#33] Riesgo de looping ESFP hacia Te terciaria (comparación con Fi/Se)
+Volverse muy "business", organizados y eficientes, a costa de la
+introspección de la Fi — combinación que también los hace buenos
+resolviendo problemas prácticos de forma directa.
+Fuente: Resumen - The 16 Personality Types - ESFP - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#34] Te hero en ESTJ: organiza y regula el entorno, "toma el mando"
+Organiza y regula el entorno con eficiencia, tendencia a "tomar el
+mando" incluso en el descanso o el ocio.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#35] Riesgo de looping Te-Ne en ESTJ (comparación con Ne/Si)
+Riesgo de looping entre Te y su Ne terciaria (saltando la Si auxiliar):
+perder noción del tiempo y sobrecomprometerse, o desconfiar de forma
+desproporcionada de ideas nuevas por no estar anclada en la experiencia.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Si - TypeCastHeroes.txt
+
+[#36] Desmontan estereotipos de ESTJ (aburridos, "la tienen más fácil")
+No son necesariamente aburridos (pueden tener humor seco e ingenioso vía
+su Ne terciaria); no la tienen "más fácil" que otros tipos solo por
+parecer tener todo bajo control.
+Fuente: Resumen - The 16 Personality Types - ESTJ - TypeCastHeroes.txt
+
+[#37] Te inferior en INFP: se ofenden si los llaman "ilógicos"
+De jóvenes se aferran a un puñado reducido de "hechos" como ancla lógica.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#38] Te auxiliar en INTJ: eficiencia externa e irritación desproporcionada
+Acción orientada a eficiencia externa; puede hacerlos "invadir" una
+conversación con entusiasmo repentino, o irritarse desproporcionadamente
+ante ineficiencias cotidianas (un electrodoméstico roto, una fila lenta)
+por sacarlos de su mundo interno.
+Fuente: Resumen - The 16 Personality Types - INTJ - TypeCastHeroes.txt
+
+[#39] Te inferior en ISFP: se ofenden si los llaman "ilógicos"
+Pueden compensar sumergiéndose días en un tema de interés puntual
+(distinto del Ne, que salta de tema en tema).
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt
+
+[#40] Consejo de crecimiento ISFP: combinar Te con Ni y Se
+Combinar Ni (visión), Se (anclaje concreto) y Te (organización) permite
+encontrar un camino práctico hacia sus sueños.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+Ver también: Apuntes Ni - TypeCastHeroes.txt; Apuntes Se - TypeCastHeroes.txt
+
+[#41] Te auxiliar en ISTJ: "si no está roto, no lo arregles"
+Orientación metódica a la eficiencia, a veces confundida con
+aburrimiento cuando en realidad es valorar lo que ya demostró funcionar.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+
+[#42] Definición general de Te: decisiones basadas en datos y lógica externos
+Orientadas a la acción y la eficiencia, sin apego personal al sistema en
+sí ("las cosas simplemente son así"); al ser tan volcada hacia afuera,
+deja poco margen para la introspección, de ahí que estos tipos puedan
+tardar en reconocer sus propias emociones — no por carecer de ellas,
+sino por no dedicarles tiempo.
+Fuente: Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+
+[#43] Te hero (ENTJ, ESTJ): inflexibles en apariencia, pero abiertos a argumentos
+Pueden parecer inabordables o inflexibles porque avanzan hacia lo
+eficiente sin medir siempre el efecto en otros; sí aceptan de buena gana
+ser corregidos si alguien les muestra, con argumentos sólidos, una forma
+más eficiente de hacer algo (ejemplo: convencer a un padre ENTJ con una
+presentación de datos completa en vez de solo pedirle algo) — lo que no
+aceptan es una objeción sin fundamento.
+Fuente: Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+
+[#44] Te auxiliar (INTJ, ISTJ): deciden más despacio, filtrando por su percepción
+Deciden más despacio porque primero filtran todo por su percepción
+introvertida (Ni o Si); no conviene exigirles una decisión inmediata,
+sino darles tiempo para procesar y presentar la idea ya resuelta.
+Fuente: Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+
+[#45] Te y su forma de mostrar cariño: mejorar activamente el entorno
+Su forma de mostrar cariño suele ser mejorar activamente algo del
+entorno de la persona que quieren (organizarle la cocina, arreglar
+algo), y pisar ese sistema sin permiso genera fricción real; piden a la
+sociedad dejar de juzgarlos como "fríos" y reconocer que sus sistemas
+sostienen buena parte de las instituciones sociales.
+Fuente: Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+
+[#46] Consejo de cierre: no hace falta perseguir "más emoción" (Te)
+No hace falta perseguir constantemente "más emoción" para sentirse
+humano — son válidos y valiosos tal como funcionan, con espacio
+ocasional para sentir lo que sientan sin forzarlo.
+Fuente: Resumen - The Cognitive Functions - Extroverted Thinking (ENTJ, ESTJ, INTJ, ISTJ) - TypeCastHeroes.txt
+
+[#47] Fi auxiliar en ENFP/ESFP puede saltearse por su Te terciaria (comparación con Fi)
+Al ser extravertidos, ENFP/ESFP corren el riesgo de saltarse su Fi e ir
+directo a la Te terciaria por comodidad, lo cual puede generar una
+disonancia interna (acciones que no calzan con lo que realmente valoran)
+que después se manifiesta como tristeza, enojo o ansiedad sin causa
+clara.
+Fuente: Resumen - The Cognitive Functions - Introverted Feeling (ENFP, ESFP, INFP, ISFP) - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#48] Comparación Fe/Te: ninguna "lee mentes"
+Ambas son interpretación subjetiva de información externa objetiva (en
+el sentido técnico de Jung), no una copia perfecta de lo que otros
+piensan o sienten.
+Fuente: Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#49] Comparación Fe/Te: la clave es la motivación, no la conducta observable
+La conducta observable (organizar una fiesta, tomar el control de una
+situación) no distingue las funciones: Te busca lo más eficiente y
+lógico según datos externos; Fe busca lo que la gente valora o necesita
+según su lectura del grupo.
+Fuente: Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#50] Comparación Fe/Te: ejemplo de organizar una fiesta y de un auto averiado
+Organizando una fiesta: Fe piensa en crear una experiencia compartida
+acorde a lo que la gente valora; Te piensa en la logística eficiente del
+espacio. Ante un auto averiado: la reacción Fe fue preocuparse por el
+bienestar e incomodidad generada a otros; la reacción Te fue pasar
+directo a pasos lógicos concretos para solucionarlo.
+Fuente: Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#51] Comparación Fe/Te: más difícil de distinguir para extravertidos
+Distinguir estas dos funciones es más difícil para extravertidos que
+para introvertidos, ya que introspeccionar poco dificulta identificar la
+motivación real detrás de la propia conducta; recomiendan revisar
+decisiones pasadas preguntándose si se basaron en "lo que la gente
+valora" o en "lo más eficiente objetivamente".
+Fuente: Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#52] Comparación Fe/Te: riesgo de la falta de introspección (cita a Jung)
+Citando a Jung: un extravertido de juicio que nunca introspecciona puede
+desarrollar una imagen inflada de sí mismo o fundirse en exceso con su
+entorno, perdiendo criterio propio — con consecuencias psicológicas
+serias si se sostiene en el tiempo; dado que ambos tipos ocupan gran
+parte de las posiciones de liderazgo del mundo, esto tiene un costo
+social real, no solo personal.
+Fuente: Resumen - The Definitive Video - Fe vs Te (Extroverted Feeling vs Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Fe - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#53] Comparación Ti/Te: "mi lógica, mis datos" vs. lógica crowdsourceada
+Ti construye y posee un sistema lógico propio ("mi lógica, mis datos");
+Te aplica lógica externa y "crowdsourceada" que no le pertenece
+personalmente, orientada a la acción inmediata sobre el entorno.
+Fuente: Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#54] Comparación Ti/Te: una decisión de negocios y discutir un argumento
+Ante una decisión de negocios, Ti evalúa si algo encaja en su marco
+personal (puede desviarse de un procedimiento estándar si a él no le
+resulta lógico); Te mira el panorama general y crea el procedimiento
+para que otros lo sigan, sin tomárselo personal si alguien lo cuestiona
+con buenos datos. Discutiendo: Ti detecta la falla mínima en un
+argumento y por ahí descarta todo lo demás (un error en la premisa
+invalida el resto); Te sostiene una lógica más "de panorama", dispuesta a
+ceder ante evidencia mejor sin apego personal.
+Fuente: Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#55] Comparación Ti/Te: arreglar algo roto y organizar un espacio
+Arreglando algo roto: Ti prefiere su propio método improvisado, aunque no
+sea el más prolijo, mientras tenga sentido para él; Te quiere que quede
+efectivamente resuelto, sin apego a un método en particular, dispuesto a
+aprender uno nuevo si funciona mejor. Organizando un espacio: la lógica
+de Ti puede no ser evidente para nadie más (aun así explicable paso a
+paso si se le pide); Te organiza pensando en que cualquier persona del
+equipo pueda encontrar las cosas, por eficiencia colectiva.
+Fuente: Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#56] Comparación Ti/Te: ante una idea nueva
+Ti la filtra por su propio marco antes de aceptarla (proceso lento de
+cambiar de opinión); Te la acepta con más facilidad si los datos son
+sólidos, porque no la vive como propia.
+Fuente: Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt
+
+[#57] Comparación Ti/Te: desmontan el mito de la inteligencia y piden respeto mutuo
+Desmontan el mito de que uno sea "más inteligente" que el otro:
+inteligencia no es sinónimo de ningún tipo de pensamiento en particular,
+y ambos pueden desempeñarse en cualquier profesión. Piden a Ti y Te
+dejar de menospreciarse mutuamente (Te ve a Ti como "vago" por no
+producir sistemas útiles a otros; Ti ve a Te como "poco inteligente" por
+usar datos ajenos) y revisar el eje con Fe/Fi si aún cuesta distinguir
+cuál de las dos se tiene.
+Fuente: Resumen - The Definitive Video - Ti vs. Te (Introverted Thinking vs. Extroverted Thinking) - TypeCastHeroes.txt
+Ver también: Apuntes Ti - TypeCastHeroes.txt; Apuntes Te - TypeCastHeroes.txt

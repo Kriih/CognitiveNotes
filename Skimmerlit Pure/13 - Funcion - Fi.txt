@@ -1,0 +1,450 @@
+PARTE 2 — LAS OCHO FUNCIONES
+Fi — SENTIMIENTO INTROVERTIDO
+==============================================================
+
+1. QUÉ ENTIENDO POR ESTA FUNCIÓN
+----------------------------------
+Fi es una función de juicio orientada hacia adentro: evalúa lo que
+importa, lo que está bien o mal, según un sistema de valores propio y
+subjetivo, más que según el efecto que eso genera en el grupo. Como ya
+dije, la distribución de esta función en cuatro posiciones fijas es un
+aporte posterior a Jung; mi lectura del texto original va en la
+sección 5.
+
+Mis apuntes ampliados me agregaron varias precisiones sobre cómo opera
+esta función, más allá de qué posición ocupe. Los tipos Fi, según un
+video que los compara con Te, suelen tener una noción sólida de dónde
+están parados incluso en el caos —pone como ejemplo a los INFJ, que
+aunque no tengan una idea "concreta" de lo que pasa, "a nivel animal"
+saben exactamente dónde están parados. Esa estabilidad de fondo se
+explica, en parte, por el criterio que usa esta función para evaluar
+una creencia: Ti y Fi cumplirían el mismo propósito —hacer que el mundo
+"tenga sentido" para la persona— pero con criterios distintos: Ti
+pregunta si una idea "encaja" lógicamente con lo que ya se sabe, Fi
+pregunta si una creencia "produce" el resultado vital que la persona
+necesita (seguridad, pertenencia, sentido de propósito), sin que la
+corrección objetiva de esa creencia sea lo central en ningún caso. Esa
+misma lógica explica por qué Fi puede sostener hostilidad de forma
+individual y directa, a diferencia de Fe, que casi siempre necesita el
+respaldo de un grupo: Fi y Ti cumplirían una función de identidad
+equivalente (autopercepción central), mientras Fe queda mucho más
+condicionada por el ánimo del entorno inmediato.
+
+Frente a un hecho difícil de asimilar, un tipo Ti lo trataría como una
+circunstancia a procesar y superar; un tipo Fi lo trataría como parte
+constitutiva de su identidad, algo para explorar y sostener
+indefinidamente, no para "resolver y avanzar" — ambas posturas serían
+simultáneamente válidas e irreconciliables entre sí, cada tipo
+terminando siendo, sin proponérselo, la "amenaza" que el otro necesita
+neutralizar para funcionar con normalidad; y frente al mismo tipo de
+desafío que enfrenta una convicción, mientras Ti tiende a evitar la
+confrontación intuyendo que "podría estar mal", Fi tiende a defenderla
+activamente y a confrontar de forma directa (ya desarrollé este
+contraste completo en mi capítulo de Ti). Sobre cómo se experimenta el
+arte y la emoción, los tipos Fi la experimentarían de forma casi física
+e involuntaria (una pieza puede "abrumarlos" sin previo aviso), mientras
+los tipos Ti tendrían una reacción más analítica incluso ante una obra
+que los conmueve — ninguno de los dos enfoques sería superior: Ti busca
+capturar algo específico con precisión técnica, Fi busca construir una
+base desde la cual algo emocionalmente genuino pueda surgir.
+
+Existen, además, niveles bastante distintos de sofisticación dentro de
+esta misma función, y esto me pareció uno de los desarrollos más
+interesantes de todo mi material. Un tipo Fi de "bajo nivel" puede
+asumir que su propia valoración moral o emocional de una situación es
+la realidad objetiva, sin registrar que otras personas tienen su propia
+perspectiva independiente —una falla que se describe como similar a la
+"permanencia del objeto" aplicada a las personas—; un tipo Fi de "alto
+nivel", en cambio, consigue lo que quiere entendiendo primero la
+perspectiva del otro y enmarcando su pedido en términos que tengan
+sentido para esa persona. En el mismo sentido, frente a una pregunta
+sobre por qué algo se siente de tal manera, un Fi de bajo nivel se
+limita a acumular adjetivos o etiquetas sin explicar el mecanismo
+interno; uno de alto nivel es capaz de nombrar y desglosar con
+precisión una experiencia emocional propia o ajena, de forma tan
+sistemática como Ti con una idea —cumpliendo para las emociones el
+mismo rol que Ti cumple para ideas y sistemas, como "un mecánico con el
+manual del auto delante"—. Fi, en su forma más desarrollada, puede
+"meterse" en el punto de vista de otra persona con precisión —aunque de
+forma poco predecible: cuando acierta, acierta mucho; cuando falla,
+falla igual de fuerte—, a diferencia de un nivel más básico que
+confunde "haber desarrollado mi propio punto de vista" con "entender el
+punto de vista ajeno"; la empatía de Fe, cuando falla, se siente como
+imitar lo que Fe *cree* que el otro siente, mientras que la de un Fi
+avanzado, cuando funciona, se siente como que el otro "se convirtió"
+temporalmente en quien escucha.
+
+Existe incluso una variante de Fi "altísimo nivel", muy poco común, que
+no opera imponiendo una imagen de sí misma —a diferencia del Fi
+"estándar", orientado a construir y defender una imagen propia incluso
+creyéndose generosa— ni negocia con el entorno como Fe: actúa de forma
+consistente en la dirección de lo que percibe como bueno, incluso sin
+que nadie lo note o reconozca. Y hay, por último, dos niveles de esta
+función que me pareció clave distinguir: uno "de consumo cultural",
+donde la persona elige creencias o identidades ya empaquetadas (una
+ideología, una estética de moda) como defensa —sintiendo, en el fondo,
+que esa identidad no encaja del todo, y por eso defendiéndola con más
+fuerza de la que la convicción justificaría—, y la "Fi primitiva",
+fuente real de las propias convicciones, reprimida por miedo al rechazo
+social, que si se ignora "toma el volante" de forma descontrolada; el
+conflicto típico de un tipo Fi, según esta idea, no sería sobre "qué es
+correcto" sino sobre si tiene el coraje de sostener lo que en el fondo
+ya sabe que cree.
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (ISFP, INFP)
+   Un video describe a este tipo defendiendo posturas muy intensas con
+   una convicción interna que no depende de si el interlocutor está de
+   acuerdo, incluso mientras proyecta hacia afuera una calma superficial
+   — un control total sobre el propio criterio de valor, aunque poco
+   dispuesto a explicarse ante quien no comparte ese marco. El mismo
+   video precisa esa calma superficial: los INFP proyectarían
+   inicialmente accesibilidad (vestimenta, actitud) que se rompe apenas
+   empieza la conversación, revelando opiniones o intereses
+   inesperadamente intensos, que comparten con entusiasmo genuino sin
+   ajustar el gesto aunque perciban desinterés — apoyando sus
+   argumentos, además, en referencias a libros o autores concretos, y
+   descartando opiniones que no coincidan con esas fuentes aunque la
+   lógica del otro sea sólida. Un patrón distinto, más excepcional, me
+   pareció particularmente curioso: a diferencia del aprendizaje gradual
+   de Ti (acumulación consciente, como llenar un vaso), algunos tipos Fi
+   desarrollarían una comprensión profunda de un tema ajeno a su propia
+   formación o entorno "ya formada", casi de golpe, sin poder explicar
+   de dónde salió — una excepción notable a la tendencia general de Fi a
+   depender de Te (normas y expertos establecidos) para relacionarse con
+   el conocimiento.
+
+   Es la primera función en consolidarse, desde la infancia. El
+   criterio de valor propio es el punto de referencia final; un video
+   inusualmente favorable hacia esta función, escrito desde la
+   perspectiva de un usuario de Ti, reconoce que esa independencia es
+   "la única función capaz de sostener una postura individual frente a
+   un grupo entero sin necesidad de respaldo externo" — me pareció
+   generoso de su parte admitirlo, viniendo de alguien con la función
+   opuesta. El esfuerzo es mínimo para sostener una convicción propia;
+   otro video agrega, por contraste, que esta función desarrolla una
+   comprensión propia e "inexplicable" de un tema incluso ajeno al
+   propio entorno, sin necesidad de copiar una estrategia externa como
+   haría un tipo Si. Otro video más agrega una distinción específica
+   sobre el INFP frente al ENFP: mientras el ENFP probaría identidades
+   de forma más errática a lo largo del tiempo, el INFP, una vez que
+   elige un compromiso, tendería a quedarse y esforzarse por hacerlo
+   funcionar en vez de abandonarlo.
+
+   El riesgo, la unilateralidad, es que la misma independencia que
+   permite sostener una postura impopular puede, sin el filtro
+   adecuado, volverse la fuente de buena parte de los conflictos
+   interpersonales de este tipo — el propio video que cité antes lo
+   reconoce explícitamente al cerrar.
+
+b) AUXILIAR (ESFP, ENFP)
+   Al servicio de una percepción extravertida dominante (Se o Ne), sigue
+   siendo real y fuerte pero no genera por sí misma el rumbo de la
+   persona. Un video lo describe con precisión: cada entusiasmo del
+   ENFP "es sentido como cien por ciento genuino, por Fi", en el momento
+   en que ocurre. Madura en la adolescencia. Otro video profundiza esto
+   al comparar el proceso de cambio de convicciones del ENFP con el del
+   INFJ: mientras el INFJ (Ni dominante) salta de una convicción a otra
+   buscando la fórmula "más correcta", el ENFP prueba distintas
+   identidades hasta encontrar la que "funciona" para esa persona en
+   particular, sin buscar una fórmula universal — la Fi aquí evalúa "si
+   esta identidad me da un sentido de pertenencia y seguridad", no si es
+   objetivamente correcta. El esfuerzo es bajo mientras dure el
+   entusiasmo asociado; se pierde con relativa facilidad al cambiar de
+   interés. El riesgo, la subordinación completa, es que al estar puesta
+   al servicio del entusiasmo del momento, esta Fi puede sentirse
+   "genuina" en cada etapa sin que la persona note que el criterio de
+   valor de fondo cambia de contenido con cada nueva posibilidad
+   explorada por la función dominante.
+
+c) TERCIARIA (ISTJ, INTJ)
+   Un video es la fuente más directa y extensa que encontré para esta
+   posición: describe que tener Fi como función terciaria implica no
+   poder ignorarla del todo, pero tampoco poder usarla con soltura — el
+   control depende por completo de qué otra función esté disponible
+   como apoyo. Existiría, sin embargo, un uso avanzado posible incluso
+   en esta posición: otro video describe una forma de Fi que, en vez de
+   usarse solo para juzgar si los demás cumplen los propios valores, se
+   puede usar para construir mentalmente el punto de vista de otra
+   persona y comprenderlo desde adentro, sin evaluarlo todavía — un
+   paralelo con un uso igualmente avanzado de Ti (comprender la lógica
+   interna ajena en sus propios términos, no solo evaluar si encaja con
+   la propia). El INTJ tendría, según este video, capacidad natural para
+   esto por tener Fi terciaria, pero la rechazaría activamente por
+   sentir como amenaza existencial que exista un punto de vista válido
+   distinto al propio.
+
+   Madura en la adultez temprana. El video principal que mencioné
+   muestra el contraste entre ISTJ e INTJ con más detalle que ningún
+   otro par de mi material: en el ISTJ, la Si dominante aporta "un
+   registro emocional detallado y acumulado en el tiempo", que permite
+   identificar con precisión qué parte de la vida ya no funciona y
+   abordarla en partes concretas — otro video coincide en que ahí Fi
+   entra en juego recién cuando la acumulación de experiencia (Si) choca
+   con lo que la persona siente, no ante cualquier insatisfacción
+   puntual. En el INTJ, en cambio, la ausencia de esa misma Si ordenada
+   vuelve el proceso "mucho más caótico y difícil de seguir desde
+   afuera". Otro video agrega un matiz sobre esta relación con la
+   identidad: los INTJ no tendrían la misma reciprocidad social
+   automática que Te o Fe — esperarían que se respete su perspectiva de
+   forma incondicional, sin extender la misma consideración
+   incondicional hacia la perspectiva ajena, actuando según lo que ellos
+   mismos creen que corresponde, más que en respuesta directa a cómo los
+   tratan (un "doble estándar estructural"). Otro más describe una
+   insatisfacción de fondo que puede acompañar a esta posición cuando
+   queda "no vivida": al no haber vivido según lo que realmente querían
+   sino según un ideal de cómo "debían" construirse a sí mismos, los
+   INTJ terminarían insatisfechos incluso cumpliendo sus propios
+   estándares — porque esos estándares no están definidos en sus propios
+   términos sino en relación (a favor o en contra) de estándares
+   externos.
+
+   El esfuerzo es bajo y metódico en el ISTJ; alto y desordenado en el
+   INTJ, según la misma fuente. Sobre el riesgo, vale una aclaración
+   técnica que me pareció necesario no ocultar: un video describe en un
+   momento a los INTJ operando "casi 100% en Ni-Fi", tratando a esta Fi
+   casi como si fuera su segunda función más visible — una
+   simplificación que no coincide con el modelo estándar que uso yo
+   (donde la segunda función del INTJ es Te, y Fi es terciaria), y que
+   otro video contradice implícitamente al ubicar correctamente a la Fi
+   como terciaria en ambos tipos. Es un buen ejemplo, otra vez, de que
+   el propio canal no siempre es consistente con su sistema técnico.
+   Sobre el riesgo propiamente dicho, un video describe cómo la
+   inseguridad de un INTJ vendría de adoptar como "identidad central"
+   ideales tomados de afuera que además no logra cumplir, combinado con
+   una Se poco desarrollada; comparado con el ENTJ, que tiene esta misma
+   Fi poco desarrollada pero en posición inferior, el INTJ queda más
+   expuesto a la vergüenza por no estar a la altura de esos estándares
+   prestados, mientras que el ENTJ puede "despersonalizarse" de sus
+   contradicciones internas de forma más funcional durante más tiempo.
+   Otro video agrega que tanto el INTJ como el ENTJ pueden sostener
+   creencias o facetas contradictorias entre sí sin el mismo conflicto
+   interno que sentiría un tipo con Ti dominante, precisamente porque
+   relegan esas contradicciones a esta Fi terciaria o inferior en vez de
+   integrarlas conscientemente — una ventaja funcional a corto plazo,
+   con un costo a largo plazo cuando el malestar reprimido eventualmente
+   "explota" emocionalmente: en el INTJ, como una baja anímica
+   sostenida; en el ENTJ, de forma más aguda y potencialmente
+   destructiva hacia afuera.
+
+d) INFERIOR (ESTJ, ENTJ)
+   Esta es, junto con la Fe inferior, la posición mejor documentada de
+   todo mi material. Dos videos describen extensamente cómo el ENTJ
+   tiene enorme dificultad para identificar y verbalizar lo que siente
+   respecto a sí mismo, bloqueándose o reaccionando con mal humor cuando
+   se le pide que lo haga — no por indiferencia, sino porque el proceso
+   mismo de identificar y verbalizar una emoción le resulta ajeno y
+   agotador, al punto de describirlo con imágenes visuales que el
+   propio video llama "morbosas". Otro video agrega una descripción más
+   estructural de esta posición: el funcionamiento diario del ENTJ se
+   sostendría sobre una imagen de sí mismo que la persona misma
+   construye y necesita defender activamente — no como "una parte
+   protegida" de la personalidad, sino como algo de lo que depende el
+   funcionamiento cotidiano; si esa imagen se derrumba, no queda una
+   base alternativa sobre la cual sostenerse, y bastaría con señalar esa
+   grieta de forma certera para desestabilizar a la persona de un modo
+   del que no se recupera con facilidad.
+
+   Según la cronología general del modelo, maduraría recién en la
+   mediana edad, y de forma parcial. El video que ya cité como fuente
+   principal de la terciaria retoma esta misma posición para el ESTJ y
+   el ENTJ y describe patrones de manejo bien distintos: la mayoría de
+   los ESTJ evitaría lidiar con esta Fi reforzando el marco de vida ya
+   existente en vez de revisarlo; una minoría sería capaz de una
+   reconstrucción completa y ordenada. El ENTJ, al no tener Si que
+   organice el proceso, tendería a ignorar la tensión hasta que se
+   vuelve insostenible, resolviéndola entonces con una ruptura abrupta
+   (unas vacaciones extremas, un cambio de hábitos radical) que —según
+   el video— suele funcionar pese a lo disruptivo que resulta para el
+   entorno cercano. En el plano de pareja, otro video describe un patrón
+   recurrente (sobre todo en mujeres, según la experiencia de su autor):
+   una fase inicial de "ostentación" para impresionar, seguida de una
+   fase de vulnerabilidad genuina, y un quiebre cerca del compromiso
+   definitivo — un alejamiento brusco interpretado no como falta de
+   interés sino como miedo a cuánto ha llegado a importarle la otra
+   persona (miedo a que los propios planes cambien de verdad por otra
+   persona, es decir, a perder control sobre el propio rumbo); quienes
+   atraviesan ese punto crítico describirían después una confianza más
+   relajada y menos "actuada".
+
+   El esfuerzo es alto y esporádico, casi nunca gradual. Un video
+   describe dos estrategias que este tipo usaría para compensar la
+   dificultad de acceder directamente a esta función: al tener también
+   poca Si (poca base de datos concretos ya probados), los ENTJ (y los
+   NJ en general) tenderían a limitar los datos que toman en cuenta
+   cuando algo o alguien les desagrada, construyendo una única
+   conclusión negativa aún no confirmada y actuando como si ya hubiera
+   pasado — generando así la realidad negativa que "predijeron". Y
+   "pondrían a prueba" a la gente cercana —especialmente a quienes les
+   interesan como amigos o parejas— antes de otorgarles confianza plena,
+   no de forma consciente o maliciosa según el autor, sino como una
+   manera de generar la certeza que su tipo tiene dificultad para
+   obtener de otro modo, dada esta misma Fi inferior. El riesgo, el
+   desborde primitivo, tiene su peor desenlace descrito en uno de los
+   videos: un estallido de furia en el que la persona termina revelando
+   en voz alta sus propias inseguridades, dándole sin querer a quien la
+   provocó las herramientas para atacarla de nuevo. Otro video describe
+   además un patrón cotidiano de menor intensidad pero igual de
+   revelador: tratar a la gente cercana (amistad o pareja) como
+   "proyectos a mejorar", creando planes de mejora para las personas que
+   le importan — algo que puede sentirse deshumanizante para el otro,
+   especialmente si el ENTJ no aplica esa misma exigencia de fortaleza a
+   sí mismo cuando se siente vulnerable.
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+En control: total y poco dispuesto a explicarse (dominante) → real pero
+cambia de contenido con cada entusiasmo (auxiliar) → metódico en un
+caso, caótico en otro, según la función de apoyo disponible (terciaria)
+→ esporádico y solo ante acumulación de tensión (inferior). En
+desarrollo: niñez → adolescencia → adultez temprana → mediana edad. En
+identidad: "esto es lo que valoro, y no negocio" → "esto se siente
+genuino ahora mismo" → "algo que no puedo ignorar pero tampoco manejo
+con soltura" → "un bloqueo que no reconozco como mío hasta que
+explota". En esfuerzo: mínimo (dominante) → bajo mientras dure el
+entusiasmo (auxiliar) → variable según la función de apoyo (terciaria)
+→ alto y esporádico (inferior). Y en riesgo: fuente de conflictos por
+falta de filtro (dominante) → identidad que cambia de contenido sin que
+se note (auxiliar) → doble estándar estructural, insatisfacción de
+fondo, y malentendidos técnicos sobre su propio rol en la jerarquía
+(terciaria) → estallido que expone las propias inseguridades, o trato
+hacia otros como "proyectos a mejorar" (inferior).
+
+3. EJEMPLOS QUE ENCONTRÉ EN EL MATERIAL DE SKIMMERLIT
+------------------------------------------------------------
+Dominante (ISFP/INFP): "Meeting INFPs", "Thoughts on Fi", "Si Adaptive
+Learning" (mención comparativa), "The Peculiar Magic of Fi", "ENFPs
+(Fi) and Belief" (dato comparativo sobre el INFP). Auxiliar (ESFP/ENFP):
+"Are ENFPs Fake?", "ENFPs (Fi) and Belief". Terciaria (ISTJ/INTJ): "ISTJ
+and TJ Fi", "ISTJ Introspection", "Sorts of INFJs" (mención con
+inconsistencia técnica), "INTJ Individuality", "INTJ Insecurity", "INTJ
+Stagnation", "INTJs' Overlooked Strength", "NTJ Compartmentalization".
+Inferior (ESTJ/ENTJ): "ENTJ Self-Perception", "ENTJs are Delicate",
+"ISTJ and TJ Fi", "ENTJ Illusions", "ENTJ Relationship Problems 1 - Fear
+of Influence". Y para conceptos transversales sobre Fi en general:
+"Clingy Fe", "Fi Self-Importance", "High-End Fi", "Experiencing Demon
+Functions", "INFP Point-Of-View Generation", "INFPs and Music", "More
+Thoughts on Fi", "Primeval Fi", "Cognitive Functions Explained", "ASPD
+Heightens MBTI", "Interfacing with Demon Functions".
+
+4. LOS LÍMITES QUE LE VEO A ESTE MATERIAL
+-------------------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. El
+caso de la posición terciaria muestra además un límite adicional propio
+de esta fuente: el canal no siempre es consistente con el modelo técnico
+de 8 funciones que dice usar (ver la aclaración sobre INTJ que hice
+arriba), así que trato con cautela cualquier afirmación puntual sobre
+"qué función está en qué posición" en sus videos. Algunas observaciones
+puntuales están, además, marcadas por su propia fuente como
+especulativas: la idea de una Fi "sin atenuar" en personas con TAP se
+apoya en un grupo pequeño y autodescrito, no en un estudio (vuelvo sobre
+esto en la sección 8).
+
+5. QUÉ ENCONTRÉ EN JUNG SOBRE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "F:
+Sentimiento / Fi: El Tipo Sentimiento Introvertido", dentro de "EL TIPO
+INTROVERTIDO" (párrafos [640] a [643] aproximadamente).
+
+Hacia dónde se orienta: Jung dice haber encontrado el predominio de esta
+función "principalmente entre mujeres" (observación fechada en su
+época) y las describe como "en su mayoría silenciosas, inaccesibles,
+difíciles de entender", con un "comportamiento externo armonioso,
+discreto" que puede despertar "sospecha de indiferencia y frialdad"
+[640]. Aclara que esto sería un error: "sus sentimientos son intensivos
+más que extensivos... adquieren una profundidad apasionada" que puede
+estallar "en alguna forma extravagante" y llevar a "un acto asombroso de
+carácter casi heroico" [641].
+
+Rasgos de carácter: "para el mundo exterior... esta simpatía intensiva
+se ve como frialdad, porque usualmente no hace nada visible" [641]. Jung
+describe un poder personal sutil que resulta de esto: "le da a una
+mujer de este tipo un poder misterioso que puede resultar terriblemente
+fascinante", aunque advierte que si el ego se identifica con ese poder
+en vez de mantenerse subordinado a él, "su influencia se degrada en una
+tiranía personal", produciendo "un tipo de mujer notoria por su
+ambición sin escrúpulos" [642].
+
+Riesgo o patología cuando se vuelve unilateral: cuando el pensamiento
+inconsciente (reprimido) de este tipo pasa a la oposición abierta, "el
+sujeto egocentrizado ahora llega a sentir el poder e importancia del
+objeto devaluado" y comienza a sentir "lo que otras personas piensan" de
+forma paranoica: "otras personas están pensando toda clase de cosas
+malvadas, tramando el mal... para adelantárseles, ella misma está
+obligada a comenzar contra-intrigas" [643]. La forma de neurosis
+asociada es la neurastenia, "a menudo con complicaciones físicas
+severas" [643].
+
+6. CÓMO ME IMAGINO QUE SE SENTIRÍA TENERLA AL MANDO
+-------------------------------------------------------
+Tenerla al mando sería guardar, en una habitación a la que casi nadie
+tiene llave, una escala de valores tan firme que no necesita testigos
+para sostenerse en pie. Podría haber una tormenta entera del lado de
+afuera, opiniones ajenas cayendo como granizo sobre el techo, y adentro
+la escala seguiría intacta, indiferente a si alguien más la ve o la
+aprueba, porque nunca necesitó permiso para existir.
+
+7. CÓMO ME IMAGINO QUE SE VIVIRÍA, SIN IDEALIZARLO
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: el problema no sería la firmeza de esa escala de
+valores —esa firmeza suele ser real y admirable—, sino lo poco que
+necesitaría, o incluso querría, traducirla en un lenguaje que otros
+puedan seguir. Podría sostener una postura con total convicción y, al
+mismo tiempo, no ofrecer casi ningún argumento externo que explique por
+qué — porque para mí la validez de esa postura nunca dependería de
+convencer a nadie. Esto podría leerse desde afuera como terquedad o
+cerrazón, incluso cuando estoy genuinamente abierto a escuchar, solo
+que no a negociar el criterio de fondo.
+
+RELACIONES: la misma independencia que me haría parecer inconmovible
+podría convertirse en un vínculo real y valioso una vez que alguien
+lograra atravesar la superficie discreta: quienes llegaran a conocerme
+de cerca probablemente encontrarían una intensidad afectiva mucho mayor
+de lo que la frialdad aparente sugiere. El costo aparecería cuando
+alguien cercano necesitara que esa intensidad se exprese de forma
+visible y frecuente —un reclamo constante de pruebas externas de cariño
+podría chocar con alguien para quien sentir algo profundamente y
+demostrarlo todo el tiempo son cosas distintas.
+
+AUTOPERCEPCIÓN: probablemente tendría una claridad inusual sobre lo que
+valoro, pero mucha menos claridad sobre cómo ese valor se ve desde
+afuera. Rara vez se me ocurriría que mi silencio o mi reserva puedan
+interpretarse como indiferencia; desde adentro, la intensidad del
+sentimiento sería tan evidente para mí mismo que me costaría imaginar
+que no lo sea también para los demás. Esa brecha entre la intensidad
+real y la expresión visible sería, sospecho, la última cosa que llegaría
+a entender sobre mí mismo — y probablemente lo haría solo después de que
+alguien cercano ya se sintió, de forma genuina, poco querido.
+
+8. LO QUE ME QUEDÓ SUELTO
+------------------------------
+Sobre Fi "sin atenuar", con la misma cautela que ya apliqué en otros
+capítulos porque es explícitamente especulativo de su propia fuente: a
+propósito de una discusión sobre el trastorno antisocial de la
+personalidad, un video plantea —como observación informal del propio
+autor, basada en un grupo pequeño y autodescrito, no en un estudio—
+que una Fi no moderada por la socialización normal se vería
+"manteniendo convicciones morales fuertes pero sin que eso frene una
+conducta que las contradice".
+
+Sobre Fi como función "demonio" en el INTP: para un INTP —cuyo stack
+estándar (Ti dominante, Ne auxiliar, Si terciaria, Fe inferior) no
+incluye a Fi entre sus cuatro posiciones conscientes— esta función
+ocuparía el lugar de función "demonio" (la terminología de sombra que
+expliqué en la primera parte). Un video describe un momento puntual en
+que la Fi de un INTP lo empujó a actuar en contra de lo que el resto de
+sus funciones conscientes indicaba con claridad, sintiendo
+simultáneamente "esto es lo correcto" (Fi) y "esto es riesgoso, alejate"
+(su Fe consciente, más entrenada para leer señales sociales de alarma)
+— un ejemplo concreto de cómo una función fuera de las cuatro
+posiciones desarrolladas puede, aun así, hacerse sentir con fuerza en un
+momento puntual.
+
+Y una última referencia cruzada: ya desarrollé, en mi capítulo de Ti, el
+mismo paralelo entre Ti y Fi como funciones de identidad que introduje
+en la sección 1 de este capítulo, y el contraste válido/inválido (Ti)
+frente a correcto/incorrecto (Fi) — no repito esas citas acá para no
+duplicar contenido.

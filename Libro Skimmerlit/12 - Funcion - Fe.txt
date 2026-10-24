@@ -1,0 +1,477 @@
+Fe — SENTIMIENTO EXTRAVERTIDO
+Las 4 posiciones de una misma función, contrastadas
+==============================================================
+
+1. DEFINICIÓN DE LA FUNCIÓN
+----------------------------
+Fe es una función de juicio orientada hacia afuera: evalúa lo que importa
+según su efecto en la armonía del grupo, ajustando el propio
+comportamiento para generar o mantener un clima emocional compartido.
+Como en el resto de esta carpeta, la distribución de esta función en
+cuatro posiciones fijas es un aporte posterior a Jung (Myers, Beebe); la
+lectura independiente del texto original se desarrolla en la sección 5.
+
+Los apuntes ampliados agregan varias precisiones sobre cómo se
+experimenta esta función, más allá de la posición que ocupe. La
+sensación de base es la de una presión constante: estar siempre
+consciente de que una interacción sigue un guion social implícito, y
+sentir la presión de completarlo —aunque se decida no hacerlo—, a
+diferencia de Fi, que define sus propios términos en vez de reaccionar a
+los ajenos ("How Fe Feels"; ver también Apuntes Fi). Esa misma
+sensibilidad detecta de forma casi automática, aunque no siempre
+consciente, las normas y roles implícitos de un grupo social —su
+"discurso"—, mientras que los tipos Te y Fi tenderían a seguir esas
+mismas normas sin registrar que existen como sistema, lo que generaría
+fricción entre ambos grupos de tipos ("Fe and Discourse"; ver también
+Apuntes Te, Apuntes Fi). Frente a Te, que seguiría un "manual" de qué se
+espera en cada situación social sin necesariamente sentir la presión
+emocional de fondo, Fe sí siente esa presión de forma directa, lo sepa
+articular o no ("How Fe Feels"; ver también Apuntes Te); y frente a Fi,
+que se imaginaría genuinamente siendo la otra persona y sintiendo lo que
+ella sentiría, Fe tendería a evitar ese ejercicio por considerarlo
+presuntuoso, respondiendo en cambio a señales externas que la otra
+persona emite —aunque, si se fuerza deliberadamente el ejercicio de
+imaginación, puede producir una empatía tan genuina como la de Fi, solo
+que no le sale de forma espontánea ("How Fe Feels"; ver también Apuntes
+Fi). Ese mismo mecanismo hace que Fe responda a una emoción ajena
+intentando "resolverla" de forma casi instintiva, sin necesariamente
+conectar primero con la persona, a diferencia de un Fi de "alto nivel",
+que entendería la experiencia emocional desde adentro antes de actuar
+("High-End Fi"; ver también Apuntes Fi). Bien entrenada, esta
+sensibilidad permite leer a otra persona con rapidez —estado de ánimo
+base, qué espera escuchar, qué relato propio repite para sentirse
+mejor— y usar esa lectura para calmarla o motivarla; el costo aparece
+cuando esa lectura se vuelve calculada en vez de genuina, generando un
+desgaste emocional interno y una distancia con la otra persona que crece
+con el tiempo ("How Fe Feels"). Tener Fe en cualquier posición de la
+jerarquía implica, además, una vulnerabilidad estructural: las emociones
+propias nunca están completamente protegidas del influjo emocional
+ajeno, y mantener esa protección requiere un esfuerzo activo y sostenido
+que puede fallar ante algo tan pequeño como el mal humor pasajero de
+otra persona, sea la emoción ajena negativa o positiva ("Fe
+Vulnerability"). Dos reacciones defensivas frecuentes ante esa
+vulnerabilidad son igual de problemáticas: subordinarse emocionalmente a
+los demás para evitar el conflicto (acumulando un resentimiento que se
+desplaza después) o volverse controlador de las emociones ajenas como
+forma de defensa; un dominio más avanzado de esta función lograría un
+equilibrio entre protegerse y no volverse frío o distante (misma
+fuente). Y, como diagnóstico práctico y no como técnica, dos señales
+distinguirían un aprecio genuino de un tipo Fe hacia alguien: que esté
+dispuesto a incomodarlo con una opinión sincera en vez de solo
+complacerlo, y que lo trate de la misma manera independientemente del
+clima social del grupo que los rodea en ese momento ("Fe and Discourse").
+
+2. LA MISMA FUNCIÓN, CUATRO POSICIONES — Y EN QUÉ CAMBIA
+------------------------------------------------------------
+
+a) DOMINANTE (ESFJ, ENFJ)
+   - Consciencia y control: sería el modo por defecto de leer y ajustar
+     el clima emocional de cualquier grupo, con un grado de control muy
+     alto sobre cuándo y cómo desplegarlo. "Fe as Perceiving Function"
+     ofrece un matiz importante aquí: plantea que, a diferencia de los
+     tipos con Fe reprimida, los tipos con Fe bien integrada (menciona al
+     ENFJ como posible ejemplo, aunque el propio autor aclara no haberlo
+     estudiado en profundidad) ejercerían influencia hacia afuera sin ser
+     arrastrados por ella de la misma manera en que lo son los tipos con
+     Fe débil.
+   - Momento de desarrollo: primera función en consolidarse, desde la
+     infancia.
+   - Relación con la identidad: se viviría como la forma natural de
+     estar con otros, no como una herramienta aparte.
+   - Esfuerzo: mínimo para leer el clima de un grupo; el mismo video
+     sugiere que la diferencia central con la posición inferior no es la
+     sensibilidad en sí (ambas la tienen) sino el control sobre lo que se
+     hace con esa información.
+   - Riesgo característico (unilateralidad): no hay, tras una búsqueda
+     ampliada por ESFJ y ENFJ en todo el canal, ningún video dedicado
+     exclusivamente a esta posición que describa su riesgo específico;
+     sí hay, en cambio, material más general sobre Fe que ilumina el
+     riesgo de un uso intensivo y poco balanceado de esta función.
+     "Fe and Discourse" señala que sostener un rol social por mucho
+     tiempo, sobre todo si resulta gratificante, puede terminar por
+     convertirse en la identidad real de la persona fuera de ese
+     contexto, con consecuencias que ya no se pueden controlar del todo
+     — la recomendación que ofrece es mantener una forma de presentarse
+     lo más estable posible entre contextos distintos, y sostener alguna
+     referencia interna estable a la cual volver. Un riesgo de naturaleza
+     distinta, más social que identitario, aparece en "Fi
+     Self-Importance": a diferencia de un tipo Fi, que puede sostener
+     hostilidad de forma individual y directa, la hostilidad de un tipo
+     Fe casi siempre necesitaría el respaldo, implícito o explícito, de
+     un grupo — la versión Fe de la autoimportancia se describe como
+     posicionar a alguien como "el de afuera" del grupo para ejercer
+     hostilidad colectiva socialmente aceptada (ostracismo, presión de
+     grupo), en vez de la confrontación directa (ver también Apuntes
+     Fi).
+
+b) AUXILIAR (ISFJ, INFJ)
+   - Consciencia y control: "Sorts of INFJs" —usado aquí solo por su
+     descripción funcional, no por su encuadre moralizante ya señalado en
+     el aviso de contenido de ese resumen— describe la Fe del INFJ como
+     una herramienta muy afinada para leer y ajustar el clima emocional
+     de un grupo, funcionando al servicio de la Ni dominante: permite
+     anticipar qué necesita cada persona y responder en consecuencia, con
+     alto control pero en un rol de apoyo, no como el centro de la
+     personalidad.
+   - Momento de desarrollo: madura en la adolescencia.
+   - Relación con la identidad: "Extraverted Feeling (Fe) and Mutual
+     Elevation" señala a los ISFJ como especialmente hábiles manejando
+     dinámicas sociales grupales delicadas (aunque el propio video los
+     describe con el rótulo impreciso de "Si auxiliar", cuando en el
+     modelo estándar que usa esta carpeta la Si del ISFJ es dominante y
+     su Fe es la auxiliar — un ejemplo más de que el canal no siempre es
+     técnicamente consistente con su propio sistema de funciones). Más
+     allá de esa imprecisión, el patrón descrito —manejo hábil y
+     discreto del clima social— es coherente con una Fe auxiliar bien
+     integrada. Sobre el INFJ en particular, "INFJ Matrix" describe —de
+     un video con tono hostil hacia el tipo, del que se extrae aquí solo
+     el mecanismo funcional, no la generalización moral— cómo la
+     identidad de una persona con Ni dominante y Fe auxiliar podría no
+     definirse de forma completamente independiente, sino a través de un
+     grupo de personas elegido y mantenido cerca, al que se refuerza
+     gradualmente con una visión del mundo compartida; cuestionar esa
+     visión compartida generaría una reacción defensiva más intensa de lo
+     esperable, al sentirse como una amenaza a la propia estabilidad
+     identitaria (ver también Apuntes Ni, Conceptos e ideas).
+   - Esfuerzo: bajo, aunque secundario a la síntesis interna que aporta
+     la función dominante.
+   - Riesgo característico (subordinación completa): al estar al
+     servicio de una lectura interna (Ni) que no siempre se comparte
+     abiertamente, esta Fe puede usarse para orientar sutilmente a otros
+     sin que quede claro, ni para el propio sujeto ni para quienes lo
+     rodean, cuánto de esa influencia es consciente y deliberada. Dos
+     fuentes adicionales —también con tono crítico hacia el tipo, de las
+     que se extrae únicamente el mecanismo descrito— matizan este riesgo
+     desde ángulos distintos. "INFJ Argumentation" describe un patrón de
+     conflicto donde un desacuerdo expresado en privado, de forma breve y
+     directa, se interpreta como señalamiento genuino, mientras que un
+     desacuerdo sostenido en público y de forma prolongada dependería de
+     la presencia de testigos para funcionar como tal — coherente con la
+     idea de que ciertas conductas sociales de un tipo Fe se activan
+     específicamente en presencia de un grupo, no en privado. "INFJ
+     Relationship Problems" describe, en el plano de pareja, un patrón de
+     construir una versión de uno mismo ajustada a lo que la otra persona
+     busca, sostenerla con éxito, y acumular resentimiento en silencio
+     por no poder mostrarse "tal como es" en vez de comunicarlo a tiempo
+     — algo que puede derivar en una explosión repentina o en cortar el
+     vínculo de golpe; la recomendación que ofrece es aceptar que algunas
+     interacciones sociales incómodas no deberían evitarse, y optar por
+     la honestidad directa desde el principio de una relación. Un caso
+     distinto, de análisis de un personaje de ficción y no de una persona
+     real, aparece en "The Godfather INFJ and INTJ": describe un
+     personaje que combinaría las dos caras de esta posición —la
+     construcción genuina de comunidad y lealtad, y una capacidad fría
+     para identificar quién no coopera con esa armonía y actuar en
+     consecuencia sin mostrar necesariamente el lado más duro de esa
+     decisión—, con capacidad de leer dinámicas sociales con precisión
+     suficiente para señalar, sin pruebas materiales, quién causa un
+     problema (dado que es análisis de ficción, y no observación de
+     personas reales, se registra con menor peso que el resto del
+     material de esta sección). Por último, "Why INFJs Like Losers" —un
+     video que usa lenguaje deshumanizante hacia el tipo y del que aquí
+     se extrae solo el mecanismo, sin adoptar ese lenguaje ni sus
+     detalles acusatorios (ver Conceptos e ideas, entrada "Aviso" sobre
+     este mismo video)— describe una identidad Fe+Ni sostenida por
+     rodearse de personas con poca habilidad social o vulnerables,
+     buscando control y aprobación sin riesgo de rechazo o competencia
+     real.
+
+c) TERCIARIA (ESTP, ENTP)
+   - Consciencia y control: se activaría con gusto en momentos puntuales
+     de conexión social, sin ser el eje organizador de la personalidad de
+     estos tipos.
+   - Momento de desarrollo: adultez temprana.
+   - Relación con la identidad: probablemente vivida como una faceta
+     sociable y disfrutable, secundaria a la función de percepción
+     dominante. "Clingy Fe" aporta un ejemplo concreto, aunque atípico:
+     un ESTP que normalmente discursea sobre libertad, "amor libre" y
+     estar siempre en movimiento, puede terminar inesperadamente
+     "pegado" a una sola persona de forma muy poco característica —y
+     además notarse a sí mismo molesto por estar actuando así—, lo cual
+     sugiere que, incluso en una posición terciaria, esta función
+     conserva algo de la misma dinámica de apego que se describe con más
+     detalle en la posición inferior.
+   - Esfuerzo: bajo en el momento puntual.
+   - Riesgo característico (sobrecompensación ingenua): más allá del
+     ejemplo anterior, no se encontró, tras una búsqueda ampliada por
+     ESTP y ENTP, un video que describa en detalle el riesgo específico
+     de esta posición; ver "Límites de este material".
+
+d) INFERIOR (ISTP, INTP)
+   - Consciencia y control: esta es, de las ocho funciones de esta
+     carpeta, la posición con más material disponible. "Practical Fe"
+     describe un desarrollo consciente y deliberado en tres niveles: uno
+     material (compartir comida, hacer pequeños favores, calibrando el
+     contexto), uno conversacional (mantener el foco en el otro, sonreír
+     de forma consistente, evitar opiniones que generen rechazo,
+     aprovechar la proximidad y la repetición), y uno de "vibra" (leer el
+     estado emocional ambiental sin que se verbalice, evitar interactuar
+     con energía negativa ajena, ceder en pequeñas cosas) — ser percibido
+     como "no amenazante" generaría, según este mismo video, más simpatía
+     que proyectar superioridad; en conjunto, es control posible, pero
+     solo mediante esfuerzo activo, nunca automático. "Fe as Perceiving
+     Function" agrega que, en los tipos con Fe muy reprimida, el estado
+     de ánimo ajeno "entra" tanto como se logra influir en él, generando
+     respuestas que van desde la complacencia extrema hasta el
+     aislamiento o el estallido repentino de hostilidad. Vale aclarar,
+     desde una auto-observación registrada en "Cognitive Functions Are
+     Magic", que la función inferior no participa activamente en el
+     proceso consciente de pensar del día a día, aunque tampoco actúa en
+     su contra —a diferencia de las funciones de "sombra" propiamente
+     dichas (ver Parte 1, bloque 3)—, lo cual explica por qué suele
+     pasar inadvertida hasta que un contexto puntual la activa. "Clingy
+     Fe" describe además esta función como "de alto poder": puede
+     intuir mucho a partir de interacciones breves, y es difícil de
+     "desactivar" o fingir del lado emocional cuando no se hace a
+     propósito — fingirla de forma deliberada es, en sí misma, una
+     habilidad difícil de desarrollar. Un contraste importante lo aporta
+     "Low-Fe Emotions": tener Fe como función inferior no significa
+     sentir menos, sino sentir con menos "infraestructura" para
+     procesarlo — tan intensa como en cualquier persona, pero un Ti
+     dominante no puede "apagarla" directamente, solo construir una
+     estructura de contención con sus otras funciones (descrita como
+     "dos topadoras empujando en direcciones opuestas"); esto contrasta
+     con la Fi inferior de un ENTJ, donde la imagen no es contener algo
+     desde adentro sino contener algo poderoso e impredecible para que no
+     se escape hacia afuera (ver también Apuntes Fi). El mismo video
+     describe una "falla en cascada emocional lenta": el daño de varios
+     encuentros desagradables se acumula sin que la persona lo note,
+     hasta sentir un malestar creciente y difuso, difícil de nombrar como
+     "problema emocional" por no estar acostumbrado a monitorear esa
+     función.
+   - Momento de desarrollo: según la cronología general del modelo,
+     recién en la mediana edad, y de forma parcial. "Developing Fe"
+     ilustra un intento de desarrollo forzado y prematuro de esta
+     función, mucho antes de esa etapa esperada: antes de trabajarla
+     conscientemente, el sujeto evitaba el contacto social casi por
+     completo porque las demás personas se sentían completamente ajenas
+     e incomprensibles ("organismos"); al empezar a integrarla de forma
+     deliberada, describe momentos puntuales pero reales de conexión
+     genuina que antes no existían, en medio de una ansiedad social muy
+     intensa. "Consoling Introverts" describe un patrón relacionado y más
+     silencioso: "nos sentimos solos, queremos encajar, no podemos, y no
+     sabemos cómo, así que tratamos de no hacerlo" — un ciclo que empeora
+     progresivamente hasta un quiebre eventual, cuando algo significativo
+     cambia y las rutinas internas dejan de alcanzar.
+   - Relación con la identidad: "Clingy Fe" describe el mecanismo con
+     más precisión: esta función no "le importan las cosas" de la forma
+     esperada, sino que reacciona a cómo se siente respecto a las
+     personas involucradas; una vez que alguien con Fe inferior se apega
+     emocionalmente a otra persona, queda "a merced" de su estado
+     emocional, generando una necesidad de "chequeo" constante que el
+     mismo video describe como una especie de compulsión reconocida
+     pero difícil de controlar del todo — un chequeo que, según precisa
+     el mismo video, no busca controlar al otro sino saber "cómo se
+     supone que debo sentirme yo".
+   - Esfuerzo: alto y consciente. "Extraverted Feeling and Mutual
+     Elevation" señala que los tipos con esta Fe muy reprimida (da varios
+     ejemplos de ISTP y, sobre todo, INTP) tienden a interrumpir sin
+     darse cuenta el clima de un grupo, insistiendo en que su propia idea
+     importa más que lo que el grupo está construyendo — y que, pese a
+     tener la función muy reprimida, igual sienten después el rechazo
+     grupal resultante, lo cual agrava la frustración. "Fe Bullshitting"
+     describe una técnica alternativa para reducir ese esfuerzo: dado que
+     para alguien con Fe inferior sostener una conversación "activamente
+     empática" es agotador, la alternativa es identificar rápido qué
+     tipo de persona es el interlocutor, inferir que busca sentirse
+     validado —no una solución—, acercarse con preguntas indirectas y,
+     una vez que la persona se abre, limitarse a validar sin ofrecer
+     soluciones ni desviar el foco hacia anécdotas propias; la misma
+     fuente advierte que intentar "resolver" el problema que la otra
+     persona comparte suele sentirse invalidante. Como estrategia
+     defensiva para una Fe muy poco desarrollada, "Formal Baselines"
+     describe tratar a absolutamente todo el mundo con la misma
+     cordialidad neutra y genérica (formal, centrada en preguntas sobre
+     el otro): al no mostrar rasgos distintivos que alguien pueda usar
+     para juzgar, se reduce el riesgo de un rechazo intenso — con la
+     paradoja de que sigue siendo una reacción a la posible opinión
+     ajena, pero al aplicarse por igual a todos deja de sentirse como
+     someterse al control de una persona en particular. Y "INTP's Guide
+     to Making Friends" describe una estrategia deliberada —proximidad,
+     objetivo compartido, rival o enemigo compartido, técnicas de
+     conversación— para construir amistades duraderas sin necesidad de
+     conexión emocional genuina propia; el propio autor, con Fe
+     inferior, reconoce que este método le dio más amistades, pero sin la
+     misma cercanía emocional que sentía antes por una sola amistad —
+     vínculos sostenidos por rutina y utilidad mutua más que por afecto
+     sentido con la misma intensidad.
+   - Riesgo característico (desborde primitivo): el apego "pegajoso"
+     descrito en "Clingy Fe", o el ciclo de complacencia-aislamiento-
+     estallido de "Fe as Perceiving Function", son ambos ejemplos de esta
+     función apareciendo de forma desproporcionada y poco filtrada, en
+     contraste con el manejo entrenado y deliberado que describe
+     "Practical Fe".
+
+CONTRASTE DIRECTO DE LAS CUATRO POSICIONES
+-----------------------------------------------
+- Control: automático, con capacidad real de no dejarse arrastrar por lo
+  que percibe (dominante, "Fe as Perceiving Function") → alto pero al
+  servicio de una síntesis interna no siempre explícita (auxiliar,
+  "Sorts of INFJs") → puntual y ligado al momento social (terciaria) →
+  solo mediante esfuerzo consciente y activo (inferior, "Practical Fe").
+- Desarrollo: niñez → adolescencia → adultez temprana → mediana edad (y
+  parcial, o forzado antes de tiempo como en "Developing Fe").
+- Identidad: "así me relaciono, sin pensarlo" → "mi forma discreta de
+  orientar a otros" → "una faceta sociable ocasional" → "algo ajeno que
+  me apega de forma incómoda" ("Clingy Fe").
+- Esfuerzo: mínimo (dominante) → bajo (auxiliar) → bajo y puntual
+  (terciaria) → alto y consciente (inferior).
+- Riesgo: identidad disuelta en un rol sostenido demasiado tiempo, u
+  hostilidad que necesita respaldo de grupo (dominante, "Fe and
+  Discourse", "Fi Self-Importance") → influencia sutil sin claridad de
+  cuánto es deliberada, o patrones de conflicto y adaptación en pareja
+  (auxiliar) → apego atípico y puntual (terciaria, "Clingy Fe") → apego
+  pegajoso o ciclo de complacencia-estallido (inferior).
+
+3. EJEMPLOS DEL MATERIAL DE SKIMMERLIT
+------------------------------------------
+- Dominante (ESFJ/ENFJ): "Fe as Perceiving Function" (mención breve y
+  tentativa sobre ENFJ; sin un segundo video dedicado). "Fe and
+  Discourse" y "Fi Self-Importance" aportan material general sobre el
+  riesgo de un uso intensivo de esta función, aplicable por extensión a
+  la posición dominante.
+- Auxiliar (ISFJ/INFJ): "Sorts of INFJs", "Extraverted Feeling (Fe) and
+  Mutual Elevation", "INFJ Matrix", "INFJ Argumentation", "INFJ
+  Relationship Problems", "The Godfather INFJ and INTJ" (análisis de
+  ficción), "Why INFJs Like Losers" (extracción mínima, ver aviso).
+- Terciaria (ESTP/ENTP): "Clingy Fe" aporta un ejemplo concreto (ESTP);
+  sigue sin haber un video dedicado a esta posición.
+- Inferior (ISTP/INTP): "Practical Fe", "Developing Fe", "Clingy Fe",
+  "Fe as Perceiving Function", "Extraverted Feeling (Fe) and Mutual
+  Elevation", "Fe Bullshitting", "Formal Baselines", "INTP's Guide to
+  Making Friends", "Low-Fe Emotions", "Consoling Introverts", "Cognitive
+  Functions Are Magic".
+- Conceptos transversales sobre Fe en general (no ligados a una sola
+  posición): "How Fe Feels", "Fe Vulnerability", "Fe and Discourse",
+  "Cognitive Functions Explained", "ASPD Heightens MBTI", "Women ESFJ or
+  ENTJ".
+
+4. LÍMITES DE ESTE MATERIAL
+-------------------------------
+Son observaciones de un solo canal de YouTube, no un estudio validado, y
+la variación individual dentro de un mismo tipo puede ser grande. La
+cobertura de esta función sigue siendo muy desigual: excelente para la
+posición inferior (el propio autor la vive en carne propia), débil para
+la dominante —que se apoya en material general sobre Fe más que en un
+video dedicado a ESFJ o ENFJ— y casi nula para la terciaria, donde
+"Clingy Fe" aporta un único ejemplo (ESTP) que no llega a constituir un
+patrón según la "regla de tres" del propio canal; el canal no tiene
+ningún video dedicado a ESFJ, ENFJ o ENTP como tema central. Varias de
+las fuentes usadas para la posición auxiliar (INFJ) provienen de videos
+con un tono explícitamente hostil hacia ese tipo; en todos los casos se
+extrajo únicamente el mecanismo psicológico descrito, no el encuadre
+moralizante ni las generalizaciones deshumanizantes que algunos de esos
+mismos videos contienen (ver Conceptos e ideas, entradas "Aviso", para
+el detalle de qué quedó fuera).
+
+5. QUÉ DICE JUNG DE ESTA FUNCIÓN (según el texto original)
+---------------------------------------------------------------
+En el texto original, esta función corresponde al apartado "F:
+Sentimiento / Fe: El Tipo de Sentimiento Extravertido", dentro de "EL
+TIPO EXTRAVERTIDO" (párrafos [597] a [600] aproximadamente).
+
+Hacia dónde se orienta: Jung observa que "los tipos de sentimiento más
+pronunciados se encuentran entre las mujeres" (una observación fechada en
+su época, no sostenible hoy como diferencia de género) y describe a este
+tipo siguiendo "su sentimiento como guía a lo largo de la vida", con
+sentimientos que "armonizan con situaciones objetivas y valores
+generales" [597]. Da el ejemplo de la elección amorosa: se ama al hombre
+"adecuado" no por atracción subjetiva oculta sino porque "cumple con
+todas las expectativas razonables" de edad, posición y respetabilidad —
+y aclara que este sentimiento "es genuino y no solo astuto" [597].
+
+Rasgos de carácter: Jung señala que, para sentir "correctamente", el
+pensamiento debe mantenerse en suspenso: "no puedo pensar lo que no
+siento", cita a una persona de este tipo diciéndole [598]. Toda
+conclusión lógica que perturbe el sentimiento "es rechazada desde el
+inicio" [598].
+
+Riesgo o patología cuando se vuelve unilateral: cuando "la importancia
+del objeto alcanza un nivel aún más alto", el sujeto de sentimiento queda
+"completamente engullido" y "la personalidad parece completamente
+disuelta en el sentimiento del momento" [599]. Jung describe el
+resultado como una personalidad dividida en "estados de sentimiento"
+sucesivos y hasta contradictorios, que desde afuera se perciben como
+"alteración del ego" o "estado de ánimo" más que como sentimiento
+genuino — con "demostraciones extravagantes de sentimiento, charla
+efusiva" que suenan huecas: "la dama protesta demasiado" [599]. El
+pensamiento reprimido de este tipo se vuelve entonces "infantil, arcaico,
+negativo", apareciendo como "ideas obsesivas... invariablemente de
+carácter negativo y despreciativo" [600]. La forma de neurosis asociada
+es la histeria [600].
+
+6. NARRACIÓN POÉTICA DE LA FUNCIÓN COMO DOMINANTE (estilo Jung)
+--------------------------------------------------------------------
+Tenerla al mando es entrar a cualquier sala y sentir, antes de que nadie
+diga nada, hacia dónde se inclina el ánimo del lugar — y saber, casi sin
+pensarlo, qué palabra o qué silencio devolvería ese ánimo a su cauce. El
+grupo entero se convierte en un instrumento cuyas cuerdas se pueden
+afinar una por una, y afinarlas bien produce una satisfacción tan
+inmediata y genuina como la de cualquier otra vocación bien ejercida.
+
+7. NARRACIÓN REALISTA DE LA FUNCIÓN COMO DOMINANTE
+-------------------------------------------------------
+PROBLEMAS TÍPICOS: la misma sensibilidad que permite leer con precisión
+el ánimo de un grupo hace que esta persona quede, a su vez, muy expuesta
+a él: el estado de ánimo ajeno no solo se percibe, también se absorbe. En
+sus formas menos equilibradas, esto puede traducirse en una identidad que
+se reorganiza con demasiada facilidad alrededor de lo que el entorno
+espera o necesita en cada momento, al punto de perder de vista, por
+ratos largos, cuál es la propia postura por fuera de lo que el grupo
+siente.
+
+RELACIONES: el costo de esta sensibilidad rara vez recae en los
+conocidos ocasionales, con quienes el trato suele ser fluido y
+agradable; recae sobre todo en los vínculos más cercanos, donde
+sostener el ánimo del otro puede convertirse en una responsabilidad que
+esta persona se impone a sí misma sin que nadie se la haya pedido
+explícitamente. Cuando el ánimo de alguien cercano decae de forma
+sostenida, la tentación de intervenir, ajustar o "arreglar" ese estado
+—en vez de simplemente acompañarlo— puede generar una fricción real con
+quien solo necesitaba ser escuchado, no gestionado.
+
+AUTOPERCEPCIÓN: la dificultad más común no es notar el ánimo ajeno —eso
+ocurre con facilidad— sino distinguir, en el momento, cuál de las
+opiniones o preferencias que esta persona expresa es genuinamente propia
+y cuál es un reflejo ya ajustado al clima del grupo. Esa distinción suele
+volverse visible recién en retrospectiva, al notar cuántas veces una
+misma pregunta obtuvo de esta persona una respuesta distinta según con
+quién estuviera hablando en ese momento — no por falta de sinceridad,
+sino porque la propia brújula interna, en este terreno, está
+permanentemente calibrándose con la de los demás.
+
+8. NOTAS ADICIONALES
+-------------------------
+Un resto de observaciones de los apuntes son especulativas por
+definición de su propia fuente, o comparan a Fe con otra función de un
+modo que no encaja limpiamente en ninguna posición concreta.
+
+FE "SIN ATENUAR" Y GESTIÓN DE IMPULSOS (especulativo, TAP): a propósito
+de una discusión sobre el trastorno antisocial de la personalidad, "ASPD
+Heightens MBTI" plantea —como observación informal del propio autor,
+basada en un grupo pequeño y autodescrito, no en un estudio— que una Fe
+no moderada por la socialización normal se vería "más directa y sin la
+vacilación social habitual". El mismo video sugiere, en un plano más
+general, que los tipos con juicio extravertido dominante (Te o Fe)
+tenderían a gestionar los impulsos antisociales que cualquier persona
+acumula gestionándolos activamente hacia afuera, a diferencia de los
+tipos con percepción dominante (ver también Apuntes Te, Conceptos e
+ideas).
+
+FE Y TE COMO CONTRASTE EN EL TRATO SOCIAL AUTOMÁTICO: "Fe Bullshitting"
+contrasta la técnica descrita en la posición inferior con lo que sería
+su equivalente en Te: los tipos Te sostendrían una conversación similar
+usando frases hechas y socialmente aceptadas, mientras la versión Fe se
+siente más "personalizada" para el interlocutor, aunque en el fondo sea
+igual de automática (ver también Apuntes Te). En la misma línea, "Women
+ESFJ or ENTJ" retoma la idea de que Te y Fe serían ambas "funciones de
+tribu" orientadas a la cohesión grupal, a diferencia de Ti/Fi; la cita
+completa y el contraste de género que propone ese video —presentado por
+su propia fuente como una impresión no verificada— se desarrollan en
+Apuntes Te, para no duplicar contenido acá.
+
+UNA RECOMENDACIÓN RELACIONAL DE CIERRE: "How Fe Feels" cierra su
+exposición con una sugerencia simple para quien se relaciona con un tipo
+Fe: dejarlo ser genuino en vez de exigirle sostener "modo Fe" todo el
+tiempo — una forma concreta de aliviar, desde afuera, algo de la presión
+estructural descrita en la sección 1.

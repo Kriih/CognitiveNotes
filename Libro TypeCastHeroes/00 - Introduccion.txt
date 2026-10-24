@@ -1,0 +1,115 @@
+INTRODUCCIÓN
+==============================================================
+
+Este libro es la puesta en orden de un trabajo que se armó en capas sobre
+un mismo texto de partida: "Descripción General de los Tipos", el
+capítulo de Carl Gustav Jung en el que describe por primera vez, en 1921,
+la actitud extravertida y la introvertida, y las cuatro funciones
+psicológicas básicas —pensamiento, sentimiento, sensación e intuición—
+combinadas con cada una de esas dos actitudes.
+
+A ese texto se le sumaron después dos fuentes más. La primera es un canal
+de YouTube, Type Cast Heroes, dedicado a la tipología derivada del MBTI y
+de la teoría de las "ocho funciones cognitivas" que la comunidad de
+tipología online construyó, con el correr de las décadas, sobre la base
+que dejó Jung. La segunda es el propio trabajo de este proyecto: 77
+videos únicos de ese canal resumidos y organizados, primero en notas
+sueltas clasificadas por función, después en documentos completos por
+función, y ahora, en este libro, reunidos en un solo texto legible de
+principio a fin.
+
+Antes de entrar en materia hace falta dejar cuatro cosas claras, porque
+el resto del libro las va a dar por sabidas.
+
+QUÉ ES DE JUNG Y QUÉ NO
+---------------------------
+El texto de Jung que usamos como base describe la actitud
+extravertida/introvertida y las cuatro funciones básicas, pero no usa el
+modelo de "ocho funciones en cuatro posiciones conscientes" (dominante,
+auxiliar, terciaria, inferior, más cuatro funciones "de sombra") que
+organiza buena parte de este libro y que hoy es el lenguaje estándar de
+la tipología popular. Ese modelo de pila de funciones es un desarrollo
+posterior, elaborado primero por Isabel Briggs Myers —la creadora, junto
+a su madre Katharine Briggs, del test que lleva su nombre— y después,
+sobre todo en lo que hace a la estructura de las cuatro posiciones
+conscientes, por el analista junguiano John Beebe. El propio canal es
+explícito sobre este punto: en más de un video aclara que el marco de
+"hero / parent / child / inferior" que usa de punta a punta no es de
+Jung directamente, sino la elaboración de Beebe (con un antecedente en
+las observaciones de Marie-Louise von Franz sobre la función menos
+desarrollada), y que otras escuelas de tipología usan otros nombres para
+las mismas cuatro posiciones. A lo largo del libro vamos a señalar, cada
+vez que corresponda, qué idea es textualmente de Jung y qué idea es una
+capa agregada después.
+
+QUÉ ES TYPE CAST HEROES Y QUÉ NO
+-------------------------------------
+Type Cast Heroes está llevado por dos presentadoras, Jessie (ENFP) y
+Amanda (INFJ), no por una sola persona. Esto ya lo distingue de otras
+fuentes de tipología más anecdóticas: el canal tiene una estructura de
+contenido muy planificada, con un video dedicado a cada una de las cuatro
+posiciones de cada una de las ocho funciones (cubriendo siempre a los dos
+tipos que comparten esa función en esa posición), más videos generales
+por función, videos que comparan dos funciones que suelen confundirse
+entre sí, y una serie introductoria pensada para quien recién empieza.
+
+El canal usa su propia terminología para las cuatro posiciones,
+equivalente a la de este libro: "Hero" (dominante), "Parent" (auxiliar),
+"Child" (terciaria) e "Inferior" (inferior). No declara un método propio
+explícito para distinguir un patrón sólido de una observación aislada —a
+diferencia de otras fuentes de tipología informal que sí definen un
+umbral propio (por ejemplo, tratar como patrón algo que se repite en al
+menos tres casos independientes). En su lugar, este libro aplica un
+criterio equivalente: cuando una idea aparece en un solo video, se
+presenta como observación de ese video puntual; cuando coincide entre
+varios videos independientes del propio canal —por ejemplo, el mismo
+mecanismo descrito tanto en el video dedicado a una posición como en un
+video de comparación entre funciones—, se presenta con algo más de
+confianza, aunque siempre como observación de dos aficionadas entusiastas
+y no como estudio validado.
+
+Vale la pena nombrar acá dos rasgos propios de este canal que no tienen
+equivalente exacto en otras fuentes de tipología usadas en este proyecto.
+El primero es un proyecto de entrevistas informales, iniciado por las
+presentadoras en 2020, sobre la experiencia de cada tipo en el sistema
+educativo —con cientos de participantes autoseleccionados por tipo,
+explícitamente no representativos en sentido estadístico, pero con
+hallazgos consistentes que el libro retoma en la Parte 1—. El segundo es
+una postura declarada del canal de reivindicar a los tipos que perciben
+como subestimados o caricaturizados en el resto de la comunidad de
+tipología online (mencionan explícitamente a INFP, INTP, ISFJ, ISFP,
+ISTJ, y a los tipos con sensación dominante en general) — una posición
+editorial que este libro no adopta ni rechaza, pero que registra como
+parte honesta de cómo es esta fuente.
+
+QUÉ SE DEJÓ AFUERA
+----------------------
+A diferencia de otra fuente ya procesada en este mismo proyecto (el canal
+Skimmerlit, una sola persona con un tono mucho más informal y anecdótico,
+donde sí apareció contenido que hubo que excluir), en la revisión completa
+de los 77 resúmenes de Type Cast Heroes no se encontró generalizaciones
+deshumanizantes hacia un tipo completo ni instrucciones de manipulación
+real. El tono del canal es, de punta a punta, respetuoso hacia los
+dieciséis tipos. Esto se aclara acá no para dar por buena de antemano
+cualquier afirmación del canal, sino para que quede como dato honesto
+sobre la fuente: no hubo, en este caso, nada que omitir por ese motivo.
+
+CÓMO ESTÁ ORGANIZADO ESTE LIBRO
+------------------------------------
+El libro tiene dos partes. La Parte 1, Conceptos, cubre todo lo que hace
+falta entender antes de leer sobre una función en particular: de dónde
+sale este modelo, qué implica que una función sea dominante o inferior,
+la terminología propia de este canal para cada posición, qué corrigen
+sobre las dicotomías del test de MBTI (I/E, S/N, F/T, J/P), qué encontró
+el proyecto de entrevistas sobre tipología y educación, y qué límites hay
+que tenerle a todo esto. La Parte 2, Las ocho funciones, dedica un
+capítulo a cada una —pensamiento, sentimiento, sensación e intuición,
+cada una en su versión extravertida e introvertida— con la misma
+estructura en los ocho: qué es la función, cómo cambia según el lugar que
+ocupa en la jerarquía de una persona, qué dice el material de Type Cast
+Heroes al respecto, qué dice Jung en el texto original, y una narración
+final —primero poética, después realista— de lo que implica tenerla como
+función dominante.
+
+Se puede leer de corrido o consultar un capítulo suelto; cada uno intenta
+sostenerse por sí mismo, aunque leídos en orden se entienden mejor.

@@ -1,0 +1,460 @@
+CONCEPTOS E IDEAS GENERALES — TYPE CAST HEROES
+Notas crudas extraídas resumen por resumen: relación entre tipos,
+metodología y terminología propia del canal, crítica al MBTI, y
+cualquier idea que no se reduzca limpiamente a una sola función
+cognitiva. Ver "Pauta de apuntes.txt" en esta carpeta para el criterio
+de armado.
+==============================================================
+
+[#1] Metodología general del canal: motivación de fondo, no conducta fija
+El foco de cada video es la motivación de fondo detrás de la conducta, no
+la conducta fija en sí; las conductas típicas se notan menos con más
+desarrollo personal, mayor edad, o tras algo que interrumpió el
+crecimiento — citan la idea junguiana del "promedio ideal" como marco.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+
+[#2] Principio del canal: el tipo no cambia, la persona "evoluciona"
+El tipo no cambia con el tiempo, pero la persona "evoluciona": lo innato
+no cambia, pero volverse consciente de ese patrón permite manejarlo
+mejor.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+
+[#3] Terminología del canal: la posición "hero" (dominante)
+La función líder, la que más pesa en la identidad de una persona y de
+donde salen la mayoría de los estereotipos de comportamiento asociados a
+un tipo — es aquello en lo que la persona se siente más segura.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+
+[#4] Terminología del canal: "inflación heroica"
+Riesgo de apoyarse tanto en la función dominante que termina generando
+sobreconfianza; se repite como marco de riesgo en todos los videos de
+función "hero" de la serie.
+Fuente: Resumen - ENFJ and ESFJ - Fe Hero (Extroverted Feeling) - TypeCastHeroes.txt
+
+[#5] Proyecto de investigación informal del canal sobre tipos y educación
+Iniciado en 2020 por las presentadoras: entrevistas informales (no
+representativas, voluntarios autoseleccionados) a cada uno de los 16
+tipos sobre su paso por el sistema educativo; entrega ENFP con 101
+entrevistados, dos bloques de preguntas (intake básico y preguntas más
+profundas).
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+
+[#6] Hallazgo ENFP: expectativa social de "ser el alegre" dificulta pedir ayuda
+El ENFP suele cargar con la expectativa social de ser "el alegre, el que
+fluye con todo", lo cual vuelve especialmente difícil para un niño de
+este tipo pedir ayuda o bajar el ritmo cuando lo necesita.
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+
+[#7] Recomendaciones educativas para ENFP
+Más docentes ENFP que puedan abogar por estudiantes de este tipo;
+programas para alumnos "superdotados" con más matices que simplemente
+darles libertad total (eso termina privándolos de la estructura y el
+acompañamiento que igual necesitan como niños).
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+
+[#8] Motivación general del proyecto educativo del canal
+Mostrar que la tipología puede tener una aplicación práctica más allá del
+autoconocimiento individual, con un lugar en el debate educativo
+comparable al de otros lenguajes ya establecidos (estilos de aprendizaje,
+eneagrama).
+Fuente: Resumen - ENFP and Education - The Final Results - TypeCastHeroes.txt
+
+[#9] Terminología del canal: la posición "parent" (auxiliar)
+Al ser la segunda función, tiene la orientación y actitud opuestas a la
+dominante (si la dominante es de percepción y extravertida, la auxiliar
+es de juicio e introvertida, o viceversa); su rol es equilibrar a la
+persona (de ahí la mayoría de los "debería" internos); se siente bien
+cuando se le hace caso pero no tan cómoda como la dominante; es también
+la función que se proyecta sobre otros (admiración, o intento de
+"corregir" a quien parece no usarla).
+Fuente: Resumen - ENFP and ESFP - Fi Parent (Introverted Feeling) - TypeCastHeroes.txt
+
+[#10] Terminología del canal: la posición "child" (terciaria)
+Función que la persona usa con gusto y hasta entusiasmo, pero sin el
+mismo autocontrol ni la misma autocrítica que tendría una función
+dominante o auxiliar — de ahí lo "infantil": puede ser juguetona, algo
+inmadura, y hasta "hacer berrinche" cuando algo la frustra.
+Fuente: Resumen - ENFP and ESFP - Te Child (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#11] Segunda entrega del proyecto educativo: ENTJ
+110 entrevistados, más equilibrio de género que otros tipos del
+proyecto, mayoría de 18 a 29 años, de 27 países; los ENTJ tuvieron el
+promedio de palabras por respuesta más alto de todos los tipos pensantes
+entrevistados hasta el momento (interpretado como tendencia a no
+callarse una opinión).
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#12] Hallazgo ENTJ: estereotipo de pasar por encima de otros, en abstracto
+Dos tercios de los ENTJ entrevistados validó el estereotipo de "pasar
+por encima de otros para lograr sus metas", pero la mayoría respondió en
+términos abstractos y generales (eficiencia, justicia) más que en
+primera persona — patrón no visto en ningún otro tipo hasta ese momento.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#13] Hallazgo ENTJ: respuestas más largas sobre el sistema educativo
+Los ENTJ dieron las respuestas más largas de todos los tipos hasta el
+momento (el doble que los INTP), con "eficiencia" y "organización" como
+palabras más repetidas para describir fallas percibidas del sistema;
+citan un estudio externo (2012, no propio) según el cual los ENTJ
+representarían cerca del 20% del liderazgo en el sistema educativo pese
+a ser menos del 2% de la población.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#14] Hallazgo ENTJ: paradoja entre experiencia personal y opinión del sistema
+70% reportó una experiencia personal positiva en el sistema, pero menos
+de la mitad tiene una opinión positiva del sistema en general — muchos
+ENTJ separan "a mí me fue bien" de "el sistema funciona"; se destaca como
+buen ejemplo del valor de la tipología para entender que lo que funcionó
+para uno no necesariamente funciona para todos.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#15] Hallazgo ENTJ: "el bien mayor" como motivo para actuar contra el código moral
+Los ENTJ se destacaron por mencionar "el bien mayor" o "el bien del
+grupo" como motivo para actuar en contra de su propio código moral con
+más frecuencia que ningún otro tipo entrevistado, incluidos los tipos Fe
+dominante — interpretación especulativa de las presentadoras: no vendría
+de un altruismo puro sino de que el éxito del grupo que lideran es,
+en los hechos, también su propio éxito.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#16] Recomendaciones para docentes y padres de niños ENTJ
+Dificultades reales (dislexia, discalculia, TDAH, un idioma nuevo)
+pueden generar mucha frustración y enojo en un niño ENTJ que no logra
+controlar su entorno como está acostumbrado — recomiendan leer ese enojo
+como señal de otra cosa, no como ataque personal al docente; para
+madres/padres ENTJ, no proyectar en los hijos la propia definición de
+éxito; para quienes diseñan política educativa, pasar tiempo real en un
+aula antes de legislar.
+Fuente: Resumen - ENTJ and Education - The Final Results - TypeCastHeroes.txt
+
+[#17] Terminología del canal: tipos "puente de percepción"
+ENTJ y ENFJ descritos como tipos "puente de percepción": pueden apoyarse
+casi indistintamente en su función de percepción auxiliar (Ni) o
+terciaria (Se), alternando rápido entre ambas.
+Fuente: Resumen - ENTJ and ENFJ - Se Child (Extroverted Sensing) - TypeCastHeroes.txt
+
+[#18] Recomendación de crecimiento genérica de la serie: no evitar la auxiliar
+No evitar la función auxiliar solo porque cuesta más trabajo que la
+terciaria — es, según las presentadoras, donde está el mayor potencial de
+desarrollo de la persona; recomendación repetida en varios videos de la
+serie de posiciones.
+Fuente: Resumen - ENTJ and ENFJ - Ni Parent (Introverted Intuition) - TypeCastHeroes.txt
+
+[#19] Terminología del canal: la posición "inferior"
+La que genera más vergüenza, vulnerabilidad y actitud defensiva de las
+cuatro: se supone que "debería" manejarse bien, pero no es así, a
+diferencia de la función auxiliar, donde sí hay competencia real aunque
+cueste más trabajo. Todas las personas tienen función inferior, y suele
+ser el punto de partida más común de cualquier proceso de
+autoconocimiento.
+Fuente: Resumen - ENTJ and ESTJ - Fi Inferior (Introverted Feeling) - TypeCastHeroes.txt
+
+[#20] Terminología del canal: el marco de 4 posiciones es de John Beebe
+El marco de las 4 posiciones (hero/parent/child/inferior) lo elaboró John
+Beebe a partir de las ideas de Jung, no Jung directamente.
+Fuente: Resumen - ESFJ and ENFJ - Ti Inferior (Introverted Thinking) - TypeCastHeroes.txt
+
+[#21] Terminología junguiana retomada: "posición aspiracional"
+La posición inferior, cuando se le da lugar, puede sentirse como una
+especie de "vacación" del propio rol social — el canal retoma el término
+junguiano "posición aspiracional" para describirla.
+Fuente: Resumen - ESFJ and ENFJ - Ti Inferior (Introverted Thinking) - TypeCastHeroes.txt
+
+[#22] Entrega ESTP del proyecto educativo del canal
+110 entrevistados, 23 países, mayoría masculina (60%) y mayoría menor de
+30 años (60%) — a diferencia de otros tipos del proyecto, que suelen
+sesgar hacia edades más grandes.
+Fuente: Resumen - ESTPs and Education - The Final Results - TypeCastHeroes.txt
+
+[#23] Recomendaciones a docentes para niños ESTP
+Permitir movimiento físico y cambios de entorno (leer afuera, aplicar lo
+aprendido a algo concreto de inmediato) en vez de exigir quietud
+prolongada; un niño que pregunta constantemente "¿para qué sirve esto?"
+no está siendo necesariamente desafiante, sino procesando la información
+según su propio tipo.
+Fuente: Resumen - ESTPs and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Se - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#24] Entrega INFP del proyecto educativo del canal
+Más de 130 entrevistados (el tipo con mayor participación espontánea del
+proyecto hasta ese momento), con una distribución geográfica inusualmente
+internacional (solo 40% de EE.UU., 5% de India).
+Fuente: Resumen - INFPs and Education - The Final Results - TypeCastHeroes.txt
+
+[#25] Niño INFP y sensibilidad emocional en el aula
+Un estímulo fuerte (ej. documentales sobre la Segunda Guerra Mundial)
+puede afectar a un niño INFP de forma desproporcionada comparado con
+otros compañeros; citando de forma genérica a "otra persona de la
+comunidad MBTI", esa intensidad constante puede llevar, paradójicamente,
+a que el niño se cierre emocionalmente por agotamiento, pareciendo frío
+cuando en realidad está sobrepasado.
+Fuente: Resumen - INFPs and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt
+
+[#26] Terminología junguiana retomada: "monomanía obsesiva" de la función inferior
+Citan a Marie-Louise von Franz y su idea de "monomanía obsesiva" de la
+función inferior: aferrarse a un puñado reducido de datos o hechos como
+si fueran toda la evidencia necesaria, sin verificarlos.
+Fuente: Resumen - INFP and ISFP - Te Inferior (Extroverted Thinking) - TypeCastHeroes.txt
+
+[#27] Entrega INTP del proyecto educativo del canal
+140 entrevistados (el grupo que respondió más rápido de todo el
+proyecto, más de 100 en las primeras 24 horas), mayoría masculina, mitad
+entre 18 y 29 años.
+Fuente: Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+
+[#28] "Mirando desde la luna": desajuste del pensamiento abstracto del INTP
+El desajuste entre el pensamiento abstracto de un INTP (Ne dominante, Ti
+auxiliar) y el tipo de preguntas puntuales y concretas que suele exigir
+el sistema educativo: un estudiante INTP frente a una consigna muy
+específica queda "mirando desde la luna" sin ver el propósito de una
+pregunta que le resulta demasiado acotada.
+Fuente: Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+Ver también: Apuntes Ne - TypeCastHeroes.txt; Apuntes Ti - TypeCastHeroes.txt
+
+[#29] Estudio externo: intuición dominante sobrerrepresentada entre "superdotados"
+Citan un estudio externo de 2004 (muestra de casi 10.000 niños) según el
+cual los tipos con intuición dominante estarían sobrerrepresentados entre
+niños identificados como "superdotados" en EE.UU. (los INTP, 4% de la
+muestra, representarían un 12% de los niños etiquetados como
+superdotados); señalan que el propio programa de "superdotados" en
+EE.UU. es un sistema desigual e imperfecto según el estado.
+Fuente: Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+
+[#30] Recomendaciones para niños, padres y docentes de INTP
+Adaptar la enseñanza al pensamiento abstracto sin renunciar a la
+practicidad, y tener paciencia con opiniones muy firmes ya desde chicos.
+Fuente: Resumen - INTP and Education - The Final Results - TypeCastHeroes.txt
+
+[#31] Entrega ISTP del proyecto educativo del canal
+Más de 100 entrevistados: el primer tipo con percepción extravertida
+dominante en completar la cuota de 100 participantes, y el único grupo
+"pensador" del proyecto con mayoría femenina (62%) en vez de masculina;
+destacan a la comunidad de Facebook de mujeres ISTP como particularmente
+receptiva (a diferencia de otros tipos, mencionan a ENFP como ejemplo de
+alta tasa de abandono).
+Fuente: Resumen - ISTP and Education - The Final Results - TypeCastHeroes.txt
+
+[#32] Reivindicación de los tipos sensores en las comunidades de tipología
+Reivindican a los tipos sensores frente al trato que reciben en general
+en las comunidades de tipología.
+Fuente: Resumen - ISTP and Education - The Final Results - TypeCastHeroes.txt
+
+[#33] Metodología del canal: la letra F/T indica un proceso por defecto, no ausencia del otro
+Todas las personas piensan y sienten; la letra F/T del MBTI indica cuál
+de los dos procesos predomina como "configuración por defecto", no la
+ausencia del otro; ningún resultado (T o F) implica más o menos
+inteligencia ni superioridad moral.
+Fuente: Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+
+[#34] Desmontaje de estereotipos F/T
+Un Fi puede parecer "frío" por cansancio de procesar tanta emoción
+propia; un Fe puede sentirse arrasado por emociones ajenas sin ser
+literalmente más empático que cualquier persona; un tipo con Feeling en
+tercera posición (mencionan el caso de INTP) puede ser genuinamente
+compasivo pese al estereotipo opuesto.
+Fuente: Resumen - MBTI Break Down - F vs T - TypeCastHeroes.txt
+Ver también: Apuntes Fi - TypeCastHeroes.txt; Apuntes Fe - TypeCastHeroes.txt
+
+[#35] Metodología del canal: la letra I/E no mide sociabilidad
+La letra I/E no mide sociabilidad ni si alguien disfruta de fiestas o de
+la soledad, sino de dónde viene primero la información con la que se
+procesa el mundo — desde adentro (funciones introvertidas: Ti, Fi, Si,
+Ni) o desde afuera (Te, Fe, Se, Ne); alguien puede ser sociable en lo
+cotidiano y aun así procesar la información de forma predominantemente
+introvertida, o viceversa — la letra describe el "ajuste por defecto"
+cognitivo, no el estilo social observable.
+Fuente: Resumen - MBTI Break Down - I vs E - TypeCastHeroes.txt
+
+[#36] Descripción resumida de las ocho funciones (video introductorio I/E)
+Explican brevemente qué evalúa cada una de las ocho funciones: lógica
+propia/lógica externa (Ti/Te), valores propios/valores del grupo
+(Fi/Fe), experiencia propia/detalle inmediato (Si/Se), patrones
+internos/patrones externos (Ni/Ne).
+Fuente: Resumen - MBTI Break Down - I vs E - TypeCastHeroes.txt
+
+[#37] Metodología del canal: "Judging" no significa "juzgón"
+"Judging" indica que la función dominante es una de juicio (decisión)
+extravertida — Te o Fe —, mientras "Perceiving" indica una función de
+percepción extravertida dominante — Se o Ne.
+Fuente: Resumen - MBTI Break Down - J vs P - TypeCastHeroes.txt
+
+[#38] J/P describe la interacción con el mundo externo, no la función dominante absoluta
+Según el diseño original de Isabel Briggs Myers, la letra J/P describe
+específicamente CÓMO la persona interactúa con el mundo externo (¿con una
+función de juicio o de percepción?), no necesariamente cuál es su función
+dominante en términos absolutos — por eso un introvertido "P" puede
+liderar con una función de juicio introvertida (Ti o Fi) y aun así
+mostrar Se o Ne hacia afuera en segundo lugar. Confundir J/P puede
+cambiar por completo la jerarquía de funciones que se le atribuye a
+alguien, más que cualquier otra letra del código.
+Fuente: Resumen - MBTI Break Down - J vs P - TypeCastHeroes.txt
+
+[#39] Crítica del canal: la dicotomía T/A de otros tests no tiene base junguiana
+Aclaran que la dicotomía T/A (Turbulent/Assertive) de otro sitio de tests
+no tiene relación con la psicología de Jung ni con este canal.
+Fuente: Resumen - MBTI Break Down - J vs P - TypeCastHeroes.txt
+
+[#40] Corrección de la idea popular de sensing/intuición
+Corrigen la idea popular de que "sensing" es percepción por los cinco
+sentidos e "intuición" es corazonada: en la terminología de Jung son
+formas distintas de procesar información; nadie es sensor o intuitivo
+puro.
+Fuente: Resumen - MBTI Break Down - S vs N - TypeCastHeroes.txt
+
+[#41] Rechazo de la idea de que los intuitivos son más "creativos" o "especiales"
+Rechazan la idea difundida en internet de que los intuitivos serían más
+"creativos" o "especiales" que los sensores — ambos aportan capacidades
+igual de necesarias.
+Fuente: Resumen - MBTI Break Down - S vs N - TypeCastHeroes.txt
+
+[#42] Tipo introductorio ENFJ: consejo relacional
+Recomiendan a quien convive con un ENFJ agradecerles y no interponerse en
+sus proyectos, y a los propios ENFJ respetar cuando alguien está
+conforme con quién ya es.
+Fuente: Resumen - The 16 Personality Types - ENFJ - TypeCastHeroes.txt
+
+[#43] ENTJ citado como el tipo estadísticamente más raro
+Citan a ENTJ, según fuentes externas, como el tipo estadísticamente más
+raro.
+Fuente: Resumen - The 16 Personality Types - ENTJ - TypeCastHeroes.txt
+
+[#44] Consejo de sociedad para INFJ: apelar a su lógica, no a la nostalgia
+No intentar "arreglar" la relación de un INFJ con el pasado apelando a
+que "antes estaba bien" — apelar a su lógica funciona mejor.
+Fuente: Resumen - The 16 Personality Types - INFJ - TypeCastHeroes.txt
+
+[#45] Crítica del canal: INFP como blanco de burlas en comunidades MBTI
+Las presentadoras abren señalando que este tipo suele ser blanco de
+burlas en comunidades de MBTI y piden más comprensión.
+Fuente: Resumen - The 16 Personality Types - INFP - TypeCastHeroes.txt
+
+[#46] Crítica del canal: comunidades de tipología duras con INTP
+Las comunidades de tipología suelen ser especialmente duras con este
+tipo, lo que puede llevarlos a esconder ideas valiosas por miedo al
+rechazo.
+Fuente: Resumen - The 16 Personality Types - INTP - TypeCastHeroes.txt
+
+[#47] Crítica del canal: ISFJ sobrecargado sin reconocimiento
+Se los sobrecarga de trabajo emocional y logístico sin suficiente
+reconocimiento (organizar reuniones familiares, cuidar, enseñar) y se los
+da por sentado; piden explícitamente agradecerles y no exigirles encima
+ese trabajo sin reciprocidad.
+Fuente: Resumen - The 16 Personality Types - ISFJ - TypeCastHeroes.txt
+
+[#48] Crítica del canal: ISFP mistipado como INFJ/INFP
+Se los caricaturiza poco y se los mistipa seguido como INFJ/INFP por
+sobrevalorar equivocadamente sus rasgos de intuición.
+Fuente: Resumen - The 16 Personality Types - ISFP - TypeCastHeroes.txt
+
+[#49] Video reivindicativo de ISTJ: la comunidad MBTI lo descuida
+Presentado explícitamente como una reivindicación: las presentadoras
+señalan que la comunidad de MBTI suele descuidar y menospreciar a este
+tipo, tratándolo como poco interesado en el autoconocimiento (algo que
+dicen no haber encontrado cierto en la práctica); cierran con
+reconocimiento explícito y cálido, subrayando que sus ideas, filtradas
+por tanta experiencia real, suelen ser más sólidas de lo que se les
+reconoce.
+Fuente: Resumen - The 16 Personality Types - ISTJ - TypeCastHeroes.txt
+
+[#50] Origen histórico del término "funciones cognitivas"
+Jung, psiquiatra, notó patrones repetidos en cómo la gente percibe y
+decide —tanto en pacientes como en mitos y relatos populares
+(arquetipos)— y los documentó en "Tipos Psicológicos"; el término
+"funciones cognitivas" (para nombrar esos patrones) se popularizó recién
+en los años 90, no es de Jung directamente.
+Fuente: Resumen - What Are Cognitive Functions - Personality Types for Beginners - TypeCastHeroes.txt
+
+[#51] Qué NO son las funciones cognitivas
+No son una estructura física localizable en el cerebro (no hay forma de
+verlas en una resonancia), no son un superpoder ni una garantía de
+habilidad, y no determinan si alguien es buena o mala persona, ni más o
+menos inteligente — hay fuertes debates de internet sobre si Fe o Fi es
+"más egoísta", y las presentadoras remarcan que la pregunta en sí está
+mal planteada.
+Fuente: Resumen - What Are Cognitive Functions - Personality Types for Beginners - TypeCastHeroes.txt
+
+[#52] Qué SÍ son las funciones cognitivas
+Un lenguaje para describir patrones de conducta que, con el uso repetido
+a lo largo de la vida, se vuelven parte de la identidad; el tipo se
+consideraría fijado ya en la adolescencia, aunque la forma en que esa
+función se expresa puede variar según la experiencia personal.
+Fuente: Resumen - What Are Cognitive Functions - Personality Types for Beginners - TypeCastHeroes.txt
+
+[#53] Utilidad práctica del lenguaje de funciones (analogía del enojo)
+Comparan la falta de este lenguaje con solo tener la palabra "enojado"
+para describir cualquier emoción negativa —tener términos más precisos
+(furioso, decepcionado, dolido) da más poder para entender las propias
+motivaciones y comunicarse mejor en relaciones de pareja, familia y
+trabajo—.
+Fuente: Resumen - What Are Cognitive Functions - Personality Types for Beginners - TypeCastHeroes.txt
+
+[#54] El modelo de las "4 posiciones" no es de Jung sino de John Beebe
+El modelo de las "4 posiciones" que organiza todo el canal no es de Jung
+directamente, sino elaborado por John Beebe y otros analistas junguianos
+posteriores (mencionan a Marie-Louise von Franz como quien primero notó
+patrones de conducta específicos asociados a la función menos
+desarrollada); el canal eligió seguir la terminología de Beebe por
+preferencia propia, aclarando que otras fuentes usan nombres distintos
+para las mismas posiciones.
+Fuente: Resumen - What is the Cognitive Stack (MBTI for Beginners) - TypeCastHeroes.txt
+
+[#55] Lógica de armado del "cognitive stack"
+La primera función es perceptiva o de juicio según el resultado del
+test, en la actitud (introvertida o extravertida) que corresponda; la
+segunda función debe ser de la actitud opuesta y del "otro tipo" (juicio
+si la primera fue percepción, o viceversa) para mantener el equilibrio
+que Jung consideraba necesario; la tercera y cuarta completan el patrón
+de forma simétrica.
+Fuente: Resumen - What is the Cognitive Stack (MBTI for Beginners) - TypeCastHeroes.txt
+
+[#56] Terminología del canal por posición (definiciones completas)
+Dominante o "hero" (función con la que el ego se siente más cómodo, casi
+invisible de tan automática); auxiliar o "parent" (equilibra la
+dominante, se vive como una compulsión que empuja a ser responsable);
+terciaria o "child" (más inmadura, llamada "bratty" en vez de "inocente"
+para no sugerir que sea buena por naturaleza); inferior (la más
+defendida y menos consciente, fuente de inseguridad).
+Fuente: Resumen - What is the Cognitive Stack (MBTI for Beginners) - TypeCastHeroes.txt
+
+[#57] El canal reserva las funciones "sombra" para más adelante
+Aclaran que solo cubrirán las 4 funciones conscientes (el "ego") por
+ahora, dejando las 4 funciones "sombra" restantes (mencionadas pero no
+explicadas) para más adelante, una vez cubiertos los fundamentos.
+Fuente: Resumen - What is the Cognitive Stack (MBTI for Beginners) - TypeCastHeroes.txt
+
+[#58] Breve historia del MBTI y crítica a su premisa original sobre carreras
+Jung escribió "Tipos Psicológicos" en 1921; Katherine Briggs y su hija
+Isabel Briggs Myers crearon el test MBTI unas dos décadas después,
+proponiendo (de forma controvertida, y explícitamente rechazada por las
+presentadoras) que el tipo podría predecir la carrera ideal de una
+persona.
+Fuente: Resumen - Why MBTI tests are tricky, inaccurate and all-around bad...but why you should still take one anyway - TypeCastHeroes.txt
+
+[#59] Advertencia sobre plataformas de test alejadas del marco de Jung
+Al estar el test tan alejado en el tiempo del texto original de Jung, y
+al existir plataformas populares (mencionan "16 personalities" sin
+recomendarla) cuyas descripciones se alejaron todavía más del marco
+original, tomar un test y quedarse solo con la etiqueta de cuatro letras
+sin investigar más puede alejar a alguien de un autoconocimiento genuino
+si no se identifica con los estereotipos de esa descripción; comparan la
+situación con el eneagrama, donde sí es costumbre investigar más allá
+del resultado inicial del test.
+Fuente: Resumen - Why MBTI tests are tricky, inaccurate and all-around bad...but why you should still take one anyway - TypeCastHeroes.txt
+
+[#60] Recomendaciones prácticas del canal para tomar un test de tipo
+Tomar el test en el propio "estado por defecto" (no durante una crisis
+emocional o una etapa atípica de la vida); preferir un test que muestre
+el porcentaje de cada función (mencionan "human metrics" como opción,
+sin garantizar que sea perfecto) para poder interpretarlo con más
+profundidad, ya que un resultado de cuatro letras sin matices no permite
+reconstruir bien la jerarquía real de funciones; y, sobre todo, no
+quedarse solo con el resultado del test sino usarlo como punto de
+partida para investigar más.
+Fuente: Resumen - Why MBTI tests are tricky, inaccurate and all-around bad...but why you should still take one anyway - TypeCastHeroes.txt
+
+[#61] Anuncio del proyecto de entrevistas del canal
+Cierran anunciando el proyecto de entrevistas y su intención de
+identificar el tipo real de cada persona trabajando en base a esas
+respuestas, no solo al resultado crudo del test.
+Fuente: Resumen - Why MBTI tests are tricky, inaccurate and all-around bad...but why you should still take one anyway - TypeCastHeroes.txt

@@ -1,0 +1,199 @@
+N vs S (INTUITION / SENSORY) — OBJECTIVE PERSONALITY
+==============================================================
+Apuntes base: "Apuntes N vs S.txt", con apoyo en "Apuntes Oi vs Oe.txt"
+y los apuntes de Ni, Ne, Si y Se. Varias ideas vienen de los resúmenes
+"iNtuition vs Sensing" y "Sensing: Se vs Si", que todavía están en su
+versión 1 (no verificada); se indica en el texto.
+
+1. QUÉ DECIDE ESTA MONEDA
+-------------------------
+Es la cuarta moneda de la "Elimination Tool". Pregunta qué Observer está
+en estado Savior: la intuición (Ni o Ne) o la sensación (Si o Se). La
+definición oficial de "OPS traducido.pdf":
+- N: resume, categoriza, va a lo abstracto, con un vacío de hechos que
+  lo respalden.
+- S: prueba, aporta hechos, queda en tierra firme, no salta ni resume.
+
+A diferencia de las monedas anteriores, esta es una de las "letras" de
+Myers-Briggs, y el material le dedica mucho espacio a corregir los
+estereotipos que la rodean. La primera corrección es que todos tienen
+intuición y sensación. "Intuition vs Sensory (when everyone can do
+both)" acepta las definiciones clásicas: S es práctica, concreta,
+detallista, literal y enfocada en el pasado y el presente; N es
+visionaria, abstracta, conceptual, enfocada en el significado y en leer
+entre líneas. Pero agrega que todos hacen ambas cosas, igual que un
+pensante también siente. La pregunta no es si alguien "tiene"
+intuición, sino a cuál de las dos le da prioridad cuando importa.
+
+2. LA SENSACIÓN COMO SAVIOR
+--------------------------
+Según el documento oficial, la persona con sensación Savior se mueve
+con pruebas, hechos, detalles y un registro de lo que pasó, con pocas
+conjeturas. Está obligada a fundamentar primero, y recién después de
+establecer los hechos se "permite" adivinar. Su vida es una acumulación
+de datos sobre lo que ocurrió, pero le cuesta ver las conexiones, las
+categorías y los conceptos. Una frase que dice mucho es "no entiendo".
+
+El ejemplo del documento es la rutina de la mañana: un sensor la cuenta
+paso a paso (agua, correos, ducha, desayuno) y concluye que es
+eficiente.
+
+Hay un espectro dentro de la sensación Savior. Quien la tiene en su
+versión femenina y en el medio del stack usa mucho más su intuición que
+quien la tiene en su versión masculina al frente (ver "Monedas/10. Sensory M vs F.txt"). Según el resumen (v1) de "iNtuition vs Sensing", alguien
+con sensación femenina Savior puede manejar mal los datos concretos y
+aun así sentirse responsable de hacerlo, y esa expectativa interna es
+la señal que hay que buscar.
+
+3. LA INTUICIÓN COMO SAVIOR
+---------------------------
+Según el documento oficial, la persona con intuición Savior trabaja con
+categorías, resúmenes, conjeturas y analogías, con pocos hechos que las
+respalden. Le cuesta decir lo obvio, y cuando se le piden detalles
+tropieza. Para ella, los detalles son solo un caso que no representa el
+todo; si uno se queda en ellos, pierde el panorama. Una frase que dice
+mucho es "esto me recuerda a...". A los demás les toca sacarle los
+hechos.
+
+En el mismo ejemplo de la mañana, el intuitivo dice algo como "me
+levanto, hago lo mío y me voy a trabajar, rindo más que un caballo de
+carrera", sin un solo detalle.
+
+Según el resumen (v1) de "iNtuition vs Sensing", los intuitivos generan
+resúmenes, analogías y teorías convincentes, pero cuando se les pide el
+dato concreto prometen darlo "después" y no lo dan. Eso solo se nota
+observando a la persona en el tiempo, no en una conversación.
+
+4. EL ORDEN Y EL "ÁLAMO": QUÉ SE PRIORIZA AL FINAL
+--------------------------------------------------
+El criterio que más repite el material es el orden. "Ni or Ne" lo dice
+así: la intuición Savior da primero la conjetura y deja los hechos para
+después, o para otro; la sensación Savior pide primero una base de
+hechos y recién después conjetura. Dave opina que el orden sensorial
+suele ser más agradable de escuchar, porque una conjetura sin base no
+merece mucho crédito.
+
+"Stereotypes! (S vs N)" lo ilustra con dos figuras. La comunidad
+científica usa mucha intuición (experimentos, teorías, conexiones), pero
+no da nada por establecido sin el dato sensorial: respeta más los
+hechos. El gurú también lee estudios y datos, pero su autoridad final es
+su intuición, y sigue creyendo aunque los hechos todavía no lo
+respalden. De ahí sale la prueba: alguien con Se primero puede intuir
+mucho, pero cuando tiene que probar algo se apoya en los hechos; alguien
+con Ne primero junta hechos para despegar hacia lo abstracto, y si los
+hechos se caen, los suelta y conserva su intuición.
+
+"Double Observers" lo plantea como el "Álamo" de cada uno: el terreno al
+que vuelve la persona cuando tiene que defenderse. El sensorial
+dominante se aferra a lo que pasó, a los hechos. El intuitivo dominante
+se aferra al patrón recurrente y desprecia los hechos puntuales.
+
+5. LA DEMON: CÓMO SE VE CADA LADO DÉBIL
+---------------------------------------
+Los videos "Demon iNtuition" y "Demon Sensing" muestran la moneda desde
+el lado evitado.
+
+Intuición como Demon:
+- Teme reducir en un concepto y junta hechos de más: todavía no
+  sabemos, falta el plan, hay que investigar más.
+- Le da a cada situación el beneficio de la duda desde lo sensorial:
+  respeta los hechos conocidos y espera a que lleguen todos. Funciona más
+  de la mitad de las veces, pero falla en las situaciones turbias, donde
+  lo sensorial puede ser una ilusión.
+- El ejemplo es el amigo que compra un teléfono revisando cada detalle,
+  sin ver que es una liquidación del modelo anterior.
+- El consejo: permitirse diez conjeturas. La intuición es adivinar todo
+  el tiempo y equivocarse casi siempre, y de vez en cuando se acierta.
+
+Sensación como Demon:
+- Con uno o dos hechos ya cree ver el patrón. Es rápido y a veces
+  acertado, pero falla a gran escala. Es lo opuesto al trabajo policial,
+  militar o de programación, donde no se puede suponer.
+- Se aburre con lo sensorial y quiere pasar a algo más interesante.
+- El ejemplo es el entusiasmo por un dron o un monopatín eléctrico, que
+  choca después con el mantenimiento: repuestos, reparaciones,
+  documentación.
+- El consejo: darle respeto al Demon. Sin trabajo sensorial (hechos,
+  papeles en orden, ideas ancladas en la realidad) no hay cuadro
+  completo.
+
+Los dos videos aclaran quién tiene cada lado con seguridad: INTJ, INFJ,
+ENFP y ENTP tienen intuición Savior y sensación Demon; ISTJ, ISFJ, ESFP
+y ESTP, al revés. En la mitad de los IP y la mitad de los EJ puede ser
+cualquiera de los dos, por los jumpers. Por ejemplo, un ISFP puede ser
+Fi-Ni y un ISTP, Ti-Ni.
+
+6. POR QUÉ ES TAN FÁCIL EQUIVOCARSE
+-----------------------------------
+El material es insistente en que esta moneda es engañosa:
+- Según "Double Observers", la mitad de los sensores no son realmente
+  sensores y la mitad de los intuitivos no son realmente intuitivos. La
+  explicación son los Double Observers (IP y EJ), que tienen S y N en el
+  medio y alternan entre ambas con facilidad. Solo cuesta mucho cuando
+  la función está en un polo (Si primera y Ne última, por ejemplo).
+- Durante años OPS se equivocaba en la mitad de los ENTJ y los ESTJ,
+  hasta que vio que la mitad de los ENTJ son más dominantes en Se y la
+  mitad de los ESTJ, en Ne. Eso explica a quien lleva años dudando entre
+  dos tipos.
+- "Intuition vs Sensory" sostiene que muchos sensoriales son mejores en
+  intuición que la mayoría de los intuitivos, y al revés, y que concluir
+  S porque alguien habla con hechos y N porque conjetura falla
+  aproximadamente el 80% de las veces.
+- Según el resumen (v1) de "iNtuition vs Sensing", es la moneda más
+  difícil de detectar, más que F/T, y en los casos ambiguos conviene
+  reconocer la incertidumbre y buscar otro ángulo.
+
+A esto se suman los estereotipos. "Stereotypes! (S vs N)" cuenta que
+muchos ESFP y ESTP llegan convencidos de ser ENFP, y culpa a los
+perfiles de Myers-Briggs, que pintan a los Se como superficiales y
+fiesteros y a los Ne como profundos e ingeniosos: nadie quiere elegir
+el perfil "tonto". Alguien puede ser muy inteligente y tener Se primero.
+Según el resumen (v1) de "Sensing: Se vs Si", las descripciones de foros
+basadas en rasgos de carácter son "barro": se sienten ciertas, pero se
+desmoronan al aplicarlas.
+
+7. CÓMO DECIDIRLA AL TIPAR
+--------------------------
+- Resolver antes Oi/Oe. Antes de preguntar si alguien es S o N, hay que
+  preguntar si primero organiza y después junta, o al revés
+  ("Intuition vs Sensory"). Las necesidades humanas son excluyentes y
+  más fáciles de ver que las letras (ver "Monedas/03. Oi vs Oe.txt").
+- Cruzar las dos monedas. Si y Ni organizan; Se y Ne juntan. Si alguien
+  junta con Se, debería organizar con Ni ("Double Observers").
+- No contar evidencias. No sirve "contar porotos" (diez datos
+  sensoriales seguidos no hacen a alguien sensor): hay que esperar el
+  remate de su razonamiento.
+- Mirar bajo presión. Qué hace cuando tiene que defenderse o probar
+  algo.
+- Mirar en el tiempo si los datos prometidos llegan alguna vez.
+- Desconfiar del caso tramposo. Según el resumen (v1) de "iNtuition vs
+  Sensing", con sensación masculina como Demon muy marcada, alguien
+  puede jugar el "juego sensorial" de forma obsesiva y convincente. Ante
+  un ENFP así, Dave prefiere no forzar la moneda y apoyarse en otra
+  señal, como que cambia de tema todo el tiempo (Oe/Ne).
+- Si hay dudas, preguntar a los amigos: para ESFP frente a ENFP, ¿los
+  hechos sostienen tu intuición, o tu intuición se apoya en los hechos?
+  ("Stereotypes! (S vs N)").
+
+8. EJEMPLOS DE OPS
+------------------
+- Shannon: más intuición que casi nadie y un Ni enorme, pero Oe Savior,
+  y por lo tanto Se Savior ("Intuition vs Sensory").
+- Elon Musk: según el resumen (v1) de "iNtuition vs Sensing", Si Savior
+  pese a parecer de lo más intuitivo.
+- Bruce Lipton y Dr. Mike: Fe-Si, con más Ne que casi cualquiera.
+Son tipificaciones del canal.
+
+9. LÍMITES DE LA FUENTE
+-----------------------
+La moneda tiene mucho material: los videos de los Demons, "Double
+Observers", "Intuition vs Sensory", "Ni or Ne", "Stereotypes!" y la
+definición oficial. Una parte importante del método fino (la sensación
+femenina responsable, los intuitivos que no traen el dato, el caso
+tramposo, la mayor dificultad frente a F/T) depende de dos resúmenes en
+versión 1. El "80%" de error es una estimación del presentador. Los
+videos "Intuition: Ne vs Ni" y "Organize vs Gather" son stubs y no
+aportan nada.
+
+Ver también: Monedas/04a. Intuition.txt; Monedas/04b. Sensory.txt; Monedas/03. Oi vs Oe.txt; Monedas/10. Sensory M vs F.txt;
+Funciones/Ni.txt; Funciones/Ne.txt; Funciones/Si.txt; Funciones/Se.txt

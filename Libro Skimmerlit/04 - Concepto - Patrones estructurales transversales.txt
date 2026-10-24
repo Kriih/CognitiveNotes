@@ -1,0 +1,141 @@
+PARTE 1 — CONCEPTOS
+4. PATRONES ESTRUCTURALES QUE ATRAVIESAN VARIAS FUNCIONES A LA VEZ
+==============================================================
+
+No todo lo que vale la pena entender sobre este modelo corresponde a una
+sola función aislada. Algunos de los patrones más útiles que aparecen en
+el material de Skimmerlit describen, en cambio, cómo se relacionan varias
+funciones entre sí, o cómo cambia el comportamiento de un grupo entero de
+tipos según una misma variable estructural. Este bloque reúne los más
+importantes, para no tener que repetirlos ocho veces en la Parte 2.
+
+TI Y FI COMO "FUNCIONES DE IDENTIDAD"; TE Y FE COMO LAS QUE "EJECUTAN"
+---------------------------------------------------------------------------
+Una corrección que el propio canal se hace a sí mismo, después de haber
+comparado durante un tiempo el pensamiento extravertido con el
+introvertido de forma directa: la comparación más reveladora no es Ti
+contra Te (aunque ambas compartan el mismo "polo" de pensamiento), sino Ti
+emparejado con Fi por un lado, y Te emparejado con Fe por otro. Ti y Fi
+serían las funciones que "resuelven" un problema puertas adentro y le dan
+a la persona su sentido de identidad —una en términos lógicos ("¿esto es
+válido?"), la otra en términos morales ("¿esto está bien?")—, mientras
+que Te y Fe serían las que ejecutan esa resolución hacia afuera, en el
+mundo y frente a otros. Es una idea que, sin usar este vocabulario, ya
+está en el propio Jung: la Parte 2 del libro dedica una sección entera a
+mostrar el parentesco profundo entre el pensamiento y el sentimiento
+introvertidos como dos caminos distintos hacia el mismo tipo de
+convicción interna.
+
+DÓNDE VIVE LA FUNCIÓN IDENTITARIA DECIDE QUÉ LE FALTA A CADA TIPO
+------------------------------------------------------------------------
+Sobre esa misma base, el canal construye una distinción entre los cuatro
+tipos extravertidos con juicio dominante (EJ) y los cuatro con percepción
+dominante (EP). En los EP, la función identitaria (Ti o Fi) está cerca del
+frente de la jerarquía, en posición auxiliar: eso les da una identidad
+sólida, pero no necesariamente claridad sobre qué hacer con ella a largo
+plazo. En los EJ, esa misma función queda relegada al fondo —terciaria o
+inferior—, lo que les da, en cambio, mucha capacidad de acción concreta
+pero poca claridad sobre quiénes son en realidad. Dicho de forma breve:
+un EP sabe bien "qué es" pero no "dónde ubicarse"; un EJ sabe bien "dónde
+ubicarse" pero no "qué es". Y hay una asimetría adicional: los EJ pueden
+usar su función de juicio extravertida, siempre al frente, como escudo
+ante cualquier cosa que amenace con exponer esa falta de autoconocimiento,
+mientras que en los tipos con juicio introvertido en posición terciaria
+—como INFJ o INTJ— esa misma función identitaria queda mucho más expuesta
+y es más fácil de "tocar" desde afuera.
+
+LAS FUNCIONES EXTRAVERTIDAS DE JUICIO "CONVERGEN"; LAS INTROVERTIDAS
+"DIVERGEN"
+---------------------------------------------------------------------------
+Otro patrón, más una herramienta práctica de observación que una teoría
+elaborada: frente al mismo problema o al mismo grupo de personas,
+distintas personas con la misma función de juicio extravertida (Te o Fe)
+tienden a coincidir en el diagnóstico de la situación, aunque después
+discrepen sobre las causas o sobre qué hacer al respecto. Distintas
+personas con la misma función de juicio introvertida (Ti o Fi), en
+cambio, tienden a llegar a conclusiones y a líneas de razonamiento
+propias y distintas entre sí, aunque compartan la misma función. La
+utilidad práctica que le da el propio canal: si varias personas de un
+grupo coinciden exactamente en una observación o en un enfoque de
+solución, es más probable que compartan una función de juicio
+extravertida; si dentro del mismo grupo aparecen lecturas muy distintas
+para el mismo problema, es más probable que se trate de una función de
+juicio introvertida. Es, en esencia, la misma distinción que hace Jung
+entre un criterio orientado por "datos objetivos transmitidos" (más
+uniforme entre personas distintas) y un criterio orientado por el factor
+subjetivo de cada quien (necesariamente más variable).
+
+TE Y FE COMO "FUNCIONES DE TRIBU"
+--------------------------------------
+En un registro más especulativo, el canal agrupa a Te y Fe bajo la
+etiqueta de "funciones de tribu": ambas estarían orientadas, aunque por
+mecanismos internos distintos, a sostener la cohesión de un grupo (Te
+organizando y planificando de forma estratégica; Fe sintonizando con el
+estado de ánimo colectivo). Esto lo usa, en uno de sus videos, para
+explicar por qué una mujer con pensamiento extravertido dominante (ENTJ)
+y una mujer con sentimiento extravertido dominante (ESFJ) resultarían,
+según su observación no verificada, más difíciles de distinguir entre sí
+que los hombres con esas mismas funciones: ambas terminarían resolviendo
+las mismas tareas sociales esperadas de ellas y, con el tiempo, tomando
+técnicas prestadas la una de la otra hasta parecerse en la superficie,
+aunque el mecanismo interno siga siendo distinto. Vale la pena leer esta
+idea con la misma cautela con que el propio Jung trataba sus
+observaciones sobre género: en el texto original, Jung también generaliza
+—señala que el pensamiento tendería a ser más a menudo la función
+dominante en hombres que en mujeres— pero lo hace aclarando
+explícitamente que refleja su propia experiencia clínica de la época, no
+una ley universal. Cien años después, el canal hace el ejercicio inverso
+sin el mismo cuidado metodológico: especula sobre cómo la presión social
+de género distorsionaría qué tan "visible" es una función real, sin
+marcar con la misma claridad que Jung el carácter situado de su propia
+observación.
+
+EL "MODO EJECUTIVO" Y LA IDEA DE QUE NO HAY UN "YO" FIJO
+-------------------------------------------------------------
+Por último, un patrón que no es sobre pares de funciones sino sobre la
+propia idea de identidad que sostiene todo el modelo. A partir de una
+experiencia personal —notar que, bajo una presión puntual, terminó
+resolviendo una negociación laboral con una soltura que no reconocía
+como propia—, el autor del canal propone que no existe un "yo" o ego
+único que usa las funciones como herramientas intercambiables. En cambio,
+plantea una especie de mando rotativo: en cada momento, una función
+—no necesariamente la dominante, y no necesariamente una de sombra—
+puede "tomar el control" y dirigir a las demás, sin que la persona lo
+viva como algo extraño. Lo que se experimenta como "yo" en un instante
+dado sería, en ese instante, la función que está al mando; cuando esa
+función está muy cerca de la dominante en la jerarquía, el cambio pasa
+casi desapercibido. Esta idea, aunque llega por un camino completamente
+distinto (una anécdota personal, no un argumento teórico), converge de
+forma notable con algo que Jung sí desarrolla explícitamente en el texto
+original: la distinción entre el ego —el centro limitado de la
+consciencia— y el sí-mismo, mucho más amplio, del cual el ego es apenas
+una porción. Confundir ambos, advierte Jung, es un error; y la idea del
+canal de que no hay un mando fijo por encima de las funciones es, dicho
+con otro vocabulario, una forma de tomarse en serio esa misma advertencia.
+
+¿HASTA DÓNDE LLEGA EL MODELO? UNA ESPECULACIÓN DE CIERRE
+--------------------------------------------------------------
+Para cerrar este bloque vale la pena mencionar, aunque sea a título de
+curiosidad, una pregunta que uno de los videos del canal se hace en voz
+alta sin pretender resolverla: si las funciones cognitivas describen solo
+a la mente humana, o si tienen versiones más básicas presentes también en
+otras especies. El propio video especula con ejemplos concretos —gorilas
+con estructuras jerárquicas complejas, comparables a un pensamiento
+extravertido combinado con sentimiento introvertido; perros
+seleccionados, primero por la naturaleza y hoy de forma deliberada, por
+rasgos compatibles con un sentimiento extravertido muy marcado, que les
+permitiría "leer" a los humanos sin necesidad de lenguaje— y plantea dos
+hipótesis sobre por qué patrones parecidos podrían aparecer incluso fuera
+de la mente, en objetos o en fenómenos naturales: o bien las funciones
+reflejan patrones más básicos de la naturaleza misma, de los que la mente
+humana sería solo la expresión más compleja, o bien son un producto
+puramente humano que, al percibir el mundo, no puede evitar proyectar
+sobre todo lo que observa —de forma parecida a como el ojo no "ve" el
+mundo tal cual es, sino a través de su propio mecanismo de percepción—.
+Ninguna de las dos hipótesis se resuelve en el video, y este libro tampoco
+pretende hacerlo; pero vale la pena señalar que la segunda tiene un eco
+directo en la propia obra de Jung, aunque en un capítulo posterior al que
+tomamos como base: la idea de arquetipos e inconsciente colectivo como
+patrones heredados y universales que preceden a la experiencia individual
+y organizan, de antemano, la forma en que cualquier persona interpreta la
+realidad.

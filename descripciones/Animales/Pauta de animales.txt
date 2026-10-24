@@ -1,0 +1,144 @@
+PAUTA DE ANIMALES
+Subcarpeta de "descripciones": los cuatro animales (Sleep, Play,
+Consume, Blast), cada uno contrastado con el animal opuesto que queda
+último
+Versión: 1.0 — 2026-10-05
+
+QUÉ CUBRE ESTA SUBCARPETA
+-----------------------------
+Cuatro fichas, una por animal, más un archivo introductorio. Un
+"animal", en la rama de esta tradición que habla de Saviors y Demonios,
+es un patrón de comportamiento que surge de dos funciones trabajando
+juntas: una de percepción (observar) y una de juicio (decidir). Cada
+ficha describe el animal cuando ocupa el primer lugar de una persona, el
+desequilibrio que eso genera con el animal opuesto (que queda último), y
+cómo se ve ese mismo animal cuando es él el que queda último.
+
+Esta pauta se aplica junto con la pauta general ("../Pauta de
+descripciones.txt"), que define los cuatro lentes, las tres partes y las
+reglas heredadas de "Libro+".
+
+FUENTES DE CADA FICHA
+--------------------------
+"Libro+" todavía no tiene escritos sus capítulos de animales (50-55
+según su pauta). Para cada ficha, leer completos, antes de escribir:
+  - "../../Libro+/03 - Concepto - Saviors, Demonios y los jumpers.txt",
+    para fijar el vocabulario y la advertencia sobre los "jumpers".
+  - "../../Libro+/07 - Concepto - Trabajo con la funcion menos
+    desarrollada y las crisis periodicas.txt", para las "olas" (tidal
+    waves) y las recomendaciones según el punto más débil.
+  - En "../../Libro ObjectivePersonality/": el capítulo 20 (Info vs
+    Energy) y los capítulos del animal descrito Y de su opuesto (21-24).
+  - En "../../Libro PersonalityTrainer/": el capítulo 20, los capítulos
+    del animal descrito Y de su opuesto (21-24), y el 25 (conflicto,
+    armonía y cambio con la edad).
+
+Y escribir aplicando la regla de "Libro+" para su Parte 4: interpolar
+ambas fuentes en una sola voz, sin atribución, y marcar como teoría no
+confirmada lo que solo una de ellas propone (en particular, el orden
+ideal de los animales según la edad).
+
+LAS DOS MONEDAS Y LAS DOS PAREJAS
+--------------------------------------
+Los cuatro animales se ordenan en dos "monedas", cada una con dos caras
+que no pueden estar ambas al máximo a la vez:
+
+  Moneda de energía:
+    Sleep    (percepción introvertida + juicio introvertido)
+      ↔ Play     (percepción extravertida + juicio extravertido)
+  Moneda de información:
+    Consume  (percepción extravertida + juicio introvertido)
+      ↔ Blast    (percepción introvertida + juicio extravertido)
+
+El animal que ocupa el primer lugar de una persona usa sus dos funciones
+más fuertes; el que queda último usa las dos opuestas, las más evitadas.
+Por eso el último animal es siempre el opuesto del primero: Sleep
+primero → Play último; Play primero → Sleep último; Consume primero →
+Blast último; Blast primero → Consume último. Esta es la pareja de
+"imbalance" de cada ficha.
+
+ESTRUCTURA FIJA DE CADA FICHA
+-----------------------------------
+Encabezado:
+  DESCRIPCIONES — ANIMALES
+  [NN]. [ANIMAL]
+  Combinación: [Si/Ni o Se/Ne] + [Ti/Fi o Te/Fe] (orientaciones)
+  Opuesto (último cuando este es primero): [ANIMAL OPUESTO]
+  ==========
+
+Un párrafo de entrada breve: qué combinación forma el animal, a qué
+moneda pertenece, y la frase que lo resume.
+
+PARTE A — [ANIMAL] COMO PRIMER ANIMAL
+  DESCRIPCIÓN / MANIFESTACIÓN / PERCEPCIÓN / COMPORTAMIENTO (los cuatro
+  lentes de la pauta general).
+  LAS CUATRO VARIANTES. Una sección propia, porque el material la
+  desarrolla: el mismo animal toma un "sabor" distinto según qué
+  funciones concretas lo forman (por ejemplo, Sleep con Si+Ti, Ni+Ti,
+  Si+Fi o Ni+Fi). Un párrafo breve por variante, nombrada por sus dos
+  funciones, con lo que el material dice de ella y sus riesgos, si los
+  hay.
+
+PARTE B — EL IMBALANCE: [ANIMAL] PRIMERO, [OPUESTO] ÚLTIMO
+  POR QUÉ [OPUESTO] Y NO OTRO. Breve: qué se invierte (ambas funciones
+  cambian de orientación).
+  LO QUE QUEDA EN EL PUNTO CIEGO. Qué deja de hacer quien tiene este
+  animal al frente, con ejemplo.
+  LA OLA. Cómo llega el reequilibrio forzado (tidal wave) según sea el
+  caso: la regla de triangulación del material (último animal Sleep o
+  Consume: persona que se agota a sí misma y al grupo y luego se
+  derrumba; último animal Play o Blast: persona a la que el grupo empuja
+  y que después estalla en actividad).
+  LAS VARIANTES ENFRENTADAS. Qué variante del animal opuesto queda
+  enfrentada a cada variante de este (por ejemplo, Ne+Te en Play frente
+  a Si+Fi en Sleep), solo para las parejas que el material desarrolla.
+  CUANDO SE INTEGRA. Qué propone el material para practicar el animal
+  opuesto.
+
+PARTE C — [ANIMAL] COMO ÚLTIMO ANIMAL
+  Los cuatro lentes, en versión breve, contados desde el animal mismo
+  cuando está ausente o por debajo del mínimo. Después:
+    CÓMO DETECTARLO. Las señales que el material propone y sus
+    advertencias (ventana de observación, no tipar por un incidente).
+    CAMINO DE DESARROLLO.
+
+EL EJE EN POCAS LÍNEAS
+  Igual que en las fichas de función: cuatro pares de líneas
+  contrastando "como primer animal" y "como último animal".
+
+ALCANCE DE ESTA DESCRIPCIÓN
+  Qué está bien respaldado y qué depende de una sola fuente, de un solo
+  ejemplo o de una teoría personal no confirmada.
+
+CRITERIOS ESPECÍFICOS
+-------------------------
+  - Repetir en cada ficha, en una frase, las dos advertencias de fondo
+    del material: (1) nadie carece por completo de ningún animal; la
+    pregunta es cuál se antepone crónicamente a cuál; (2) el problema
+    real no suele estar en el animal ausente sino en el animal fuerte
+    sobre-activado, usado de forma casi adictiva, que roba tiempo a su
+    opuesto.
+  - Repetir también, en una frase, la advertencia de los "jumpers": la
+    correspondencia entre las dos funciones más fuertes y las posiciones
+    dominante y auxiliar solo se cumple en una parte de la población,
+    así que un animal no se deduce de las cuatro letras del tipo.
+  - "Último animal", "animal ausente" y "animal Demonio" se usan como
+    sinónimos, aclarando la primera vez que este "Demonio" no es la
+    función demonio de la pila sombra clásica.
+  - Las cuatro variantes se nombran por sus funciones (Si+Ti, Ne+Fe...)
+    o por sus letras abreviadas de uso en este sistema (ST, NT, SF, NF),
+    explicando la equivalencia; nunca por siglas de tipo de cuatro
+    letras.
+  - Ejemplos de figuras públicas o de personas del entorno de quien
+    presenta el material se generalizan, sin nombres.
+  - Las ideas improvisadas o declaradas como especulativas en su origen
+    (el orden de animales según la edad, la lectura de conflictos entre
+    stacks) se presentan como tales.
+
+HISTORIAL DE CAMBIOS
+------------------------
+- 2026-10-05: versión 1.0. Estructura de tres partes con cuatro lentes,
+  más una sección de variantes por animal y la regla de la "ola" según
+  el último animal. Escrita sobre los libros de origen porque los
+  capítulos de animales de "Libro+" todavía no existen; revisar cuando
+  existan.
