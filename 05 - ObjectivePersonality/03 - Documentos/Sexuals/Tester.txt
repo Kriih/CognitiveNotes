@@ -1,61 +1,51 @@
 TESTER — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Tester.txt" y "Apuntes Sexuals.txt". La única
-fuente que describe las modalidades es "Documentos/OPS traducido.pdf"
-(página 5): ningún video de la playlist las desarrolla. Este documento
-es corto por eso, y no agrega nada a lo que dice esa página.
+Modalidad Tester, una de las cuatro modalidades de la capa Sexuals (ver
+"Sexuals/Sexuals").
 
 1. DEFINICIÓN
 -------------
-Según "OPS traducido.pdf", la modalidad Tester es conciencia
-situacional: sensibilidad a las vibraciones y a los olores, gusto por
-moverse, y una memoria que guarda los eventos en forma visual. Es, de
-las cuatro, la más ligada a percibir el ambiente inmediato y sus
-cambios.
+La modalidad Tester es conciencia situacional: sensibilidad a las
+vibraciones y a los olores, gusto por moverse, y una memoria que guarda
+los eventos en forma visual. Es, de las cuatro, la más ligada a percibir
+el ambiente inmediato y sus cambios.
 
-Las modalidades son parte de la capa "Sexuals" de OPS (ver "Sexuals/
-Sexuals.txt"). Cada persona tiene las cuatro (Tester, Visual, Audio y
+2. QUÉ ES UNA MODALIDAD
+-----------------------
+Cada persona tiene las cuatro modalidades (Tester, Visual, Audio y
 Kinesthetic) ordenadas de la primera a la cuarta. Las dos primeras son
 dominantes y las dos últimas, inferiores. El orden depende de su
 combinación sexual, que sale de dos monedas: si su función sensorial es
 masculina o femenina, y si su Decider extravertido (Fe o Te) es
 masculino o femenino.
 
-2. EL LUGAR QUE OCUPA EN CADA GRUPO
+3. EL LUGAR QUE OCUPA EN CADA GRUPO
 -----------------------------------
-Según la tabla del documento, Tester en FF (sensorial femenina y De
-femenino) es la primera; en FM (sensorial femenina y De masculino) es la
-segunda; en MF (sensorial masculina y De femenino) es la tercera; en MM
-(sensorial masculina y De masculino) es la cuarta.
+Tester en FF (sensorial femenina y De femenino) es la primera; en FM
+(sensorial femenina y De masculino) es la segunda; en MF (sensorial
+masculina y De femenino) es la tercera; en MM (sensorial masculina y De
+masculino) es la cuarta.
 
 Es decir, Tester está entre las dos modalidades dominantes en FF y FM, y
 entre las inferiores en MF y MM.
 
-3. EL GRUPO DONDE ES PRIMERA: FF (Double Feminine)
+4. EL GRUPO DONDE ES PRIMERA: FF (Double Feminine)
 --------------------------------------------------
 Tester es la primera modalidad del grupo FF, el de las personas "Double
-Feminine", que tienen la función sensorial femenina y el De femenino. El
-documento las describe como muy sensibles a las vibraciones, las
-texturas y los cambios del entorno, y dice observar en este grupo una
-concentración de bailarines y de personas que trabajan con olores. El
-orden completo de modalidades de este grupo es Tester, Visual, Audio,
-Kinesthetic.
+Feminine", que tienen la función sensorial femenina y el De femenino.
+Son muy sensibles a las vibraciones, las texturas y los cambios del
+entorno, y en este grupo se observa una concentración de bailarines y de
+personas que trabajan con olores. El orden completo de modalidades de
+este grupo es Tester, Visual, Audio, Kinesthetic.
 
-Para ilustrarlo, el documento imagina su papel en una tribu antigua:
-serían los primeros en alertarse ante una vibración en el suelo, un
-cambio en la atmósfera o el olor del peligro.
+En una tribu antigua, serían los primeros en alertarse ante una
+vibración en el suelo, un cambio en la atmósfera o el olor del peligro.
 
-4. MEMORIA
+5. MEMORIA
 ----------
-Como el grupo FF tiene la intuición masculina, el documento le atribuye
-una memoria de patrones: recuerda los patrones y olvida la línea de
-tiempo de los eventos.
+Como el grupo FF tiene la intuición masculina, se le atribuye una
+memoria de patrones: recuerda los patrones y olvida la línea de tiempo
+de los eventos.
 
-5. LÍMITES DE LA FUENTE
------------------------
-Todo lo anterior viene de una sola página del documento oficial. Las
-"concentraciones" de profesiones y la imagen de la tribu antigua son
-observaciones e ilustraciones de OPS, no datos publicados. Ningún video
-de la playlist explica cómo detectar esta modalidad en una persona.
-
-Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt; Monedas/11. De M vs F.txt
+Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt;
+Monedas/11. De M vs F.txt

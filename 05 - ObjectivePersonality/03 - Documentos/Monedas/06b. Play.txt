@@ -1,63 +1,58 @@
 06b. PLAY — OBJECTIVE PERSONALITY
 ==============================================================
-Lado "Play" de la moneda 06 (Sleep vs Play). La comparación entre los
-dos lados, el caso de Sleep Last y el método para decidirla están en
-"Monedas/06. Sleep vs Play.txt".
-Apuntes base: "Apuntes Sleep vs Play.txt".
+Lado "Play" de la moneda 06. La comparación entre los dos lados, el caso
+del Sleep Last y el método para decidirla están en "06. Sleep vs Play".
 
 1. QUÉ ES
 ---------
 Play es el animal que forman las dos funciones Savior extravertidas
 trabajando juntas: un Decider extravertido y un Observer extravertido
-(De + Oe). Le dan esa combinación los jumpers con dos Savior
-extravertidas ("ANIMALS: Sleep vs Play").
+(De + Oe). Tienen esa combinación los jumpers con dos Savior
+extravertidas.
 
-La definición oficial de "OPS traducido.pdf" en una línea: historias
-aleatorias sobre otros, sin resolver; no frena.
+En una línea: historias aleatorias sobre otros, sin resolver; no frena.
 
 2. CÓMO ES
 ----------
-Según el documento oficial, quien tiene Play Savior aprende
-interactuando con otros: se lanza, prueba y habla de lo que hace. La
-energía de Play es la de las funciones De y Oe trabajando juntas para
-aprender rápido con la tribu: "¡yo te ayudo con eso! ¡Hagámoslo ahora,
-juntos! ¿Qué necesitas que haga? ¡Lo estamos logrando!".
+Quien tiene Play Savior aprende interactuando con otros: se lanza,
+prueba y habla de lo que hace. La energía de Play es la de las funciones
+De y Oe trabajando juntas para aprender rápido con la tribu: "¡yo te
+ayudo con eso! ¡Hagámoslo ahora, juntos! ¿Qué necesitas que haga? ¡Lo
+estamos logrando!".
 
 Mientras Sleep gasta energía al principio para ahorrar después, Play la
 gasta de entrada y procesa un poco al final. Cuando habla, lo hace en un
 estado menos procesado: va redescubriendo su propia información
 mientras la cuenta y busca la reacción del otro.
 
-El ejemplo de Play dominante en "ANIMALS: Sleep vs Play" es Tony Robbins,
-con seminarios maratónicos en los que se gasta muchísima energía y
-recién después se ve qué hacer.
+Un ejemplo de Play dominante es un orador motivacional famoso por sus
+seminarios maratónicos, en los que se gasta muchísima energía y recién
+después se ve qué hacer.
 
-En el ejemplo cotidiano de "Info Dominant vs Energy Dominant", quien
-tiene Play Savior hace la tarea que agota (ir al supermercado) y
-descansa después.
+Un ejemplo cotidiano: quien tiene Play Savior hace la tarea que agota
+(ir al supermercado) y descansa después.
 
 3. SU DESAFÍO
 -------------
-Según el documento oficial, Play aprende rápido, pero también olvida
-rápido. Como no hace la "descarga" de Sleep, buena parte de su día
-consiste en volver a aprender la misma información como si fuera nueva.
+Play aprende rápido, pero también olvida rápido. Como no hace la
+"descarga" de Sleep, buena parte de su día consiste en volver a aprender
+la misma información como si fuera nueva.
 
 En su versión extrema, la del Sleep Last con Play doblemente activado,
 la persona pregunta lo mismo una y otra vez, incluso sobre cosas que
 solo ella puede responder, porque intenta hablar con su mundo interior a
-través de los demás ("Sleep Last"; ver el documento de la moneda).
+través de los demás (ver "06. Sleep vs Play").
 
-Según "Social Types Intro", un EP con Play Savior que además es Social
-Type 2 duplica la dispersión.
+Un EP con Play Savior que además es Social Type 2 duplica la dispersión.
 
 4. CUANDO PLAY ES EL ÚLTIMO ANIMAL
 ----------------------------------
-El caso opuesto, el Play Last, describe por contraste lo que Play
-aporta: para quien lo tiene último, cualquier propuesta de la tribu es
-una interrupción que lo saca de lo valioso que tenía en la cabeza, y
-termina desapareciendo de golpe. Para quien tiene Play como Savior, en
-cambio, la propuesta inesperada es una oportunidad: "no tenía nada en
-la cabeza y me propusieron algo genial" ("Play Last").
+El caso opuesto, el Play Last, muestra por contraste lo que Play aporta:
+para quien lo tiene último, cualquier propuesta de la tribu es una
+interrupción que lo saca de lo valioso que tenía en la cabeza, y termina
+desapareciendo de golpe. Para quien tiene Play como Savior, en cambio,
+la propuesta inesperada es una oportunidad: "no tenía nada en la cabeza
+y me propusieron algo genial".
 
 5. CÓMO RECONOCERLO
 -------------------
@@ -65,14 +60,9 @@ la cabeza y me propusieron algo genial" ("Play Last").
 - Habla de otros, con historias sin cerrar, buscando la reacción del
   interlocutor.
 - Aprende en movimiento y reaprende lo mismo.
-- Si se le tira una broma, la devuelve con un golpe extra. En el archivo
-  de OPS lo ven en ISTP con Consume y Play, como Theo Von y Mike Rowe
-  ("How to tell which Middle Animal is a Savior").
-
-6. LÍMITES
-----------
-Play tiene un video introductorio, la descripción oficial y los videos
-de último animal. Los ejemplos de famosos son tipificaciones de OPS.
+- Si se le tira una broma, la devuelve con un golpe extra. Se ve, por
+  ejemplo, en algunos ISTP con Consume y Play, que devuelven un chiste
+  dos veces.
 
 Ver también: Monedas/06. Sleep vs Play.txt; Monedas/06a. Sleep.txt;
 Animals/Animals.txt

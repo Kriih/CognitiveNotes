@@ -1,176 +1,138 @@
 QUÉ ES OPS — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Metodologia.txt" (entradas sobre el sistema, la
-ciencia, la IA y los servicios), con apoyo en "Apuntes Tipos.txt".
-Material de referencia: "Documentos/FAQ - Objective Personality".
-Algunas ideas vienen de resúmenes en versión 1 ("Website Walkthrough",
-"Introverts vs Extroverts"); se indica en el texto.
+Qué propone el sistema, cómo está construido y para qué sirve. La
+estructura del tipo está en "Tipos/Estructura del tipo".
 
 1. QUÉ ES, EN POCAS PALABRAS
 ----------------------------
-Objective Personality (OPS) es un sistema de tipología creado por Dave
-Powers y Shannon, a partir de las funciones cognitivas de Jung y de los
-16 tipos de Myers-Briggs, con capas propias: las funciones Savior y
-Demon, las monedas, los animales, las variantes sexuales y los Social
-Types. Su promesa central es la que da nombre al sistema: tipar de forma
-objetiva, es decir, que dos personas que tipan por separado lleguen al
-mismo resultado.
+Objective Personality (OPS) es un sistema de tipología construido a
+partir de las funciones cognitivas de Jung y de los 16 tipos de la
+tipología tradicional, con capas propias: las funciones Savior y Demon,
+las monedas, los animales, las variantes sexuales y los Social Types. Su
+promesa central es la que le da nombre: tipar de forma objetiva, es
+decir, que dos personas que tipan por separado lleguen al mismo
+resultado.
 
-El video "What is OPS" lo presenta como una apertura: después de años
-trabajando con un grupo reducido, empiezan a ofrecer el tipado por video
-al público. Abre con una cita de Jung sobre que nacemos con una
-estructura psíquica dada por la biología, de la que somos inconscientes.
+Parte de una idea atribuida a Jung: nacemos con una estructura psíquica
+dada por la biología, de la que somos inconscientes porque vivimos
+volcados a los sentidos.
 
 2. LA IDEA DE FONDO: MONEDAS GENÉTICAS BIEN DEFINIDAS
 -----------------------------------------------------
-Según "What is OPS", las monedas vienen de Jung, que, según el video,
-habría previsto que algo así se descubriría. OPS las trata como monedas
-binarias heredadas, con la lógica de los cuadros de Punnett de la
-genética, igual que al estudiar ranas o flores. Siguen más de diez
-monedas.
+Las monedas se tratan como monedas binarias heredadas, con la lógica de
+la genética clásica, igual que al estudiar los rasgos de plantas o
+animales. Se siguen más de diez.
 
-El video insiste en que la novedad no son las monedas en sí:
-introvertido y extravertido, masculino y femenino, pensamiento y
-sentimiento son ideas que se conocen desde siempre. La novedad sería
-haberlas definido con tanto detalle que distintos tipadores, incluida
-una IA, coinciden por separado. "Introverts & Extroverts (an
-introduction)" lo plantea como la diferencia con el resto de la
-psicología: el Big Five y Myers-Briggs no definen sus términos de forma
-medible y repetible, y por eso no logran resultados consistentes en el
-80% de la gente que está en el medio.
+La novedad no son las monedas en sí: introvertido y extravertido,
+masculino y femenino, pensamiento y sentimiento son ideas que se conocen
+desde siempre. La novedad sería haberlas definido con tanto detalle que
+distintos tipadores, incluida una IA, coinciden por separado. Esa es la
+diferencia con el resto de la psicología: los modelos tradicionales no
+definen sus términos de forma medible y repetible, y por eso no logran
+resultados consistentes en la gran mayoría de la gente, que está en el
+medio.
 
-La lección número uno, según "What is OPS", es que todos hacen todo:
-como alguien diestro que usa las dos manos, todos piensan y sienten,
-todos controlan y generan caos. Somos 99% iguales. Lo que se busca es
-qué lado de cada moneda tiene una asociación química positiva y cuál una
-negativa. Ver "Metodologia/Tidal waves.txt" para la parte de los
-disparadores genéticos.
+La lección número uno es que todos hacen todo: como alguien diestro que
+usa las dos manos, todos piensan y sienten, todos controlan y generan
+caos. Somos 99% iguales. Lo que se busca es qué lado de cada moneda tiene
+una asociación química positiva y cuál una negativa (ver
+"Metodologia/Tidal waves" para los disparadores genéticos).
 
 3. LA ARQUITECTURA DEL SISTEMA
 ------------------------------
-Según el resumen (v1) de "Website Walkthrough", que recorre el sitio de
-OPS de principio a fin, el sistema se construye por capas:
+El sistema se construye por capas:
   1. Las letras y Observer/Decider, de donde salen las ocho funciones.
-  2. Las necesidades humanas (Observer/Decider, juntar/organizar,
-     Di/De), más fáciles de observar que las funciones. El término
-     "human needs" lo tomaron de Tony Robbins.
+  2. Las necesidades humanas (Observer/Decider, juntar/organizar, Di/De),
+     más fáciles de observar que las funciones.
   3. Savior y Demon, que permiten armar los 16 tipos como un par de
      Savior, con la corrección de los jumpers.
   4. Los animales, que llevan a 32, 64 y 128 variantes.
   5. Las variantes masculinas y femeninas, que llevan a 512.
   6. Las olas, como verificación final.
-El mismo resumen recomienda a quien llega por primera vez dominar bien
-las letras, las funciones y sobre todo las necesidades humanas antes de
-avanzar. La estructura se desarrolla en "Tipos/Estructura del tipo.txt".
+Quien empieza debería dominar bien las letras, las funciones y sobre
+todo las necesidades humanas antes de avanzar. La estructura se
+desarrolla en "Tipos/Estructura del tipo".
 
-4. LO QUE OPS AFIRMA
---------------------
-El sistema hace afirmaciones fuertes, que este proyecto registra como
-dichos de la fuente:
-- Gemelos de tipo. Las personas con el mismo tipo exacto se parecen
-  notablemente en aspecto, gestos, gustos, miedos, crianza, ideas
-  políticas, salud y orientación sexual. Los "dobles" que uno se cruza
-  serían gemelos de tipo ("What is OPS").
+4. LO QUE OPS SOSTIENE
+----------------------
+El sistema hace afirmaciones fuertes:
+- Gemelos de tipo. En OPS se sostiene que las personas con el mismo tipo
+  exacto se parecen notablemente en aspecto, gestos, gustos, miedos,
+  crianza, ideas políticas, salud y orientación sexual. Los "dobles" que
+  uno se cruza serían gemelos de tipo.
 - Probabilidades. Con unos cien casos registrados de un tipo exacto, se
-  podrían dar porcentajes de probabilidad sobre esos rasgos ("What is
-  OPS").
-- Coincidencia entre tipadores. Según el resumen (v1) de "Website
-  Walkthrough", dos tipadores en cuartos separados llegaban al mismo
-  tipo entre 512. "The Math of Introverts vs Extroverts" habla de más
-  del 90% de coincidencia en la moneda I/E. El canal aclara que no tipa
-  por la cara y que a veces lo hace solo por audio.
+  sostiene que se pueden dar porcentajes de probabilidad sobre esos
+  rasgos.
+- Coincidencia entre tipadores. Se ha observado que dos tipadores en
+  cuartos separados llegan al mismo tipo entre 512, y en la moneda I/E
+  se habla de una coincidencia superior al 90%. El sistema no tipa por la
+  cara, y a veces lo hace solo por la voz.
 - Base genética. Los disparadores serían genéticos, tan fijos como el
-  color de pelo ("The Core of OPS: Triggers").
+  color de pelo.
 
-5. LO QUE EL PROPIO MATERIAL RECONOCE SOBRE LA CIENCIA
-------------------------------------------------------
-OPS se presenta como más objetivo que el resto de la tipología, pero el
-video "Cold Reading (Barnum, Forer Effect)" es honesto sobre sus
-límites. Myers-Briggs carga desde siempre con la crítica científica y
-aparece junto a la astrología entre las pseudociencias. La ciencia
-exige otras reglas, que Dave resume en tres:
+5. CIENCIA Y AUTOCRÍTICA
+------------------------
+OPS se presenta como más objetivo que el resto de la tipología, y
+también reconoce los límites del campo. La tipología popular carga desde
+siempre con la crítica científica y suele aparecer junto a la astrología
+entre las pseudociencias. La ciencia exige otras reglas, que se pueden
+resumir en tres:
   1. Definir los términos.
-  2. Hacer experimentos falsables: armar algo que pueda resultar
-     correcto o incorrecto, en lugar de basarse en lo convencido que uno
-     esté.
+  2. Hacer experimentos falsables: armar algo que pueda resultar correcto
+     o incorrecto, en lugar de basarse en lo convencido que uno esté.
   3. La revisión por el equipo: uno no puede verificarse a sí mismo,
      porque termina "ensuciando" o haciendo trampa.
 Son simples de enunciar y difíciles de cumplir, y solo eso ya espanta a
 la mayoría.
 
-El mismo video da un consejo para cuando un científico dice que la
-tipología no es medible: reconocerlo con honestidad ("probablemente no,
-pero me sirve"), y asumir también que quedarse solo en lo subjetivo y en
-las emociones positivas no se sostiene a largo plazo. Quien quiera hacer
-de esto algo científico tendrá que dejar atrás las anécdotas y la
-emoción de "¡soy yo!".
-
-Este proyecto toma esa autocrítica al pie de la letra: OPS define sus
-términos con más cuidado que otras fuentes informales y usa la
-coincidencia entre tipadores como control, pero no hay estudios
-publicados ni revisión externa que respalden sus afirmaciones sobre
-genética, salud u orientación sexual. Son afirmaciones de la fuente.
+Ante quien dice que la tipología no es medible, la respuesta honesta es
+reconocerlo ("probablemente no, pero me sirve"), y asumir también que
+quedarse solo en lo subjetivo y en las emociones positivas no se
+sostiene a largo plazo. Quien quiera hacer de esto algo científico tendrá
+que dejar atrás las anécdotas y la emoción de "¡soy yo!".
 
 6. EL USO DE LA IA
 ------------------
-Según el resumen (v1) de "Introverts vs Extroverts", el plan del equipo
-era entrenar a más tipadores humanos, pero la IA lo cambió, con un
-progreso que a Dave le parece casi exponencial. El objetivo pasó a ser
-definir las variables con tanta precisión que una IA, o un compañero
-trabajando por separado, llegue a la misma conclusión. Según el resumen
-(v1) de "Thinking vs Feeling", la moneda F/T fue la que les permitió
-dar el salto, cuando encontraron el criterio del "charco" (ver
-"Monedas/05. F vs T.txt"). En los videos más recientes, Dave menciona la IA
-como un tipador más del equipo, junto a Shannon.
+El plan inicial era entrenar a más tipadores humanos, pero la IA lo
+cambió, con un progreso que se describe como casi exponencial. El
+objetivo pasó a ser definir las variables con tanta precisión que una
+IA, o un compañero trabajando por separado, llegue a la misma
+conclusión. La moneda F/T fue la que permitió dar el salto, cuando se
+encontró el criterio del "charco" (ver "Monedas/05. F vs T"). Hoy la IA
+funciona como un tipador más del equipo.
 
-7. PARA QUÉ SIRVE, SEGÚN OPS
-----------------------------
-- Predictibilidad. Según "Typing Services", el objetivo de alinear a una
-  persona con su tipo real es que gane predictibilidad: que lo que dicen
-  y hacen los demás, y uno mismo, empiece a tener sentido, y poder
-  anticipar los problemas.
-- Ver el bucle. "What is OPS" agrega que el tipado no mejora las cosas
-  de inmediato, y a veces al principio las empeora, pero permite ver el
-  bucle de ansiedad en el que uno está.
-- Un manual de reparación. "I HATE MY TYPE!" propone usar el tipo como
-  el modelo del propio auto: saber qué piezas tiene para saber dónde es
-  débil y fortalecerlo.
-- Pero no alcanza. "Hero's Journey" advierte que conocer el tipo no
-  sirve de nada si no se actúa: Dave conoce gente que sabe más que él
-  sobre su tipo y no hace nada con eso.
-- Y no espera convertir a nadie. Según "The Core of OPS: Triggers", es
-  como la salud y el ejercicio: la proporción de gente que busca
-  autoconocimiento es siempre la misma, y compartirlo con la familia
-  suele salir mal.
+7. PARA QUÉ SIRVE
+-----------------
+- Predictibilidad. Alinear a una persona con su tipo real le da
+  predictibilidad: lo que dicen y hacen los demás, y uno mismo, empieza a
+  tener sentido, y se pueden anticipar los problemas.
+- Ver el bucle. El tipado no mejora las cosas de inmediato, y a veces al
+  principio las empeora, pero permite ver el bucle de ansiedad en el que
+  uno está.
+- Un manual de reparación. El tipo se puede usar como el manual del
+  propio auto: saber qué piezas tiene para saber dónde es débil y
+  fortalecerlo.
+- Pero no alcanza. Conocer el tipo no sirve de nada si no se actúa: hay
+  quienes saben muchísimo sobre su tipo y no hacen nada con eso.
+- Y no convierte a nadie. Como con la salud y el ejercicio, la proporción
+  de gente que busca autoconocimiento es siempre la misma, y compartirlo
+  con la familia suele salir mal.
 
-8. LOS SERVICIOS COMERCIALES
-----------------------------
-El canal ofrece servicios pagos, descritos en "Typing Services":
+8. EL TIPADO COMO SERVICIO
+--------------------------
+El sistema se aplica también como servicio:
 - Tipado por video. Se completa un documento, se envía material (fotos,
   audio, video, textos, redes) y en un par de semanas de ida y vuelta se
-  resuelven todas las monedas. Dicen tipar a miles de personas desde
-  2018.
-- "More typing". Para clientes anteriores: resolver una o dos monedas
+  resuelven todas las monedas. Se dice haber tipado así a miles de
+  personas.
+- Retipado y consultas puntuales. Para resolver una o dos monedas
   dudosas (a menudo las sexuales, las sociales, los animales del medio o
-  Fi frente a Ti), retipado, solo Social Type, o snipe typing de
-  familiares.
-- Acompañamiento mensual. Un intercambio de audios una vez al mes, por
-  un precio fijo (el video menciona 99 dólares), para detectar los
-  bucles y sostener el avance.
-El canal también menciona un ebook, una membresía, clases semanales y un
-archivo de famosos tipificados, que este proyecto no consultó.
-
-Según "Dave's non-fake Typing Tips", el equipo estaba formando a nuevos
-tipadores (uno desde hacía un año y otro desde hacía unos meses).
-
-9. LÍMITES DE LA FUENTE
------------------------
-Este documento describe el sistema tal como se presenta a sí mismo. Las
-afirmaciones fuertes no tienen respaldo publicado. Parte de la
-arquitectura y del uso de la IA viene de resúmenes en versión 1. Los
-servicios y precios corresponden al momento de los videos y pueden haber
-cambiado. Para el contexto completo, ver también el FAQ de la carpeta
-"Documentos".
+  Fi frente a Ti), solo el Social Type, o tipar a distancia a familiares.
+- Acompañamiento mensual. Un intercambio breve una vez al mes, para
+  detectar los bucles y sostener el avance (ver "Crecimiento/Herramientas
+  para crecer").
+Además existen materiales de estudio, clases y un archivo de personas
+conocidas tipadas, y se forma a nuevos tipadores.
 
 Ver también: Tipos/Estructura del tipo.txt; Metodologia/Como tipar.txt;
 Metodologia/Errores al tipar.txt; Metodologia/Tidal waves.txt

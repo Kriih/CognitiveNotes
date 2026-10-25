@@ -1,116 +1,68 @@
-CONSUME vs BLAST — OBJECTIVE PERSONALITY
+07. CONSUME vs BLAST — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Consume vs Blast.txt", con apoyo en "Apuntes
-Animals.txt". El sistema de animales en general está en
-"Animals/Animals.txt".
+Moneda 07, la moneda de la información dentro de los animales. El
+detalle de cada lado está en "07a. Consume" y "07b. Blast"; el sistema
+de animales en general, en "Animals/Animals".
 
 1. QUÉ DECIDE ESTA MONEDA
 -------------------------
-Es la séptima moneda de la "Elimination Tool" y la moneda de la
-información dentro de los animales. Pregunta qué hace la persona con la
-información:
+Es la séptima moneda que se decide al tipar. Pregunta qué hace la
+persona con la información:
 - Consume: la absorbe para sí misma.
 - Blast: comparte con la tribu lo que ya sabe.
 
-Cada lado es un animal ("ANIMALS: Consume vs Blast"):
-- Consume = Observer extravertido (Se o Ne) + Decider introvertido (Ti
-  o Fi). El Observer extravertido aporta lo nuevo, y el Decider
+Cada lado es un animal:
+- Consume = Observer extravertido (Se o Ne) + Decider introvertido (Ti o
+  Fi). El Observer extravertido aporta lo nuevo, y el Decider
   introvertido define para quién: para uno mismo.
 - Blast = Decider extravertido (Te o Fe) + Observer introvertido (Si o
   Ni). Toma lo ya conocido y lo saca hacia la tribu.
 
-Si se asume, como en Myers-Briggs, que las dos funciones de arriba son
-las Savior, Consume correspondería a los IP y EP y Blast a los IJ y EJ.
-OPS aclara que eso solo vale para la mitad de cada grupo, porque la
-otra mitad son jumpers (ver "Tipos/Estructura del tipo.txt").
+Si se asume, como en la tipología tradicional, que las dos funciones de
+arriba son las Savior, Consume correspondería a los IP y EP y Blast a
+los IJ y EJ. Eso solo vale para la mitad de cada grupo, porque la otra
+mitad son jumpers (ver "Tipos/Estructura del tipo").
 
-"Blast Last" da la versión más precisa. Consume es reponerse de cosas
-nuevas para uno mismo por la vía extravertida: ideas, experiencias,
-comida, ropa, perspectivas. Blast es poner a la tribu en la misma página
-con la información que uno ya conoce.
+Con más precisión: Consume es reponerse de cosas nuevas para uno mismo
+por la vía extravertida (ideas, experiencias, comida, ropa,
+perspectivas). Blast es poner a la tribu en la misma página con la
+información que uno ya conoce.
 
-La definición oficial de "OPS traducido.pdf" la describe por cómo habla
-cada uno:
-- Consume cuenta historias aleatorias sobre sí mismo, te lleva consigo,
-  se dispersa y no se siente listo.
-- Blast cuenta la misma historia sobre otros, en forma de lecciones; se
-  lanza y se sobreextiende.
+Por cómo habla cada uno: Consume cuenta historias aleatorias sobre sí
+mismo, te lleva consigo, se dispersa y no se siente listo; Blast cuenta
+la misma historia sobre otros, en forma de lecciones, se lanza y se
+sobreextiende.
 
 Como en toda moneda, los dos lados no se pueden tener en igual medida:
 lo que se le da a uno se le quita al otro.
 
-2. CONSUME: EL BUEN LIBRO
--------------------------
-"ANIMALS: Consume vs Blast" describe cómo se siente con un ejemplo que
-cualquiera reconoce, tenga Consume en el lugar que lo tenga: estar
-metido en un buen libro o una buena película y querer seguir solo, sin
-contárselo a nadie, porque todavía no se terminó de absorber la
-experiencia.
+2. LOS DOS LADOS, EN RESUMEN
+----------------------------
+- Consume es el buen libro: querer seguir solo, sin contárselo a nadie,
+  porque todavía no se terminó de absorber la experiencia. Nunca se
+  siente listo (ver "07a. Consume").
+- Blast es la urgencia de contar: a las pocas páginas, levantarse y
+  contárselo a alguien ya mismo. Con poca información ya se siente listo
+  para enseñar (ver "07b. Blast").
 
-Según el documento oficial, quien tiene Consume Savior aprende
-absorbiendo información nueva por sí mismo. Prefiere tiempo a solas para
-leer, estudiar y juntar todo lo que pueda sobre un tema. Con Blast como
-Demon, le cuesta reducir esa información y comunicarla con claridad, y
-nunca se siente listo, porque siempre hay más que aprender. Cuando
-habla, salta entre varios "archivos abiertos": un programa que encontró,
-un artículo con buenos puntos, lo que más le gusta de eso. El otro se
-queda preguntándose de qué se trata y para qué sirve. A la tribu le toca
-el trabajo de reducir y aplicar.
+Una proporción orientativa: el Consume toma cinco por cada uno que
+comparte, y el Blast funciona al revés.
 
-El documento da una proporción orientativa: el Consume toma cinco por
-cada uno que comparte.
-
-3. BLAST: LA URGENCIA DE CONTAR
--------------------------------
-El ejemplo opuesto del mismo video: a las pocas páginas de un libro,
-sentir la urgencia de levantarse y contárselo a alguien ya mismo, de
-predicarlo desde la cima de la montaña, como si uno fuera a reventar si
-no lo comparte.
-
-Según el documento oficial, quien tiene Blast Savior aprende lanzándose,
-probando y enseñándoles a otros. Con poca información ya se siente listo
-para probarla y enseñarla, en forma de lección y con tono de autoridad,
-y lo va descubriendo sobre la marcha. Al principio sirve, porque obtiene
-resultados rápido, pero los demás pronto notan que opera con poca
-información, que está "vacío". Funciona al revés que el Consume: comparte
-cinco por cada uno que toma.
-
-Dave se pone como ejemplo de Blast: grabar estos videos es enseñarle a
-la tribu información que ya conoce. En "How to tell which Middle Animal
-is a Savior" se señala a sí mismo, al final del video, por acabar de
-repetir un punto ya dicho: no puede evitarlo.
-
-"Blast Last" explica qué busca el Blast con una escena militar: un grupo
-frente a una pizarra con el plan, y el que manda haciéndole repetir a
-cada uno el orden exacto, no "subimos al helicóptero", sino primero
-limpiar las botas, cargar las armas y recién entonces subir. Lograr que
-una tribu entera se ponga en la misma página es dificilísimo, porque
-cada uno procesa lo que oye con su propio Oi. Por eso, cuando llega el
-momento, falta gente, alguien llega tarde y otro olvidó lo que tenía
-que traer. Los blasters resultan molestos porque se encargan de
-"sacudir" a todos: comprobar que conozcan el plan, que lleguen a tiempo,
-que tengan su almuerzo.
-
-4. LAS CARICATURAS
-------------------
-El video introductorio ofrece dos extremos para reconocerlos:
-- Quien tiene Blast en exceso investiga algo cinco minutos y ya quiere
-  dar un curso de una hora.
-- Quien tiene Consume en exceso investiga, aprende y pule de más, pero
-  no comparte nada de lo que sabe.
-
-"Sleep Last" agrega las versiones doblemente activadas. Double Consume
+Las caricaturas ayudan a reconocerlos. Quien tiene Blast en exceso
+investiga algo cinco minutos y ya quiere dar un curso de una hora. Quien
+tiene Consume en exceso investiga, aprende y pule de más, pero no
+comparte nada. En sus versiones doblemente activadas, el Double Consume
 (Blast Last) incorpora sin parar, es perfeccionista y nunca se siente
-listo. Double Blast (Consume Last) siempre se siente listo, se lanza,
-habla de más y repite lo mismo.
+listo, y el Double Blast (Consume Last) siempre se siente listo, se
+lanza, habla de más y repite lo mismo.
 
-5. CUANDO BLAST ES EL ÚLTIMO ANIMAL
+3. CUANDO BLAST ES EL ÚLTIMO ANIMAL
 -----------------------------------
-El video "Blast Last" describe a alguien que, a menudo, ya investigó
-bastante y tiene información suficiente para salir, pero el cuerpo no
-le avisa que ya alcanza, como quien tiene el estómago lleno y no recibe
-la señal de saciedad. No es que odie comunicar: no puede apagar Consume
-y siempre necesita conseguir más.
+El Blast Last, a menudo, ya investigó bastante y tiene información
+suficiente para salir, pero el cuerpo no le avisa que ya alcanza, como
+quien tiene el estómago lleno y no recibe la señal de saciedad. No es
+que odie comunicar: no puede apagar Consume y siempre necesita conseguir
+más.
 
 Un Blast Last puede hablar muchísimo, así que la cantidad de palabras no
 sirve como señal. El criterio práctico es si, al final del año, la tribu
@@ -118,66 +70,54 @@ puede seguirle el rastro, ponerse en la misma página y trabajar con esa
 persona, o si solo circula mucha información sin que nadie sepa qué se
 está haciendo. Muchos Blast Last parecen extravertidos, sobre todo con
 Play como Savior, pero la caída aparece igual, especialmente en la
-comunicación. Es introvertido (ver "Monedas/09. I vs E.txt").
+comunicación. Es introvertido (ver "09. I vs E"). En una entrevista o un
+video suele quedarse callado varios segundos antes de hablar,
+procesando lo que va a decir.
 
-En los videos de tipado, según "The Math of Introverts vs Extroverts",
-los Blast Last suelen quedarse callados mirando a cámara varios segundos
-antes de hablar, procesando lo que van a decir.
-
-6. CUANDO CONSUME ES EL ÚLTIMO ANIMAL
+4. CUANDO CONSUME ES EL ÚLTIMO ANIMAL
 -------------------------------------
-Es el caso de Dave. "Blast Last" lo describe con el cuento infantil
-"Green Eggs and Ham": no gracias, me quedo con mis videojuegos de
-siempre, mi trabajo de siempre, mis programas viejos. No quiere
-actualizar nada, porque lo que tiene funciona y teme romperlo. Todos
-sentimos a veces ese "dejame mis cosas como están"; el Consume Last lo
-vive al máximo, como el problema central de su vida. Al revés que el
-Blast Last, a él el cuerpo le dice "ya tenemos suficiente" aunque no sea
-así. Y tampoco odia consumir: lo que no puede es apagar su Blast
+El Consume Last no incorpora nada nuevo para sí, como el personaje del
+cuento infantil que no quiere probar ninguna comida nueva: se queda con
+sus videojuegos de siempre, su trabajo de siempre, sus programas viejos.
+No quiere actualizar nada, porque lo que tiene funciona y teme romperlo.
+Todos sentimos a veces ese "déjame mis cosas como están"; el Consume
+Last lo vive al máximo, como el problema central de su vida. Al revés
+que el Blast Last, a él el cuerpo le dice "ya tenemos suficiente" aunque
+no sea así. Y tampoco odia consumir: lo que no puede es apagar su Blast
 doblemente activado.
 
-"Consume Last" agrega la frase que el entorno dice de cualquier Consume
-Last, casi literalmente y sin importar sus funciones: que se la pasa
-corriendo de un lado a otro haciendo siempre lo mismo. Es extravertido.
-
-Según "Sleep Last", como Consume Last con Play en tercer lugar, Dave no
+Su entorno suele decir de él, casi literalmente y sin importar sus
+funciones, que se la pasa corriendo de un lado a otro haciendo siempre
+lo mismo. Es extravertido. Un Consume Last con Play en tercer lugar no
 tiene forma de aprender del mundo exterior en estado Savior, algo poco
-común: la mayoría tiene Consume, Play o De como Savior.
+común: la mayoría tiene Consume o Play como Savior, es decir, un Oe
+Savior con el que juntar información de afuera.
 
-Dave usa su propio caso para entender el opuesto ("Play Last"): él
-siente que siempre está listo, y el Blast Last siente que nunca lo está.
-No es maldad: es otra configuración química.
+Entender a uno ayuda a entender al otro: quien siente que siempre está
+listo ve al Blast Last como su opuesto, alguien que siente que nunca lo
+está. No es maldad: es otra configuración química.
 
-7. CÓMO DECIDIRLA AL TIPAR
+5. CÓMO DECIDIRLA AL TIPAR
 --------------------------
 - Como verificación cruzada. Si uno cree ver ciertas funciones 1 y 2 en
   alguien, puede comprobar si se comporta como alguien que consume o
-  como alguien que hace Blast ("ANIMALS: Consume vs Blast").
-- Escuchar el relato. ¿Historias propias, dispersas, sin terminar
-  (Consume), o la misma lección sobre otros (Blast)?
+  como alguien que hace Blast.
+- Escuchar el relato: historias propias, dispersas, sin terminar
+  (Consume), o la misma lección sobre otros (Blast).
 - Buscar las filtraciones. Muchos Consume primero aseguran ser
   organizadísimos y con rutina, pero mientras lo cuentan cambian de tema
-  o dicen "ya veremos" ("Dave's non-fake Typing Tips").
-- Si los dos están en el medio, mirar cómo cierra el turno. Según "How to
-  tell which Middle Animal is a Savior", con Blast Savior la energía
-  sube al final y la persona agrega una lección más; con Consume Savior
-  se apaga. El contenido puede ser idéntico. La diferencia está en ese
-  final, comparado con la propia línea de base y con la de otros. El
-  ejemplo de OPS es Gabor Maté, que por su presencia parece totalmente
-  Sleep pero, según OPS, tiene el orden Sleep, Blast, Consume, Play
-  last. Lo detectaron en una entrevista con Tim Ferriss, en la que
-  cerraba sus intervenciones estirando la lección.
+  o dicen "ya veremos".
+- Si los dos están en el medio, mirar cómo cierra el turno. Con Blast
+  Savior, la energía sube al final y la persona agrega una lección más;
+  con Consume Savior, se apaga. El contenido puede ser idéntico; la
+  diferencia está en ese final, comparado con la propia línea de base y
+  con la de otros. Por ejemplo, un médico y autor que por su presencia
+  parece totalmente Sleep puede delatar su Blast en una entrevista,
+  cerrando cada intervención con una lección extra.
 - Con el último animal. Consume Last implica extravertido y Blast Last,
   introvertido. Si se llega a Consume Last, debería verse Blast
   doblemente activado.
 
-8. LÍMITES DE LA FUENTE
------------------------
-Es la moneda de animales con más material: el video introductorio, los
-videos "Blast Last" y "Consume Last", el de los animales del medio, la
-descripción de "OPS traducido.pdf" y muchas menciones. Las proporciones
-(cinco a uno) son imágenes del documento oficial, no mediciones. Los
-órdenes de animales atribuidos a famosos son tipificaciones del canal.
-
-Ver también: Monedas/07a. Consume.txt; Monedas/07b. Blast.txt; Animals/Animals.txt; Monedas/06. Sleep vs Play.txt;
-Monedas/08. Info vs Energy.txt; Monedas/09. I vs E.txt
+Ver también: Monedas/07a. Consume.txt; Monedas/07b. Blast.txt;
+Animals/Animals.txt; Monedas/06. Sleep vs Play.txt; Monedas/08. Info vs
+Energy.txt; Monedas/09. I vs E.txt

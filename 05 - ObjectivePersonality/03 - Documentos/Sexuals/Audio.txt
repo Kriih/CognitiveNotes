@@ -1,57 +1,48 @@
 AUDIO — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Audio.txt" y "Apuntes Sexuals.txt". La única
-fuente que describe las modalidades es "Documentos/OPS traducido.pdf"
-(página 5): ningún video de la playlist las desarrolla. Este documento
-es corto por eso, y no agrega nada a lo que dice esa página.
+Modalidad Audio, una de las cuatro modalidades de la capa Sexuals (ver
+"Sexuals/Sexuals").
 
 1. DEFINICIÓN
 -------------
-Según "OPS traducido.pdf", la modalidad Audio es preferir escuchar para
-aprender: convertir el material escrito en frases y ser sensible a los
-sonidos.
+La modalidad Audio es preferir escuchar para aprender: convertir el
+material escrito en frases y ser sensible a los sonidos.
 
-Las modalidades son parte de la capa "Sexuals" de OPS (ver "Sexuals/
-Sexuals.txt"). Cada persona tiene las cuatro (Tester, Visual, Audio y
+2. QUÉ ES UNA MODALIDAD
+-----------------------
+Cada persona tiene las cuatro modalidades (Tester, Visual, Audio y
 Kinesthetic) ordenadas de la primera a la cuarta. Las dos primeras son
 dominantes y las dos últimas, inferiores. El orden depende de su
 combinación sexual, que sale de dos monedas: si su función sensorial es
 masculina o femenina, y si su Decider extravertido (Fe o Te) es
 masculino o femenino.
 
-2. EL LUGAR QUE OCUPA EN CADA GRUPO
+3. EL LUGAR QUE OCUPA EN CADA GRUPO
 -----------------------------------
-Según la tabla del documento, Audio en FF (sensorial femenina y De
-femenino) es la tercera; en FM (sensorial femenina y De masculino) es la
-cuarta; en MF (sensorial masculina y De femenino) es la primera; en MM
-(sensorial masculina y De masculino) es la segunda.
+Audio en FF (sensorial femenina y De femenino) es la tercera; en FM
+(sensorial femenina y De masculino) es la cuarta; en MF (sensorial
+masculina y De femenino) es la primera; en MM (sensorial masculina y De
+masculino) es la segunda.
 
 Es decir, Audio está entre las dos modalidades dominantes en MF y MM, y
 entre las inferiores en FF y FM.
 
-3. EL GRUPO DONDE ES PRIMERA: MF (Audio)
+4. EL GRUPO DONDE ES PRIMERA: MF (Audio)
 ----------------------------------------
-Audio es la primera modalidad del grupo MF, que el documento llama
-directamente "Audio": personas con la función sensorial masculina y el
-De femenino. Tienden a captar y recordar sonidos y palabras, y el
-documento dice observar en este grupo una concentración de músicos y
-comediantes. El orden completo de modalidades de este grupo es Audio,
-Kinesthetic, Tester, Visual.
+Audio es la primera modalidad del grupo MF, al que se llama directamente
+"Audio": personas con la función sensorial masculina y el De femenino.
+Tienden a captar y recordar sonidos y palabras, y en este grupo se
+observa una concentración de músicos y comediantes. El orden completo de
+modalidades de este grupo es Audio, Kinesthetic, Tester, Visual.
 
-En la imagen de la tribu antigua, serían los más sensibles a un ruido
-entre los arbustos.
+En una tribu antigua, serían los más sensibles a un ruido entre los
+arbustos.
 
-4. MEMORIA
+5. MEMORIA
 ----------
-Como el grupo MF tiene la sensorial masculina, el documento le atribuye
-una memoria de línea de tiempo: recuerda el orden de los eventos y
-olvida los patrones.
+Como el grupo MF tiene la sensorial masculina, se le atribuye una
+memoria de línea de tiempo: recuerda el orden de los eventos y olvida
+los patrones.
 
-5. LÍMITES DE LA FUENTE
------------------------
-Todo lo anterior viene de una sola página del documento oficial. Las
-"concentraciones" de profesiones y la imagen de la tribu antigua son
-observaciones e ilustraciones de OPS, no datos publicados. Ningún video
-de la playlist explica cómo detectar esta modalidad en una persona.
-
-Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt; Monedas/11. De M vs F.txt
+Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt;
+Monedas/11. De M vs F.txt

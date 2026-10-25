@@ -1,6 +1,6 @@
 # Progreso — CognitiveNotes
 
-Estimación al 2026-10-24, hecha a partir de los `_progreso.txt`, las pautas y el conteo de archivos de cada carpeta.
+Estimación al 2026-10-25, hecha a partir de los `_progreso.txt`, las pautas y el conteo de archivos de cada carpeta.
 Cada `/` equivale a ~4 %.
 
 ```
@@ -23,7 +23,7 @@ Cada `/` equivale a ~4 %.
 05 - ObjectivePersonality       [/////////////////////...]  89%
   ├─ 01 - Resumenes             [///////////////////.....]  78%   Revisión 2: 49 / 63 (10 por error 429, 4 sin subs)
   ├─ 02 - Apuntes               [///////////////////////.]  95%   completo · 9 resúmenes v1 sin verificar
-  └─ 03 - Documentos            [///////////////////////.]  95%   56 / 56 · partes con fuente sin verificar
+  └─ 03 - Documentos            [///////////////////////.]  95%   56 / 56 · pauta v3 completa · coherencia de monedas revisada
 
 06 - PersonalityTrainer         [///////////////////////.]  97%
   ├─ 01 - Resumenes             [//////////////////////..]  90%   45 / 45 · 7 stubs sin subtítulos
@@ -58,6 +58,8 @@ TOTAL DEL PROYECTO              [//////////////////////..]  91%   promedio de la
 
 **Notas**
 
+- `05 - ObjectivePersonality/03 - Documentos/` está entero en la pauta 3.0 (sin fuentes, sin personas con nombre, sin secciones de límites). La versión con fuentes quedó en `_version 2 (2026-10-11)/` y es la que sirve para actualizar `Libro ObjectivePersonality`.
+- Revisión de coherencia de las monedas (2026-10-25): se corrigieron "EJ con Di Savior" (debe ser IJ), "Consume, Play o De como Savior" (debe ser un Oe), el criterio 2 de I vs E y la cura del extravertido que se cree introvertido. Los errores venían de resúmenes v1 y se corrigieron también en resúmenes y apuntes.
 - El total es el promedio simple de las carpetas principales. El producto final, `Libro+`, va en ~28 %, así que el trabajo pendiente se concentra ahí.
 - `05 - ObjectivePersonality/03 - Funciones Cognitivas/` no aparece porque es una carpeta heredada sin uso; la vigente es `03 - Documentos/`.
 - Detalle de lo pendiente en ObjectivePersonality: `05 - ObjectivePersonality/01 - Resumenes/_pendientes.txt`.

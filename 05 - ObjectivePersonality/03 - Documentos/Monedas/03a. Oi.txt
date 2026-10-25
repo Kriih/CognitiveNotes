@@ -1,50 +1,45 @@
 03a. Oi (OBSERVER INTROVERTIDO) — OBJECTIVE PERSONALITY
 ==============================================================
-Lado "Oi" de la moneda 03 (Oi vs Oe). La comparación entre los dos lados
-y el método para decidirla están en "Monedas/03. Oi vs Oe.txt".
-Apuntes base: "Apuntes Oi vs Oe.txt".
+Lado "Oi" de la moneda 03. La comparación entre los dos lados y el
+método para decidirla están en "03. Oi vs Oe".
 
 1. QUÉ ES
 ---------
 Oi es tener un Observer introvertido (Ni o Si) como Savior: la
 necesidad de organizar. Es una de las "necesidades humanas" de OPS.
 
-La definición oficial de "OPS traducido.pdf" lo resume en una línea:
-tiene un camino, cuenta la misma historia, concluye, reduce y aparta lo
-nuevo.
+En una línea: tiene un camino, cuenta la misma historia, concluye,
+reduce y aparta lo nuevo.
 
 El Oi puede ser Ni (organiza en patrones abstractos) o Si (organiza
 hechos concretos). Los dos comparten este patrón; la diferencia está en
-la letra N/S (ver "Monedas/04. N vs S.txt" y los documentos de función).
+la letra N/S (ver "04. N vs S" y los documentos de función).
 
 2. CÓMO ES
 ----------
-Según el documento oficial, el Oi tiene un camino, reduce las opciones,
-concluye, repasa lo mismo y aparta lo nuevo. Hay una paradoja en su
-forma de controlar: sin saberlo, restringe tanto que termina
-provocando caos.
+El Oi tiene un camino, reduce las opciones, concluye, repasa lo mismo y
+aparta lo nuevo. Hay una paradoja en su forma de controlar: sin saberlo,
+restringe tanto que termina provocando caos.
 
-Para el Oi hay mucha tranquilidad en eliminar la información irrelevante
-y llegar a una conclusión en cada conversación. Como su Oe es Demon,
-aparta la información nueva que en realidad necesitaría.
+Para el Oi hay mucha tranquilidad en eliminar la información
+irrelevante y llegar a una conclusión en cada conversación. Como su Oe
+es Demon, aparta la información nueva que en realidad necesitaría.
 
-El video "Intuition vs Sensory" lo describe con una imagen: aunque el Oi
-muestre mucha intuición o mucha curiosidad, conserva una "caja", unas
-"murallas de Jericó", una rutina segura a la que siempre vuelve. Los
-ejemplos de OPS son Bruce Lipton y Dr. Mike, que tipifica como Fe-Si:
-muestran más Ne que casi cualquiera, pero tienen esa caja.
+Aunque muestre mucha intuición o mucha curiosidad, el Oi conserva una
+"caja", unas "murallas de Jericó", una rutina segura a la que siempre
+vuelve. Hay personas que muestran más Ne que casi cualquiera y aun así
+tienen Si como Savior: lo que las delata es esa caja.
 
-"Ni or Ne" describe el movimiento en la intuición: el Ni reconoce que
-hay muchas opciones, pero elige una, vuelve a ella, le agrega capas y
-construye un sistema alrededor.
+En la intuición, el Ni reconoce que hay muchas opciones, pero elige una,
+vuelve a ella, le agrega capas y construye un sistema alrededor.
 
 3. CÓMO HABLA
 -------------
-Según el documento oficial, el Oi habla "en capítulos": tiene un camino,
-reduce y concluye. Aunque la conversación se vuelva caótica, hay que
-buscar su responsabilidad de volver al cauce y cerrar. El ejemplo: "y
-después hicimos esto, y pasó aquello, y una cosa al azar... en fin, así
-terminó, y esto es lo que voy a hacer para que no vuelva a pasar".
+El Oi habla "en capítulos": tiene un camino, reduce y concluye. Aunque
+la conversación se vuelva caótica, hay que buscar su responsabilidad de
+volver al cauce y cerrar. Por ejemplo: "y después hicimos esto, y pasó
+aquello, y una cosa al azar... en fin, así terminó, y esto es lo que voy
+a hacer para que no vuelva a pasar".
 
 4. SU OLA
 ---------
@@ -52,30 +47,21 @@ Con Oe Demon, al final del año el Oi ha acumulado una ola de información
 nueva que fue dejando de lado, y esa ola termina arrasando con sus
 rutinas viejas.
 
-Según "Saviors & Demons = Tidal Waves", los IJ (que suelen ser Oi) temen
-sobre todo el caos: conspiraciones, el fin del mundo, ataques de pánico,
-la sensación de quedar atrapados. Y según "Demon Sensing", quien tiene
-Se como Demon vive lo sensorial como caos: otra cosa más que arreglar y
-perseguir.
+Los IJ, que suelen ser Oi, temen sobre todo el caos: conspiraciones, el
+fin del mundo, ataques de pánico, la sensación de quedar atrapados.
+Quien tiene Se como Demon vive lo sensorial como caos: otra cosa más que
+arreglar y perseguir.
 
 5. CÓMO RECONOCERLO
 -------------------
-- Prefiere dominar lo que ya conoce antes que buscar algo nuevo ("Double
-  Observers").
+- Prefiere dominar lo que ya conoce antes que buscar algo nuevo.
 - Cierra las conversaciones. Concluye.
 - Repite la misma historia, a veces en el mismo orden, meses después.
-- Según el resumen (v1) de "Sensing: Se vs Si", bajo estrés el Si
-  dominante se aferra a lo que ya tiene organizado ("los detalles
-  cambian, pero esto siempre pasa así") en lugar de salir a buscar datos
-  nuevos.
+- Bajo estrés, el Si dominante se aferra a lo que ya tiene organizado
+  ("los detalles cambian, pero esto siempre pasa así") en lugar de salir
+  a buscar datos nuevos.
 - Verificación con la letra: si organiza con Ni, debería juntar con Se;
   si organiza con Si, debería juntar con Ne.
-
-6. LÍMITES
-----------
-El video dedicado a esta moneda ("Organize vs Gather") es un stub, así
-que el Oi se reconstruye a partir de otros videos y de la descripción
-oficial. Algunos detalles vienen de resúmenes en versión 1.
 
 Ver también: Monedas/03. Oi vs Oe.txt; Monedas/03b. Oe.txt;
 Funciones/Ni.txt; Funciones/Si.txt

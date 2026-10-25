@@ -1,80 +1,56 @@
-F vs T (FEELING / THINKING) — OBJECTIVE PERSONALITY
+05. F vs T (FEELING / THINKING) — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes F vs T.txt", con apoyo en "Apuntes Di vs De.txt"
-y los apuntes de Fi, Fe, Ti y Te. El criterio central para distinguir
-las dos letras viene del resumen "Thinking vs Feeling", que todavía
-está en su versión 1 (no verificada); se indica en el texto.
+Moneda 05. El detalle de cada lado está en "05a. Feeling" y "05b.
+Thinking".
 
 1. QUÉ DECIDE ESTA MONEDA
 -------------------------
-Es la quinta moneda de la "Elimination Tool". Pregunta qué Decider está
+Es la quinta moneda que se decide al tipar. Pregunta qué Decider está
 en estado Savior: el sentimiento (Fi o Fe) o el pensamiento (Ti o Te).
-La definición oficial de "OPS traducido.pdf":
 - F: valores, gustos y odios, razones débiles, no logra hacer que
   funcione.
 - T: hace que funcione, lo termina, lógica y razones, con emociones que
   no asume.
 
-"Thinking Te vs Ti" la formula de forma más simple. Thinking son
-razones: si se le pregunta a alguien por qué compró una cortadora de
-césped, da diez razones. Feeling son valores: "me gusta porque me la
-regaló mi abuela, y no me molestes".
+Dicho de forma más simple: Thinking son razones. Si se le pregunta a
+alguien por qué compró una cortadora de césped, da diez razones. Feeling
+son valores: "me gusta porque me la regaló mi abuela".
 
-Como con S y N, el material insiste en que todos tienen las dos. La
-moneda pregunta cuál de las dos está en Savior, no si la persona piensa
-o siente. Y no hay que confundirla con Di/De, que pregunta si el Decider
-Savior mira hacia uno mismo o hacia la tribu (ver "Monedas/02. Di vs De.txt").
+Todos tienen las dos. La moneda pregunta cuál está en Savior, no si la
+persona piensa o siente. Y no hay que confundirla con Di/De, que
+pregunta si el Decider Savior mira hacia uno mismo o hacia la tribu (ver
+"02. Di vs De").
 
-2. EL THINKING COMO SAVIOR
---------------------------
-Según el documento oficial, el pensador Savior trabaja con razones y
-lógica: hace que las cosas funcionen, enfrenta los problemas difíciles
-y los resuelve. Con el Feeling como Demon, le cuesta identificar sus
-propios sentimientos y los de los demás. Se pone a trabajar en lo que
-hay que hacer sin notar el clima incómodo de la sala. No es que no
-tenga emociones fuertes: está obligado a terminar el trabajo primero, y
-en su cabeza, cuanto más resuelva, menos malos sentimientos habrá
-después. El ejemplo del documento es alguien que se queda despierto
-hasta tarde resolviendo un gran problema del trabajo, convencido de que
-todos estarán contentos el lunes, y después duerme hasta tarde porque
-quedó emocionalmente agotado otra vez.
+2. LOS DOS LADOS, EN RESUMEN
+----------------------------
+- El Feeling Savior sabe qué es valioso, pero tropieza al hacerlo
+  funcionar. Entra y sale de las emociones negativas sin quedar atrapado
+  (ver "05a. Feeling").
+- El Thinking Savior hace que las cosas funcionen, pero no registra el
+  clima emocional y colapsa después. Si entra en las emociones
+  negativas, queda empapado (ver "05b. Thinking").
 
-"Thinking Te vs Ti" ofrece una imagen evolutiva: el Feeling sería la
-herramienta más antigua y animal (me gusta, no me gusta, me da miedo),
-y el Thinking la que aporta razones para ir contra lo valorado. Es el
-pionero que deja su aldea cómoda porque prevé que el futuro puede ser
-peor y hay buenas razones para cruzar la montaña.
+Una imagen resume el contraste: el pensador se esfuerza en cosas que
+nadie valora; el sentimental sabe qué es valioso, pero no se quedará
+toda la noche trabajando para hacerlo realidad.
 
-3. EL FEELING COMO SAVIOR
--------------------------
-Según el documento oficial, el sentimental Savior se mueve con valores,
-emociones, gustos y deseos, y tropieza al intentar que lo que valora
-funcione. El ejemplo es alguien que ama la idea de una comida compartida
-a las cinco de la tarde, pero no piensa en los horarios de trabajo de
-los demás, en si alcanzan las sillas, en cómo funciona la olla nueva o
-en si compraron a tiempo. El documento lo resume con un contraste: el
-pensador se esfuerza en cosas que nadie valora; el sentimental sabe qué
-es valioso, pero no se quedará toda la noche trabajando para hacerlo
-realidad.
-
-4. EL FEELING COMO DEMON
-------------------------
-El video "Demon Feelings" es el que más desarrolla un lado de la moneda.
-Si el Feeling es Demon, el Thinking es Savior, en cualquier orden y
-variante. ENFJ, ESFJ, INFP e ISFP tienen el Feeling primero, así que
-para ellos siempre es Savior.
+3. LA OLA DEL FEELING COMO DEMON
+--------------------------------
+El lado más desarrollado de esta moneda es el Feeling como Demon. Si el
+Feeling es Demon, el Thinking es Savior, en cualquier orden y variante
+(ENFJ, ESFJ, INFP e ISFP tienen el Feeling primero, así que para ellos
+siempre es Savior).
 
 Quien tiene el Feeling como Demon siente que necesita buenas razones
 para justificar lo que siente. Se vive limitado o atrapado, y atribuye
 esa limitación al mundo exterior, sin ver que viene de su propio Demon.
-En la práctica, sigue lo que "tiene sentido" aunque no le guste. El
-ejemplo del video es alguien que quiere ser piloto: la mejor escuela
-está en otro estado, con gente con la que no se siente a gusto, pero
-va igual porque es la opción mejor fundamentada.
+En la práctica, sigue lo que "tiene sentido" aunque no le guste: por
+ejemplo, quien quiere ser piloto y va a la mejor escuela, aunque esté en
+otra ciudad y con gente con la que no se siente a gusto.
 
 El costo aparece como una ola. En el día a día la persona es lógica,
-calmada y racional, y periódicamente (el video dice "una vez al mes") el
-Feeling reprimido estalla: berrinches dramáticos e infantiles del tipo
+calmada y racional, y periódicamente (del orden de una vez al mes) el
+Feeling reprimido estalla: berrinches dramáticos e infantiles, del tipo
 "lo odio y me da igual que sea lo razonable", que después casi no
 recuerda.
 
@@ -83,90 +59,71 @@ El consejo tiene dos partes:
   simplemente gustarte. Eso no cierra la decisión: a veces hay que
   lograr que las emociones acompañen al mejor camino lógico, y a veces
   conviene elegir la segunda mejor opción lógica, la que es compatible
-  con lo que uno siente. Los dos Deciders tienen que quedar
-  congruentes.
-- Usar la lógica a favor del Demon. A una persona lógica se le puede
-  explicar en su propio lenguaje que lo más racional es no exigirles
+  con lo que uno siente. Los dos Deciders tienen que quedar congruentes.
+- Usar la lógica a favor del Demon. Lo más racional es no exigirles
   lógica a las emociones y darles espacio: llorar en la ducha, caminar,
   gritar si hace falta. Ordenarle al sentimiento que se calle no
   funciona, porque vuelve.
 
-El video "Demon Thinking", que debería tratar el lado opuesto, es un
-stub sin contenido.
+No hay una descripción específica del Thinking como Demon.
 
-5. EL CRITERIO DEL CHARCO
+4. EL CRITERIO DEL CHARCO
 -------------------------
-Según el resumen (v1) de "Thinking vs Feeling", durante mucho tiempo
-toda definición de F/T tenía excepciones: siempre aparecía un
+Toda definición de F/T tiene excepciones: siempre aparece un
 sentimental más inteligente que muchos pensadores, o un pensador muy
-conectado con sus emociones. La definición que finalmente funcionó, y
-que les permitió que una IA tipara esta moneda de forma consistente, es
-esta: un pensador, comparado con su propio estado de pensamiento, no
-puede entrar tan bien en las emociones negativas como un sentimental.
+conectado con sus emociones. La definición que funciona de forma
+consistente es otra: un pensador, comparado con su propio estado de
+pensamiento, no puede entrar tan bien en las emociones negativas como un
+sentimental.
 
-La imagen del video es un charco de emociones negativas. El sentimental
-tiene "botas de lluvia": salta adentro, siente el frío y la
-incomodidad, se queda un rato y sale con los calcetines secos, sin que
-eso le arruine el día. El pensador tiene "chancletas": si entra al
-mismo charco, queda empapado el resto del día y tiende a "trabajar" la
-emoción intelectualmente en lugar de vivirla y soltarla.
+La imagen es un charco de emociones negativas. El sentimental tiene
+"botas de lluvia": salta adentro, siente el frío y la incomodidad, se
+queda un rato y sale con los calcetines secos, sin que eso le arruine el
+día. El pensador tiene "chancletas": si entra al mismo charco, queda
+empapado el resto del día y tiende a "trabajar" la emoción
+intelectualmente en lugar de vivirla y soltarla.
 
-De ahí salen dos advertencias del mismo resumen:
+Dos advertencias:
 - Un sentimental puede quejarse mucho de sus emociones negativas, pero
-  eso es parte de disfrutar expresarlas, no un desequilibrio como el
-  del pensador en ese terreno.
-- Hay que verificar también el modo pensamiento. El pensador se activa
-  y está cómodo ahí; el sentimental, al entrar en la lógica, va
-  perdiendo fuerza ("trailing down"). Y siempre hay que comparar con
-  una muestra amplia de cada grupo.
+  eso es parte de disfrutar expresarlas, no un desequilibrio como el del
+  pensador en ese terreno.
+- Hay que verificar también el modo pensamiento. El pensador se activa y
+  está cómodo ahí; el sentimental, al entrar en la lógica, va perdiendo
+  fuerza. Y siempre hay que comparar con una muestra amplia de cada
+  grupo.
 
-6. TODOS PUEDEN LAS DOS COSAS
+5. TODOS PUEDEN LAS DOS COSAS
 -----------------------------
-"Thinking Te vs Ti" advierte contra la idea de que un tipo Feeling no
-puede razonar bien. INFP, ISFP, ENFJ y ESFJ tienen el Thinking como
-última función, pero Dave conoce a un INFP empresario con mejor Thinking
-que el suyo. La explicación: si una persona valora algo con intensidad y
-además observa bien (tiene los dos Observers en el medio), con los años
-nota que sin razones sólidas no funciona, y las desarrolla para poder
-explicarle a la tribu por qué confiar en su proyecto. La advertencia
-para los INTJ e INTP que se creen los más listos es directa: si tu
-visión de los tipos no admite un Feeling dominante con mejor Thinking
-que tú, lo vas a tipar mal.
+Un tipo Feeling puede razonar muy bien. INFP, ISFP, ENFJ y ESFJ tienen
+el Thinking como última función, y aun así hay, por ejemplo, empresarios
+INFP con mejor Thinking que muchos pensadores. La explicación: si una
+persona valora algo con intensidad y además observa bien (tiene los dos
+Observers en el medio), con los años nota que sin razones sólidas no
+funciona, y las desarrolla para poder explicarle a la tribu por qué
+confiar en su proyecto. Quien no admite que un Feeling dominante pueda
+razonar mejor que él lo va a tipar mal.
 
-7. LOS CUATRO DECIDERS Y LOS VACÍOS
------------------------------------
-"DECIDERS: Fi Fe Ti Te" trae una consecuencia de la estructura. Como
-cada uno tiene un solo Decider Savior, se entusiasma con lo suyo (sus
-gustos, sus razones, o las razones o los valores de la tribu) y deja
-vacíos en los otros tres. Las personas que se admiran, sea cual sea su
-tipo, cubrieron los cuatro: les apasiona lo que hacen (Fi), lograron
-que gustara (Fe), lo conocen por dentro y por fuera (Ti) y funciona para
-gente de todo el mundo (Te). El detalle está en los documentos de cada
-función.
+Como cada uno tiene un solo Decider Savior, se entusiasma con lo suyo
+(sus gustos, sus razones, o las razones o los valores de la tribu) y
+deja vacíos en los otros tres. Las personas que se admiran, sea cual sea
+su tipo, suelen haber cubierto los cuatro: les apasiona lo que hacen
+(Fi), lograron que gustara (Fe), lo conocen por dentro y por fuera (Ti)
+y funciona para gente de todo el mundo (Te).
 
-8. CÓMO DECIDIRLA AL TIPAR
+6. CÓMO DECIDIRLA AL TIPAR
 --------------------------
-- Preguntar por qué. Las razones apuntan a T; los gustos y valores, a
-  F. La respuesta al "por qué" revela qué Decider sostiene la decisión.
-- Mirar el charco. Según el resumen (v1) de "Thinking vs Feeling": ¿la
-  persona entra y sale de las emociones negativas, o queda empapada?
+- Preguntar por qué. Las razones apuntan a T; los gustos y valores, a F.
+- Mirar el charco: ¿la persona entra y sale de las emociones negativas,
+  o queda empapada?
 - Mirar el modo pensamiento: ¿se activa o pierde fuerza?
 - Cuidado con la confusión Te/Fe. Muchas personas con Te Savior creen
   tener Fe, porque las dos buscan la validación de la tribu y las dos
   corren a ayudar al vecino con las bolsas. Te ayuda con la tarea
   práctica y deja las emociones a cargo de cada uno; Fe se ocupa de que
-  el otro se sienta bien y deja lo práctico a cargo de otro ("Te or
-  Fe").
-- Cuidado con Fi/Ti. Según "Typing Services", Fi frente a Ti está entre
-  las monedas que más se corrigen al retipar.
+  el otro se sienta bien y deja lo práctico a cargo de otro.
+- Cuidado con Fi/Ti: está entre las monedas que más se corrigen al
+  retipar.
 
-9. LÍMITES DE LA FUENTE
------------------------
-La moneda tiene material suficiente: "Demon Feelings", "Thinking Te vs
-Ti", "Te or Fe", "DECIDERS" y la definición oficial. Pero el criterio
-del charco, que el canal presenta como la clave para tiparla, viene de
-un resumen en versión 1. "Demon Thinking" y "Feeling: Fe vs Fi" son
-stubs. El "100% de las veces" es una afirmación del presentador.
-
-Ver también: Monedas/05a. Feeling.txt; Monedas/05b. Thinking.txt; Monedas/02. Di vs De.txt; Funciones/Fi.txt; Funciones/Fe.txt;
+Ver también: Monedas/05a. Feeling.txt; Monedas/05b. Thinking.txt;
+Monedas/02. Di vs De.txt; Funciones/Fi.txt; Funciones/Fe.txt;
 Funciones/Ti.txt; Funciones/Te.txt

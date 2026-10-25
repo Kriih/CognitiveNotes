@@ -1,88 +1,82 @@
 SEXUALS — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Sexuals.txt", con apoyo en "Apuntes Sensory M vs
-F.txt" y "Apuntes De M vs F.txt". Las fuentes son el video "Masculine &
-Feminine Functions" y la página 5 de "OPS traducido.pdf".
+La capa de funciones masculinas y femeninas. Las dos monedas que la
+deciden están en "Monedas/10. Sensory M vs F" y "Monedas/11. De M vs F";
+cada modalidad tiene su documento en esta carpeta.
 
 1. QUÉ SON LOS "SEXUALS"
 ------------------------
 "Sexuals" es el nombre que da OPS a una capa propia del sistema: cada
 función de una persona puede ser masculina o femenina. La aclaración más
-importante, que el propio material repite, es que esto no se refiere al
-sexo ni al género de la persona. Hay hombres y mujeres con funciones
-masculinas o femeninas, y el video "Masculine & Feminine Functions" pide
-no "agrupar": se miran partes específicas, función por función, no a la
+importante es que esto no se refiere al sexo ni al género de la persona.
+Hay hombres y mujeres con funciones masculinas o femeninas, y no hay que
+"agrupar": se miran partes específicas, función por función, no a la
 persona entera.
 
-Según "OPS traducido.pdf", la capa incluye dos cosas:
+La capa incluye dos cosas:
 - Las cuatro combinaciones sexuales: FF, FM, MF y MM.
 - Las cuatro modalidades: Tester, Visual, Audio y Kinesthetic, que cada
   persona tiene en un orden que depende de su combinación.
 
 2. POR QUÉ HIZO FALTA ESTA CAPA
 -------------------------------
-"Masculine & Feminine Functions" cuenta que, tipando a la misma persona
-en cuartos separados, Dave y Shannon a veces llegaban a resultados
-opuestos (por ejemplo, ENFP frente a ESTJ). Notaron que dos personas con
-Fe podían ser completamente distintas, y que la diferencia se explicaba
-porque una tenía Fe masculino y la otra, Fe femenino. Al definir esos
-términos pudieron rastrearlo de forma consistente.
+Al tipar a la misma persona por separado, dos tipadores a veces llegaban
+a resultados opuestos (por ejemplo, ENFP frente a ESTJ). Se notó que dos
+personas con Fe podían ser completamente distintas, y que la diferencia
+se explicaba porque una tenía Fe masculino y la otra, Fe femenino. Al
+definir esos términos se pudo rastrearlo de forma consistente.
 
 3. QUÉ ES UNA FUNCIÓN MASCULINA Y UNA FEMENINA
 ----------------------------------------------
-Las dos fuentes coinciden en lo esencial:
-- Función masculina: segura, firme, difícil de mover, que empuja. "OPS
-  traducido.pdf" agrega: inflexible, agresiva, impositiva, persistente.
-- Función femenina: insegura, flexible, movible, que cede con facilidad.
-  El documento agrega: tranquila, no confrontativa, olvidadiza.
+- Función masculina: segura, firme, difícil de mover, que empuja;
+  inflexible, agresiva, impositiva, persistente.
+- Función femenina: insegura, flexible, movible, que cede con facilidad;
+  tranquila, no confrontativa, olvidadiza.
 
-En el video reconocen que no es una definición "políticamente correcta",
-pero dicen basarse en la intuición común de la especie, como cuando un
-dibujante quiere hacer un personaje muy masculino. La pregunta práctica
-para detectarla es qué es movible y qué no: la función masculina es la
-terca, la que siempre cree tener razón.
+No es una definición "políticamente correcta", pero se basa en la
+intuición común de la especie, como cuando un dibujante quiere hacer un
+personaje muy masculino. La pregunta práctica para detectarla es qué es
+movible y qué no: la función masculina es la terca, la que siempre cree
+tener razón.
 
-El video también la relaciona con el Big Five: el rasgo "amabilidad"
-(agreeableness) se parecería a lo que OPS describe como un Decider
+El rasgo "amabilidad" (agreeableness) de los modelos de personalidad
+basados en rasgos se parecería a lo que OPS describe como un Decider
 extravertido femenino.
 
 4. LA ESTRUCTURA: DOS Y DOS, EN PARES
 -------------------------------------
 Cada persona tiene dos funciones masculinas y dos femeninas, y se
 organizan en pares opuestos, con la misma lógica de monedas del resto
-del sistema. Los ejemplos de las fuentes:
+del sistema:
 - Si Te es masculino, Fi es femenino, y al revés.
 - Si la sensación es masculina, la intuición es femenina.
 - Si el pensamiento es femenino, el sentimiento es masculino.
 
-Según "OPS traducido.pdf", las dos funciones que deciden la sexualidad
-de alguien son la función sensorial y el Decider extravertido (De: Fe o
-Te). Cada una es una moneda propia, con su documento:
-- "Monedas/10. Sensory M vs F.txt"
-- "Monedas/11. De M vs F.txt"
+Las dos funciones que deciden la sexualidad de alguien son la función
+sensorial y el Decider extravertido (De: Fe o Te). Cada una es una
+moneda propia:
+- "Monedas/10. Sensory M vs F"
+- "Monedas/11. De M vs F"
 
 5. LAS CUATRO COMBINACIONES
 ---------------------------
 Cruzando esas dos monedas salen cuatro combinaciones. Cada una tiene un
-orden de modalidades propio, según "OPS traducido.pdf":
+orden de modalidades propio:
 
-  Combinación                          Modalidades (de 1ª a 4ª)
+  Combinación                                Modalidades (de 1ª a 4ª)
   FF: sensorial F + De F (Double Feminine)   Tester, Visual, Audio, Kinesthetic
   FM: sensorial F + De M ("Visual")          Visual, Tester, Kinesthetic, Audio
   MF: sensorial M + De F ("Audio")           Audio, Kinesthetic, Tester, Visual
   MM: sensorial M + De M (Double Masculine)  Kinesthetic, Audio, Visual, Tester
 
 Las dos primeras modalidades son dominantes y las dos últimas,
-inferiores. El documento asocia además cada combinación a un tipo de
-memoria. FF y FM, con intuición masculina, recuerdan los patrones y
-olvidan la línea de tiempo de los eventos. MF y MM, con sensorial
-masculina, recuerdan la línea de tiempo y olvidan los patrones.
-
-Las descripciones de cada grupo están en los documentos de modalidad.
+inferiores. Cada combinación se asocia además a un tipo de memoria. FF y
+FM, con intuición masculina, recuerdan los patrones y olvidan la línea de
+tiempo de los eventos. MF y MM, con sensorial masculina, recuerdan la
+línea de tiempo y olvidan los patrones.
 
 6. LAS CUATRO MODALIDADES
 -------------------------
-Las definiciones de "OPS traducido.pdf", en resumen:
 - Tester: conciencia situacional, sensibilidad a vibraciones y olores,
   gusto por moverse.
 - Visual: aprende viendo, convierte historias en imágenes, sensible a la
@@ -95,40 +89,30 @@ Cada una tiene su documento en esta carpeta.
 
 7. QUÉ EXPLICARÍA ESTA CAPA
 ---------------------------
-Según el video, lo masculino y femenino de las funciones influye en la
-identidad sexual y de género, en la apariencia, en la atracción, en con
-quién se forma pareja y en cómo uno se relaciona con los demás, y dicen
-estar investigándolo. Agregan que, si las dos funciones Savior de alguien
-son masculinas, la persona tiende a resultar más masculina en conjunto,
-sobre todo si una de ellas es la función sensorial.
+En OPS se sostiene que lo masculino y femenino de las funciones influye
+en la identidad sexual y de género, en la apariencia, en la atracción, en
+con quién se forma pareja y en cómo uno se relaciona con los demás, y se
+presenta como un tema en investigación. Si las dos funciones Savior de
+alguien son masculinas, la persona tiende a resultar más masculina en
+conjunto, sobre todo si una de ellas es la función sensorial.
 
-Dave también relaciona esta capa con los Social Types: dice ver ambas
-más como una rueda que como un espectro lineal (ver "Socials/
-Socials.txt").
+Esta capa se piensa más como una rueda que como un espectro lineal, igual
+que los Social Types (ver "Socials/Socials").
 
 Con las variantes sexuales, el sistema pasa de 128 a 512 tipos: 128
 tipos multiplicados por cuatro versiones sexuales (ver "Tipos/Estructura
-del tipo.txt").
+del tipo").
 
 8. CÓMO SE DETECTA
 ------------------
-La recomendación del video es empezar por los extremos de la campana:
-personajes de películas o de los medios muy masculinos o muy femeninos,
-donde el rasgo se ve más puro. En la mayoría de la gente es más difícil
-distinguir, por ejemplo, un Ni masculino de un Si masculino. La pregunta
-de fondo es siempre qué cede y qué no cede en la persona.
+Conviene empezar por los extremos de la campana: personajes de películas
+o figuras públicas muy masculinos o muy femeninos, donde el rasgo se ve
+más puro. En la mayoría de la gente es más difícil distinguir, por
+ejemplo, un Ni masculino de un Si masculino. La pregunta de fondo es
+siempre qué cede y qué no cede en la persona.
 
-Según "Typing Services", las monedas sexuales están entre las que más se
-corrigen cuando un cliente vuelve a tiparse.
-
-9. LÍMITES DE LA FUENTE
------------------------
-La capa se apoya en un solo video, que es una conversación breve e
-informal entre Dave y Shannon, y en una página del documento oficial,
-que es la única fuente con el detalle de las combinaciones y las
-modalidades. Las afirmaciones sobre identidad de género, atracción u
-orientación sexual son dichos de OPS, presentados por el propio canal
-como investigación en curso, sin un estudio publicado.
+Las monedas sexuales están entre las que más se corrigen cuando alguien
+vuelve a tiparse.
 
 Ver también: Monedas/10. Sensory M vs F.txt; Monedas/11. De M vs F.txt;
 Sexuals/Tester.txt; Sexuals/Visual.txt; Sexuals/Audio.txt;

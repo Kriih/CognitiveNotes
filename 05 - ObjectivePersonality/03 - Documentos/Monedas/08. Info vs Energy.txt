@@ -1,79 +1,55 @@
-INFO vs ENERGY — OBJECTIVE PERSONALITY
+08. INFO vs ENERGY — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Info vs Energy.txt", con apoyo en "Apuntes
-Animals.txt". Es la moneda con menos material: un solo video ("Info
-Dominant vs Energy Dominant") y una línea de "OPS traducido.pdf".
+Moneda 08. El detalle de cada lado está en "08a. Info" y "08b. Energy".
 
 1. QUÉ DECIDE ESTA MONEDA
 -------------------------
-Es la octava moneda de la "Elimination Tool". No pregunta por un animal,
+Es la octava moneda que se decide al tipar. No pregunta por un animal,
 sino por qué par de animales queda en el medio del orden de la persona:
 - Info Dominant: Consume y Blast en el medio.
 - Energy Dominant: Sleep y Play en el medio.
 
 La lógica es la misma que en todo el sistema: lo que está en el medio
-queda relativamente equilibrado (aproximadamente 60/40) y lo que está en
-los polos, muy desequilibrado (aproximadamente 90/10). Por eso el Info
-Dominant maneja con fluidez la información, y su vaivén está en la
-energía. En el Energy Dominant es al revés.
+queda relativamente equilibrado (del orden de 60/40) y lo que está en
+los polos, muy desequilibrado (del orden de 90/10). Por eso el Info
+Dominant maneja con fluidez la información y tiene su vaivén en la
+energía, y el Energy Dominant al revés.
 
-La definición oficial de "OPS traducido.pdf":
+En una línea:
 - Info: equilibrio entre aprender y compartir información; trabaja y
   descansa en vaivenes.
 - Energy: equilibrio entre trabajar y descansar; aprende y habla en
   vaivenes.
 
-2. INFO DOMINANT: EL PODCAST DE HORAS
--------------------------------------
-Con Consume y Blast equilibrados, el Info Dominant toma información nueva
-("qué interesante") y la devuelve sin esfuerzo. Son conversadores muy
-agradables. El ejemplo del video son esos podcasts de horas en los que
-dos personas charlan con calma, sin inquietarse, sin necesidad de parar,
-de dormir una siesta o de irse a hacer algo: un ida y vuelta parejo que
-puede durar indefinidamente.
+2. LOS DOS LADOS, EN RESUMEN
+----------------------------
+- El Info Dominant toma información nueva y la devuelve sin esfuerzo: es
+  el que puede sostener una conversación de horas, con un ida y vuelta
+  parejo (ver "08a. Info").
+- El Energy Dominant necesita romper el estado en una conversación
+  larga: hacer una broma, ir a descansar o ir a hacer algo, porque el
+  intercambio sostenido le activa el animal de información que tiene en
+  un polo (ver "08b. Energy").
 
-Dave aclara que hay que mirarlo a escala de miles de personas: un Energy
-Dominant también puede ser muy agradable en una conversación.
-
-3. ENERGY DOMINANT: CORTAR EL ESTADO
-------------------------------------
-Con Sleep y Play equilibrados, el Energy Dominant tiene a Consume o a
-Blast en un polo. En una conversación larga necesita romper el estado:
-hacer una broma, ir a descansar o ir a hacer algo. No es que no pueda
-sostener un intercambio de información, sino que hacerlo le activa el
-animal que tiene en el polo, y oscila. Conversar con un Energy Dominant
-así tiene un vaivén extraño: no hay un ida y vuelta parejo.
-
-Los ejemplos de OPS son Shaquille O'Neal y Elon Musk. Según Dave, Musk
-sabe más que muchos Info Dominant, pero el intercambio sostenido le
-activa su cuarto animal, Blast.
-
-El video da un ejemplo cotidiano, aclarando que es anecdótico y que no
-hay que tiparlo literalmente: antes de una tarea que agota, como ir al
-supermercado, quien tiene Sleep Savior en el medio prefiere descansar
-primero y quien tiene Play Savior hace la tarea y descansa después. Lo
-que importa es que descanso y tarea van pegados (ver "Monedas/06. Sleep vs Play.txt").
-
-4. EL MEDIO ES LO "NORMAL", Y NO SE VE
+3. EL MEDIO ES LO "NORMAL", Y NO SE VE
 --------------------------------------
-El mismo video saca de esta moneda una idea general del sistema: lo que
-alguien tiene en el medio funciona como su estándar objetivo, lo que
-mil personas como él consideran "normal". Pero la gente no lo nota. Mira
-sus polos: presume de lo que hace en su cuarto animal sin ver lo
-abusiva que es con el primero, y no registra lo equilibrada que está en
-el medio. Dave dice que es lo más gracioso de tipar clientes: son muy
-buenos en sus medios y no tienen idea, porque están girando sobre sus
-polos.
+Esta moneda deja ver una idea general del sistema: lo que alguien tiene
+en el medio funciona como su estándar objetivo, lo que mil personas
+como él consideran "normal". Pero la gente no lo nota. Mira sus polos:
+presume de lo que hace en su cuarto animal sin ver lo abusiva que es con
+el primero, y no registra lo equilibrada que está en el medio. Al tipar,
+es frecuente encontrar personas muy buenas en su medio que no tienen
+idea de serlo, porque están girando sobre sus polos.
 
-5. CÓMO DECIDIRLA AL TIPAR
+4. CÓMO DECIDIRLA AL TIPAR
 --------------------------
-La recomendación central del video es no empezar por acá. Es difícil de
-ver y de probar. Primero hay que resolver las tres monedas con mejor
-"matemática", Observer/Decider, Di/De e introvertido/extravertido, que
-recortan la mayor parte del tipo. Info/Energy se usa al final, como
-verificación y para intentar refutar la hipótesis.
+No conviene empezar por esta moneda: es difícil de ver y de probar.
+Primero hay que resolver las tres monedas con mejor "matemática",
+Observer/Decider, Di/De e introvertido/extravertido, que recortan la
+mayor parte del tipo. Info/Energy se usa al final, como verificación y
+para intentar refutar la hipótesis.
 
-El procedimiento que describe Dave:
+El procedimiento:
   1. Decidir I/E, que es más fácil de ver y de probar.
   2. Llegar al último animal por eliminación. Por ejemplo: es
      extravertido y no es Sleep Last, entonces es Consume Last.
@@ -84,18 +60,10 @@ El procedimiento que describe Dave:
 
 La razón de tanto cuidado es que cada moneda es 50/50: uno se equivoca
 la mitad de las veces y se siente igual de convencido con la opción
-equivocada. Por eso Dave intenta probar un lado y después el otro.
-Prefiere el esfuerzo al principio antes que la vergüenza de que un
-cliente vuelva un año después y descubrir que se equivocó en una
-moneda.
+equivocada. Por eso conviene intentar probar un lado y después el otro.
+Es preferible el esfuerzo al principio a descubrir, mucho después, que
+una moneda estaba mal.
 
-6. LÍMITES DE LA FUENTE
------------------------
-Es la moneda más pobre en material. Viene de un solo video, que el
-propio Dave llama "avanzado" y desarrolla más en su ebook y su
-membresía, que este proyecto no consultó. La definición oficial es una
-sola línea. Los ejemplos de famosos son tipificaciones del canal. Este
-documento no agrega nada más allá de lo que esas fuentes dicen.
-
-Ver también: Monedas/08a. Info.txt; Monedas/08b. Energy.txt; Animals/Animals.txt; Monedas/06. Sleep vs Play.txt;
-Monedas/07. Consume vs Blast.txt; Monedas/09. I vs E.txt
+Ver también: Monedas/08a. Info.txt; Monedas/08b. Energy.txt;
+Animals/Animals.txt; Monedas/06. Sleep vs Play.txt; Monedas/07. Consume
+vs Blast.txt; Monedas/09. I vs E.txt

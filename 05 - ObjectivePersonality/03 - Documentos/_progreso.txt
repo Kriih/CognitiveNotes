@@ -58,9 +58,17 @@ Tanda 1 — 2026-10-11 (6 documentos): Metodologia/Saviors y Demons,
   01a. Observer, 01b. Decider. Verificado: sin menciones a videos,
   documentos, resúmenes ni personas con nombre.
 
-Avance: 6/56 documentos.
-Siguiente: Tanda 2: Monedas/02. Di vs De, 02a, 02b, 03. Oi vs Oe, 03a,
-  03b.
+Resto — 2026-10-25 (50 documentos, en una sola pasada a pedido del
+  usuario, en lugar de las tandas 2 a 10): Monedas/02 a 11 con sus
+  lados; Funciones/Fi, Ti, Fe, Te, Ni, Si, Ne, Se; Sexuals/Sexuals,
+  Tester, Visual, Audio, Kinesthetic; Socials/Socials; Metodologia/Tidal
+  waves, Como tipar, Errores al tipar, Que es OPS; Crecimiento/El viaje
+  del heroe, Herramientas para crecer.
+
+ESTADO VERSIÓN 3: COMPLETO. 56/56 documentos. Verificado en toda la
+carpeta: sin menciones a videos como fuente, documentos, resúmenes,
+apuntes ni personas con nombre, y todos los "Ver también" apuntan a
+documentos que existen.
 
 Seguimiento interno (no va en los documentos): el contenido que viene
 de resúmenes no verificados afecta sobre todo a Funciones/Si, Monedas/04

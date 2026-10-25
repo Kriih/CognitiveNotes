@@ -1,94 +1,59 @@
-SLEEP vs PLAY — OBJECTIVE PERSONALITY
+06. SLEEP vs PLAY — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Sleep vs Play.txt", con apoyo en "Apuntes
-Animals.txt" y "Apuntes Info vs Energy.txt". El sistema de animales en
-general está en "Animals/Animals.txt".
+Moneda 06, la moneda de la energía dentro de los animales. El detalle de
+cada lado está en "06a. Sleep" y "06b. Play"; el sistema de animales en
+general, en "Animals/Animals".
 
 1. QUÉ DECIDE ESTA MONEDA
 -------------------------
-Es la sexta moneda de la "Elimination Tool" y la moneda de la energía
-dentro de los animales. Pregunta qué hace la persona primero:
-- Sleep: conservar energía, procesar e introspectar antes de gastarla.
-- Play: gastar energía, lanzarse con otros, y procesar un poco al final.
+Es la sexta moneda que se decide al tipar. Pregunta qué hace la persona
+primero con su energía:
+- Sleep: conservarla, procesar e introspectar antes de gastarla.
+- Play: gastarla, lanzarse con otros, y procesar un poco al final.
 
 Cada lado es un animal, es decir, un par de funciones que trabajan
-juntas ("ANIMALS: Sleep vs Play"):
+juntas:
 - Sleep = las dos Savior introvertidas (Di + Oi).
 - Play = las dos Savior extravertidas (De + Oe).
 
 Como la mente solo exige un Observer Savior y un Decider Savior, sin
 importar su orientación, tener las dos Savior introvertidas o las dos
 extravertidas es lo que les pasa a los "jumpers", aproximadamente la
-mitad de la población. El video pide aceptar esa combinación como la
-forma de ser real de esas personas, no como un desvío.
+mitad de la población. Esa combinación es su forma de ser real, no un
+desvío.
 
-La definición oficial de "OPS traducido.pdf" la describe por cómo habla
-cada uno:
-- Sleep cuenta la misma historia sobre sí mismo, ya procesada y
-  resuelta, y no se lanza.
-- Play cuenta historias aleatorias sobre otros, sin resolver, y no
-  frena.
+En una línea, por cómo habla cada uno: Sleep cuenta la misma historia
+sobre sí mismo, ya procesada y resuelta, y no se lanza; Play cuenta
+historias aleatorias sobre otros, sin resolver, y no frena.
 
-2. SLEEP: PISAR LOS FRENOS
---------------------------
-Según el documento oficial, quien tiene Sleep Savior "pisa los frenos":
-preserva, introspecta y procesa desde el principio. Sleep es la energía
-de los momentos tranquilos del día, sin distracciones, repasando lo que
-uno ya sabe: por qué sigue pasando esto, cómo evito tropezar siempre con
-lo mismo, quién quiero ser, cómo lo voy a lograr. Cuando habla, lo hace
-desde un estado más resuelto, procesado y enfocado, con menos rebotes
-que alguien Play.
+2. LOS DOS LADOS, EN RESUMEN
+----------------------------
+- Sleep "pisa los frenos": preserva, introspecta y procesa desde el
+  principio. Habla desde un estado resuelto. Le cuesta lanzarse a lo
+  nuevo con la tribu (ver "06a. Sleep").
+- Play aprende interactuando: se lanza, prueba y habla. Aprende rápido y
+  olvida rápido (ver "06b. Play").
 
-Su desafío es que tiende a no lanzarse a lo nuevo con la tribu. Ahorra
-energía, pero pierde oportunidades de crecer y de vivir experiencias.
+Los extremos ayudan a verlo: un empresario tecnológico que concentra
+toda su energía en pocos proyectos y no prueba mil cosas, frente a un
+orador motivacional famoso por sus seminarios maratónicos, en los que se
+gasta muchísima energía y recién después se ve qué hacer. La mayoría de
+la gente queda en algún punto intermedio de una campana de Gauss, y todos
+tienen los dos: la pregunta es cuál va primero.
 
-"ANIMALS: Sleep vs Play" da como ejemplos de Sleep dominante, según
-Dave, a Elon Musk, cuya vida gira en torno a conservar energía,
-introspectar y concentrarla en sus proyectos sin probar mil cosas, y a
-Steve Jobs, por su obsesión con reducir y acotar.
+Un ejemplo cotidiano: antes de una tarea que agota, como ir al
+supermercado, quien tiene Sleep Savior en el medio prefiere descansar
+primero, y quien tiene Play Savior hace la tarea y descansa después. Lo
+importante es que descanso y tarea van pegados.
 
-3. PLAY: APRENDER EN MOVIMIENTO
--------------------------------
-Según el documento oficial, quien tiene Play Savior aprende
-interactuando con otros: se lanza, prueba y habla de lo que hace. Su
-energía es la del "¡yo te ayudo con eso, hagámoslo ahora juntos!". Habla
-en un estado menos procesado: va redescubriendo su propia información
-mientras habla y busca la reacción del otro.
-
-Aprende rápido, pero también olvida rápido. Como no hace la "descarga"
-de Sleep, buena parte de su día consiste en volver a aprender lo mismo
-como si fuera nuevo. El documento lo plantea como un contraste de
-inversión: Sleep gasta energía al principio para ahorrar después, y Play
-gasta primero y procesa al final.
-
-El ejemplo de Play dominante en "ANIMALS: Sleep vs Play" es Tony Robbins,
-con seminarios maratónicos en los que se gasta muchísima energía y
-recién después se ve qué hacer.
-
-4. LA MAYORÍA ESTÁ EN EL MEDIO
-------------------------------
-Los dos ejemplos anteriores son extremos. El mismo video aclara que la
-mayoría de la gente queda en algún punto de una campana de Gauss, y que
-todos tienen los cuatro animales: la pregunta es cuál va primero y a
-cuál se le quitan recursos para darle prioridad al otro.
-
-"Info Dominant vs Energy Dominant" da un ejemplo cotidiano, que Dave
-presenta como anécdota y no como criterio. Antes de una tarea que agota,
-como ir al supermercado, quien tiene Sleep Savior en el medio prefiere
-descansar primero, y quien tiene Play Savior hace la tarea y descansa
-después. Lo importante es que descanso y tarea van pegados, uno al lado
-del otro. Dave, con Sleep por encima de Play, dice que prefiere
-reponerse antes porque sabe que algo lo va a drenar.
-
-5. CUANDO PLAY ES EL ÚLTIMO ANIMAL
+3. CUANDO PLAY ES EL ÚLTIMO ANIMAL
 ----------------------------------
-El video "Play Last" describe a alguien con Sleep y Consume entre sus
-tres primeros animales y Sleep doblemente activado. Es muy consciente
-de su mundo interior: sabe qué quiere, qué le gusta y cuál es su plan, y
-piensa en eso todo el tiempo. Por eso, a primera vista, "parece normal".
+El Play Last tiene Sleep y Consume entre sus tres primeros animales y
+Sleep doblemente activado. Es muy consciente de su mundo interior: sabe
+qué quiere, qué le gusta y cuál es su plan, y piensa en eso todo el
+tiempo. Por eso, a primera vista, "parece normal".
 
-Para entender cómo lo vive, Dave describe dos experiencias que todos
-conocen:
+Dos experiencias que todos conocen ayudan a entender cómo lo vive:
 - Play negativo: estás muy concentrado en algo que te importa y alguien
   te interrumpe (el teléfono, la puerta, un vendedor). Además de sacarte
   de algo valioso, te arrastra a algo sin valor que te atrasa.
@@ -98,72 +63,59 @@ El Play Last vive casi siempre en el primer estado: lo bueno está en su
 cabeza, y la energía de juego que le llega de la tribu suele ser un
 saldo negativo.
 
-Desde afuera no se lo detecta enseguida. Hay que esperar cerca de un mes
-a que "caiga la pelota". El ejemplo es alguien que acepta buscarte en el
-aeropuerto y después no aparece ("me perdí en mi cabeza", "no tuve
-ganas"). Parece estar y de golpe desaparece, como Clark Kent. Es
-introvertido (ver "Monedas/09. I vs E.txt").
+Desde afuera no se lo detecta enseguida: hay que esperar, del orden de
+un mes, a que "caiga la pelota". Acepta buscarte en el aeropuerto y
+después no aparece ("me perdí en mi cabeza", "no tuve ganas"). Parece
+estar y de golpe desaparece. Es introvertido (ver "09. I vs E").
 
-6. CUANDO SLEEP ES EL ÚLTIMO ANIMAL
+4. CUANDO SLEEP ES EL ÚLTIMO ANIMAL
 -----------------------------------
-El video "Sleep Last" describe el vacío opuesto. Aunque la persona tenga
-una función introvertida como Savior, sus funciones de Sleep no se
-comunican bien entre sí: hay una desconexión con su información
-conocida, su camino, su identidad y lo que quiere.
+El Sleep Last tiene el vacío opuesto. Aunque tenga una función
+introvertida como Savior, sus funciones de Sleep no se comunican bien
+entre sí: hay una desconexión con su información conocida, su camino,
+su identidad y lo que quiere.
 
 La señal típica es que pregunta lo mismo una y otra vez, aunque ya se le
 haya respondido, porque lo que recibe de afuera no se "descarga" en su
-mundo interno. Dave usa la analogía del dedo meñique del pie: no notas
-cuánto lo usas hasta que te lo golpeas. Del mismo modo, uno no nota
-cuánto usa sus funciones de Sleep hasta que conoce a alguien que las
-tiene últimas. Con Play doblemente activado, su forma principal de
-aprender es preguntarle a la tribu, incluso sobre cosas que solo él
-puede responder (una cita, un viaje, un auto): intenta hablar con su
-mundo interior a través de los demás.
+mundo interno. Es como el dedo meñique del pie: uno no nota cuánto lo
+usa hasta que se lo golpea, y no nota cuánto usa sus funciones de Sleep
+hasta que conoce a alguien que las tiene últimas. Con Play doblemente
+activado, su forma principal de aprender es preguntarle a la tribu,
+incluso sobre cosas que solo él puede responder (una cita, un viaje, un
+auto): intenta hablar con su mundo interior a través de los demás.
 
-Sus crisis son intensas, aproximadamente cada uno o dos meses: duerme
-muy poco y de golpe pasa días durmiendo. En los datos de OPS, quienes
-"solo necesitan cuatro o cinco horas de sueño" son casi exclusivamente
-Sleep Last, aunque Dave advierte que eso se mira en datos amplios, no en
-uno mismo. El Sleep Last es extravertido.
+Sus crisis son intensas, cada uno o dos meses: duerme muy poco y de
+golpe pasa días durmiendo. Se ha observado que quienes "solo necesitan
+cuatro o cinco horas de sueño" son casi siempre Sleep Last, aunque eso
+se mira en muestras amplias, no en uno mismo. El Sleep Last es
+extravertido.
 
-Lo que recomienda el video:
-- Encerrarse a introspectar no funciona, ni para el Sleep Last ni para
-  Dave como Consume Last.
+Lo que le sirve:
+- Encerrarse a introspectar no funciona.
 - Está bien hablarlo con otros. Se los cansa, pero si hay avance real,
   el entorno lo nota y acompaña otra ronda.
 - Si solo puede reflexionar o escribir dos o cinco minutos, alcanza:
   pausas cortas de Sleep cuando se pueda, y volver a preguntar, pero con
   el objetivo consciente de fijar las respuestas.
 
-7. CÓMO DECIDIRLA AL TIPAR
+5. CÓMO DECIDIRLA AL TIPAR
 --------------------------
-- La pregunta de base ("ANIMALS: Sleep vs Play"): ¿la persona conserva
-  muchísima energía en su vida, a menudo sin darse cuenta, antes de
-  gastarla, o al revés?
+- La pregunta de base: ¿la persona conserva muchísima energía en su
+  vida, a menudo sin darse cuenta, antes de gastarla, o al revés?
 - Escuchar cómo habla: historia propia ya resuelta (Sleep) o historias
   sobre otros, sin cerrar (Play).
 - Si los dos están en el medio, mirar cómo responde a la energía de
-  juego. "How to tell which Middle Animal is a Savior" propone ver si,
-  cuando le ofrecen algo divertido, lo devuelve con un golpe extra. En
-  el archivo de OPS lo ven en ISTP Consume-Play como Theo Von y Mike
-  Rowe: si les tiras un chiste, lo devuelven dos veces.
+  juego: cuando le ofrecen algo divertido, ¿lo devuelve con un golpe
+  extra? Los ISTP con Consume y Play, por ejemplo, devuelven un chiste
+  dos veces.
 - Verificar con otras monedas. Si Sleep y Play están en el medio, la
-  persona es Energy Dominant (ver "Monedas/08. Info vs Energy.txt"). Si uno
-  de ellos es el último animal, eso define I/E: Sleep Last es
-  extravertido y Play Last, introvertido.
-- Tener en cuenta los Social Types. Según "Social Types Intro", un EP
-  con Play Savior que además es Social Type 2 duplica la dispersión. Dave
-  aclara que vio Sleep Last con Play que son Social Type 3 y se
-  enfocan, así que no todo se explica por los animales.
+  persona es Energy Dominant (ver "08. Info vs Energy"). Si uno de ellos
+  es el último animal, eso define I/E: Sleep Last es extravertido y Play
+  Last, introvertido.
+- Tener en cuenta los Social Types. Un EP con Play Savior que además es
+  Social Type 2 duplica la dispersión, aunque no todo se explica por los
+  animales: hay Sleep Last con Play que son Social Type 3 y se enfocan.
 
-8. LÍMITES DE LA FUENTE
------------------------
-La moneda tiene un video introductorio, los videos "Sleep Last" y "Play
-Last", menciones en otros dos y la descripción de "OPS traducido.pdf".
-Los ejemplos de famosos son tipificaciones del canal. El dato de las
-horas de sueño es una observación de Dave sobre sus propios registros,
-sin datos publicados.
-
-Ver también: Monedas/06a. Sleep.txt; Monedas/06b. Play.txt; Animals/Animals.txt; Monedas/07. Consume vs Blast.txt;
-Monedas/08. Info vs Energy.txt; Monedas/09. I vs E.txt
+Ver también: Monedas/06a. Sleep.txt; Monedas/06b. Play.txt;
+Animals/Animals.txt; Monedas/07. Consume vs Blast.txt; Monedas/08. Info
+vs Energy.txt; Monedas/09. I vs E.txt

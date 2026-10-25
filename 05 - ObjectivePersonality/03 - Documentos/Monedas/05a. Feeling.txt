@@ -1,8 +1,7 @@
 05a. FEELING (F) — OBJECTIVE PERSONALITY
 ==============================================================
-Lado "F" de la moneda 05 (F vs T). La comparación entre los dos lados y
-el método para decidirla están en "Monedas/05. F vs T.txt".
-Apuntes base: "Apuntes F vs T.txt".
+Lado "F" de la moneda 05. La comparación entre los dos lados y el método
+para decidirla están en "05. F vs T".
 
 1. QUÉ ES
 ---------
@@ -10,55 +9,50 @@ Ser F, en OPS, es tener el sentimiento (Fi o Fe) como el Decider en
 estado Savior. Todos piensan y sienten: la moneda pregunta cuál de los
 dos está en Savior.
 
-La definición oficial de "OPS traducido.pdf" en una línea: valores,
-gustos y odios, razones débiles, no logra hacer que funcione.
-
-"Thinking Te vs Ti" lo resume así: Feeling son valores. "Me gusta porque
-me la regaló mi abuela."
+En una línea: valores, gustos y odios, razones débiles, no logra hacer
+que funcione. O más simple: Feeling son valores. "Me gusta porque me la
+regaló mi abuela."
 
 ENFJ, ESFJ, INFP e ISFP tienen el Feeling como 1ª función, así que para
-ellos es necesariamente Savior ("Demon Feelings").
+ellos es necesariamente Savior.
 
 2. CÓMO ES
 ----------
-Según el documento oficial, el F Savior se mueve con valores,
-sentimientos, emociones, expresiones, gustos, disgustos y deseos, y
-tropieza al intentar que lo que valora funcione en la práctica. Como su
-Thinking es Demon, le cuesta implementar lo que valora.
+El F Savior se mueve con valores, sentimientos, emociones, expresiones,
+gustos, disgustos y deseos, y tropieza al intentar que lo que valora
+funcione en la práctica. Como su Thinking es Demon, le cuesta
+implementar lo que valora.
 
-El ejemplo del documento: ama la idea de que todos disfruten una buena
-comida juntos a las cinco de la tarde, pero no logra que ocurra. No
-tiene en cuenta los horarios de trabajo de los demás, si hay sillas
-suficientes, cómo funciona la olla nueva o si compraron a tiempo. Uno
-puede desear y valorar algo todo el día, pero ¿puede poner el trabajo
-duro para hacerlo realidad? El contraste del documento: el Thinker puede,
-pero trabaja en cosas que nadie valora; el Feeler sabe qué es valioso,
-pero no se quedará toda la noche para lograrlo.
+Un ejemplo: ama la idea de que todos disfruten una buena comida juntos a
+las cinco de la tarde, pero no logra que ocurra. No tiene en cuenta los
+horarios de trabajo de los demás, si hay sillas suficientes, cómo
+funciona la olla nueva o si se compró todo a tiempo. Uno puede desear y
+valorar algo todo el día, pero ¿puede poner el trabajo duro para hacerlo
+realidad? El Thinker puede, pero trabaja en cosas que nadie valora; el
+Feeler sabe qué es valioso, pero no se quedará toda la noche para
+lograrlo.
 
-"Thinking Te vs Ti" lo describe como la herramienta más antigua y
-animal: me gusta, no me gusta, me da miedo.
+El Feeling es la herramienta más antigua y animal: me gusta, no me
+gusta, me da miedo.
 
 3. LAS EMOCIONES NEGATIVAS
 --------------------------
-Según el resumen (v1) de "Thinking vs Feeling", lo que distingue al F es
-su relación con las emociones negativas. En la metáfora del charco, el
-sentimental tiene "botas de lluvia": puede saltar adentro, sentir el
-frío y la incomodidad, quedarse un rato y salir con los calcetines secos,
-sin que le arruine el día.
+Lo que mejor distingue al F es su relación con las emociones negativas.
+En la imagen del charco, el sentimental tiene "botas de lluvia": puede
+saltar adentro, sentir el frío y la incomodidad, quedarse un rato y
+salir con los calcetines secos, sin que le arruine el día.
 
-El mismo resumen advierte que un sentimental puede quejarse mucho de sus
-emociones negativas, pero que eso es parte de disfrutar expresarlas, no
-un desequilibrio. Y que, al entrar en modo pensamiento, el F va
-perdiendo fuerza hacia las razones ("trailing down").
+Un sentimental puede quejarse mucho de sus emociones negativas, pero eso
+es parte de disfrutar expresarlas, no un desequilibrio. Y al entrar en
+modo pensamiento, el F va perdiendo fuerza hacia las razones.
 
 4. PUEDE TENER BUEN THINKING
 ----------------------------
-Tener Feeling Savior no impide razonar bien. "Thinking Te vs Ti" cuenta
-el caso de un INFP empresario con mejor Thinking que el de Dave. Si una
-persona valora algo con intensidad y además observa bien (tiene los dos
-Observers en el medio), con los años nota que sin razones sólidas no
-funciona, y las desarrolla para explicarle a la tribu por qué confiar.
-La advertencia a los INTJ e INTP es que, si no aceptan esto, lo van a
+Tener Feeling Savior no impide razonar bien. Hay empresarios INFP con
+mejor Thinking que muchos pensadores. Si una persona valora algo con
+intensidad y además observa bien (tiene los dos Observers en el medio),
+con los años nota que sin razones sólidas no funciona, y las desarrolla
+para explicarle a la tribu por qué confiar. Quien no acepta esto lo va a
 tipar mal.
 
 5. CÓMO RECONOCERLO
@@ -67,13 +61,8 @@ tipar mal.
   importa, no con razones.
 - Tropieza en la ejecución de lo que valora.
 - Entra y sale de las emociones negativas sin quedar empapado.
-- Para distinguir Fe de Te dentro de los De, ver "Monedas/05. F vs T.txt"
-  y "Funciones/Fe.txt".
-
-6. LÍMITES
-----------
-La definición oficial es clara. El criterio del charco viene de un
-resumen en versión 1. "Feeling: Fe vs Fi" es un stub.
+- Para distinguir Fe de Te dentro de los De, ver "05. F vs T" y
+  "Funciones/Fe".
 
 Ver también: Monedas/05. F vs T.txt; Monedas/05b. Thinking.txt;
 Funciones/Fi.txt; Funciones/Fe.txt

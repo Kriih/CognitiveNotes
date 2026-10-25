@@ -1,8 +1,7 @@
 03b. Oe (OBSERVER EXTRAVERTIDO) — OBJECTIVE PERSONALITY
 ==============================================================
-Lado "Oe" de la moneda 03 (Oi vs Oe). La comparación entre los dos lados
-y el método para decidirla están en "Monedas/03. Oi vs Oe.txt".
-Apuntes base: "Apuntes Oi vs Oe.txt".
+Lado "Oe" de la moneda 03. La comparación entre los dos lados y el
+método para decidirla están en "03. Oi vs Oe".
 
 1. QUÉ ES
 ---------
@@ -10,25 +9,25 @@ Oe es tener un Observer extravertido (Ne o Se) como Savior: la
 necesidad de juntar, de recolectar lo nuevo. Es una de las "necesidades
 humanas" de OPS.
 
-La definición oficial de "OPS traducido.pdf" lo resume en una línea:
-cambia de canal, dice "ya veremos", quiere control, pero no lo ejerce.
+En una línea: cambia de canal, dice "ya veremos", quiere control, pero
+no lo ejerce.
 
 El Oe puede ser Ne (junta posibilidades y conexiones) o Se (junta hechos
 concretos). Los dos comparten este patrón; la diferencia está en la
-letra N/S (ver "Monedas/04. N vs S.txt" y los documentos de función).
+letra N/S (ver "04. N vs S" y los documentos de función).
 
 2. CÓMO ES
 ----------
-Según el documento oficial, el Oe se entusiasma con las opciones nuevas,
-se distrae con facilidad, divaga, cambia de canal y explora. Sin saberlo,
-obliga al mundo exterior a controlarlo.
+El Oe se entusiasma con las opciones nuevas, se distrae con facilidad,
+divaga, cambia de canal y explora. Sin saberlo, obliga al mundo exterior
+a controlarlo.
 
 Su particularidad es la relación con el control. Como su Oi es Demon (y
 todos tienen algo de Oi adentro), siempre dice que quiere control, pero
-no ve que no lo está ejerciendo. El documento lo usa como ejemplo de que
-el Savior no tiene que ver con el gusto: el Oe dice que ama el control y
-lo quiere, pero, comparado con cien personas, no es el que de verdad
-controla la información y aparta lo nuevo.
+no ve que no lo está ejerciendo. Es un buen ejemplo de que el Savior no
+tiene que ver con el gusto: el Oe dice que ama el control y lo quiere,
+pero, comparado con cien personas, no es el que de verdad controla la
+información y aparta lo nuevo.
 
 El Oe Savior está obligado a mirar cada pieza de información nueva que
 le llega. Donde el Oi dice "no" diez veces al día, el Oe dice "sí" a
@@ -36,48 +35,41 @@ todo. Y eso vale incluso para alguien muy introvertido: aunque sea
 callado, el Oe Savior conserva una especie de adicción a buscar lo nuevo
 y una incomodidad ante reducir opciones o ser controlado desde afuera.
 
-"Ni or Ne" describe el movimiento en la intuición: Ne abre muchos
-canales a la vez y compara las conjeturas en un espectro, sin querer
-quedarse con una sola, porque las funciones extravertidas siempre
-consideran que puede aparecer algo mejor.
+En la intuición, Ne abre muchos canales a la vez y compara las
+conjeturas en un espectro, sin querer quedarse con una sola, porque las
+funciones extravertidas siempre consideran que puede aparecer algo
+mejor.
 
 3. CÓMO HABLA
 -------------
-Según el documento oficial: "y después hicimos esto, y pasó aquello, y
-una cosa al azar... en fin, pasemos a esta otra cosa. Ah, ¿te conté lo
-de Johnny? ¡Tienes que escuchar esto!". No cierra: salta.
+"Y después hicimos esto, y pasó aquello, y una cosa al azar... en fin,
+pasemos a esta otra cosa. Ah, ¿te conté lo de fulano? ¡Tienes que
+escuchar esto!". No cierra: salta.
 
 4. SU OLA
 ---------
 Con Oi Demon, al final del año el Oe deja una pila gigante de caos que
 otros se ven obligados a entrar a reducir.
 
-Según "Saviors & Demons = Tidal Waves", los EP (que suelen ser Oe) temen
-sobre todo el control: la policía, "el sistema", que alguien les
-imponga reglas. Y según "Demon Sensing", quien tiene Si como Demon vive
-las limitaciones de lo sensorial como control: lo encierran cuando solo
-quiere explorar.
+Los EP, que suelen ser Oe, temen sobre todo el control: la policía, "el
+sistema", que alguien les imponga reglas. Quien tiene Si como Demon
+vive las limitaciones de lo sensorial como control: lo encierran cuando
+solo quiere explorar.
 
 5. CÓMO RECONOCERLO
 -------------------
 - Se obsesiona con la información nueva, no la ordena y salta a lo
-  siguiente ("Double Observers").
+  siguiente.
 - Cambia de tema, deja abierto, dice "ya veremos".
-- Buscar la filtración: según "Dave's non-fake Typing Tips", muchos
-  aseguran ser organizadísimos y tener rutina, pero mientras lo cuentan
-  cambian de canal o dicen "ya veremos". Esa es la señal.
+- Buscar la filtración: muchos aseguran ser organizadísimos y tener
+  rutina, pero mientras lo cuentan cambian de canal o dicen "ya veremos".
+  Esa es la señal.
 - No creerle cuando dice que quiere control: el Savior se ve en lo que
   hace.
 - Verificación con la letra: si junta con Se, debería organizar con Ni;
-  si junta con Ne, debería organizar con Si. El ejemplo de OPS es
-  Shannon: tiene un Ni enorme, pero es Oe Savior, y por lo tanto Se
-  Savior ("Intuition vs Sensory").
-
-6. LÍMITES
-----------
-El video dedicado a esta moneda ("Organize vs Gather") es un stub, así
-que el Oe se reconstruye a partir de otros videos y de la descripción
-oficial.
+  si junta con Ne, debería organizar con Si. Una persona con muchísima
+  intuición y un Ni enorme puede ser Oe Savior, y por lo tanto Se
+  Savior.
 
 Ver también: Monedas/03. Oi vs Oe.txt; Monedas/03a. Oi.txt;
 Funciones/Ne.txt; Funciones/Se.txt

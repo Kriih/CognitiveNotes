@@ -1,58 +1,48 @@
 VISUAL — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Visual.txt" y "Apuntes Sexuals.txt". La única
-fuente que describe las modalidades es "Documentos/OPS traducido.pdf"
-(página 5): ningún video de la playlist las desarrolla. Este documento
-es corto por eso, y no agrega nada a lo que dice esa página.
+Modalidad Visual, una de las cuatro modalidades de la capa Sexuals (ver
+"Sexuals/Sexuals").
 
 1. DEFINICIÓN
 -------------
-Según "OPS traducido.pdf", la modalidad Visual es preferir ver para
-aprender: convertir las historias en imágenes y ser sensible a la luz y
-al color.
+La modalidad Visual es preferir ver para aprender: convertir las
+historias en imágenes y ser sensible a la luz y al color.
 
-Las modalidades son parte de la capa "Sexuals" de OPS (ver "Sexuals/
-Sexuals.txt"). Cada persona tiene las cuatro (Tester, Visual, Audio y
+2. QUÉ ES UNA MODALIDAD
+-----------------------
+Cada persona tiene las cuatro modalidades (Tester, Visual, Audio y
 Kinesthetic) ordenadas de la primera a la cuarta. Las dos primeras son
 dominantes y las dos últimas, inferiores. El orden depende de su
 combinación sexual, que sale de dos monedas: si su función sensorial es
 masculina o femenina, y si su Decider extravertido (Fe o Te) es
 masculino o femenino.
 
-2. EL LUGAR QUE OCUPA EN CADA GRUPO
+3. EL LUGAR QUE OCUPA EN CADA GRUPO
 -----------------------------------
-Según la tabla del documento, Visual en FF (sensorial femenina y De
-femenino) es la segunda; en FM (sensorial femenina y De masculino) es la
-primera; en MF (sensorial masculina y De femenino) es la cuarta; en MM
-(sensorial masculina y De masculino) es la tercera.
+Visual en FF (sensorial femenina y De femenino) es la segunda; en FM
+(sensorial femenina y De masculino) es la primera; en MF (sensorial
+masculina y De femenino) es la cuarta; en MM (sensorial masculina y De
+masculino) es la tercera.
 
 Es decir, Visual está entre las dos modalidades dominantes en FF y FM, y
 entre las inferiores en MF y MM.
 
-3. EL GRUPO DONDE ES PRIMERA: FM (Visual)
+4. EL GRUPO DONDE ES PRIMERA: FM (Visual)
 -----------------------------------------
-Visual es la primera modalidad del grupo FM, que el documento llama
+Visual es la primera modalidad del grupo FM, al que se llama
 directamente "Visual": personas con la función sensorial femenina y el
-De masculino. Les importa más que a otros cómo se ve algo, y el
-documento dice observar en este grupo una concentración de maquilladores
-y diseñadores visuales. El orden completo de modalidades de este grupo
-es Visual, Tester, Kinesthetic, Audio.
+De masculino. Les importa más que a otros cómo se ve algo, y en este
+grupo se observa una concentración de maquilladores y diseñadores
+visuales. El orden completo de modalidades de este grupo es Visual,
+Tester, Kinesthetic, Audio.
 
-En la imagen de la tribu antigua, serían los primeros en notar algo
-fuera de lugar, o los que diseñarían pinturas de guerra para intimidar a
-otros grupos.
+En una tribu antigua, serían los primeros en notar algo fuera de lugar,
+o los que diseñarían pinturas de guerra para intimidar a otros grupos.
 
-4. MEMORIA
+5. MEMORIA
 ----------
-Como el grupo FM tiene la intuición masculina, el documento le atribuye
-una memoria de patrones: recuerda los patrones y olvida la línea de
-tiempo.
+Como el grupo FM tiene la intuición masculina, se le atribuye una
+memoria de patrones: recuerda los patrones y olvida la línea de tiempo.
 
-5. LÍMITES DE LA FUENTE
------------------------
-Todo lo anterior viene de una sola página del documento oficial. Las
-"concentraciones" de profesiones y la imagen de la tribu antigua son
-observaciones e ilustraciones de OPS, no datos publicados. Ningún video
-de la playlist explica cómo detectar esta modalidad en una persona.
-
-Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt; Monedas/11. De M vs F.txt
+Ver también: Sexuals/Sexuals.txt; Monedas/10. Sensory M vs F.txt;
+Monedas/11. De M vs F.txt

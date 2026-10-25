@@ -1,74 +1,64 @@
-SENSORY M vs F (SENSORIAL MASCULINA / FEMENINA) — OBJECTIVE PERSONALITY
+10. SENSORY M vs F (SENSORIAL MASCULINA / FEMENINA) — OBJECTIVE PERSONALITY
 ==============================================================
-Apuntes base: "Apuntes Sensory M vs F.txt", con apoyo en "Apuntes
-Sexuals.txt". Hay poco material propio: lo específico de esta moneda
-viene de "OPS traducido.pdf" y de dos ideas del resumen "iNtuition vs
-Sensing", que todavía está en su versión 1 (no verificada).
+Moneda 10, una de las dos monedas sexuales. El detalle de cada lado está
+en "10a. Sensory masculina" y "10b. Sensory femenina"; la capa completa,
+en "Sexuals/Sexuals".
 
 1. QUÉ DECIDE ESTA MONEDA
 -------------------------
-Es una de las dos monedas sexuales de OPS (ver "Sexuals/Sexuals.txt").
 Pregunta si la función sensorial de la persona (Si o Se, esté donde esté
 en el stack) es masculina o femenina. Por la estructura de pares, la
 respuesta decide también la intuición: si la sensorial es masculina, la
 intuición es femenina, y al revés.
 
-Según "OPS traducido.pdf", la función sensorial es, junto con el Decider
-extravertido, una de las dos que deciden la sexualidad de las funciones
-y las modalidades de una persona.
+La función sensorial es, junto con el Decider extravertido, una de las
+dos funciones que deciden la sexualidad de las funciones y las
+modalidades de una persona. "Masculino" y "femenino" no se refieren al
+sexo ni al género de la persona.
 
-2. CADA LADO
-------------
-Las definiciones generales de función masculina y femenina se aplican
-acá a la sensación:
-- Sensorial masculina: segura, firme, difícil de mover, persistente.
-- Sensorial femenina: flexible, que cede, tranquila, olvidadiza.
+2. LOS DOS LADOS, EN RESUMEN
+----------------------------
+- Sensorial masculina: firme, difícil de mover, persistente en su
+  relación con los hechos y lo concreto (ver "10a. Sensory masculina").
+- Sensorial femenina: flexible, que cede, tranquila, olvidadiza (ver
+  "10b. Sensory femenina").
 
-El documento oficial da un efecto concreto sobre la letra S/N. Dentro de
-la sensación como Savior hay un espectro: quien tiene la sensación
-femenina en el medio del stack usa mucho más su intuición que quien la
-tiene masculina al frente.
+Dentro de la sensación como Savior hay un espectro: quien tiene la
+sensación femenina en el medio del stack usa mucho más su intuición que
+quien la tiene masculina al frente.
 
-Según el resumen (v1) de "iNtuition vs Sensing", hay dos casos que
-complican la letra S/N:
-- Sensación femenina como Savior. La persona puede manejar mal los datos
+Hay dos casos que complican la letra S/N:
+- Sensación femenina como Savior: la persona puede manejar mal los datos
   concretos y aun así sentirse responsable de hacerlo. Esa expectativa
-  interna, más que la habilidad, es la señal que hay que buscar.
-- Sensación masculina como Demon muy marcada. La persona puede jugar el
-  "juego sensorial" de forma obsesiva y convincente. Ante un ENFP así,
-  Dave prefiere no forzar la moneda S/N y apoyarse en otra señal, como
-  que cambia de tema todo el tiempo.
+  interna, más que la habilidad, es la señal.
+- Sensación masculina como Demon muy marcada: la persona puede jugar el
+  "juego sensorial" de forma obsesiva y convincente, y parecer sensorial
+  sin serlo.
 
 3. QUÉ EFECTOS SE LE ATRIBUYEN
 ------------------------------
 - La combinación sexual. Cruzada con la moneda del De, da las cuatro
   combinaciones: sensorial femenina en FF y FM, sensorial masculina en
-  MF y MM (ver la tabla en "Sexuals/Sexuals.txt").
+  MF y MM (ver la tabla en "Sexuals/Sexuals").
 - Las modalidades. Con sensorial femenina, las modalidades dominantes
   son Tester y Visual; con sensorial masculina, Audio y Kinesthetic.
-- La memoria. Según el documento oficial, con sensorial masculina se
-  recuerda la línea de tiempo de los eventos y se olvidan los patrones;
-  con intuición masculina (es decir, sensorial femenina) se recuerdan
-  los patrones y se olvida la línea de tiempo.
-- La masculinidad general. Según "Masculine & Feminine Functions", si las
-  dos Savior de alguien son masculinas, la persona tiende a resultar más
-  masculina, sobre todo si una de ellas es la función sensorial.
+- La memoria. Con sensorial masculina se recuerda la línea de tiempo de
+  los eventos y se olvidan los patrones; con intuición masculina (es
+  decir, sensorial femenina) se recuerdan los patrones y se olvida la
+  línea de tiempo.
+- La masculinidad general. Si las dos Savior de alguien son masculinas,
+  la persona tiende a resultar más masculina, sobre todo si una de ellas
+  es la función sensorial.
 
 4. CÓMO DECIDIRLA AL TIPAR
 --------------------------
-El material no da un procedimiento propio para esta moneda. Lo que se
-puede aplicar es la regla general del video: empezar por los extremos
-(personajes muy masculinos o muy femeninos) y preguntarse qué cede y qué
-no cede en el trato de la persona con lo concreto, los hechos y los
-detalles. Las monedas sexuales están entre las que más se corrigen al
-retipar ("Typing Services").
+No hay un procedimiento propio para esta moneda. Lo que se puede aplicar
+es la regla general de las funciones masculinas y femeninas: empezar por
+los extremos (personajes muy masculinos o muy femeninos) y preguntarse
+qué cede y qué no cede en el trato de la persona con lo concreto, los
+hechos y los detalles. Las monedas sexuales están entre las que más se
+corrigen al retipar.
 
-5. LÍMITES DE LA FUENTE
------------------------
-Es una moneda con muy poco material directo: la página 5 de "OPS
-traducido.pdf", el video "Masculine & Feminine Functions" (que habla de
-las funciones masculinas y femeninas en general) y dos observaciones de
-un resumen en versión 1. Este documento no agrega nada a lo que dicen
-esas fuentes.
-
-Ver también: Monedas/10a. Sensory masculina.txt; Monedas/10b. Sensory femenina.txt; Sexuals/Sexuals.txt; Monedas/11. De M vs F.txt; Monedas/04. N vs S.txt; Funciones/Se.txt; Funciones/Si.txt
+Ver también: Monedas/10a. Sensory masculina.txt; Monedas/10b. Sensory
+femenina.txt; Sexuals/Sexuals.txt; Monedas/11. De M vs F.txt;
+Monedas/04. N vs S.txt; Funciones/Se.txt; Funciones/Si.txt
