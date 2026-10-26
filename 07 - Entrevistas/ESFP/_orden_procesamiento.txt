@@ -1,0 +1,64 @@
+ENTREVISTAS INDIVIDUALES — ESFP
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | 8QoOpTs2vYk | 69 min | FF-Se/Te-PB/C(S) | Resumen - ESFP Female Jany Marti Se-Te PB-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | 3FKWyW8ZZic | 92 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Abby K. Se-Te PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | 7Q5ulnCnFiQ | 57 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Minna Paananen Se-Te PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | X6syWytf8Q8 | 75 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Farah E. Se-Te PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | 2Ro_vPa0m_U | 66 min | FF-Se/Te-PC/B(S) | Resumen - ESFP Female Ikraam Ali Se-Te PC-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | iegX7L2PgkI | 98 min | FF-Se/Te-PB/S(C) | Resumen - ESFP Female Candice I. Se-Te PB-S(C) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | AfjByzbvPfI | 54 min | MM-Se/Te-PC/S(B) | Resumen - ESFP Male Habib Khan Se-Te PC-S(B) MM Interviewed By ENFP Male - PersonalityTrainer.txt
+08 | fZDOopxMvm0 | 77 min | MM-Se/Fi-CP/S(B) | Resumen - ESFP Female Michelle Nagengast Se-Fi CP-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | 4yNklIZayw4 | 46 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Male Jose Guy Linares Se-Fi CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | 5ZQfLVBgmZY | 76 min | FF-Se/Fi-CS/B(P) | Resumen - ESFP Female Kelly Zhong Se-Fi CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | GlAaRHdWU3o | 48 min | FF-Se/Fi-CP/S(B) | Resumen - ESFP Male Daniel Torres Se-Fi CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | UNVozOQ96FY | 62 min | MM-Se/Fi-CS/P(B) | Resumen - ESFP Male Logan Brown Se-Fi CS-P(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | YsuDQZSJp3Y | 69 min | FF-Se/Fi-CS/B(P) | Resumen - ESFP Female L. Garcia Se-Fi CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | fzG4CeD5ccg | 61 min | MF-Se/Te-PB/S(C) | Resumen - ESFP Male Gabriel Rafi Se-Te PB-S(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | MirixWkk_nQ | 55 min | MM-Se/Te-PC/B(S) | Resumen - ESFP Male Parker Imperl Se-Te PC-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | IecGkncMX2A | 67 min | MM-Se/Fi-CS/B(P) | Resumen - ESFP Female Virsaviya Efraim Se-Fi CS-B(P) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | CGjZ34HlDB8 | 74 min | MF-Se/Fi-CP/B(S) | Resumen - ESFP Female Andrea Kwan Se-Fi CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | Zo1fykpR2o4 | 79 min | FM-Se/Fi-CS/P(B) | Resumen - ESFP Male Bradley Rodgers Se-Fi CS-P(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | EbpAXimalLY | 92 min | FF-Se/Fi-CP/S(B) | Resumen - ESFP Female Maria Se-Fi CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | K4VQyl9dYcI | 102 min | MM-Se/Te-PC/B(S) | Resumen - ESFP Male Joseph Christopher Se-Te PC-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | yLwQzpy8BR0 | 109 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Female Wendy Y. Se-Fi CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | GgO2H9xbbHY | 51 min | FF-Se/Te-PC/S(B) | Resumen - ESFP Male Adrian Allotey Se-Te PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | 8wOTpoRLUiM | 39 min | FF-Se/Fi-CS/P(B) | Resumen - ESFP Male Miguel Iglesias Se-Fi CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+24 | wHSnj0QuhS0 | 52 min | FF-Se/Fi-CS/P(B) | Resumen - ESFP Female Tiana C. ESFP Se-Fi CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+25 | QTpiPJqio-o | 59 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Male Charles C. Se-Fi CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+26 | gxqd3uxLYb0 | 49 min | MF-Se/Fi-CS/P(B) | Resumen - ESFP Male Michael Cotto Se-Fi CS-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+27 | 4M7f2izefwk | 66 min | MM-Se/Te-PC/B(S) | Resumen - ESFP Female Jaclyn H. Se-Te PC-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+28 | 9C47iuyYR3k | 53 min | MF-Se/Fi-CP/B(S) | Resumen - ESFP Male Jaxson B Se-Fi CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+29 | aIUrC42tokk | 72 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Male Benjamin S. Se-Fi CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+30 | Or0tv1R0O_Q | 39 min | FF-Se/Fi-CS/P(B) | Resumen - ESFP Male Andres A. Se-Fi CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+31 | jWjxhD6af1g | 45 min | FF-Se/Te-PB/S(C) | Resumen - ESFP Female Erin B. Se-Te PB-S(C) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+32 | YZdJDDJAQ1M | 42 min | MF-Se/Te-PC/S(B) | Resumen - ESFP Male Jonathan R. Se-Te PC-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+33 | J1G3gYd9mDs | 42 min | MM-Se/Te-PC/B(S) | Resumen - ESFP Male Jake Se-Te PC-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+34 | DfKFphJcQ6A | 56 min | MF-Se/Fi-CP/S(B) | Resumen - ESFP Female Alīna Se-Fi CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+35 | hHLdE4ucPzo | 38 min | FM-Se/Te-PC/B(S) | Resumen - ESFP Female Holly G. Se-Te PC-B(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+36 | 1EL0x6Gx1h4 | 74 min | FF-Se/Te-PC/S(B) | Resumen - ESFP Male Lawrence Se-Te PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+37 | -lmyG6AmzI4 | 61 min | FM-Se/Fi-CP/B(S) | Resumen - ESFP Female Michaela P. Se-Fi CP-B(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+38 | RgXMeoPh6AA | 36 min | FF-Se/Te-PC/S(B) | Resumen - ESFP Female Jennifer L. Se-Te PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+39 | k171dVuAETY | 56 min | MF-Se/Te-PB/C(S) | Resumen - ESFP Male Thomas Se-Te PB-C(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+40 | 4ZhLekZd3ak | 34 min | MF-Se/Fi-CP/S(B) | Resumen - ESFP Male Alex Se-Fi CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+41 | PV9kzkpiTSg | 30 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Kia Se-Te PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+42 | -DHBunQnawg | 46 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Female Katie Se-Fi CP-B(S) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+43 | WPNQm9aUmjU | 58 min | FF-Se/Te-PC/B(S) | Resumen - ESFP Female Lauren Se-Te PC-B(S) FF Social Type #3 Interviewed by ENFP Male - PersonalityTrainer.txt
+44 | L53KImoo1YE | 60 min | MF-Se/Te-PB/C(S) | Resumen - ESFP Male Gabriel Se-Te PB-C(S) MF Social Type #1 Interviewed by ENFP Male - PersonalityTrainer.txt
+45 | p6u-wh1oEk8 | 42 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Female Daniela Se-Fi CP-B(S) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+46 | Db6-sV2bDyI | 58 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Brittany Se-Te PC-S(B) FM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+47 | PsyiyAaKxP8 | 81 min | FF-Se/Fi-CP/S(B) | Resumen - ESFP Female Maria Se-Fi CP-S(B) FF Social #1 Interviewed by ENFP Male - PersonalityTrainer.txt
+48 | hxcaBziZQfs | 50 min | MM-Se/Fi-CS/B(P) | Resumen - ESFP Female Virsaviya Se-Fi CS-B(P) MM Social Type #4 Interviewed by ENFP male - PersonalityTrainer.txt
+49 | VMxbTfBZoMg | 66 min | FM-Se/Te-PC/S(B) | Resumen - ESFP Female Freya Se-Te PC-S(B) FM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+50 | MXpBBQPRiWQ | 55 min | FF-Se/Te-PB/S(C) | Resumen - ESFP Female Candice Se-Te PB-S(C) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+51 | KhwwyZRwrJI | 88 min | FF-Se/Te-PC/S(B) | Resumen - ESFP Male Michael Se-Te PC-S(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+52 | o5iBjbxAPh8 | 51 min | MF-Se/Fi-CP/S(B) | Resumen - ESFP Male Gian Se-Fi CP-S(B) MF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+53 | xxMNRRAIc38 | 112 min | FF-Se/Fi-CP/B(S) | Resumen - ESFP Female Toni Se-Fi CP-B(S) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+54 | ypLsGDHyYhk | 56 min | MF-Se/Fi-CP/B(S) | Resumen - ESFP Female Nathalia Se-Fi CP-B(S) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+55 | _BsFcSiv36w | 63 min | FF-Se/Te-PC/S(B) | Resumen - ESFP Female Sabine Se-Te PC-S(B) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+56 | V9Czwsq4X0o | 65 min | FF-Se/Te-PC/B(S) | Resumen - ESFP Male Declan Se-Te PC-B(S) FF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+57 | lP-1cNTszZs | 80 min | FF-Se/Fi-CS/P(B) | Resumen - ESFP Female Elsa Se-Fi CS-P(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+58 | ON4xs1hgit8 | 59 min | MF-Se/Fi-CS/P(B) | Resumen - ESFP Male Dararith ESFP Se-Fi CS-P(B) MF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+59 | 7-WCbpUeCZ0 | 39 min | MM-Se/Te-PC/B(S) | Resumen - ESFP Male Parker Se-Te PC-B(S) MM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+60 | gjBmt58yjTA | 60 min | FF-Se/Fi-CP/S(B) | Resumen - ESFP Female Shawna Se-Fi CP-S(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt

@@ -1,0 +1,38 @@
+ENTREVISTAS INDIVIDUALES — ISTP
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | LpDuO5pZhIk | 43 min | MF-Ti/Ni-SC/B(P) | Resumen - ISTP Male Uzair H. Ti-Ni SC-B(P) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | u6hlbdyqBHY | 50 min | FF-Ti/Se-CP/S(B) | Resumen - ISTP Male Tim McKeever Ti-Se CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | ubb3ul8wDKo | 62 min | MF-Ti/Se-CS/P(B) | Resumen - ISTP Male Klaus S. Ti-Se CS-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | YjKkXzyAJlM | 55 min | FM-Ti/Se-CS/B(P) | Resumen - ISTP Male Michael Reif Ti-Se CS-B(P) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | Db7MDBAKf3g | 107 min | MF-Ti/Se-CP/B(S) | Resumen - ISTP Male Pedro Ti-Se CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | 6B1sHuKNvzw | 63 min | MM-Ti/Se-CS/B(P) | Resumen - ISTP Male Mike Flynn Ti-Se CS-B(P) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | OTsOCZBENjY | 89 min | FF-Ti/Se-CP/B(S) | Resumen - ISTP Female Tara L. Ti-Se CP-B(S) FF Interviewed By ENFP Male - PersonalityTrainer.txt
+08 | Q4MxZ45mwwY | 69 min | MF-Ti/Se-CS/B(P) | Resumen - ISTP Male Russ Ti-Se CS-B(P) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | 6i18y03o1qM | 82 min | FM-Ti/Se-CS/B(P) | Resumen - ISTP Female Heather Hatherly Ti-Se CS-B(P) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | F7DrNY5mUmM | 42 min | MM-Ti/Ni-SB/P(C) | Resumen - ISTP Male Marco Baldini Ti-Ni SB-P(C) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | qKzngbSAme4 | 62 min | FF-Ti/Se-CS/P(B) | Resumen - ISTP Male Felix C. Ti-Se CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | jPI5PXgTCrA | 81 min | MF-Ti/Se-CP/S(B) | Resumen - ISTP Male Dave C. Ti-Se CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | AHb_EgE1WDU | 85 min | MF-Ti/Se-CP/B(S) | Resumen - ISTP Male John Uke Ti-Se CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | DwDV5cQ9eUA | 40 min | FF-Ti/Ni-SB/P(C) | Resumen - ISTP Male Rasmus Jonsson Ti-Ni SB-P(C) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | yCkqn6S93vo | 43 min | MF-Ti/Ni-SB/P(C) | Resumen - ISTP Male Love Holkner Ti-Ni SB-P(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | mK6k7FhxhtA | 58 min | FF-Ti/Se-CS/B(P) | Resumen - ISTP Male David Aenastad Ti-Se CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | AMe7RgJ5uwo | 55 min | MF-Ti/Se-CP/B(S) | Resumen - ISTP Male Binyamin Tsadik Bair Ti-Se CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | IVDbi7qA_zg | 48 min | FF-Ti/Se-CP/S(B) | Resumen - ISTP Male Evan S. Ti-Se CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | C12c4C-eD4Q | 66 min | FF-Ti/Se-CP/S(B) | Resumen - ISTP Male Alexander J. Ti-Se CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | g97v2gFh2Fo | 63 min | FF-Ti/Se-CP/B(S) | Resumen - ISTP Male Brennen H. Ti-Se CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | -eDhueDYVMQ | 69 min | MF-Ti/Se-CP/B(S) | Resumen - ISTP Male Kevin H. Ti-Se CP-B(S) MF (with ENFP Wife Ashli) Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | Oxefo5lwlQg | 67 min | FF-Ti/Se-CP/S(B) | Resumen - ISTP Male Asa Ti-Se CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | xGWjojjR7ns | 61 min | MF-Ti/Se-CP/S(B) | Resumen - ISTP Male Luke Ti-Se CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+24 | rYdblXPtpjo | 65 min | FF-Ti/Se-CS/P(B) | Resumen - ISTP Male Alex Ti-Se CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+25 | TZ8Ew8tYGtA | 56 min | MF-Ti/Se-CS/P(B) | Resumen - ISTP Male Ruslan Ti-Se CS-P(B) MF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+26 | akTt5-9B9C0 | 49 min | FF-Ti/Se-CS/P(B) | Resumen - ISTP Male Jesse Ti-Se CS-P(B) FF Social #4 Interviewed by ENFP Male - PersonalityTrainer.txt
+27 | WQEHK3HLsrI | 54 min | MF-Ti/Se-CP/S(B) | Resumen - ISTP Male Dave Ti-Se CP-S(B) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+28 | Q5GsvHGEoq8 | 68 min | MF-Ti/Ni-SC/B(P) | Resumen - ISTP Male Uzair Ti-Ni SC-B(P) MF Maybe Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+29 | I05EiJt9Zuw | 62 min | FF-Ti/Se-CP/S(B) | Resumen - ISTP Female April Ti-Se CP-S(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+30 | A8IlvlnP13Q | 66 min | MF-Ti/Se-CP/B(S) | Resumen - ISTP Male Binyamin Ti-Se CP-B(S) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+31 | i5ZoCDM4cp8 | 93 min | MF-Ti/Se-CS/B(P) | Resumen - ISTP Male Russ Ti-Se CS-B(P) MF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+32 | 8EIqbLRSm1o | 53 min | MF-Ti/Se-CS/P(B) | Resumen - ISTP Male Klaus Ti-Se CS-P(B) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+33 | qp9fU1r_zzc | 83 min | MF-Ti/Ni-SC/B(P) | Resumen - ISTP Male Arlton Ti-Ni SC-B(P) MF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+34 | x-MtswepgT8 | 64 min | FM-Ti/Se-CS/P(B) | Resumen - ISTP Male Arel Ti-Se CS-P(B) FM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt

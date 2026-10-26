@@ -1,0 +1,8 @@
+PANELES (entrevistas con varios tipos a la vez)
+No se asignan a una carpeta de tipo. Pendiente decidir si se procesan y dónde.
+Formato: id | duración | playlists donde aparece | título original
+
+PDoQCiZAZcA | 129 min | ENFJ, ENTP, ESFJ, ESTP, INFJ | INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+tTcAHi_2aY8 | 133 min | ENFP, ESTJ, INFP, ISTJ | INFP, ENFP, ISTJ, ESTJ - How They Use Their Ne, Si, Te, and Fi Panel Interview
+s5iXysH0iHU | 153 min | ENFP, ENTJ, INTJ, ISTJ, ISTP | ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+Hhsusl1G8C0 | 18 min | INTJ | INTJ Sexual Modalities - Visual vs Audio vs Kinesthetic vs Tester Panel Interview

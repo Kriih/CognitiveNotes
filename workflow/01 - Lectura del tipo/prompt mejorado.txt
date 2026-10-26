@@ -1,0 +1,285 @@
+PROMPT MEJORADO — LECTURA DEL TIPO
+Versión: 1.0 — 2026-10-24
+Origen: "prompt original.txt" (misma carpeta). Este texto lo reemplaza
+como instrucción de trabajo; el original se conserva sin cambios.
+
+==============================================================
+0. CONTEXTO
+==============================================================
+El proyecto CognitiveNotes ya tiene procesadas cuatro fuentes y el texto
+de Jung. Para OPS, el material de referencia está en
+"05 - ObjectivePersonality/03 - Documentos/" (Monedas 01-11, Tipos,
+Animals, Sexuals, Socials) y en "descripciones/" (fichas por contraste).
+Este flujo agrega tres cosas nuevas:
+
+  1. Una forma formal de leer un tipo OPS (notación + regex + parser).
+  2. Una pestaña "Cómo se lee": fichas que explican cada moneda que
+     salió en un resultado.
+  3. Una ficha del tipo: lectura de las cuatro funciones del stack, con
+     un diagrama de "molécula".
+
+Al final, y como pedido aparte, un documento de síntesis propia sobre
+todo el material.
+
+==============================================================
+1. REGLAS GENERALES (valen para todos los entregables)
+==============================================================
+- Leer CLAUDE.md y la pauta de cada carpeta que se toque. Las carpetas
+  nuevas llevan su propia pauta antes del primer archivo de contenido.
+- Fuentes: solo lo que respaldan los Documentos de OPS, "descripciones/",
+  "Libro+" y el texto de Jung. Lo que sea propuesta propia (por ejemplo,
+  la escala I/E numérica) se marca como tal, explícitamente.
+- Voz: sin atribución a canales ni personas (como "descripciones/" y
+  "Libro+"), salvo Jung cuando se lo cita como origen de un concepto.
+- Separar siempre lo que es de Jung, lo que es del modelo de 4 posiciones
+  (Myers/Beebe, no de Jung) y lo que es propio de OPS. Ejemplo: "racional
+  / irracional" es de Jung; Observer/Decider, Savior/Demon, 90/10, 60/40,
+  animales y modalidades son de OPS.
+- Estilo: claridad casi académica y formal, sin sacrificar la
+  legibilidad. Definición precisa primero, después ejemplos concretos y
+  comparaciones. Nada de determinismo ("tiende a", no "siempre"). Sin
+  emojis, sin relleno motivacional.
+- Cada pieza se explica por contraste con su opuesta (regla de
+  "descripciones/"): no basta decir qué es Oi, hay que decir en qué se
+  diferencia de Oe en una situación concreta.
+- Patrón obligatorio para las diferencias: "Todos pueden X. La
+  diferencia está en ..." seguido de al menos dos ejemplos cotidianos
+  contrastados (misma situación, dos reacciones).
+
+==============================================================
+2. ENTREGABLE A — NOTACIÓN, REGEX Y PARSER
+==============================================================
+Objetivo: formalizar la lógica del sistema en código real, para poder
+validar tipos y generar la pestaña "Cómo se lee" automáticamente.
+
+A1. Especificación escrita de las dos notaciones:
+  - Forma corta (la de OPS):   MF-Ni/Fe-BP/C(S)
+      [Sensorial M/F][De M/F] - [Savior 1]/[Savior 2] -
+      [Animal 1][Animal 2]/[Animal 3]([Animal último])
+      Sufijo opcional del tipo social, por ejemplo " #2" (1 a 4).
+  - Forma larga (resultado de las 11 monedas, en el orden de la
+    Elimination Tool):
+      O/De/Oi/N/F/P/B/INFO/E/M-S/F-De
+      = O/D · Di/De · Oi/Oe · N/S · F/T · Sleep/Play · Consume/Blast ·
+        Info/Energy · I/E · Sensorial M/F · De M/F
+  - Escala I/E: [I/E][-7,7]: +6 Extraversion. Definir qué mide, de
+    dónde sale el número y cómo se relaciona con el último animal (en
+    OPS, I/E se decide por el último animal; la escala numérica no está
+    en las fuentes y debe presentarse como propuesta propia).
+
+A2. Regex para cada notación (con grupos con nombre), más ejemplos
+    válidos e inválidos que funcionen como tests.
+
+A3. Parser + validador de consistencia. La forma larga se puede derivar
+    casi entera de la forma corta; el código debe:
+  - Convertir corta -> larga.
+  - Detectar contradicciones según las reglas de los Documentos, por
+    ejemplo:
+      * Savior 1 Observer -> moneda O; Savior 1 Decider -> moneda D.
+      * Las dos Savior deben ser un Observer y un Decider.
+      * Animales: Sleep = Oi+Di, Play = Oe+De, Consume = Oe+Di,
+        Blast = Oi+De. El animal que forman las dos Savior va 1º.
+      * Animal doblemente activado = el opuesto del último, en la misma
+        moneda (Sleep último -> Play; Play último -> Sleep; Consume
+        último -> Blast; Blast último -> Consume). Puede no ser el 1º:
+        en BP/C(S) es Play, en 2º lugar. (Corregido el 2026-10-24 por
+        el usuario.)
+      * Último animal -> I/E (Sleep o Consume último = extravertido;
+        Play o Blast último = introvertido).
+      * Último animal Sleep o Play -> Info; Consume o Blast -> Energy.
+        (Corregido el 2026-10-24: la versión anterior decía "animales
+        del medio"; la grilla de 128 de la app muestra que la regla es
+        esta.)
+  - Devolver advertencias legibles, no solo "inválido".
+  Antes de programar, listar cada regla con el documento que la
+  respalda. Si una regla no está clara en las fuentes, preguntar.
+
+A4. Ubicación y lenguaje: a confirmar (ver Preguntas abiertas).
+
+==============================================================
+3. ENTREGABLE B — PESTAÑA "CÓMO SE LEE" (fichas por moneda)
+==============================================================
+Se escriben las dos caras de cada moneda (22 fichas + escala I/E), de
+modo que la pestaña muestre la que corresponda según el resultado ("si
+sale Oi, se muestra Oi"). Para el ejemplo, el orden de lectura es:
+
+  [O]    Observer
+  [De]   Extraverted Decider            (en el borrador quedó "[ ]")
+  [Oi]   Introverted Observer
+  [N]    Intuition
+  [F]    Feeling
+  [P]    Play
+  [B]    Blast
+  [Info] Info Dominant
+  [E]    Extraverted (+ escala I/E y campana de Gauss)
+  [M-S]  Masculine Sensory
+  [F-De] Feminine Extraverted Decider
+
+Estructura fija de cada ficha:
+  1. Qué decide esta moneda (una o dos frases).
+  2. Definición formal del lado que salió.
+  3. Contraste con el lado opuesto ("Todos pueden... la diferencia
+     está en...", con ejemplos de una misma situación).
+  4. Cómo se nota en la vida cotidiana (3-5 rasgos observables).
+  5. Confusiones frecuentes al tipar esta moneda.
+  6. Con qué otras monedas se cruza o se verifica.
+  Extensión orientativa: 250-450 palabras por ficha.
+
+Contenido específico que cada ficha debe cubrir (completa el borrador):
+  [O] Observer
+    - Distinción Observer/Decider y su raíz en Jung: funciones
+      irracionales (percepción: S, N) y racionales (juicio: T, F).
+      Explicar por qué Jung llama "irracional" a la percepción (no
+      significa ilógica, sino que no pasa por un juicio) y citar el
+      párrafo correspondiente.
+    - Qué implica tener la percepción primero: reunir antes de decidir.
+    - El error común de tiparse por las funciones del medio.
+  [De] Extraverted Decider
+    - Di = uno mismo (mis valores, mis razones); De = la tribu (los
+      valores o razones de los demás). Qué busca, qué le cuesta.
+  [Oi] Introverted Observer
+    - Organizar frente a recolectar: necesidad de orden, de conservar la
+      información conocida y de evitar el caos; relación con lo nuevo y
+      con el cambio. Diferencias concretas con Oe, con ejemplos y
+      comparaciones claras.
+  [N] Intuition
+    - Preferencia por ideas, patrones y conceptos frente a los hechos
+      concretos; dificultad para estar presente. Contraste con S.
+  [F] Feeling
+    - Distinguir sentimiento (función de juicio: valorar) de emoción
+      (afecto). Jung insiste en esa diferencia; el borrador decía solo
+      "Emoción", y eso puede inducir a error.
+  [P] Play
+    - Gastar energía primero con otros y procesar después. Contraste
+      con Sleep.
+  [B] Blast
+    - Sentirse responsable de enseñar, organizar y empujar a la tribu
+      con lo que ya sabe; energía para iniciar y dirigir; su costo.
+      Contraste con Consume.
+  [Info] Info Dominant
+    - Qué par de animales queda en el medio y qué significa el
+      equilibrio 60/40 frente al vaivén 90/10. Advertir que es una
+      moneda de verificación final.
+  [E] Extraverted
+    - Cómo se define en OPS (por el último animal), por qué no equivale
+      a "sociable".
+    - Escala I/E (-7 a +7): qué representa el número (propuesta
+      propia). Campana de Gauss: dentro de un mismo tipo hay variación
+      (esto sí está en las fuentes) y la mayoría de las personas cae
+      cerca del centro de cualquier escala continua.
+  [M-S] Masculine Sensory
+    - Aclarar primero que "masculino" en OPS no se refiere al sexo ni al
+      género. Qué es lo masculino en la sensorialidad: relación firme y
+      poco negociable con los hechos y lo concreto; memoria de la línea
+      de tiempo de los eventos (y olvido de los patrones); modalidades
+      asociadas (Audio, Kinesthetic); relación con los rasgos físicos.
+      Contraste con F-S.
+    - El material de esta moneda es escaso (los Documentos lo advierten):
+      lo que no tenga respaldo se marca como no confirmado.
+  [F-De] Feminine Extraverted Decider
+    - Cómo ve a la tribu, cómo se percibe a sí mismo frente a ella, cómo
+      interactúa con otros (flexibilidad, apertura, incertidumbre frente
+      a las razones o valores del grupo). Contraste con M-De.
+
+==============================================================
+4. ENTREGABLE C — FICHA DEL TIPO (lectura de funciones)
+==============================================================
+Piloto: Ni/Fe (INFJ en la tipología popular). Stack: Ni / Fe / Ti / Se.
+Después, si el piloto se aprueba, los 15 tipos restantes con la misma
+estructura.
+
+Estructura:
+  1. Encabezado: notación OPS, sigla equivalente y aclaración de que la
+     sigla no siempre coincide (en OPS hay EJ con Di Savior, jumpers,
+     etc.).
+  2. Molécula: diagrama con un nodo de color por función y aristas que
+     muestran las relaciones:
+       - posición (1ª a 4ª) y tamaño o intensidad del nodo según
+         Savior/Demon;
+       - arista Savior-Savior (la pareja que forma el 1º animal);
+       - ejes de opuestos: Ni-Se y Fe-Ti, marcados con su proporción
+         (90/10 en los polos, 60/40 en el medio).
+     Paleta fija por letra de función, la misma en todas las fichas
+     (decidida el 2026-10-24): N amarillo #E8C547 rgb(232,197,71);
+     S verde #4CAF6E rgb(76,175,110); T azul #4A90D9 rgb(74,144,217);
+     F rojo #D9534F rgb(217,83,79). Se definen en un solo lugar del
+     código y se anotan en contexto.md de la app.
+  3. La función dominante (Ni): qué es, qué hace, cómo es tenerla en 1ª
+     posición, qué le aporta y qué le cuesta.
+  4. El problema de los opuestos: tener una función por encima de otra
+     siempre deja carencias en su complementaria. Ni carece de Se; Fe
+     carece de Ti. Pero el desequilibrio no es igual: en los polos (1ª y
+     4ª) es del orden de 90/10 y es donde más se ve; en el medio (2ª y
+     3ª) es del orden de 60/40, más equilibrado, aunque sigue habiendo
+     preferencia por una y cierta mediocridad en la otra. Recordar que el
+     medio se siente "normal" y no se ve.
+  5. Cómo funciona su Fe (2ª, Savior).
+  6. Cómo funciona su Ti (3ª, Demon).
+  7. Cómo funciona su Se (4ª, Demon; la función más débil y la fuente de
+     las crisis repetidas).
+  8. Contrastes: eje Ni/Se y eje Fe/Ti, cada uno con ejemplos concretos.
+  9. Variantes: qué cambia si la persona es jumper (por ejemplo Ni/Ti).
+
+==============================================================
+5. ENTREGABLE D — DOCUMENTO DE SÍNTESIS (pedido aparte, después)
+==============================================================
+Un documento con mi propia lectura de todo el material: cómo ordeno la
+información, qué conecta con qué, qué contradicciones veo entre fuentes
+y qué mejores explicaciones propongo. Va al final porque se nutre de lo
+aprendido en A, B y C. Formato y ubicación se definen cuando se pida.
+
+==============================================================
+6. ENTREGABLE E — WORKFLOW
+==============================================================
+Carpeta "workflow/01 - Lectura del tipo/":
+  - prompt original.txt   (sin tocar)
+  - prompt mejorado.txt   (este archivo; versionado si cambia)
+  - proceso.md            (pasos, decisiones, estado y cómo replicarlo
+                           con más información)
+Cada paso terminado se registra en proceso.md antes de pasar al
+siguiente.
+
+==============================================================
+7. ORDEN DE EJECUCIÓN
+==============================================================
+  0. Workflow: guardar prompts y abrir proceso.md.            [hecho]
+  1. Responder las preguntas abiertas (sección 8).
+  2. Lectura de fuentes: Monedas 01-11, Tipos, Animals, Sexuals,
+     "descripciones/" y los párrafos de Jung sobre racional/irracional.
+     Salida: tabla de reglas con su documento de respaldo.
+  3. Entregable A (notación, regex, parser, validador, tests). Va
+     primero porque fija las reglas que usan B y C, y detecta tipos
+     inconsistentes.
+  4. Pauta de la carpeta nueva de fichas (B y C).
+  5. Piloto B: las 11 fichas del ejemplo. Revisión del usuario.
+  6. Resto de B: las 11 caras opuestas.
+  7. Piloto C: ficha Ni/Fe con molécula. Revisión del usuario.
+  8. Resto de C: los 15 tipos.
+  9. Pestaña "Cómo se lee": que el parser arme la lectura completa de un
+     tipo uniendo las fichas que correspondan.
+ 10. Actualizar CLAUDE.md (mapa de carpetas) y progreso.md.
+ 11. Entregable D, cuando el usuario lo pida.
+
+==============================================================
+8. PREGUNTAS ABIERTAS (responder antes del paso 2)
+==============================================================
+  P1. "Esta pestaña": ¿de qué aplicación? ¿Existe ya o se crea? Define
+      el lenguaje del código (Python, JavaScript/TypeScript...).
+  P2. Formato de la molécula: SVG suelto, página HTML o ambos.
+  P3. Ubicación: ¿carpeta nueva en la raíz (por ejemplo "lectura/") o
+      subcarpeta de "descripciones/"?
+  [P1, P4 y P5 resueltas el 2026-10-24, y también el orden de las
+   modalidades y los colores: ver proceso.md. Lo que sigue queda como
+   registro de lo que se preguntó.]
+  P4. El ejemplo no cierra según las reglas de los Documentos:
+      - Con Ni/Fe Savior (Oi + De), el animal doblemente activado es
+        Blast y, según "Animals.txt", el último debería ser Consume, no
+        Sleep.
+      - En BP/C(S) los animales del medio son Play y Consume: no es ni
+        Info ni Energy puro, pero la forma larga dice INFO.
+      ¿Es un ejemplo ilustrativo o un tipo real? Si es real, hay que
+      revisar si las reglas de los Documentos están completas.
+  P5. Escala I/E de -7 a +7: ¿de dónde sale el número (un test propio,
+      una estimación)? ¿Qué significa +6 frente a +1?
+  P6. ¿Se escriben las 22 caras de moneda o solo las del ejemplo por
+      ahora? ¿Los 16 tipos o solo el piloto?

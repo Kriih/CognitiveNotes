@@ -1,0 +1,645 @@
+# Videos de las 16 playlists por tipo del canal PersonalityTrainer
+# Listado: 2026-10-25 con yt-dlp --flat-playlist. Formato: playlist|id|duración (s)|título original
+ENFJ|B_ByN1Y6WsU|4104|ENFJ Female Natalie M. Fe-Ni BP/S(C) MF Interviewed by ENFP Male
+ENFJ|655T9mkYwbU|3606|Meghan LeVota (ENFJ Fe-Ni BP/S(C) MM) Interviewed By ENFP Male
+ENFJ|TEL3yPb4rGU|3267|ENFJ Male Bartosz K. Fe-Se PB/C(S) MF Interviewed by ENFP Male
+ENFJ|7pTivo70pIw|3926|ENFJ Male Rob Hosler Fe-Se PC/S(B) FF Interviewed by ENFP Male
+ENFJ|PrUaNMFGU-A|3518|ENFJ Male Ben J. Fe-Se PC/S(B) MF Interviewed by ENFP Male
+ENFJ|Pn7aRamgYwk|4525|ENFJ Male Thomas Aylott Fe-Se PB/C(S) FF Interviewed by ENFP Male
+ENFJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ENFJ|fiF1xUdQln4|634|INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume Last or Demon
+ENFJ|jsTntag8Kk4|431|ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast
+ENFJ|6dD2y-0Nqw0|513|INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play
+ENFJ|wHorEHWFKqE|5912|INFJ, ENFJ, ISTP, ESTP - How To Use NT Sleep Group Discussion
+ENFJ|n9HdCF_2aHI|584|INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep
+ENFJ|e3hMCG-pC9g|1831|INFJ, ENFJ, ISTP, ESTP - How To Use SF Play Group Discussion
+ENFJ|s1Xvjo57OB8|3590|INFJ, ENFJ, ISTP, ESTP - How To Use NF Blast Group Discussion
+ENFJ|S4pLZfX5HQs|2049|INFJ, ENFJ, ISTP, ESTP - How To Use ST Consume Group Discussion
+ENFJ|r1U69cegOfc|7026|INFJ ENFJ ISTP ESTP - How They Use Their Fe, Ti, Se, and Ni
+ENFJ|cgLqDlgo7DM|8170|ENFJ vs ENTJ vs ESFJ vs ESTJ - How Are They Different and Similar?
+ENFJ|PDoQCiZAZcA|7792|INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+ENFJ|CuFLHcFtcWY|2742|ENFJ Male Anthony R Fe-Se PC/S(B) FF social type 1 Interviewed by ENFP Male
+ENFJ|v6X7B26ZHV4|4077|ENFJ Male Kurt S. Fe-Se PC/S(B) FF Interviewed by ENFP Male
+ENFP|saOJ-zO809g|3781|ENFP Female Cinzia Z. Ne-Te PC/S(B) MF Interviewed by ENFP Male
+ENFP|8ARo9Hxx_Ko|3190|ENFP Female Wendy Ne-Fi CP/S(B) FM Social Type #1 Interviewed by ENFP Male
+ENFP|kNwserzwB4Q|5118|ENFP Standard vs Jumper ENFP - What is the Difference? (With Ashli and Annie)
+ENFP|UvI3BrggLrY|3296|ENFP Female Shannon Ne-Fi CP/S(B) FF Social Type 3 Interviewed by ENFP Male
+ENFP|lmziWSeVyLc|5902|ENFP Female Ashli A. Ne-Te PC/B(S) FM Interviewed by ENFP Male
+ENFP|u-J5nXmrVKY|3667|ENFP Female Shannon Welch Ne-Fi CP/S(B) FF Interviewed by ENFP Male
+ENFP|0zRclILxfi0|5143|ENFP Female Sharona Clarke Ne-Fi CP/B(S) FF Interviewed by ENFP Male
+ENFP|IB330ByUWV4|3196|ENFP Female Shelby Ne-Fi CP/S(B) FF Interviewed by ENFP Male
+ENFP|upaM-8qM5KQ|5717|ENFP Male Griff White Ne-Fi CP/S(B) MF Interviewed By ENFP Male
+ENFP|ltSBMq7Zav4|4472|ENFP Male Peter Hansen Ne-Fi CS/P(B) MF Interviewed by ENFP Male
+ENFP|SnY0qVuu_YE|7910|ENFP vs ENTP vs ESFP vs ESTP - How Are They Different And Similar
+ENFP|PukSR1HO_YE|4525|ENFP Female Amelie Lune Ne-Te PC/B(S) MF Interviewed by ENFP Male
+ENFP|mzXF4UXjcvc|2729|ENFP Female Staci Sagliano Ne-Fi CP/B(S) FF Interviewed by ENFP Male
+ENFP|1_GxUW2XHSM|2647|ENFP Male Regi Daughtry Ne-Te PC/B(S) MF Interviewed by ENFP Male
+ENFP|ZGXy5eJiDBA|3643|ENFP Female Annie White Ne-Fi CS/B(P) MF Interviewed by ENFP Male
+ENFP|yIrSXdV1C5Q|4596|Interviewing Successful Entrepreneur ENFP - JP McCorley CS/P(B) MF
+ENFP|z7UJ1dQbYog|3769|ENFP Male Dallas Wales Ne-Fi CS/P(B) FF Interviewed by ENFP Male
+ENFP|IAypQPL6_9A|2982|ENFP Male Ryan Gallen Ne-Fi CP/S(B) FF Interviewed by ENFP Male
+ENFP|l8-s3hSyVUs|4278|ENFP Female Elizabeth Swintek Ne-Fi CP/B(S) MF Interviewed by ENFP Male
+ENFP|ASR4Wlx44fI|3616|ENFP Female Hanna R. Ne-Fi CS/B(P) MM Interviewed by ENFP Male
+ENFP|Ssl4fPk8mec|4911|ENFP Female Evelyn Cash-Santos Ne-Te PC/B(S) MM Interviewed by ENFP Male
+ENFP|dsAKCu0LXVo|4417|ENFP Male Jonathan Nott - Ne-Fi CS/P(B) MF Interviewed by ENFP Male
+ENFP|h39mBtZFwzQ|669|ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play
+ENFP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ENFP|BM6so6Q-VWk|1261|ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last
+ENFP|_lomB1IsLC0|415|ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last
+ENFP|aRKuAUT3yKI|469|ENFPs and INFPs - How to Use Te, Si, and ST Blast (Learn How To Be an Effective Communicator)
+ENFP|gexvplgjxnw|7890|ISFP Male Nathaniel Matychuk Fi-Se CS/B(P) MM Interviewed by ENFP Male
+ENFP|C8LwZCp37SU|4793|ENFP Female Lucy White Ne-Fi CP/S(B) FF Interviewed by ENFP Male
+ENFP|7GZghDTt8N0|3314|ENFP Male Bas S. Ne-Fi CS/P(B) MF Interviewed by ENFP Male
+ENFP|zKlOGrJie1k|3753|ENFP, INFP, ISTJ, ESTJ - How To Use SF Sleep Group Discussion
+ENFP|FV0-IM9Nqbw|961|ENFP, INFP, ISTJ, ESTJ - How To Use NT Play Group Discussion
+ENFP|huSb6n7tzLs|2090|ENFP, INFP, ISTJ, ESTJ - How To Use ST Blast Group Discussion
+ENFP|bjhQcPnXg4o|2099|ENFP, INFP, ISTJ, ESTJ - How To Use NF Consume Group Discussion
+ENFP|rPGfU0D04xo|5716|ENFP Male Edwin F. Ne-Te PB/C(S) FM Social Type 3 Interviewed by ENFP Male
+ENFP|qI3FBdbO7ZI|3592|ENFP Male Luc H. Ne-Fi CP/S(B) MF Interviewed by ENFP Male
+ENFP|GM-vJCxECWM|2694|ENFP Male Jesse Baker Ne-Fi CS/P(B) FF Interviewed by ENFP Male
+ENFP|3pf_53-Ia28|3973|ENFP Female Rochelle C Ne-Fi CP/S(B) MF Interviewed by ENFP Male
+ENFP|KzPeQGgPltk|4208|ENFP Male Lucas B. Ne-Fi CS/P(B) FF Interviewed by ENFP Male
+ENFP|VPBwzLc-aCc|4313|ENFP Female Wendy S. Ne-Fi CP/S(B) FM Interviewed by ENFP Male
+ENFP|tTcAHi_2aY8|7988|INFP, ENFP, ISTJ, ESTJ - How They Use Their Ne, Si, Te, and Fi Panel Interview
+ENFP|h5vsePTplTI|4201|ENFP Female Annie L. Ne-Fi CP/S(B) FF Interviewed by ENFP Male
+ENFP|B2tXAIgFpoM|3984|ENFP Male Jai K. Ne-Fi CS/B(P) FF Interviewed by ENFP Male
+ENFP|Y-RaPDFHFLA|2314|ENFP Male Henry Ne-Fi CS/P(B) MF (Possibly FM) Interviewed by ENFP Male
+ENFP|s5iXysH0iHU|9232|ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+ENFP|lR38j734rTM|2503|ENFP Female Mina Ne-Te PC/S(B) FF Interviewed by ENFP Male
+ENFP|vH0Bkjx_DDA|2665|ENFP Male Mathias Ne-Fi CS/P(B) MF Interviewed by ENFP Male
+ENFP|hvDwi1OBLCI|4788|Introverted and Extroverted ENFPs Discuss Their Demons and Social Needs
+ENFP|rttgXqdPFIk|3388|ENFP Female Annie Ne-Fi CS/B(P) MF Social Type #3 Interviewed by ENFP Male
+ENFP|-Iuce9JaGvE|3411|ENFP Female Cinzia Ne-Te PC/S(B) MF Social Type #1 Interviewed by ENFP Male
+ENFP|xz31pqikBUE|4260|ENFP Female Ashli Ne-Te PC/B(S) FM Social Type 2 Interviewed by ENFP Male
+ENFP|ccjLUGHuTB8|3408|ENFP Female Hanna Ne-Fi CS/B(P) MM Social Type 3 or 4 Interviewed by ENFP Male
+ENFP|QaNwQblOtXQ|830|ENFP - My Demon NF (Ne+Fi) Consume Progress For The Last 3 Years
+ENFP|pKGe8tc_SaI|739|ENFP - My Demon SF (Si+Fi) Sleep Last Progress For The Last 3 Years
+ENFP|FdxYrpHshu4|6864|ENFP Male Nick Ne-Fi CS/P(B) MF Social Type 2 Interviewed by ENFP Male
+ENFP|irvvaYIg6WY|3578|ENFP Female Adie Ne-Fi CP/S(B) FF Social Type 4 Interviewed by ENFP Male
+ENFP|19afQp88088|7448|ENFP Male Lucas Ne-Fi CS/P(B) FF Social Type 4 Interviewed by ENFP Male
+ENFP|SIDtdLUWubE|3211|ENFP Female Katrina Ne-Te PC/S(B) MF Social Type 4 Interviewed by ENFP Male
+ENFP|XBUwM0b2TFU|5668|ENFP Female Kennedy Ne-Fi CP/B(S) FF Social Type 4 Interviewed by ENFP Male
+ENFP|mEJaYDOCMHI|5529|ENFP Female Ashli Ne-Te PC/B(S) FM Social Type 2 Interviewed by ENFP Male
+ENFP|zjUWANG0q40|5147|ENFP Female Seiche Ne-Fi CS/B(P) MM Social Type 4 Interviewed by ENFP Male
+ENFP|HiC7Rxtw1jw|3086|ENFP Male Mathias Ne-Fi CS/P(B) MF Social Type 3 Interviewed by ENFP Male
+ENFP|uoehb4736Ww|3776|ENFP Male Mike Ne-Te PB/C(S) MF Social Type 2 Interviewed by ENFP Male
+ENTJ|UV64Eo6CCxE|1814|Shannon Renee From Objective Personality / Davesuperpowers ENTJ Te-Se PC/S(B) FM Interviewed by ENFP
+ENTJ|0bwpFLsPT-s|2960|ENTJ Female Savannah Koskovich Te-Se PB/S(C) FM Interviewed by ENFP Male
+ENTJ|ud1m4gv9Pd8|2473|ENTJ Female Alex Rogers Te-Se PC/S(B) FF Interviewed by ENFP Male
+ENTJ|fdW-c_dpLBw|5828|ENTJ Female Erin G. Te-Se PC/S(B) MF Interviewed by ENFP Male
+ENTJ|qu4w1Ik2Oj4|3015|ENTJ Female Amanda Peterson Te-Se PC/B(S) FM Interviewed by ENFP Male
+ENTJ|vKmF3HWXNhs|5051|ENTJ Male Alan M. Te-Se PC/S(B) MM Interviewed by ENFP Male
+ENTJ|LhJg4mkMmpY|6014|ENTJ Female Gray Capen Cietek Te-Se PB/S(C) MM Interviewed by ENFP Male
+ENTJ|W7tZaZZ4NM8|3950|ENTJ Female Maddie Avolio Te-Se PC/S(B) FF Interviewed by ENFP Male
+ENTJ|_PMZW2vxNBg|4896|ENTJ Male Nicôlas Patient Te-Se PC/S(B) FF Interviewed by ENFP Male
+ENTJ|O_3UN0zPbTM|3414|ENTJ Female Mary Mercer Te-Ni BP/C(S) FM Interviewed by ENFP Male
+ENTJ|t80sxcf3mD4|3971|ENTJ Female Lise Sundell Te-Se PC/B(S) FM Interviewed by ENFP Male
+ENTJ|8DX93IRR0Ps|3388|ENTJ Male Adam K. Te-Se PC/S(B) FF Interviewed by ENFP Male
+ENTJ|BR_pPET8JOw|5375|ENTJ Female Whitney D. Te-Se PC/S(B) FM Interviewed by ENFP Male
+ENTJ|-jw5JDkUldc|7894|ENTJ Female Jeanette H. Te-Ni BS/P(C) MF Interviewed by ENFP Male
+ENTJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ENTJ|Jn5koE8Fzh4|425|INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last
+ENTJ|UM1sK6GfxN4|440|INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te)
+ENTJ|z2bkOcAPj2I|403|ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In A Demon State
+ENTJ|IGclXt1BWh0|551|INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep
+ENTJ|WRG0qp13gl8|4063|INTJ, ENTJ, ISFP, ESFP - How To Use NF Sleep Group Discussion
+ENTJ|t9Ym9Wudj4g|2335|ENTJ, INTJ, ISFP, ESFP - How To Use SF Consume Group Discussion
+ENTJ|SfwNe8pG7VM|1591|ISFP, INTJ, ENTJ, ESFP - How To Use ST Play Group Discussion
+ENTJ|nuB9FiyqqyQ|3130|INTJ, ENTJ, ISFP, ESFP - How To Use NT Blast Group Discussion
+ENTJ|cgLqDlgo7DM|8170|ENFJ vs ENTJ vs ESFJ vs ESTJ - How Are They Different and Similar?
+ENTJ|KBs0EivBDEM|2555|ENTJ Male Mathew M. Te-Se PC/B(S) MF Interviewed by ENFP Male
+ENTJ|9SKZafNgK04|5151|ENTJ Standard vs Jumper ENTJ - What's the Difference? (with Jeanette and Savannah)
+ENTJ|LD4O7lxYBSM|6853|INTJ ENTJ ESFP ISFP - How They Use Their Fi, Te, Ni, and Se
+ENTJ|s5iXysH0iHU|9232|ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+ENTJ|ZzP1DNSKfMc|4615|ENTJ Female Nikolina Te-Se PB/S(C) MM Interviewed by ENFP Male
+ENTJ|hhAPJAi0Ako|3144|ENTJ Female Amanda Te-Ni BS/P(C) MF Social Type 4 Interviewed by ENFP Male
+ENTJ|Yqs_kmuccJ8|2491|ENTJ Female Maartje Te-Ni BS/P(C) FM Interviewed by ENFP Male
+ENTJ|WOfD75uk3WY|2084|ENTJ Male Esteban Te-Se PC/S(B) FF Interviewed by ENFP Male
+ENTJ|VhUxvcJpJTk|3336|ENTJ Female Amy Te-Se PC/S(B) FM Interviewed by ENFP Male
+ENTJ|kK4IDyf6BLA|4888|ENTJ Male Alan Te-Se PC/S(B) MM Social Type #1 Interviewed by ENFP Male
+ENTJ|OeG5f9tMOlk|2733|ENTJ Female Holly Te-Ni BS/C(P) FF Social Type 3 Interviewed by ENFP Male
+ENTJ|h9ap6i4z5LQ|3389|ENTJ Female Savannah Te-Se PB/S(C) FM Social Type 2 Interviewed by ENFP Male
+ENTJ|BPvRFv2c56E|3834|ENTJ Female Ashleigh Te-Se PC/B(S) FM Social Type 1 Interviewed by ENFP Male
+ENTJ|WjeoTsCRYAQ|3936|ENTJ Female Miranda Te-Se PC/S(B) FM Social Type 3 Interviewed by ENFP Male
+ENTP|-l1nqbpVtZg|3059|ENTP Male Marcel Jaworski Ne-Ti CS/B(P) FF Interviewed by ENFP Male
+ENTP|SDGdYgOI-3Q|2639|ENTP Male Ezequiel Alvarez Ne-Ti CP/B(S) MF Interviewed by ENFP Male
+ENTP|T3Yat9TpLHs|3764|ENTP Male Leury Kerpen Ne-Ti CP/S(B) FF Interviewed by ENFP Male
+ENTP|7CGs3_gv620|4498|ENTP Male Tony Pun Ne-Ti CP/B(S) MF Interviewed by ENFP Male
+ENTP|EdAdsgUB9yc|2353|ENTP Male Bley Ne-Ti CP/B(S) MF Interviewed by ENFP Male
+ENTP|Fj7QHnH53iw|2196|ENTP Male Jacob Thayer Ne-Fe PC/S(B) FF Interviewed by ENFP Male
+ENTP|YqreKA0eQag|2208|ENTP Female Emily Weber Ne-Ti CP/B(S) MM Interviewed by ENFP Male
+ENTP|kiOvePEXg8o|4336|ENTP Male Prem Shanker Ne-Ti CP/B(S) MF Interviewed by ENFP Male
+ENTP|FwO12jz5I2g|3152|ENTP Female Noor Malhotra Ne-Ti CP/S(B) MM Interviewed by ENFP Male
+ENTP|EvJY628f0so|3383|ENTP Chelsea Frost Ne-Ti CP/S(B) MF Interviewed by ENFP Male
+ENTP|68GoSbu8TwY|3462|ENTP Male Joel Beyst Ne-Fe PB/C(S) FF Interviewed by ENFP Male
+ENTP|y65iJSXv1PM|2895|ENTP Male Asees Sarkaria Ne-Ti CS/P(B) FF Interviewed by ENFP Male
+ENTP|rB-NZ8EEYA8|5086|ENTP Male Curtis Lewis Ne-Ti CP/B(S) MF Interviewed by ENFP Male
+ENTP|hAZiU5A2c5w|6233|ENTP Male Mike Silberstein Ne-Fe PC/B(S) FF Interviewed by ENFP Male
+ENTP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ENTP|wOFeVxlrz_Y|565|ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast
+ENTP|JllQVPabCcg|899|INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play
+ENTP|nGC21mqqG0M|5450|ENTP Male Deon Doxie Ne-Ti CS/P(B) MF Interviewed by ENFP Male
+ENTP|zOqXaieqVfA|594|ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep
+ENTP|bNwaPNba3xI|3636|ENTP Male Drew Cietek Ne-Ti CS/B(P) FF Interviewed by ENFP Male
+ENTP|FqvIGi3AaSQ|5262|ENTP Male Justin A. Ne-Ti CP/S(B) FF Interviewed by ENFP Male
+ENTP|Usa6zuIofz8|2597|ISFJ, ESFJ, INTP, ENTP - How To Use ST Sleep Group Discussion
+ENTP|eqV6Rhq_Gis|1269|ISFJ, ESFJ, INTP, ENTP - How to Use NF (Ne+Fe) Play Group Discussion
+ENTP|XJX0rXpeFu8|2631|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Group Discussion
+ENTP|MRadpHNIOmo|1123|ISFJ, ESFJ, INTP, ENTP - How to Use SF (Si+Fe) Blast Group Discussion
+ENTP|jm-xVagd3-Q|4745|ENTP Male Darrell C. Ne-Ti CP/B(S) MM Interviewed by ENFP Male
+ENTP|LXRDFBupGPk|6381|ENTP Male Payton S. Ne-Fe PC/S(B) MF Interviewed by ENFP Male
+ENTP|DTA-ACklsew|7422|ISFJ, ESFJ, INTP, ENTP - How They Use Their Fe, Ti, Ne, and Si
+ENTP|97CB4D2mt9Y|3586|ENTP Male Jake S. Ne-Ti CP/S(B) MM Interviewed by ENFP Male
+ENTP|SnY0qVuu_YE|7910|ENFP vs ENTP vs ESFP vs ESTP - How Are They Different And Similar
+ENTP|hqAXB9TMkdU|5096|ENTP Male Darren C. Ne-Fe PC/B(S) FF Interviewed by ENFP Male
+ENTP|nLxzWvlnKa0|3246|ENTP Standard Vs Jumper ENTP - What is the Difference? (With Emily and Darren)
+ENTP|hy8i3Sb1sm0|2985|ENTP Male Ezra Ne-Ti CS/B(P) FF Interviewed by ENFP Male
+ENTP|W6AzmrSYQ0Q|1949|ENTP Male Xavier R. Ne-Ti CP/S(B) FF Interviewed by ENFP Male
+ENTP|PDoQCiZAZcA|7792|INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+ENTP|RByJGqRftzo|646|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last
+ENTP|l3VT0RwgnJE|4904|ENTP Male Joel Ne-Fe PB/C(S) FF Interviewed by ENFP Male
+ENTP|jj5Eejn9G2E|2128|ENTP Male David Ne-Ti CS/P(B) MM Social Type 1 Interviewed by ENFP Male
+ENTP|Lb8ka1RfoK0|4019|ENTP Male Jacob Ne-Fe PC/S(B) FF Social Type 3 Interviewed by ENFP Male
+ENTP|2_23R6KYkfQ|3457|ENTP Male Ethan Ne-Fe PB/C(S) FF Social Type 1 Interviewed by ENFP Male
+ENTP|DRgrpRZFsNk|5893|ENTP Male Nico Ne-Ti CS/P(B) MM Social Type 4 Interviewed by ENFP Male
+ENTP|-_neJ-461XU|3798|ENTP Male Ben Ne-Fe PB/C(S) FF Social Type 4 Interviewed by ENFP Male
+ENTP|uAUGrhVQ5DM|3655|ENTP Male Hazy Ne-Fe PC/S(B) FF Social Type 4 Interviewed by ENFP Male
+ENTP|xKrf1MGrODk|7388|ENTP Male Tennessee Ne-Fe PC/B(S) FF Social Type 1 Interviewed by ENFP Male
+ENTP|qEl0GtKdM2M|69|ENTP Ellen DeGeneres Ask ESFP Drake Who He's Dated - Fe Invades Fi #mbti #ellendegeneres #drake
+ENTP|TOsJqRdkKVs|3135|ENTP Male Nico Ne-Ti CS/P(B) MM Social Type 4 Interviewed by ENFP Male
+ESFJ|nR-bPy74zCI|3415|ESFJ Female Anna B. Fe-Ne PC/S(B) FF Interviewed by ENFP Male
+ESFJ|LeVh4D-Vieo|6546|ESFJ Female Julia O. Fe-Si BP/C(S) FF Interviewed by ENFP Male
+ESFJ|eBdhIeojcm0|5112|ESFJ Male Isaac B. Fe-Si BP/S(C) MF Interviewed by ENFP Male
+ESFJ|DDRZqsMVI5A|3618|ESFJ Female Amanda Gauthier-Parker Fe-Si BP/C(S) FF Interviewed by ENFP Male
+ESFJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ESFJ|RByJGqRftzo|646|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last
+ESFJ|wOFeVxlrz_Y|565|ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast
+ESFJ|JllQVPabCcg|899|INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play
+ESFJ|zOqXaieqVfA|594|ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep
+ESFJ|Usa6zuIofz8|2597|ISFJ, ESFJ, INTP, ENTP - How To Use ST Sleep Group Discussion
+ESFJ|eqV6Rhq_Gis|1269|ISFJ, ESFJ, INTP, ENTP - How to Use NF (Ne+Fe) Play Group Discussion
+ESFJ|XJX0rXpeFu8|2631|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Group Discussion
+ESFJ|MRadpHNIOmo|1123|ISFJ, ESFJ, INTP, ENTP - How to Use SF (Si+Fe) Blast Group Discussion
+ESFJ|DTA-ACklsew|7422|ISFJ, ESFJ, INTP, ENTP - How They Use Their Fe, Ti, Ne, and Si
+ESFJ|fCIfAFcnIrU|3439|ESFJ Female Maggie L. Fe-Ne PB/S(C) FF Interviewed by ENFP Male
+ESFJ|cgLqDlgo7DM|8170|ENFJ vs ENTJ vs ESFJ vs ESTJ - How Are They Different and Similar?
+ESFJ|LV5sCtsFoKM|4248|ESFJ Standard vs Jumper ESFJ - What's the Difference? (with Julia and Maggie)
+ESFJ|86uGBzgAiHY|4374|ESFJ Female Sanya R. Fe-Ne PC/B(S) FF Interviewed by ENFP Male
+ESFJ|PDoQCiZAZcA|7792|INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+ESFJ|ot2hO5vFVBk|4195|ESFJ Female Rori Fe-Ne PB/S(C) FF Social Type 2 Interviewed by ENFP Male
+ESFJ|VPL-0JYUVh4|3415|ESFJ Female Savannah Fe-Si BP/C(S) FF Social Type 2 Interviewed by ENFP Male
+ESFJ|45BfYTjYayk|4249|ESFJ Male Michael Fe-Ne PC/B(S) FF Social Type 4 Interviewed by ENFP Male
+ESFP|8QoOpTs2vYk|4174|ESFP Female Jany Marti Se-Te PB/C(S) FF Interviewed by ENFP Male
+ESFP|3FKWyW8ZZic|5557|ESFP Female Abby K. Se-Te PC/S(B) FM Interviewed by ENFP Male
+ESFP|7Q5ulnCnFiQ|3449|ESFP Female Minna Paananen Se-Te PC/S(B) FM Interviewed by ENFP Male
+ESFP|X6syWytf8Q8|4542|ESFP Female Farah E. Se-Te PC/S(B) FM Interviewed by ENFP Male
+ESFP|2Ro_vPa0m_U|3990|ESFP Female Ikraam Ali Se-Te PC/B(S) FF Interviewed by ENFP Male
+ESFP|iegX7L2PgkI|5915|ESFP Female Candice I. Se-Te PB/S(C) FF Interviewed by ENFP Male
+ESFP|IGclXt1BWh0|551|INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep
+ESFP|UM1sK6GfxN4|440|INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te)
+ESFP|z2bkOcAPj2I|403|ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In A Demon State
+ESFP|Jn5koE8Fzh4|425|INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last
+ESFP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ESFP|AfjByzbvPfI|3278|ESFP Male Habib Khan Se-Te PC/S(B) MM Interviewed By ENFP Male
+ESFP|fZDOopxMvm0|4645|ESFP Female Michelle Nagengast Se-Fi CP/S(B) MM Interviewed by ENFP Male
+ESFP|4yNklIZayw4|2767|ESFP Male Jose Guy Linares Se-Fi CP/B(S) FF Interviewed by ENFP Male
+ESFP|5ZQfLVBgmZY|4578|ESFP Female Kelly Zhong Se-Fi CS/B(P) FF Interviewed by ENFP Male
+ESFP|GlAaRHdWU3o|2883|ESFP Male Daniel Torres Se-Fi CP/S(B) FF Interviewed by ENFP Male
+ESFP|UNVozOQ96FY|3727|ESFP Male Logan Brown Se-Fi CS/P(B) MM Interviewed by ENFP Male
+ESFP|YsuDQZSJp3Y|4186|ESFP Female L. Garcia Se-Fi CS/B(P) FF Interviewed by ENFP Male
+ESFP|fzG4CeD5ccg|3681|ESFP Male Gabriel Rafi Se-Te PB/S(C) MF Interviewed by ENFP Male
+ESFP|MirixWkk_nQ|3332|ESFP Male Parker Imperl Se-Te PC/B(S) MM Interviewed by ENFP Male
+ESFP|IecGkncMX2A|4068|ESFP Female Virsaviya Efraim Se-Fi CS/B(P) MM Interviewed by ENFP Male
+ESFP|CGjZ34HlDB8|4462|ESFP Female Andrea Kwan Se-Fi CP/B(S) MF Interviewed by ENFP Male
+ESFP|Zo1fykpR2o4|4786|ESFP Male Bradley Rodgers Se-Fi CS/P(B) FM Interviewed by ENFP Male
+ESFP|EbpAXimalLY|5523|ESFP Female Maria Se-Fi CP/S(B) FF Interviewed by ENFP Male
+ESFP|K4VQyl9dYcI|6144|ESFP Male Joseph Christopher Se-Te PC/B(S) MM Interviewed by ENFP Male
+ESFP|yLwQzpy8BR0|6582|ESFP Female Wendy Y. Se-Fi CP/B(S) FF Interviewed by ENFP Male
+ESFP|GgO2H9xbbHY|3074|ESFP Male Adrian Allotey Se-Te PC/S(B) FF Interviewed by ENFP Male
+ESFP|8wOTpoRLUiM|2398|ESFP Male Miguel Iglesias Se-Fi CS/P(B) FF Interviewed by ENFP Male
+ESFP|WRG0qp13gl8|4063|INTJ, ENTJ, ISFP, ESFP - How To Use NF Sleep Group Discussion
+ESFP|t9Ym9Wudj4g|2335|ENTJ, INTJ, ISFP, ESFP - How To Use SF Consume Group Discussion
+ESFP|SfwNe8pG7VM|1591|ISFP, INTJ, ENTJ, ESFP - How To Use ST Play Group Discussion
+ESFP|nuB9FiyqqyQ|3130|INTJ, ENTJ, ISFP, ESFP - How To Use NT Blast Group Discussion
+ESFP|wHSnj0QuhS0|3135|ESFP Female Tiana C. ESFP Se-Fi CS/P(B) FF Interviewed by ENFP Male
+ESFP|QTpiPJqio-o|3587|ESFP Male Charles C. Se-Fi CP/B(S) FF Interviewed by ENFP Male
+ESFP|gxqd3uxLYb0|2972|ESFP Male Michael Cotto Se-Fi CS/P(B) MF Interviewed by ENFP Male
+ESFP|4M7f2izefwk|3963|ESFP Female Jaclyn H. Se-Te PC/B(S) MM Interviewed by ENFP Male
+ESFP|9C47iuyYR3k|3219|ESFP Male Jaxson B Se-Fi CP/B(S) MF Interviewed by ENFP Male
+ESFP|aIUrC42tokk|4357|ESFP Male Benjamin S. Se-Fi CP/B(S) FF Interviewed by ENFP Male
+ESFP|Or0tv1R0O_Q|2369|ESFP Male Andres A. Se-Fi CS/P(B) FF Interviewed by ENFP Male
+ESFP|SnY0qVuu_YE|7910|ENFP vs ENTP vs ESFP vs ESTP - How Are They Different And Similar
+ESFP|jWjxhD6af1g|2736|ESFP Female Erin B. Se-Te PB/S(C) FF Interviewed by ENFP Male
+ESFP|YZdJDDJAQ1M|2551|ESFP Male Jonathan R. Se-Te PC/S(B) MF Interviewed by ENFP Male
+ESFP|L6KHnfm8V1A|3418|ESFP Standard vs ESFP Jumper - What's the Difference? (with Jany and Tiana)
+ESFP|J1G3gYd9mDs|2538|ESFP Male Jake Se-Te PC/B(S) MM Interviewed by ENFP Male
+ESFP|LD4O7lxYBSM|6853|INTJ ENTJ ESFP ISFP - How They Use Their Fi, Te, Ni, and Se
+ESFP|DfKFphJcQ6A|3394|ESFP Female Alīna Se-Fi CP/S(B) MF Interviewed by ENFP Male
+ESFP|hHLdE4ucPzo|2328|ESFP Female Holly G. Se-Te PC/B(S) FM Interviewed by ENFP Male
+ESFP|1EL0x6Gx1h4|4465|ESFP Male Lawrence Se-Te PC/S(B) FF Interviewed by ENFP Male
+ESFP|-lmyG6AmzI4|3710|ESFP Female Michaela P. Se-Fi CP/B(S) FM Interviewed by ENFP Male
+ESFP|RgXMeoPh6AA|2219|ESFP Female Jennifer L. Se-Te PC/S(B) FF Interviewed by ENFP Male
+ESFP|k171dVuAETY|3374|ESFP Male Thomas Se-Te PB/C(S) MF Interviewed by ENFP Male
+ESFP|4ZhLekZd3ak|2096|ESFP Male Alex Se-Fi CP/S(B) MF Interviewed by ENFP Male
+ESFP|PV9kzkpiTSg|1818|ESFP Female Kia Se-Te PC/S(B) FM Interviewed by ENFP Male
+ESFP|-DHBunQnawg|2806|ESFP Female Katie Se-Fi CP/B(S) FF Social Type 2 Interviewed by ENFP Male
+ESFP|WPNQm9aUmjU|3501|ESFP Female Lauren Se-Te PC/B(S) FF Social Type #3 Interviewed by ENFP Male
+ESFP|L53KImoo1YE|3615|ESFP Male Gabriel Se-Te PB/C(S) MF Social Type #1 Interviewed by ENFP Male
+ESFP|p6u-wh1oEk8|2547|ESFP Female Daniela Se-Fi CP/B(S) FF Social Type 2 Interviewed by ENFP Male
+ESFP|Db6-sV2bDyI|3504|ESFP Female Brittany Se-Te PC/S(B) FM Social Type 1 Interviewed by ENFP Male
+ESFP|PsyiyAaKxP8|4906|ESFP Female Maria Se-Fi CP/S(B) FF Social #1 Interviewed by ENFP Male
+ESFP|hxcaBziZQfs|3038|ESFP Female Virsaviya Se-Fi CS/B(P) MM Social Type #4 Interviewed by ENFP male
+ESFP|VMxbTfBZoMg|4001|ESFP Female Freya Se-Te PC/S(B) FM Social Type 1 Interviewed by ENFP Male
+ESFP|MXpBBQPRiWQ|3308|ESFP Female Candice Se-Te PB/S(C) FF Social Type 1 Interviewed by ENFP Male
+ESFP|KhwwyZRwrJI|5319|ESFP Male Michael Se-Te PC/S(B) FF Social Type 2 Interviewed by ENFP Male
+ESFP|o5iBjbxAPh8|3082|ESFP Male Gian Se-Fi CP/S(B) MF Social Type 3 Interviewed by ENFP Male
+ESFP|xxMNRRAIc38|6736|ESFP Female Toni Se-Fi CP/B(S) FF Social Type 1 Interviewed by ENFP Male
+ESFP|ypLsGDHyYhk|3362|ESFP Female Nathalia Se-Fi CP/B(S) MF Social Type 4 Interviewed by ENFP Male
+ESFP|_BsFcSiv36w|3838|ESFP Female Sabine Se-Te PC/S(B) FF Social Type 1 Interviewed by ENFP Male
+ESFP|V9Czwsq4X0o|3921|ESFP Male Declan Se-Te PC/B(S) FF Social Type 3 Interviewed by ENFP Male
+ESFP|qEl0GtKdM2M|69|ENTP Ellen DeGeneres Ask ESFP Drake Who He's Dated - Fe Invades Fi #mbti #ellendegeneres #drake
+ESFP|lP-1cNTszZs|4809|ESFP Female Elsa Se-Fi CS/P(B) FF Social Type 2 Interviewed by ENFP Male
+ESFP|ON4xs1hgit8|3587|ESFP Male Dararith ESFP Se-Fi CS/P(B) MF Social Type 3 Interviewed by ENFP Male
+ESFP|7-WCbpUeCZ0|2392|ESFP Male Parker Se-Te PC/B(S) MM Social Type 3 Interviewed by ENFP Male
+ESFP|gjBmt58yjTA|3607|ESFP Female Shawna Se-Fi CP/S(B) FF Social Type 2 Interviewed by ENFP Male
+ESTJ|56o4QQxtJvg|4321|ESTJ Female Monica Gill Te-Ne PB/C(S) FM Interviewed by ENFP Male
+ESTJ|M3MyHGH9BsQ|4067|ESTJ Female Nina Erichson Te-Ne PC/S(B) FF Interviewed By ENFP Male
+ESTJ|7VwCNsAykMQ|4757|ESTJ Female Ashlee M. Te-Ne PB/C(S) FF Interviewed by ENFP Male
+ESTJ|9-U6so9Bg-c|6175|ESTJ Female Heather R. Te-Si BP/S(C) MM Interviewed by ENFP Male
+ESTJ|CyfvnjT2lzg|4513|ESTJ Male Jonathan Peirce Te-Si BP/S(C) MF - Most likely Te-Ne PB/S(C) MF Interviewed by ENFP Male
+ESTJ|IMgrcKlA0jU|3503|ESTJ Male Andrew Shaw Te-Ne PC/S(B) FM Interviewed by ENFP Male
+ESTJ|9BYiE7o_vVU|3779|ESTJ Male Xavier Guillaume Te-Ne PC/B(S) FF Interviewed by ENFP Male
+ESTJ|4xLmXKERK90|1102|ESTJ Male Charlie Wallace Te-Si BS/C(P) FF Interviewed by ENFP Male
+ESTJ|fngVLESlvH0|4801|ESTJ Katie Tobey Te-Si BS/C(P) FF Interviewed by ENFP Male
+ESTJ|h39mBtZFwzQ|669|ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play
+ESTJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ESTJ|BM6so6Q-VWk|1261|ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last
+ESTJ|_lomB1IsLC0|415|ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last
+ESTJ|tJNliEB6IhQ|3274|ESTJ Female Kim Jansen Te-Si BP/C(S) MM Interviewed by ENFP Male
+ESTJ|zKlOGrJie1k|3753|ENFP, INFP, ISTJ, ESTJ - How To Use SF Sleep Group Discussion
+ESTJ|FV0-IM9Nqbw|961|ENFP, INFP, ISTJ, ESTJ - How To Use NT Play Group Discussion
+ESTJ|huSb6n7tzLs|2090|ENFP, INFP, ISTJ, ESTJ - How To Use ST Blast Group Discussion
+ESTJ|bjhQcPnXg4o|2099|ENFP, INFP, ISTJ, ESTJ - How To Use NF Consume Group Discussion
+ESTJ|vyQ8NxMA9uM|4690|ESTJ Female Sam K. Te-Si BP/S(C) MM Interviewed by ENFP Male
+ESTJ|IUQguC8whs4|3380|ESTJ Male Daniel K. Te-Ne PC/S(B) FF Interviewed by ENFP Male
+ESTJ|tTcAHi_2aY8|7988|INFP, ENFP, ISTJ, ESTJ - How They Use Their Ne, Si, Te, and Fi Panel Interview
+ESTJ|cgLqDlgo7DM|8170|ENFJ vs ENTJ vs ESFJ vs ESTJ - How Are They Different and Similar?
+ESTJ|tx2qUY-XZJM|2779|ESTJ Female Amy C. ESTJ Te-Ne PC/S(B) FF Interviewed by ENFP Male
+ESTJ|ufJG3AulGAE|4496|ESTJ Female Holly M. Te-Ne PC/S(B) FM Interviewed by ENFP Male
+ESTJ|OuklRTMF-YA|4101|ESTJ Standard vs Jumper ESTJ - What's the Difference? (With Heather and Holly)
+ESTJ|t4ogsat6KnQ|2730|ESTJ Male Brian B. Te-Si BP/C(S) FF Interviewed by ENFP Male
+ESTJ|XvmqabQFdOs|3422|ESTJ Male Jason W. Te-Si BP/S(C) MF Interviewed by ENFP Male
+ESTJ|b0B-6M6l0OA|3230|ESTJ Female Anna Te-Si BS/C(P) FM Interviewed by ENFP Male
+ESTJ|1ebkMp11jrs|3312|ESTJ Jumper Xavier Te-Ne PC/B(S) FF Social #4 Interviewed by ENFP Male
+ESTJ|gGW1YT3CpUg|5266|ESTJ Female Lisa Te-Si BS/C(P) FM Social Type 1 Interviewed by ENFP Male
+ESTJ|JTesQrDoqoQ|3386|ESTJ Male Shane Te-Ne PC/S(B) FF Social Type 4 Interviewed by ENFP Male
+ESTJ|M-cEYPTGsuA|3643|ESTJ Male Micaiah Te-Ne PB/C(S) FF Social Type 4 Interviewed by ENFP Male
+ESTJ|J8YprRN15oo|3116|ESTJ Male Jonah Te-Ne PC/S(B) MF Social Type 3 Interviewed by ENFP Male
+ESTP|Hl8Dc5hXfFo|3097|ESTP Female Keagan Se-Fe PC/S(B) FF Interviewed by ENFP Male
+ESTP|mSYOxXrzzeY|3848|ESTP Standard vs Jumper ESTP - What's the Difference? (With Lauren and Samuel)
+ESTP|1SI3uduHNds|3558|ESTP Female Lauren Hunt Se-Ti CP/S(B) FF Interviewed by ENFP Male
+ESTP|hqT8XbRTvSo|3125|ESTP Male Ian Se-Fe PC/S(B) FF Social Type 2 Interviewed by ENFP Male
+ESTP|X2FZHOfKPpE|3578|ESTP Male Luan M. Se-Ti CP/S(B) MF Interviewed by ENFP Male
+ESTP|6dD2y-0Nqw0|513|INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play
+ESTP|jsTntag8Kk4|431|ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast
+ESTP|fiF1xUdQln4|634|INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume Last or Demon
+ESTP|n9HdCF_2aHI|584|INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep
+ESTP|wHorEHWFKqE|5912|INFJ, ENFJ, ISTP, ESTP - How To Use NT Sleep Group Discussion
+ESTP|1MsG7-taZBo|3292|ESTP Male Gus S. Se-Ti CP/S(B) FF Interviewed by ENFP Male
+ESTP|MeukdQ_iXT8|3712|ESTP Male Samuel Gyasi Se-Fe PC/B(S) MF Interviewed by ENFP Male
+ESTP|i6oNKipxr7M|3526|ESTP Male Vic Ruiz Se-Ti CS/B(P) FF Interviewed by ENFP Male
+ESTP|XcswS1znKIE|3028|ESTP Male Ryan Woodward Se-Ti CP/S(B) FF Interviewed by ENFP Male
+ESTP|jbnHqCtLGC4|5258|ESTP Male Viktor R. Se-Ti CP/B(S) MF Interviewed by ENFP Male
+ESTP|zscAu-W3loU|3057|ESTP Male Ian Theron Se-Fe PC/S(B) FF Interviewed by ENFP Male
+ESTP|C-JMvYpHU0Q|3248|ESTP Male Theodore Mason Se-Fe PB/C(S) FF Interviewed by ENFP Male
+ESTP|fxPbB9xYr_c|4491|ESTP Female Nora Al Se-Ti CS/P(B) MM Interviewed by ENFP Male
+ESTP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ESTP|Uli5QEYcYlI|3649|ENFP Male Interviewing ESTP Male Manley Se-Ti CP/S(B) FF
+ESTP|e3hMCG-pC9g|1831|INFJ, ENFJ, ISTP, ESTP - How To Use SF Play Group Discussion
+ESTP|s1Xvjo57OB8|3590|INFJ, ENFJ, ISTP, ESTP - How To Use NF Blast Group Discussion
+ESTP|S4pLZfX5HQs|2049|INFJ, ENFJ, ISTP, ESTP - How To Use ST Consume Group Discussion
+ESTP|RoELgdls__0|3896|ESTP Male Shane S. Se-Ti CP/B(S) MM Interviewed by ENFP Male
+ESTP|qP-hg8ekApU|4203|ESTP Male Matt T. Se-Ti CP/B(S) MM Interviewed by ENFP Male
+ESTP|r1U69cegOfc|7026|INFJ ENFJ ISTP ESTP - How They Use Their Fe, Ti, Se, and Ni
+ESTP|SnY0qVuu_YE|7910|ENFP vs ENTP vs ESFP vs ESTP - How Are They Different And Similar
+ESTP|PDoQCiZAZcA|7792|INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+ESTP|EqZMupOQhRY|5410|ESTP Male Chris O. Se-Ti CS/B(P) MM Interviewed by ENFP Male
+ESTP|Pb7htOAq-Z8|2976|ESTP Male Joaquin Se-Ti CS/P(B) MM Interviewed by ENFP Male
+ESTP|8q0kvaF1QRM|3548|ESTP Male Manley Se-Ti CP/S(B) FF Social Type 1 Interviewed by ENFP Male
+ESTP|dXrYma6I9Cg|3979|ESTP Male Viktor ESTP Se-Ti CP/B(S) MF Interviewed by ENFP Male
+ESTP|W_TvXWEJWio|3840|ESTP Male Vic Se-Ti CS/B(P) MF Social Type #4 Interviewed by ENFP Male
+ESTP|tYWzaiJdpcg|3378|ESTP Male Laith Se-Ti CP/B(S) MM Social Type 1 Interviewed by ENFP Male
+ESTP|e8iCv9Ou7iQ|3276|ESTP Male Kari Se-Ti CS/P(B) FF Social Type 3 Interviewed by ENFP Male
+ESTP|EgXCBsiQ7mo|3092|ESTP Male Abdullah Se-Ti CS/B(P) FF Social Type 4 Interviewed by ENFP Male
+INFJ|g7BmGhG-ghY|4904|Frank James (INFJ Ni-Fe BS/C(P) FF) Interviewed By ENFP Male
+INFJ|vJNY5Muh27o|3778|INFJ Male Kevin Starkey Ni-Fe BP/C(S) MF Interviewed by ENFP Male
+INFJ|gnVCNh6iztA|5298|INFJ Male Garrett House Ni-Ti SC/P(B) MF Interviewed by ENFP Male
+INFJ|2DW6NhR6XJ8|5072|INFJ Male Alexander Schanne Ni-Ti SC/P(B) FF Interviewed by ENFP Male
+INFJ|ZuNCKxJLcp4|4107|INFJ Female Joyce Meng Ni-Ti SC/P(B) FF Interviewed by ENFP Male
+INFJ|DvarTSzlI8w|4539|INFJ Male Rick Callahan Ni-Fe BP/C(S) FF Interviewed by ENFP Male
+INFJ|37WJqk_jsDs|5383|INFJ Male Chris Sims Ni-Ti SC/P(B) MF Interviewed by ENFP Male
+INFJ|M5C2HniEplA|6114|INFJ Male Manny Ni-Ti SC/P(B) MF Interviewed by ENFP Male
+INFJ|rbPgOgTSnV8|5945|INFJ Female Karin S. Ni-Fe BS/C(P) FF (Possibly MF) Interviewed by ENFP Male
+INFJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+INFJ|fiF1xUdQln4|634|INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume Last or Demon
+INFJ|jsTntag8Kk4|431|ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast
+INFJ|6dD2y-0Nqw0|513|INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play
+INFJ|wHorEHWFKqE|5912|INFJ, ENFJ, ISTP, ESTP - How To Use NT Sleep Group Discussion
+INFJ|n9HdCF_2aHI|584|INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep
+INFJ|e3hMCG-pC9g|1831|INFJ, ENFJ, ISTP, ESTP - How To Use SF Play Group Discussion
+INFJ|s1Xvjo57OB8|3590|INFJ, ENFJ, ISTP, ESTP - How To Use NF Blast Group Discussion
+INFJ|S4pLZfX5HQs|2049|INFJ, ENFJ, ISTP, ESTP - How To Use ST Consume Group Discussion
+INFJ|jJckcnDPyjY|6006|INFJ Male Darryl W. Ni-Ti SB/P(C) MF Interviewed by ENFP Male
+INFJ|wQ5kyRk385s|3952|INFJ Male Ahmed I. Ni-Ti SC/P(B) MF Interviewed by ENFP Male
+INFJ|J8ds6MxETyg|8930|INFJ Male Cole M. INFJ Ni-Fe BP/C(S) MF Interviewed by ENFP Male
+INFJ|MgAYA8315DU|3446|INFJ Male Zachary C. Ni-Ti SC/P(B) FM Interviewed by ENFP Male
+INFJ|6sqOiNEJg5Y|4684|INFJ Male Dan H. Ni-Fe BS/P(C) MF Interviewed by ENFP Male
+INFJ|r1U69cegOfc|7026|INFJ ENFJ ISTP ESTP - How They Use Their Fe, Ti, Se, and Ni
+INFJ|PmCQ-H0lfZ0|6916|INFJ vs INTJ vs ISFJ vs ISTJ - How Are They Different and Similar?
+INFJ|QF8q4e3eASs|3596|Frank James INFJ vs Jumper INFJ Joyce Meng - What's the Difference?
+INFJ|wqlk9HKUy04|2896|INFJ Male Will J. Ni-Fe BP/C(S) MF Interviewed by ENFP Male
+INFJ|PDoQCiZAZcA|7792|INFJ, ENFJ, ENTP, ESFJ, ESTP - Demon Ti Panel Interview
+INFJ|nsAxOHG9xAE|2903|INFJ Male Pranav Ni-Ti SB/P(C) MF Interviewed by ENFP Male
+INFJ|OFUwsmbs0Yw|5184|INFJ and ENFP Talk About Demons and Social Types
+INFJ|BVij6as5kqI|3563|INFJ Female Karin Ni-Fe BS/C(P) FF Social Type 3 Interviewed by ENFP Male (Follow Up)
+INFJ|yIPFcc9kRKs|3522|INFJ Male Zachary Ni-Ti SC/P(B) FM Social Type 2 Interviewed by ENFP Male
+INFJ|u9NG8H_eV3g|4648|Frank James INFJ Interviewed by ENFP Male
+INFJ|3bFFHkYdXDU|4000|INFJ Male Greg Ni-Fe BS/C(P) FF Social Type 3 Interviewed by ENFP Male
+INFJ|Jyu_PtPcd3I|NA|NA
+INFJ|Nws3Q9Ahrig|3169|INFJ Male Manny Ni-Ti SC/P(B) MF Social Type 4 Interviewed by ENFP Male
+INFJ|TVh0bbesWQ8|3688|INFJ Male Alexander Ni-Ti SC/P(B) FF Social Type 2 or 4 Interviewed by ENFP Male
+INFJ|UKdkvhdfw2U|4889|INFJ Female Joyce Ni-Ti SC/P(B) FF Social Type 2 Interviewed by ENFP Male
+INFP|yaAyxVsV1Xs|4164|INFP Female J. W. Fi-Ne CP/B(S) FF Interviewed by ENFP Male
+INFP|HLkVYNh4n0Y|4591|INFP Female Tamara I. Fi-Si SC/P(B) MF Interviewed by ENFP Male
+INFP|uEmyW4undkE|3251|INFP Female Natacha Barreto Fi-Ne CP/S(B) MM Interviewed by ENFP Male
+INFP|7CWMkS0665o|2962|INFP Female Sara de Hond Fi-Ne CS/B(P) FF Interviewed by ENFP Male
+INFP|h39mBtZFwzQ|669|ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play
+INFP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+INFP|BM6so6Q-VWk|1261|ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last
+INFP|_lomB1IsLC0|415|ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last
+INFP|-fxaed-2BH4|374|ISFP and INFP - How To Use Extroverted Thinking (Te)
+INFP|aRKuAUT3yKI|469|ENFPs and INFPs - How to Use Te, Si, and ST Blast (Learn How To Be an Effective Communicator)
+INFP|EkE5NHBEnek|4591|INFP Female Elsa INFP Fi-Ne CP/S(B) FF Interviewed by ENFP Male
+INFP|zKlOGrJie1k|3753|ENFP, INFP, ISTJ, ESTJ - How To Use SF Sleep Group Discussion
+INFP|FV0-IM9Nqbw|961|ENFP, INFP, ISTJ, ESTJ - How To Use NT Play Group Discussion
+INFP|huSb6n7tzLs|2090|ENFP, INFP, ISTJ, ESTJ - How To Use ST Blast Group Discussion
+INFP|bjhQcPnXg4o|2099|ENFP, INFP, ISTJ, ESTJ - How To Use NF Consume Group Discussion
+INFP|-QYYsKKW124|5304|INFP Male John Nolan Fi-Ne CP/B(S) FF Interviewed by ENFP Male
+INFP|LHVWH341c0I|2922|INFP Female Courtney R. Fi-Ne CP/B(S) FF Interviewed By ENFP Male
+INFP|BZamx7PF_oc|3496|INFP Female Caroline W. Fi-Ne CS/P(B) MM Interviewed by ENFP Male
+INFP|tTcAHi_2aY8|7988|INFP, ENFP, ISTJ, ESTJ - How They Use Their Ne, Si, Te, and Fi Panel Interview
+INFP|75a8BMoKoAQ|7862|INFP vs INTP vs ISFP vs ISTP - How Are They Different and Similar?
+INFP|-tXsABBjPeY|3503|INFP Standard vs Jumper INFP - What is the Difference? (With Courtney and Tamara)
+INFP|oeP5zOr2w5s|2497|INFP Female Marlies B. Fi-Ne CP/S(B) FF Interviewed by ENFP Male
+INFP|tILSvmfbJSE|929|I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS
+INFP|7uRAgIYFKJY|1793|INFP Female Jordan Fi-Ne CP/S(B) MM Interviewed by ENFP Male
+INFP|jUA0p75t054|3439|INFP Female Manthy Fi-Si SC/P(B) FF Interviewed by ENFP Male
+INFP|KIauhGnYG78|4454|INFP Female Irina Fi-Ne CS/P(B) FF Interviewed by ENFP Male
+INFP|8jniKE4AZjc|2915|INFP Female Natacha Fi-Ne CP/S(B) MM Social Type 3 Interviewed by ENFP Male
+INFP|Y58tAi_vrpo|3895|INFP Male Clare Fi-Si SC/B(P) FM Social Type 4 Interviewed by ENFP Male
+INFP|MnhyDPlkbSo|3813|INFP Male Zuriel Fi-Si SB/C(P) MF Social Type 3 Interviewed by ENFP Male
+INFP|IabG53sGlwA|2784|INFP Female Adrian Fi-Ne CS/P(B) FF Social Type 4 Interviewed by ENFP Male
+INFP|tOxpeRMSJ-c|5120|INFP Female Kamila Fi-Ne CS/P(B) FM Social Type 2 Interviewed by ENFP Male
+INFP|JuU28IoRaXA|2465|INFP Male Mason Fi-Ne CP/S(B) FM Interviewed by ENFP Male (Potentially re-typed as an INTP)
+INTJ|ijljWIg0D3I|3794|INTJ Female Lindsay Ni-Te BP/S(C) FM Social Type 3 Interviewed by ENFP Male
+INTJ|LKx6cHFY7E4|3888|INTJ Female Hannah F. Ni-Fi SB/P(C) MF Interviewed by ENFP Male
+INTJ|BqHmULtxfuw|4124|INTJ Female Vivian H. Ni-Te BS/P(C) FF Interviewed by ENFP Male
+INTJ|nmcLTpIu940|1540|INTJ Female Karen T. Ni-Fi SC/P(B) FF Interviewed by ENFP Male
+INTJ|dQihXJ-MfW4|3811|INTJ Female Samantha Ni-Te BP/C(S) MM Social Type 2 Interviewed by ENFP Male
+INTJ|3NTtnsso9B4|3490|INTJ Female Farah A. Ni-Fi SC/P(B) FF Interviewed by ENFP Male
+INTJ|ADv4Ekaz_MA|4454|Lindsay Johnson INTJ Female Ni-Te BP/S(C) FM Interviewed by ENFP Male
+INTJ|twsoDm3C578|3207|INTJ Male Mads Stavang Ni-Fi SC/P(B) MF Interviewed by ENFP Male
+INTJ|KNOlQ7bts6c|3462|INTJ Male Mitchell Newman Ni-Fi SC/B(P) MF Interviewed by ENFP Male
+INTJ|P_FzHdR9G1k|3578|INTJ Male Assaf Fogelman Ni-Fi SB/C(P) FF Interviewed by ENFP Male
+INTJ|jJy0T8PiaxQ|2696|INTJ Female Avis Y. Ni-Fi SC/P(B) FF Interviewed by ENFP Male
+INTJ|EvCqqBoAu2M|3736|INTJ Female Anissa Freeman Ni-Te BP/C(S) MF Interviewed by ENFP Male
+INTJ|OjoLAtLHFM0|3305|INTJ Male Leon Carbone Ni-Fi SB/P(C) MM Interviewed by ENFP Male
+INTJ|8ZDtHVtbCTc|4394|INTJ Female Alice P. Ni-Fi SC/P(B) FF (Audio Only) Interviewed by ENFP Male
+INTJ|SRmmDs-4LRE|3737|INTJ Female Rebekah Ellen Ni-Te BP/S(C) FF Interviewed by ENFP Male
+INTJ|gbEMfIbmYt8|4020|INTJ Male Whitney N. Ni-Fi SB/P(C) MM Interviewed by ENFP Male
+INTJ|JaNb3tn8wtk|4957|INTJ Female Melissa Harris Ni-Te BP/C(S) FF Interviewed by ENFP Male
+INTJ|uTmgZT4JvL0|4721|INTJ Male Joshua Mccray Ni-Te BP/C(S) FF with Austin Ollar Interviewed by ENFP Male
+INTJ|v32EkFVg6m8|3228|INTJ Male Raja Burrows Ni-Te BP/C(S) MF Interviewed by ENFP Male
+INTJ|o-IpNC_NSHI|5068|INTJ Female Rachel Dennison Ni-Te BS/C(P) MF Interviewed by ENFP Male
+INTJ|L4xMni-Jr0M|5836|INTJ Male Austin Ollar Ni-Te BP/C(S) FF Interviewed by ENFP Male
+INTJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+INTJ|Jn5koE8Fzh4|425|INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last
+INTJ|UM1sK6GfxN4|440|INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te)
+INTJ|z2bkOcAPj2I|403|ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In A Demon State
+INTJ|bxU1lIcnq0M|3527|INTJ Male Carlos Castellanos Ni-Fi SB/P(C) MF Interviewed by ENFP Male
+INTJ|ur9-V6gmBX0|4104|INTJ Female Samantha Basave Ni-Te BP/C(S) MM Interviewed by ENFP Male
+INTJ|IGclXt1BWh0|551|INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep
+INTJ|Y1OWoY3JUk0|5877|INTJ Male Liam E. Ni-Fi SB/P(C) MF Interviewed by ENFP Male
+INTJ|WRG0qp13gl8|4063|INTJ, ENTJ, ISFP, ESFP - How To Use NF Sleep Group Discussion
+INTJ|t9Ym9Wudj4g|2335|ENTJ, INTJ, ISFP, ESFP - How To Use SF Consume Group Discussion
+INTJ|SfwNe8pG7VM|1591|ISFP, INTJ, ENTJ, ESFP - How To Use ST Play Group Discussion
+INTJ|nuB9FiyqqyQ|3130|INTJ, ENTJ, ISFP, ESFP - How To Use NT Blast Group Discussion
+INTJ|uQmhz8q_up8|3290|INTJ Male Max M. Ni-Fi SC/P(B) MF Interviewed by ENFP Male
+INTJ|pZAhtAWJRWU|3398|INTJ Male Josh Munoz Ni-Fi SB/P(C) MM Interviewed by ENFP Male
+INTJ|PmCQ-H0lfZ0|6916|INFJ vs INTJ vs ISFJ vs ISTJ - How Are They Different and Similar?
+INTJ|yg-gacMQaCc|3497|INTJ Male Augusto N. Ni-Fi SB/P(C) FF Interviewed by ENFP Male
+INTJ|zvMYdmiEzJc|5165|INTJ Standard vs Jumper INTJ - What's the Difference? (With Vivian and Avis)
+INTJ|_QApIyIboUg|2778|INTJ Male Paul Ni-Fi SC/B(P) FM Interviewed by ENFP Male
+INTJ|LD4O7lxYBSM|6853|INTJ ENTJ ESFP ISFP - How They Use Their Fi, Te, Ni, and Se
+INTJ|s5iXysH0iHU|9232|ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+INTJ|IiZvQs7RAT0|3094|INTJ Male Tarek A. Ni-Fi SC/P(B) MF Interviewed by ENFP Male
+INTJ|12mBbTFa39g|3801|INTJ Female Rachel Discusses Her Demons and Social Types with ENFP Male
+INTJ|82_4DDJsZaY|1889|INTJ Male Alijoni Ni-Fi SC/P(B) MF Interviewed by ENFP Male
+INTJ|Hhsusl1G8C0|1134|INTJ Sexual Modalities - Visual vs Audio vs Kinesthetic vs Tester Panel Interview
+INTJ|_Eu845AnEJ4|1218|INTJ - BP vs BS vs SC - All the Different INTJ Saviour Animal Combinations
+INTJ|pRwG6G_-p_E|1508|INTJ - Consume Last vs Blast Last vs Play Last vs Sleep Last
+INTJ|-ia3sOrrlAA|917|INTJ - Their Pros and Cons of Being Info Dominant vs Energy Dominant
+INTJ|AgLRlsa2VJU|1802|How INTJ's Prepare For Chaos From Extroverted Sensing Panel Discussion
+INTJ|SFvLGMyfUTA|3800|INTJ Male Sohyb Ni-Fi SB/P(C) MF Interviewed by ENFP Male
+INTJ|iiYGiUJbJCU|3225|INTJ Male Sujal Ni-Te BP/C(S) FF Social Type 2 Interviewed by ENFP Male
+INTJ|i4dFeaKfrR8|4407|INTJ Male Jared Ni-Te BP/C(S) MM Social Type #1 Interviewed by ENFP Male
+INTJ|wrxC_Pm1F74|3174|INTJ Male Joe Ni-Fi SB/P(C) MM Social Type #4 Interviewed by ENFP Male
+INTJ|tHdgrxU7lhw|2498|INTJ Male Leon Ni-Fi SB/P(C) MM Social Type #2 Interviewed by ENFP Male
+INTJ|ZErboW7P9t8|3537|INTJ Male Mitchell Ni-Fi SC/B(P) MF Social Type #3 Interviewed by ENFP Male
+INTJ|l46p7hEyirU|2891|INTJ Male Carlos Ni-Fi SB/P(C) MF Social Type 4 Interviewed by ENFP Male
+INTJ|XARx0MTFoW0|3825|INTJ Male Joshua Ni-Te BP/C(S) FF Interviewed by ENFP Male
+INTJ|8WRprNzFWUs|5357|INTJ Male Ryan Ni-Fi SC/P(B) MF Social Type 3 Interviewed by ENFP Male
+INTJ|M1qZClVICg0|6479|INTJ Dave Powers Ni-Fi SB/P(C) MF Social Type 2 Interviewed by ENFP Male
+INTJ|3GtIC89DpeM|5238|INTJ Male Elias Ni-Te BP/C(S) FF Social Type 1 Interviewed by ENFP Male
+INTJ|VxfTmX8g5ao|3457|INTJ Male Johnson Ni-Te BS/P(C) MF Social Type 2 Interviewed by ENFP Male
+INTJ|rHgZi_3sfWg|4672|INTJ Male Christopher Ni-Te BS/C(P) FF Social Type 3 Interviewed by ENFP Male
+INTJ|WnBX-7FiM50|4458|INTJ Male Josh M. Ni-Fi SB/P(C) MM Social Type 1 Interviewed by ENFP Male
+INTJ|8XC34uKWaWg|3985|INTJ Female Elsa Ni-Fi SC/P(B) FF Social Type 4 Interviewed by ENFP Male
+INTP|3YQMuLMVF4s|4509|INTP Female Viktoria V. Ti-Ne CP/S(B) FF Interviewed by ENFP Male
+INTP|Jk7JDio-SHE|6195|INTP Female Yvonne M. Ti-Ne CP/S(B) FF Interviewed by ENFP Male
+INTP|P1zoCQsIZT4|4644|INTP Female Melanie D. INTP Ti-Ne CP/B(S) FF Interviewed by ENFP Male
+INTP|cTCvKqgi0Bk|3974|INTP Female Evelien V. Ti-Si SC/P(B) FM Interviewed by ENFP Male
+INTP|Fa9P_Sgcc2A|3865|INTP Female Heather Whitley Ti-Ne CP/B(S) MF Interviewed by ENFP Male
+INTP|QBuO6lgUkj4|2988|INTP Female MJ Fanta Ti-Ne CS/P(B) MF Interviewed by ENFP Male
+INTP|69hfDFCrxac|5466|INTP Female Julie Kate Ti-Ne CP/B(S) FF Interviewed by ENFP Male
+INTP|s0DwMpkka0M|4783|INTP Female Kimberly Joi Ti-Ne CP/B(S) MF (Maybe FF?) Interviewed by ENFP Male
+INTP|-404eNbA4Ws|3570|INTP Male Andreas Borgaard - Ti-Si - SB/P(C) MM Interviewed by ENFP Male
+INTP|dgBQHgJD8QM|2373|INTP Female Neha Sehgal Ti-Si SC/P(B) MM Interviewed by ENFP Male
+INTP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+INTP|wOFeVxlrz_Y|565|ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast
+INTP|JllQVPabCcg|899|INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play
+INTP|zOqXaieqVfA|594|ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep
+INTP|Xm2VprKY6IU|3797|INTP Female Klara H. Ti-Si SC/P(B) FF Interviewed by ENFP Male
+INTP|FWROzp1Oo4s|5465|INTP Female Rose F. Ti-Ne CS/P(B) FF Interviewed by ENFP Male
+INTP|Usa6zuIofz8|2597|ISFJ, ESFJ, INTP, ENTP - How To Use ST Sleep Group Discussion
+INTP|eqV6Rhq_Gis|1269|ISFJ, ESFJ, INTP, ENTP - How to Use NF (Ne+Fe) Play Group Discussion
+INTP|XJX0rXpeFu8|2631|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Group Discussion
+INTP|MRadpHNIOmo|1123|ISFJ, ESFJ, INTP, ENTP - How to Use SF (Si+Fe) Blast Group Discussion
+INTP|L352BtmZVBg|5820|INTP Female Sasha L. Ti-Ne CP/B(S) FF Interviewed by ENFP Male
+INTP|5TmKgGCx61s|4003|INTP Female Jessica C. Ti-Si SC/P(B) FF Interviewed by ENFP Male
+INTP|DTA-ACklsew|7422|ISFJ, ESFJ, INTP, ENTP - How They Use Their Fe, Ti, Ne, and Si
+INTP|yKYlMfXzOPc|5382|INTP Male Nathan S. Ti-Si SB/P(C) MF Interviewed by ENFP Male
+INTP|nlnZXj-j0y8|2107|INTP Female Colleen B Ti-Ne CS/P(B) FF Interviewed by ENFP Male
+INTP|75a8BMoKoAQ|7862|INFP vs INTP vs ISFP vs ISTP - How Are They Different and Similar?
+INTP|_S2jXBwjDjc|3245|INTP Female Christina R. Ti-Ne CS/P(B) FF Interviewed by ENFP Male
+INTP|vWcsJOCaU3c|3895|INTP Female Stephanie S. Ti-Ne CS/B(P) FF Interviewed by ENFP Male
+INTP|OI62_gIGrTw|4049|INTP Standard vs Jumper INTP - What is the Difference? (with Yvonne and Jessica)
+INTP|aiWMPuHu_Js|2318|INTP Male Eric Ti-Si SB/P(C) MF Interviewed by ENFP Male
+INTP|Dv-7CJKIGbA|1144|I Analyze the INTP Weakness And Found An Unexpected Solution
+INTP|RByJGqRftzo|646|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last
+INTP|R2NNWwighXQ|2767|INTP Male Jason Ti-Ne CS/P(B) FF Interviewed by ENFP Male
+INTP|Wz9CFXbk_1A|3192|INTP Male Stanislaw Ti-Si SB/P(C) FF Social Type 1 Interviewed by ENFP Male
+INTP|kKMJFekFO_w|3640|INTP Female Teodora Ti-Ne CP/B(S) FF Social Type 2 Interviewed by ENFP Male
+INTP|lx00JxrTB0E|3303|INTP Male Nathan Ti-Si SB/P(C) MF Social Type #4 Interviewed by ENFP Male
+INTP|85hdmXwKamk|4629|INTP Female Abby Ti-Ne CP/B(S) FF Social Type 2 Interviewed by ENFP Male
+INTP|VlcL-1JX_LI|4484|INTP Female Julie Ti-Ne CP/B(S) FF Social Type 4 Interviewed by ENFP Male
+INTP|F5-qBT1pzr8|2907|INTP Male Uriel Ti-Ne CP/S(B) FF Social Type 1 Interviewed by ENFP Male
+INTP|cxuDWpTwxcs|4789|INTP Male Juan Ti-Si SC/P(B) MF Social Type 3 Interviewed by ENFP Male
+INTP|4QC1BSQNpfc|3144|INTP Male Jack Ti-Si SC/B(P) FM Social Type 1 Interviewed by ENFP Male
+INTP|BtlVuCptAOM|3218|INTP Male June Ti-Si SB/P(C) FF Social Type 4 Interviewed by ENFP Male
+INTP|DJR-CWgV-hk|2751|INTP Jumper Jack Ti-Si SB/P(C) MM Social Type 1 Interviewed by ENFP Male
+ISFJ|vaH3G0U4c-Q|3262|ISFJ Female Bella Si-Fe BP/S(C) MF Social Type 2 interviewed by ENFP Male
+ISFJ|jgGWj07hD9E|3331|ISFJ Female Nicole Si-Ti SB/P(C) FF Interviewed by ENFP Male
+ISFJ|Z38uc_n-RZA|3305|ISFJ Female Jane Si-Ti SB/P(C) FM Social #3 Interviewed by ENFP Male
+ISFJ|y0w-UDyNzFk|2597|ISFJ Female Klara K. Si-Fe BP/C(S) FF Interviewed by ENFP Male
+ISFJ|8lisDtMXmsI|2586|ISFJ Female Lynda Peirce Si-Ti SC/P(B) FM Interviewed by ENFP Male
+ISFJ|L6DL9KWSBVQ|3908|ISFJ Female Claire Kolvites Si-Fe BS/C(P) FF Interviewed by ENFP Male
+ISFJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ISFJ|RByJGqRftzo|646|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last
+ISFJ|wOFeVxlrz_Y|565|ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast
+ISFJ|JllQVPabCcg|899|INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play
+ISFJ|zOqXaieqVfA|594|ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep
+ISFJ|1xe2p_hY9AQ|3379|ISFJ Female Orsi O. Si-Fe BP/C(S) MM Interviewed by ENFP Male
+ISFJ|Usa6zuIofz8|2597|ISFJ, ESFJ, INTP, ENTP - How To Use ST Sleep Group Discussion
+ISFJ|eqV6Rhq_Gis|1269|ISFJ, ESFJ, INTP, ENTP - How to Use NF (Ne+Fe) Play Group Discussion
+ISFJ|XJX0rXpeFu8|2631|ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Group Discussion
+ISFJ|MRadpHNIOmo|1123|ISFJ, ESFJ, INTP, ENTP - How to Use SF (Si+Fe) Blast Group Discussion
+ISFJ|DTA-ACklsew|7422|ISFJ, ESFJ, INTP, ENTP - How They Use Their Fe, Ti, Ne, and Si
+ISFJ|Ao1_hNMrlCY|2791|ISFJ Female Jessie Si-Ti SB/C(P) FM Interviewed by ENFP Male
+ISFJ|GL62hc7a6vU|5098|ISFJ Male Ravi R. Si-Ti SC/P(B) MF Interviewed by ENFP Male
+ISFJ|futCm7Kponc|3409|ISFJ Male Mingdi L. Si-Ti SC/P(B) FF Interviewed by ENFP Male
+ISFJ|PmCQ-H0lfZ0|6916|INFJ vs INTJ vs ISFJ vs ISTJ - How Are They Different and Similar?
+ISFJ|sxGTNdTLJnY|3886|ISFJ Standard vs Jumper ISFJ - What's the Difference? (With Claire and Lynda)
+ISFJ|gGqRYjVYGnM|4050|ISFJ Female Shayne Si-Fe BP/S(C) FM Social Type 4 Interviewed by ENFP Male
+ISFJ|kais8H1u7Uk|4011|ISFJ Male Elvis Si-Ti SC/P(B) FM Social Type 3 Interviewed by ENFP Male
+ISFJ|CVHLxXqwdrI|3198|ISFJ Male Elvis Si-Ti SC/P(B) FM Social Type 3 Interviewed by ENFP Male
+ISFP|O60GKY6PEi4|5256|ISFP Female Sarah S. Fi-Se CP/S(B) FM Interviewed by ENFP Male
+ISFP|BlQa5Bo7EBo|5266|ISFP Female S. E. Fi-Ni SC/P(B) FF Interviewed by ENFP Male
+ISFP|q9MJ2AyV-M4|2636|ISFP Female Ida Dahl Fi-Se CS/P(B) MF Interviewed by ENFP Male
+ISFP|6GpWHDW7-s8|5037|ISFP Female Shelby B. Fi-Se CP/B(S) MF Interviewed by ENFP Male
+ISFP|UofU4V5uV4E|3244|ISFP Male Charles Benson Fi-Ni SC/P(B) MM Interviewed by ENFP Male
+ISFP|XGe7W1-0suU|4897|ISFP Female Sheila White Fi-Se CP/S(B) FF Interviewed by ENFP Male
+ISFP|VGPz-7DLje8|4475|ISFP Female Emma Clare Fi-Se CP/S(B) FM Interviewed by ENFP Male
+ISFP|POn1u4XI-cw|2875|ISFP Male Julien McLaren Fi-Ni SC/B(P) MF Interviewed by ENFP Male
+ISFP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ISFP|UM1sK6GfxN4|440|INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te)
+ISFP|-fxaed-2BH4|374|ISFP and INFP - How To Use Extroverted Thinking (Te)
+ISFP|z2bkOcAPj2I|403|ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In A Demon State
+ISFP|IGclXt1BWh0|551|INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep
+ISFP|Jn5koE8Fzh4|425|INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last
+ISFP|WRG0qp13gl8|4063|INTJ, ENTJ, ISFP, ESFP - How To Use NF Sleep Group Discussion
+ISFP|t9Ym9Wudj4g|2335|ENTJ, INTJ, ISFP, ESFP - How To Use SF Consume Group Discussion
+ISFP|SfwNe8pG7VM|1591|ISFP, INTJ, ENTJ, ESFP - How To Use ST Play Group Discussion
+ISFP|nuB9FiyqqyQ|3130|INTJ, ENTJ, ISFP, ESFP - How To Use NT Blast Group Discussion
+ISFP|2c7GOkC9Dhs|3624|ISFP Female Iris H. Fi-Se CS/P(B) FF Interviewed by ENFP Male
+ISFP|L2Oq3ahZUGE|5858|ISFP Male Aiden A. Fi-NI SC/B(P) FM Social Type 1  Interviewed by ENFP Male
+ISFP|75a8BMoKoAQ|7862|INFP vs INTP vs ISFP vs ISTP - How Are They Different and Similar?
+ISFP|JTAJzcXNe7g|3110|ISFP Male Dono Fi-Se CP/B(S) FF Interviewed by ENFP Male
+ISFP|LD4O7lxYBSM|6853|INTJ ENTJ ESFP ISFP - How They Use Their Fi, Te, Ni, and Se
+ISFP|DAN_KAxaB8M|3939|ISFP Male Dawson Fi-Se CP/B(S) MF or FF Interviewed by ENFP Male
+ISFP|3eH4-yn0-jw|3210|ISFP Male Evan Fi-Ni SB/C(P) FF Social #3 Interviewed by ENFP Male
+ISFP|BErlVDcXvlM|3482|ISFP Female Shelby Fi-Se CP/B(S) MF Social Type 4 Interviewed by ENFP Male
+ISFP|iI73PhtWvgk|3532|ISFP Male Dawson ISFP Fi-Se CP/B(S) FF Social Type 2 Interviewed by ENFP Male
+ISFP|wgCXuy5a3kU|3676|ISFP Male Nathaniel Fi-Se CS/B(P) MM Social Type 4 Interviewed by ENFP Male
+ISFP|uGXPQg-0cKM|3089|ISFP Male Sam Fi-Se CS/P(B) FF Social Type 4 Interviewed by ENFP Male
+ISFP|ZjAFsndMiOI|3365|ISFP Male Joseph Fi-Se CS/P(B) FM Interviewed by ENFP Male
+ISTJ|P-4t6nzX30k|6166|ISTJ Female Hannah H. Si-Fi SB/P(C) FF Interviewed by ENFP Male
+ISTJ|YvMTkxZWkxw|4537|ISTJ Female Sammy Si-Fi SC/B(P) FF Social Type 4 Interviewed by ENFP Male
+ISTJ|31oGklpT8Es|3572|ISTJ Female Aistė Si-Te BP/C(S) FF Interviewed by ENFP Male (She's now BS/C(P) FM)
+ISTJ|tW4wjMArVRk|4665|ISTJ Male Ian Davis Si-Te BP/C(S) MF Interviewed by ENFP Male
+ISTJ|NvuCY4mbm7Y|3786|ISTJ Female Jennifer Smith Si-Te BS/C(P) FF Interviewed by ENFP Male
+ISTJ|2Qvx5j3QTxc|3394|ISTJ Female Danielle Higgins Si-Fi SC/B(P) FF (Audio only) Interviewed by ENFP Male
+ISTJ|kYOOUCMnJjo|4763|ISTJ Female Laura Miller Si-Te BP/S(C) MF Interviewed by ENFP Male
+ISTJ|h39mBtZFwzQ|669|ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play
+ISTJ|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ISTJ|BM6so6Q-VWk|1261|ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last
+ISTJ|_lomB1IsLC0|415|ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last
+ISTJ|zKlOGrJie1k|3753|ENFP, INFP, ISTJ, ESTJ - How To Use SF Sleep Group Discussion
+ISTJ|FV0-IM9Nqbw|961|ENFP, INFP, ISTJ, ESTJ - How To Use NT Play Group Discussion
+ISTJ|huSb6n7tzLs|2090|ENFP, INFP, ISTJ, ESTJ - How To Use ST Blast Group Discussion
+ISTJ|bjhQcPnXg4o|2099|ENFP, INFP, ISTJ, ESTJ - How To Use NF Consume Group Discussion
+ISTJ|mZdZ1ct5nhg|3653|ISTJ Female Alica Y. Si-Fi SC/P(B) FF Interviewed by ENFP Male
+ISTJ|tTcAHi_2aY8|7988|INFP, ENFP, ISTJ, ESTJ - How They Use Their Ne, Si, Te, and Fi Panel Interview
+ISTJ|V-lQOU7ySUg|4059|ISTJ Female Jamie H. Si-Te BS/P(C) FM Interviewed by ENFP Male
+ISTJ|PmCQ-H0lfZ0|6916|INFJ vs INTJ vs ISFJ vs ISTJ - How Are They Different and Similar?
+ISTJ|B8Dj3Czk3XU|4961|ISTJ Standard vs Jumper ISTJ - What is the Difference? (With Cherie and Jamie)
+ISTJ|YdwUjTmSxjw|3102|ISTJ Female Jessica T. ISTJ Si-Fi SB/C(P) FM Interviewed by ENFP Male
+ISTJ|BJR32YY672E|2968|ISTJ Female Grace S. Si-Te BS/C(P) FF Interviewed by ENFP Male
+ISTJ|xRDSBBfJWN8|3296|ISTJ Female Ella J. Si-Fi SB/C(P) FF Interviewed by ENFP Male
+ISTJ|s5iXysH0iHU|9232|ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+ISTJ|SR513zYTJ40|3322|ISTJ Female Monica Si-Fi SC/P(B) FF Interviewed by ENFP Male
+ISTJ|u77t1NVgWRY|2728|ISTJ Female Aiste Si-Te BS/C(P) FM Interviewed by ENFP Male
+ISTJ|NXNV7hHVuFk|4549|ISTJ and ENFP Talk About Their Demons And Social Needs
+ISTJ|K_ChTbyPgjM|3217|ISTJ Female Laura Si-Fi SB/P(C) MM Interviewed by ENFP Male
+ISTJ|qX13g49POfw|4281|ISTJ Female Lyndsie Si-Te BP/C(S) MF Interviewed by ENFP Male
+ISTJ|f88G0AXEbsA|3612|ISTJ Female Cherie PRETENDS to Be an ENFP and TRICKS Real ENFP
+ISTJ|nr6K3CTpayE|5293|ISTJ Female Gemma Si-Te BP/C(S) FF Social Type 4 Interviewed by ENFP Male
+ISTJ|PrgVteGbdCE|7851|ISTJ Female Hannah Si-Fi SB/P(C) FF Social Type 3 Interviewed by ENFP Male
+ISTJ|xBFA-LYYVnI|4942|ISTJ Female Jess Si-Fi SB/C(P) FF Social Type 4 Interviewed by ENFP Male
+ISTP|LpDuO5pZhIk|2634|ISTP Male Uzair H. Ti-Ni SC/B(P) MF Interviewed by ENFP Male
+ISTP|6dD2y-0Nqw0|513|INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play
+ISTP|jsTntag8Kk4|431|ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast
+ISTP|8Tg1RSC53SM|173|Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+ISTP|fiF1xUdQln4|634|INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume Last or Demon
+ISTP|u6hlbdyqBHY|3021|ISTP Male Tim McKeever Ti-Se CP/S(B) FF Interviewed by ENFP Male
+ISTP|ubb3ul8wDKo|3745|ISTP Male Klaus S. Ti-Se CS/P(B) MF Interviewed by ENFP Male
+ISTP|YjKkXzyAJlM|3333|ISTP Male Michael Reif Ti-Se CS/B(P) FM Interviewed by ENFP Male
+ISTP|Db7MDBAKf3g|6465|ISTP Male Pedro Ti-Se CP/B(S) MF Interviewed by ENFP Male
+ISTP|6B1sHuKNvzw|3781|ISTP Male Mike Flynn Ti-Se CS/B(P) MM Interviewed by ENFP Male
+ISTP|OTsOCZBENjY|5350|ISTP Female Tara L. Ti-Se CP/B(S) FF Interviewed By ENFP Male
+ISTP|Q4MxZ45mwwY|4190|ISTP Male Russ Ti-Se CS/B(P) MF Interviewed by ENFP Male
+ISTP|6i18y03o1qM|4963|ISTP Female Heather Hatherly Ti-Se CS/B(P) FM Interviewed by ENFP Male
+ISTP|F7DrNY5mUmM|2556|ISTP Male Marco Baldini Ti-Ni SB/P(C) MM Interviewed by ENFP Male
+ISTP|qKzngbSAme4|3748|ISTP Male Felix C. Ti-Se CS/P(B) FF Interviewed by ENFP Male
+ISTP|jPI5PXgTCrA|4899|ISTP Male Dave C. Ti-Se CP/S(B) MF Interviewed by ENFP Male
+ISTP|AHb_EgE1WDU|5107|ISTP Male John Uke Ti-Se CP/B(S) MF Interviewed by ENFP Male
+ISTP|DwDV5cQ9eUA|2427|ISTP Male Rasmus Jonsson Ti-Ni SB/P(C) FF Interviewed by ENFP Male
+ISTP|yCkqn6S93vo|2637|ISTP Male Love Holkner Ti-Ni SB/P(C) MF Interviewed by ENFP Male
+ISTP|mK6k7FhxhtA|3503|ISTP Male David Aenastad Ti-Se CS/B(P) FF Interviewed by ENFP Male
+ISTP|AMe7RgJ5uwo|3333|ISTP Male Binyamin Tsadik Bair Ti-Se  CP/B(S) MF Interviewed by ENFP Male
+ISTP|wHorEHWFKqE|5912|INFJ, ENFJ, ISTP, ESTP - How To Use NT Sleep Group Discussion
+ISTP|n9HdCF_2aHI|584|INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep
+ISTP|e3hMCG-pC9g|1831|INFJ, ENFJ, ISTP, ESTP - How To Use SF Play Group Discussion
+ISTP|s1Xvjo57OB8|3590|INFJ, ENFJ, ISTP, ESTP - How To Use NF Blast Group Discussion
+ISTP|S4pLZfX5HQs|2049|INFJ, ENFJ, ISTP, ESTP - How To Use ST Consume Group Discussion
+ISTP|r1U69cegOfc|7026|INFJ ENFJ ISTP ESTP - How They Use Their Fe, Ti, Se, and Ni
+ISTP|IVDbi7qA_zg|2913|ISTP Male Evan S. Ti-Se CP/S(B) FF Interviewed by ENFP Male
+ISTP|C12c4C-eD4Q|3983|ISTP Male Alexander J. Ti-Se CP/S(B) FF Interviewed by ENFP Male
+ISTP|75a8BMoKoAQ|7862|INFP vs INTP vs ISFP vs ISTP - How Are They Different and Similar?
+ISTP|g97v2gFh2Fo|3819|ISTP Male Brennen H. Ti-Se CP/B(S) FF Interviewed by ENFP Male
+ISTP|-eDhueDYVMQ|4147|ISTP Male Kevin H. Ti-Se CP/B(S) MF (with ENFP Wife Ashli) Interviewed by ENFP Male
+ISTP|Oxefo5lwlQg|4034|ISTP Male Asa Ti-Se CP/S(B) FF Interviewed by ENFP Male
+ISTP|kbpEio1gG60|3508|ISTP Standard vs Jumper ISTP - What's the Difference? (With Brennen and Love)
+ISTP|s5iXysH0iHU|9232|ENTJ INTJ ENFP ISTJ ESFP ESTJ - Demon Fi Panel Interview
+ISTP|xGWjojjR7ns|3679|ISTP Male Luke Ti-Se CP/S(B) MF Interviewed by ENFP Male
+ISTP|rYdblXPtpjo|3942|ISTP Male Alex Ti-Se CS/P(B) FF Interviewed by ENFP Male
+ISTP|TZ8Ew8tYGtA|3372|ISTP Male Ruslan Ti-Se CS/P(B) MF Social Type 1 Interviewed by ENFP Male
+ISTP|akTt5-9B9C0|2979|ISTP Male Jesse Ti-Se CS/P(B) FF Social #4 Interviewed by ENFP Male
+ISTP|WQEHK3HLsrI|3268|ISTP Male Dave Ti-Se CP/S(B) MF Social Type 4 Interviewed by ENFP Male
+ISTP|Q5GsvHGEoq8|4115|ISTP Male Uzair Ti-Ni SC/B(P) MF Maybe Social Type 4 Interviewed by ENFP Male
+ISTP|I05EiJt9Zuw|3751|ISTP Female April Ti-Se CP/S(B) FF Social Type 2 Interviewed by ENFP Male
+ISTP|A8IlvlnP13Q|3993|ISTP Male Binyamin Ti-Se CP/B(S) MF Social Type 4 Interviewed by ENFP Male
+ISTP|i5ZoCDM4cp8|5580|ISTP Male Russ Ti-Se CS/B(P) MF Social Type 2 Interviewed by ENFP Male
+ISTP|8EIqbLRSm1o|3239|ISTP Male Klaus Ti-Se CS/P(B) MF Social Type 4 Interviewed by ENFP Male
+ISTP|qp9fU1r_zzc|5000|ISTP Male Arlton Ti-Ni SC/B(P) MF Social Type 3 Interviewed by ENFP Male
+ISTP|x-MtswepgT8|3874|ISTP Male Arel Ti-Se CS/P(B) FM Social Type 3 Interviewed by ENFP Male

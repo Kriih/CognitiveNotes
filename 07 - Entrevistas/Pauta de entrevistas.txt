@@ -1,0 +1,406 @@
+PAUTA DE ENTREVISTAS — PERSONALITY TRAINER
+Versión: 1.12 — 2026-10-25
+
+FUENTE
+------
+Canal: https://www.youtube.com/@PersonalityTrainer
+Playlists procesadas: las 16 playlists por tipo del canal (ESFJ, ISFJ,
+ESTJ, ISTJ, ESTP, ISTP, ESFP, ISFP, INTP, ENTP, ENTJ, INTJ, INFP, INFJ,
+ENFJ, ENFP). Los IDs de las playlists y de todos sus videos están en
+"_video_ids.txt".
+
+QUÉ ES ESTA CARPETA
+-------------------
+El canal entrevista a personas ya tipadas con el sistema OPS. Cada
+entrevista dura entre 40 y 90 minutos y va recorriendo la vida, los
+gustos, los conflictos y el crecimiento de la persona, desde su tipo.
+Para este proyecto son la fuente de casos concretos: muestran cómo se ve
+en una persona real cada moneda, cada animal y cada modalidad que los
+documentos de OPS y las fichas de "Cómo se lee" describen en abstracto.
+
+Es una carpeta aparte de "06 - PersonalityTrainer/" (que procesó la
+playlist de videos explicativos) porque el material es de otra
+naturaleza: casos, no teoría. La terminología OPS se usa como en
+"05 - ObjectivePersonality/01 - Resumenes/Pauta de resumenes.txt"; no se
+repite el glosario acá.
+
+EL ENTREVISTADOR
+----------------
+Casi todas las entrevistas individuales las hace el presentador del
+canal, el "ENFP Male" de los títulos. Su tipo de referencia, según la
+última actualización, es:
+
+  Código:   MF-Ne/Te-PB/C(S)
+  Monedas:  O/De/Oe/N/T/P/B/INFO/E/M-S/F-De
+  Funciones: [ F-Ne / M-Fi / F-Te / M-Si ]
+  Sigla:    ENFP (jumper: sus dos Savior son Ne y Te)
+  Totem:    PB/CS = +7
+
+Cómo se usa:
+- Es el tipo que se cita en el encabezado (línea "Entrevistador") y en
+  la sección 1 (Contexto) de cada resumen,
+  siempre este, aunque en el video el entrevistador mencione otro. En
+  las entrevistas más viejas puede contar tipificaciones anteriores (por
+  ejemplo, que se creía un ENFP estándar con Consume primero). Si lo
+  hace, se anota como dato del video, sin reemplazar la referencia.
+- Sirve para leer sus intervenciones. Cuando compara su experiencia con
+  la del entrevistado ("a mí me pasa lo mismo con..."), se puede ubicar
+  desde qué funciones y animales habla. Comparte Sleep último con muchos
+  entrevistados, y eso tiñe varias de sus lecturas.
+- Si cambia la referencia, se actualiza este apartado (versión +
+  historial) y se revisan las secciones 1 de los resúmenes ya escritos.
+- Lo que el entrevistador dice de sí mismo y los patrones de sus
+  lecturas se reúnen en "ENFP/Perfil del entrevistador - Kendrick -
+  PersonalityTrainer.txt". Ese archivo NO se actualiza en cada
+  entrevista: se toca solo cuando haga falta (lo pide el usuario o un
+  dato nuevo cambia la lectura de sus intervenciones).
+
+ESTRUCTURA
+----------
+  07 - Entrevistas/
+    Pauta de entrevistas.txt      esta pauta
+    _progreso.txt                 avance por tipo
+    _video_ids.txt                todos los videos de las 16 playlists
+    _pendientes.txt               videos salteados por error al bajar
+                                  los subtítulos (ver Método, 5b)
+    _flujo_nuevo.txt              resúmenes hechos con el flujo nuevo
+                                  (ver Método, 3b)
+    _herramientas/                entrevista.py, tipo.py, estado.py,
+                                  buscar.py y prompt-resumen.md
+    _paneles.txt                  entrevistas con varios tipos a la vez
+                                  (sin carpeta asignada; pendiente)
+    _excluidos.txt                videos de esas playlists que no son
+                                  entrevistas (fuera de alcance)
+    <TIPO>/                       una carpeta por cada uno de los 16 tipos
+      _orden_procesamiento.txt    entrevistas individuales de esa
+                                  playlist, en el orden del canal, con
+                                  el código OPS leído del título y el
+                                  nombre de archivo ya sanitizado
+      Resumen - <Título> - PersonalityTrainer.txt
+      Transcripciones/            transcripciones limpias, una por
+                                  resumen (ver Método, 3; en .gitignore)
+
+Qué entra: solo entrevistas individuales (una persona entrevistada). La
+carpeta de un tipo es la de la playlist donde está el video, que coincide
+con la sigla del título. Las entrevistas en panel y los videos que no
+son entrevistas se listan aparte y no se procesan por ahora.
+
+MÉTODO (el mismo del resto del proyecto)
+----------------------------------------
+Es el mismo método del resto del proyecto, automatizado con
+"_herramientas/entrevista.py". Las instrucciones para el modelo están en
+"_herramientas/prompt-resumen.md".
+
+1. Bajar y limpiar (en segundo plano, desde la sesión principal):
+     python3 _herramientas/entrevista.py bajar TIPO 01 02 ...
+   Baja los subtítulos automáticos en inglés con yt-dlp y deja una pausa
+   de 120 s entre videos. Los limpia (cabeceras, timestamps, tags, líneas
+   repetidas, muletillas y palabras repetidas) y los guarda en
+   <TIPO>/Transcripciones/, con el mismo nombre que el resumen pero
+   empezando por "Transcripcion - " en vez de "Resumen - ".
+2. Un contexto nuevo por video. La sesión principal no lee las
+   transcripciones: lanza un subagente por entrevista con
+   "prompt-resumen.md", y ese subagente devuelve una sola línea. Así cada
+   transcripción se lee una sola vez y no se arrastra en la
+   conversación. El subagente sigue estos pasos:
+     a. entrevista.py preparar TIPO NN. Arma el encabezado y calcula los
+        datos derivados (stack, jumper, animal doblemente activado), los
+        cruces con otras entrevistas (mismo código, mismo orden de
+        animales, misma persona), el nombre que no debe aparecer en el
+        cuerpo y el esqueleto de la sección 3.
+     b. Lee la transcripción completa.
+     c. Escribe el cuerpo (secciones 1-5) como paráfrasis propia, en el
+        orden de la entrevista. Nunca transcripción, nunca un collage de
+        frases casi literales: es material con derechos de autor.
+     d. entrevista.py finalizar TIPO NN. Valida el cuerpo (las 5
+        secciones en orden, la línea "Contenido reducido", que no aparezca
+        el nombre y que no quede esqueleto sin completar), lo une al
+        encabezado y lo guarda. Después borra los temporales
+        (encabezado y cuerpo); la transcripción se conserva. Anota el resumen en
+        "_flujo_nuevo.txt". No sobrescribe un resumen existente salvo
+        con --forzar; con --prueba escribe fuera del proyecto, en
+        $ENTREVISTAS_TMP/prueba/.
+3. Las transcripciones se CONSERVAN dentro del proyecto, en
+   <TIPO>/Transcripciones/, por decisión del usuario (excepción a la
+   regla general del proyecto, que pide borrarlas). Son material de
+   trabajo, no contenido: no se citan ni se copian a ningún resumen,
+   apunte o libro. Están en .gitignore para que no se publiquen con el
+   repositorio, porque tienen derechos de autor. Solo se borran
+   cuando el usuario lo pida: entrevista.py borrar-transcripciones
+   [TIPO].
+3b. Los resúmenes que existen y no figuran en "_flujo_nuevo.txt" se
+   hicieron con el flujo anterior y quedan por pasar al nuevo.
+   "_progreso.txt" (estado.py) lista cuáles son por tipo. Como sus
+   transcripciones se borraron, para rehacerlos hay que volver a
+   bajarlas.
+4. Si el video no tiene subtítulos, se escribe un resumen "stub" que lo
+   diga, sin inventar contenido.
+5b. Si un video da error al bajar los subtítulos (por ejemplo, el 429
+   "Too Many Requests" de YouTube), NO se insiste ni se reintenta en
+   bucle. Se saltea, se anota en "_pendientes.txt" (tipo, número, id,
+   error y fecha) y se sigue con el siguiente. "entrevista.py bajar" lo
+   anota solo. Los pendientes quedan
+   como constancia para retomarlos en el futuro, cuando el usuario lo
+   pida.
+6. Tandas de 5 (o lo que pida el usuario). Al terminar cada tanda se
+   actualiza "_progreso.txt" y se pregunta si se sigue.
+
+FORMATO DE CADA RESUMEN
+-----------------------
+  RESUMEN — <título original completo>
+  Fuente: Personality Trainer — https://www.youtube.com/watch?v=<id>
+  Playlist: <TIPO> · Duración: <N> min
+  Tipo declarado en el título: <tal cual aparece, ej. "Ni-Fe BP/C(S) MF">
+  Código (notación del proyecto): <ej. MF-Ni/Fe-BP/C(S)>
+  Monedas: <forma larga, ej. O/De/Oi/N/F/P/B/INFO/E/M-S/F-De>
+  Funciones: <stack con polaridad, ej. [ F-Ni / F-Fe / M-Ti / M-Se ]>
+  Posiciones: <ej. [1.Hero Ni] [2.Parent Fe] [3.Child Ti]
+              [4.Inferior Se] · letras clásicas: [IxxJ]>
+  Animales: <los 4 en orden, con funciones y polaridad, ej.
+             [FF NF Blast] > [MF SF Play] > [MM ST Consume] > [FM NT Sleep]>
+  Modalidad: <ej. MF ("Audio") · Audio > Kinesthetic > Tester > Visual>
+             · Escala del totem: <ej. +6 (Kangaroos)>
+  Etiquetas: <todas las etiquetas del tipo, ej. [Sav F-Ni] [Sav F-Fe]
+              [Dem M-Ti] [Dem M-Se] [FF NF Blast] ... [Blast > Play]
+              [Play > Consume] [Sleep last] [Play doblemente activado]
+              [MF Audio/Kinesthetic] [Info dom] [Extraverted]>
+  Género del entrevistado: <masculino / femenino, según el título o el
+                            video; "no indicado" si no consta>
+  Entrevistador: <ej. presentador del canal (ENFP Male) —
+                  MF-Ne/Te-PB/C(S), referencia de esta pauta>
+  ==============================================================
+
+  Cómo se arma la línea "Funciones":
+    - Orden del stack: las dos Savior del código y sus opuestas. Si las
+      dos Savior tienen distinta orientación (una i y una e), el stack
+      es estándar: 1ª Savior, 2ª Savior, opuesta de la 2ª, opuesta de
+      la 1ª (Ni/Fe → Ni, Fe, Ti, Se). Si tienen la misma orientación,
+      es jumper y la 2ª Savior pasa al 3er lugar: 1ª Savior, opuesta de
+      la 2ª, 2ª Savior, opuesta de la 1ª (Ne/Te → Ne, Fi, Te, Si).
+      Opuestas: Ni↔Se, Ne↔Si, Fe↔Ti, Fi↔Te.
+    - Polaridad: la 1ª letra de la modalidad va a la función sensorial
+      (Se o Si) y la intuitiva lleva la contraria. La 2ª letra va al
+      Decider extravertido (Fe o Te) y el Decider introvertido lleva la
+      contraria.
+      MF-Ni/Fe → [ F-Ni / F-Fe / M-Ti / M-Se ]
+      MF-Ne/Te → [ F-Ne / M-Fi / F-Te / M-Si ]
+    - Si el título deja algo en duda (por ejemplo "FF (Possibly MF)"),
+      se anotan las dos lecturas en Código, Monedas y Funciones, la
+      oficial primero y la alternativa entre paréntesis.
+    - Animal doblemente activado: es el opuesto del último. Sus dos
+      funciones son las que aparecen dos veces en los tres primeros
+      animales (las "funciones doblemente activadas" de las que hablan
+      el entrevistador y algunos entrevistados).
+
+  Cómo se arma el orden de la línea "Modalidad": de la más cercana a la
+  más lejana, primero la propia, después la que comparte la letra
+  sensorial, después la que comparte la letra del De y al final la
+  opuesta. FF: Tester > Visual > Audio > Kinesthetic. La etiqueta junta
+  las dos primeras: [FF Tester/Visual].
+
+  Cómo se arma la línea "Animales": cada animal junta una función
+  Observer y una Decider (Sleep = Oi+Di, Play = Oe+De, Consume = Oe+Di,
+  Blast = Oi+De). La etiqueta es [<polaridad Observer><polaridad Decider>
+  <letra Observer><letra Decider> <Animal>], con la polaridad de la
+  línea Funciones. FF-Ne/Ti-CS/B(P), con [ M-Ne / M-Ti / F-Fe / F-Si ]:
+  [MM NT Consume] > [FM ST Sleep] > [FF SF Blast] > [MF NF Play].
+
+  ETIQUETAS. Toda variable del sistema se escribe entre corchetes, en el
+  encabezado y en el cuerpo, nunca en prosa: [M-Ne] y no "Ne masculino".
+  Funciones con rol: [Sav M-Ne], [Dem F-Si]. Animales: [MM NT Consume] o,
+  si basta, [Consume]. Orden: [Sleep > Blast], [Play last],
+  [Sleep doblemente activado]. Modalidad: [FF Tester/Visual],
+  [FM Visual/Tester], [MF Audio/Kinesthetic], [MM Kinesthetic/Audio]. Otras: [Info dom], [Energy dom],
+  [Introverted], [Extraverted], [Jumper], [EP], [Oe], [Tipo social 2]...
+  La línea "Etiquetas" del encabezado reúne las del tipo (las genera
+  tipo.py), para poder buscar casos por etiqueta en todas las carpetas.
+  La búsqueda se hace con _herramientas/buscar.py, que calcula las
+  etiquetas desde el código de cada entrevista (cubre también las que no
+  tienen resumen) y puede filtrar por texto del cuerpo. Ejemplo:
+    buscar.py "[Inferior doblemente activada]" "4.Inferior Si" --contar
+
+  Cómo se arma la línea "Posiciones": 1ª Savior, 2ª Savior, opuesta de
+  la 2ª y opuesta de la 1ª, con los nombres Hero, Parent, Child e
+  Inferior (vocabulario del usuario), también en los jumpers: Ne/Fe →
+  [1.Hero Ne] [2.Parent Fe] [3.Child Ti] [4.Inferior Si]. Las letras
+  clásicas ([ExxP], [IxxJ]...) salen de la 1ª función y no cambian por
+  la moneda I/E de OPS.
+
+  0. LO QUE ESPERARÍA PARA ESTE TIPO (ANTES DE LEER)
+     Interpretación propia, de 5 a 8 líneas, de lo que el código hace
+     esperar (conducta, tensiones, Demons). [prueba] Se apoya en
+     "workflow/02 - Entendimiento del sistema/entendimiento.md". Se escribe antes de leer la
+     transcripción y no se corrige después: las diferencias van en la
+     sección 6.
+
+  1. CONTEXTO
+     Quién entrevista, en qué formato y qué datos generales da la persona
+     sobre sí misma que sean relevantes para leer el tipo (ocupación,
+     etapa de vida). Solo lo necesario.
+
+  2. PREGUNTAS Y RESPUESTAS (INTERPRETADAS)
+     La entrevista reconstruida como intercambios, en el orden del video
+     y numerados, con un subtítulo breve por tema. Es la parte más
+     extensa. Cada intercambio tiene tres partes:
+       P.  Lo que se pregunta, interpretado: qué quiere averiguar el
+           entrevistador, aunque lo haya formulado con rodeos.
+       R.  Lo que responde el entrevistado, en esencia y EN PRIMERA
+           PERSONA, con su voz ("Me sorprendió...", "No lo hago a
+           propósito..."): la idea, el ejemplo y el matiz importante. Es
+           una reconstrucción interpretada, no una traducción literal.
+           Se saltan los silencios, las muletillas, las vueltas y las
+           repeticiones.
+       Lectura del entrevistador (solo si la hay). La interpretación
+           tipológica que agrega quien entrevista. Va separada porque es
+           su lectura, no un dato del entrevistado ni la tipificación
+           oficial.
+     Reglas:
+       - Todo en paráfrasis propia. Nada de citas textuales, ni siquiera
+         cortas. Esta reconstrucción es justamente lo que evita
+         reproducir la transcripción.
+       - Las zonas muertas (saludos, problemas técnicos, digresiones que
+         no aportan) se omiten o se resumen en una línea.
+       - Las anécdotas largas del entrevistador sobre sí mismo o sobre
+         terceros se reducen a una frase que diga qué ilustran.
+       - Si el entrevistado corrige o matiza algo más adelante, se anota
+         en el intercambio donde lo hace, no se reescribe el anterior.
+
+  3. EVIDENCIA POR MONEDA
+     Para cada una de las 11 monedas, qué momento de la entrevista la
+     ilustra, en una o dos frases. Si una moneda no aparece, se escribe
+     "sin material en esta entrevista". No se fuerza evidencia.
+       O/D · Di/De · Oi/Oe · N/S · F/T · Sleep/Play · Consume/Blast ·
+       Info/Energy · I/E · Sensorial M/F · De M/F
+     Se agregan aparte el animal doblemente activado (el opuesto del
+     último) y el tipo social, si la entrevista los menciona.
+
+  4. DEMONS, TIDAL WAVES Y CRECIMIENTO
+     Cómo describe la persona sus funciones y animales más débiles, sus
+     crisis repetidas y lo que hizo para crecer.
+
+  5. NOTAS PARA EL PROYECTO
+     Observaciones que confirman, matizan o contradicen los documentos
+     de OPS o las fichas de "Cómo se lee". Se marcan como caso aislado:
+     una entrevista no establece una regla.
+     Termina siempre con la línea "Contenido reducido: …": lo omitido
+     por pertinencia (zonas muertas, anécdotas largas del entrevistador,
+     promoción, eneagrama), o "ninguno".
+
+  6. COMENTARIOS CLAUDE
+     Comentarios propios después de leer la entrevista: en qué coincidió
+     y en qué no con la sección 0, qué sorprendió, qué etiquetas se
+     vieron con claridad y cuáles no, dudas e hipótesis. Es
+     interpretación propia y se marca como tal, sin juicios sobre la
+     persona.
+
+Extensión orientativa: 2000 a 2800 palabras, nunca más de 3000, según la
+duración y la densidad de la entrevista.
+
+PERSONAS ENTREVISTADAS
+----------------------
+Las entrevistas son públicas, pero las personas son particulares y el
+repositorio puede ser público:
+- Nombres (decisión del usuario, 1.12): se tratan como apodos. El
+  nombre de pila del entrevistado y el del entrevistador (Kendrick) se
+  pueden usar en el cuerpo, sin obligación de hacerlo.
+- Sin censura (decisión del usuario, 1.10): las entrevistas son
+  públicas, así que los temas personales (salud, sexualidad, traumas,
+  familia, creencias, sustancias) se cuentan como en la entrevista, con
+  su detalle, ligados a lo tipológico cuando se pueda.
+- Se omiten el eneagrama, la promoción de canales o servicios y los
+  comentarios largos sobre figuras públicas.
+- No se juzga a la persona ni se discute si está bien tipada, salvo lo
+  que la propia entrevista plantee. Las dudas propias van en la
+  sección 5, como hipótesis.
+
+NOMBRES DE ARCHIVO
+------------------
+Se usa el título original, sanitizado según la regla general del
+proyecto: "/" se reemplaza por "-" y se eliminan \ : * ? " < > |. El
+nombre exacto de cada archivo ya está en el "_orden_procesamiento.txt"
+de cada tipo. El título original va completo dentro del archivo.
+
+HISTORIAL DE CAMBIOS
+--------------------
+1.0 — 2026-10-25: versión inicial. Estructura de 16 carpetas, listados
+      de control generados con yt-dlp y formato de resumen con evidencia
+      por moneda.
+1.1 — 2026-10-25: a pedido del usuario, la sección 2 pasa de
+      "recorrido" a "preguntas y respuestas interpretadas" (P / R /
+      lectura del entrevistador), saltando silencios y zonas muertas.
+      Se aplica desde el primer resumen (INFJ/02).
+1.2 — 2026-10-25: se agrega el apartado "El entrevistador", con su tipo
+      de referencia según la última actualización (indicada por el
+      usuario): MF-Ne/Te-PB/C(S). El encabezado de cada resumen suma
+      las líneas "Funciones" (stack con polaridad), "Modalidad",
+      "Género del entrevistado" y "Entrevistador".
+      Regla 5b del método (pedido del usuario): los videos que dan error
+      se saltean y se anotan en "_pendientes.txt", sin reintentar.
+1.3 — 2026-10-25: el método se automatiza para gastar menos tokens:
+      "_herramientas/entrevista.py" (bajar / preparar / finalizar) y
+      "_herramientas/prompt-resumen.md", con un subagente por video. La
+      limpieza ahora también quita muletillas y palabras repetidas. Se
+      formalizan convenciones que ya se aplicaban: la línea "Contenido
+      reducido" al final de la sección 5, omitir el eneagrama, la
+      promoción y los comentarios largos sobre figuras públicas.
+      Primera prueba: ENTP/16.
+1.4 — 2026-10-25: a pedido del usuario, las transcripciones ya no se
+      borran al finalizar: se guardan en ~/CognitiveNotes-transcripciones
+      (fuera del proyecto) hasta que el usuario pida borrarlas. Se agrega
+      "_flujo_nuevo.txt" y "_progreso.txt" separa los resúmenes del
+      flujo nuevo de los del anterior (por pasar al nuevo). ENTP/16 se
+      reemplazó por la versión del flujo nuevo.
+1.5 — 2026-10-25: a pedido del usuario: (a) el encabezado suma las
+      líneas "Animales" (cada animal con sus funciones y polaridad, ej.
+      [MM NT Consume]) y "Etiquetas" (todas las del tipo); (b) las
+      variables del sistema se escriben como etiquetas entre corchetes
+      ([M-Ne], [Sav M-Ne], [Play last], [FF Tester]...); (c) nuevas
+      secciones 0 "Lo que esperaría para este tipo (antes de leer)" y
+      6 "Comentarios Claude"; (d) las R. van en primera persona. Los
+      resúmenes de pautas anteriores quedan por pasar al formato nuevo.
+      Caso de prueba: ENTP/16.
+1.6 — 2026-10-25: a pedido del usuario, las transcripciones se guardan
+      dentro del proyecto, en <TIPO>/Transcripciones/ ("Transcripcion -
+      <Título> - PersonalityTrainer.txt"), en vez de en
+      ~/CognitiveNotes-transcripciones. Se agregan a .gitignore. Las que
+      ya estaban (INTP 13-30 y ENTP/16) se movieron ahí.
+1.7 — 2026-10-25: a pedido del usuario, la línea Modalidad suma el orden
+      de las cuatro modalidades (FF: Tester > Visual > Audio >
+      Kinesthetic) y la etiqueta pasa a juntar las dos primeras:
+      [FF Tester/Visual], [FM Visual/Tester], [MF Audio/Kinesthetic],
+      [MM Kinesthetic/Audio]. ENTP/16 actualizado.
+1.8 — 2026-10-25: a pedido del usuario, el encabezado suma la línea
+      "Posiciones" ([1.Hero Ne] [2.Parent Ti] [3.Child Fe] [4.Inferior
+      Si], también en jumpers) y las letras clásicas ([ExxP]); preparar
+      imprime una "lectura estructural" (posiciones de cada animal,
+      animales en Top3, Inferior doblemente activada). [prueba] La
+      sección 0 se apoya en "workflow/02 - Entendimiento del
+      sistema/entendimiento.md", que se actualiza mientras se discute el
+      sistema con el usuario.
+1.9 — 2026-10-25: privacidad. La línea "Contenido reducido" pasa a
+      admitir solo categorías genéricas (antes describía lo omitido, por
+      ejemplo un diagnóstico o un cambio de religión, y eso lo revelaba);
+      en el cuerpo, lo sensible se dice solo como mecanismo, sin nombrar
+      el dato. finalizar y el comando nuevo "validar" lo controlan, junto
+      con el voseo. Se revisaron los 21 resúmenes del flujo nuevo ya
+      escritos.
+1.10 — 2026-10-25: a pedido del usuario ("toda esta información es
+      pública"), se quita la reducción de temas sensibles: se cuentan con
+      el detalle que tengan en la entrevista. "Contenido reducido" queda
+      solo para omisiones por pertinencia. Deja sin efecto lo de
+      privacidad de la 1.9 (se mantiene el control de voseo y el comando
+      validar). Los resúmenes ya escritos con reducción se regeneran
+      desde sus transcripciones.
+1.11 — 2026-10-25: optimización de tokens. El subagente trabaja en tres
+      turnos: "entrevista.py inicio" (instrucciones, principios de
+      entendimiento.md y datos del tipo en una sola salida); la sección 0
+      escrita a ciegas junto con la lectura de la transcripción, en el
+      mismo mensaje; y "entrevista.py guardar", que recibe las secciones
+      1 a 6, antepone la sección 0, valida, guarda y anota el hallazgo en
+      "casos y discusion.md". Más de 3000 palabras pasa a ser un error
+      (objetivo: 2400). Al regenerar un resumen censurado, se saca de
+      _censurados.txt.
+1.12 — 2026-10-25: a pedido del usuario, los nombres se tratan como
+      apodos: el nombre de pila del entrevistado y el del entrevistador se
+      pueden usar en el cuerpo. Se quita el control de nombre del
+      validador.

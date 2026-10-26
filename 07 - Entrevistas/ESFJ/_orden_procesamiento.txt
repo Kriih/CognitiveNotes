@@ -1,0 +1,13 @@
+ENTREVISTAS INDIVIDUALES — ESFJ
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | nR-bPy74zCI | 56 min | FF-Fe/Ne-PC/S(B) | Resumen - ESFJ Female Anna B. Fe-Ne PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | LeVh4D-Vieo | 109 min | FF-Fe/Si-BP/C(S) | Resumen - ESFJ Female Julia O. Fe-Si BP-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | eBdhIeojcm0 | 85 min | MF-Fe/Si-BP/S(C) | Resumen - ESFJ Male Isaac B. Fe-Si BP-S(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | DDRZqsMVI5A | 60 min | FF-Fe/Si-BP/C(S) | Resumen - ESFJ Female Amanda Gauthier-Parker Fe-Si BP-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | fCIfAFcnIrU | 57 min | FF-Fe/Ne-PB/S(C) | Resumen - ESFJ Female Maggie L. Fe-Ne PB-S(C) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | 86uGBzgAiHY | 72 min | FF-Fe/Ne-PC/B(S) | Resumen - ESFJ Female Sanya R. Fe-Ne PC-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | ot2hO5vFVBk | 69 min | FF-Fe/Ne-PB/S(C) | Resumen - ESFJ Female Rori Fe-Ne PB-S(C) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | VPL-0JYUVh4 | 56 min | FF-Fe/Si-BP/C(S) | Resumen - ESFJ Female Savannah Fe-Si BP-C(S) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | 45BfYTjYayk | 70 min | FF-Fe/Ne-PC/B(S) | Resumen - ESFJ Male Michael Fe-Ne PC-B(S) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt

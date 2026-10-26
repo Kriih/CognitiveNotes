@@ -1,0 +1,91 @@
+PERFIL DEL ENTREVISTADOR — KENDRICK (PERSONALITY TRAINER)
+Estado: BORRADOR INICIAL. No se actualiza en cada entrevista. Se toca
+solo cuando haga falta (cuando el usuario lo pida o cuando un dato nuevo
+cambie la lectura de sus intervenciones).
+Creado: 2026-10-25 · Fuentes hasta ahora: 1 entrevista (INFJ/02)
+==============================================================
+
+Presentador del canal y entrevistador de casi todas las entrevistas
+individuales (el "ENFP Male" de los títulos). Este archivo reúne lo que
+él dice de sí mismo a lo largo de las entrevistas y los patrones de sus
+lecturas, para poder separar mejor su interpretación de lo que dice cada
+entrevistado. No es un resumen de video.
+
+1. TIPO DE REFERENCIA
+---------------------
+Código:   MF-Ne/Te-PB/C(S)   (según la última actualización)
+Monedas:  O/De/Oe/N/T/P/B/INFO/E/M-S/F-De
+Sigla:    ENFP jumper (sus dos Savior son Ne y Te)
+Totem:    PB/CS = +7
+Funciones: [ F-Ne / M-Fi / F-Te / M-Si ]   (Savior: Ne y Te; Demon: Fi y Si)
+Animales: Play (1º) · Blast (2º) · Consume (3º) · Sleep (último)
+          Doblemente activado: Play (el opuesto de Sleep, su último)
+Modalidad: MF — Si masculino, Te femenino (y, por pares, Ne femenino y
+          Fi masculino)
+
+Tipificaciones anteriores que menciona:
+- Antes de la tipificación oficial se creía un ENFP estándar con
+  Consume, Play, Blast y Sleep, y "uno mismo antes que la tribu".
+  [INFJ/02, 2.5]
+
+2. LO QUE DICE DE SÍ MISMO
+--------------------------
+(Paráfrasis. Entre corchetes: entrevista y apartado de donde sale.)
+
+Tribu y uno mismo
+- Hacer algo por sí mismo le cuesta como ir cuesta arriba, con una
+  barrera que tiene que empujar. Hacerlo con la tribu le sale solo,
+  como ir cuesta abajo. Lo usa como evidencia de Play primero (De).
+  [INFJ/02, 2.5]
+
+Sleep último
+- Sleep doblemente masculino (Sleep = Si + Fi, las dos masculinas en su
+  tipo). Le cuesta dormirse, y si lo despiertan reacciona con enojo,
+  porque llegar a ese estado es "sagrado" para él. [INFJ/02, 2.4]
+- Le cuesta poner límites. En el momento de la entrevista estaba
+  corrigiendo de más: cortaba amistades cuando ya había decidido por
+  dentro que esa persona no le gustaba. Adoptó de otra entrevistada la
+  idea de poner el límite antes de llegar a ese punto. [INFJ/02, 2.10]
+- Con Te femenino, decir que no le resulta difícil. Lo ve como un
+  trabajo de toda la vida. [INFJ/02, 2.10]
+
+Modalidad
+- Auditivo: oye cada palabra de un video de fondo, escucha audios a 1,5
+  o 2 veces la velocidad entendiendo todo y no "ve" las escenas que le
+  cuentan. [INFJ/02, 2.11]
+- Kinestésico: aprendió muy rápido tareas manuales en un trabajo de
+  cafetería. [INFJ/02, 2.11]
+
+Ne y constancia
+- Trabaja desde hace unos siete años en el mundo del fitness, con
+  adultos mayores. Quiso dejarlo hacia el tercer o cuarto año por
+  aburrimiento (lo asocia a Ne) y valora haberse quedado por lo que
+  aprendió. Hizo las paces con la idea de que algún día lo dejará como
+  actividad principal, pero lo mantendrá como algo secundario.
+  [INFJ/02, 2.16]
+- Se reconoce en un personaje de película que actúa de forma
+  impulsiva y egoísta antes de madurar. Dice que él también se lanza
+  sin pensar, y que eso le gusta y no le gusta a la vez. [INFJ/02, 2.16]
+
+3. PATRONES EN SUS LECTURAS
+---------------------------
+(Para tener en cuenta al separar su interpretación de los datos del
+entrevistado. Cada punto vale como hipótesis hasta que se repita.)
+
+- Lee mucho desde su propio Sleep último. Con entrevistados que lo
+  comparten, su interpretación gira hacia la identidad y los límites, y
+  a veces cuenta más de sí mismo que del otro. [INFJ/02]
+- Usa "doblemente activado" también para funciones (Fe o Se
+  "doblemente activados"), no solo para animales. [INFJ/02, 2.4 y 2.8]
+- Ilustra con anécdotas de personas de su entorno. En los resúmenes se
+  reducen a una frase. [INFJ/02]
+- Atribuye rasgos a la polaridad (Ni femenino frente a masculino, Fe
+  femenino y memoria emocional) como observaciones propias, sin citar
+  a OPS. [INFJ/02, 2.12 y 2.13]
+
+4. PENDIENTE
+------------
+- Confirmar el tipo de referencia si aparece una actualización
+  posterior.
+- Sumar datos solo cuando cambien la lectura de sus intervenciones, no
+  en cada entrevista.

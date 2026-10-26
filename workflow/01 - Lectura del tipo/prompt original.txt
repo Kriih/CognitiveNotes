@@ -1,0 +1,57 @@
+Como se lee? 
+Aqui en esta pestaña debería salir una forma de leer el type, por ejemplo para MF-Ni/Fe-BP/C(S)
+Resultado de O/De/Oi/N/F/P/B/INFO/E/M-S/F-De
+[I/E][-7,7]: +6 Extravertion 
+
+
+Puedes hacer un regex de esto para luego ver si sirve usarlo en el código? Y asi poder escribir mejor la logica del sistema formalizandola en código real
+Supongo que puede ser util para el futuro
+
+Las descripciones quiero que sean del tipo
+- [O] Observer
+    - Mencionar distincion entre observer/decider referenciando y explicando lo que son tipos racionales e irracionales 
+    - agrega más cosas que consideres utiles
+- [F-De] Femenine extraverted decider
+    - Describir como ve a la tribe, como se percibe a si mismo, y como interactua con otros (piensa tambien en como mejorar esta descripcion, prompt incompleto)
+- [  ]
+- Oi: introverted observer
+    - Es la necesidad humana de orden y control, mantener la información conocida, evitando el caos, refiriendose a lo nuevo y al cambio. Todos podemos organizar o buscar novedad pero... bablabla aqui deberian haber diferencias concretas del tipo ejemplos y comparaciones claras..
+eso si sale Oi 
+- [N] Intuition
+    - Preferencia por ideas, problemas para estar presente, blabla bla
+- [F] Feeling 
+    - Emoción
+- [P] Play
+- [B] Blast
+    - Se siente responsable de... blablabla piensa que más escribir para este prompt
+- [Info]
+- [E]
+- [M-Sensory]: 
+    -... aqui se deberia mencionar lo que es ¨masculine sensory¨ como su memoria, caracteristicas fisicas, etc
+
+- [F-De]
+
+Mencionar escala de intraversión/extraversión y la campana de gauss
+
+
+
+Quiero hacer otra descripcion que solo sea respecto a cosas del tipo, por ejemplo este sería al ser Ni/Fe, un INFJ. 
+Con respectivas funciones Ni/Fe/Ti/Se [ Aqui quiero que se vean las moleculas de colores y la forma en la que se conectan las funciones con aristas conectando los nodos ]
+Quiero luego que se explique lo que es Ni, que hacer, como es tenerla como funcion dominante y mencionar que los problemas que se tienen con tener una función sobre otra (por ejemplo, aunque se tengan en el medio se sigue teniendo un problema con la complementaria, si es Ni carece de Se, y si es Fe carece de Ti, pero el debalance es distinto teniendolo en los polos [relacion 90/10] que es donde se ve mas claramente esto, mientras que las funciones del medio están algo más balanceadas, pero aun sigue existiendo una preferencia por una y cierta mediocridad por otra [60/40])
+Menionar como funciona su Fe...
+Mencionar como funciona su Ti...
+Mencionar como funciona su Se... 
+
+Mencionar los contrastes [Ni/Se] y [Fe/Ti] 
+
+
+
+- Toma en cuenta este borrador e intenta completar el prompt para ver si le falta algo que se podría agregar
+- Quiero que las explicaciones sean entendibles, con una claridad casi academica y formal, pero sin sacrificar la claridad de la información
+- Quiero que tambien sean puestas o ver si se te ocurren mejores explicaciones segun tu propio razonamiento de todo el material, voy a pedirte que me hagas un documento con todo lo que piensas tomando en cuenta todo el material y para ver como ordenas la información
+
+Piensa en un plan y en que orden ejecutar todos estos pasos
+Y escribeme un prompt para revisarlo antes de hacer cualquier cosa
+Cuando esto se comience a hacer registra un proceso.md con el proceso, los pasos y como replicarlo luego si se tiene más información desde este punto, para así refinarlo
+Conserva este prompt original en la carpeta con el flujo llamada [workflow]
+Y un txt con este prompt, otro con el prompt mejorado y piensa en si esto es util para el workflow

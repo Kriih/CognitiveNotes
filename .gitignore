@@ -1,1 +1,7 @@
 .claude/settings.local.json
+
+# Transcripciones de entrevistas: material con derechos de autor, solo local (Pauta de entrevistas 1.6)
+07 - Entrevistas/*/Transcripciones/
+
+# Archivos compilados de Python
+__pycache__/

@@ -1,0 +1,48 @@
+PROGRESO — 07 - Entrevistas
+Actualizado: 2026-10-26 (generado con _herramientas/estado.py)
+
+Estado: 130 de 426 entrevistas individuales resumidas · 36 pendientes por error (ver _pendientes.txt)
+Flujo nuevo (pauta 1.8, ver _flujo_nuevo.txt): 50 hechos · 80 resúmenes del flujo anterior por pasar al nuevo · 54 transcripciones bajadas sin resumen
+Próximo: ver orden de trabajo en la pauta
+
+TIPO   HECHOS / TOTAL
+ENFJ     3 / 8    flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  0 · error: 1
+ENFP     3 / 47   flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  4 · error: 2
+ENTJ     4 / 25   flujo nuevo:  4 · por pasar al nuevo:  0 · bajados sin resumen:  6 · error: 3
+ENTP    27 / 32   flujo nuevo:  3 · por pasar al nuevo: 24 · bajados sin resumen:  0 · error: 5
+ESFJ     3 / 9    flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  0 · error: 0
+ESFP     4 / 60   flujo nuevo:  4 · por pasar al nuevo:  0 · bajados sin resumen:  7 · error: 2
+ESTJ     4 / 22   flujo nuevo:  4 · por pasar al nuevo:  0 · bajados sin resumen:  4 · error: 0
+ESTP     3 / 23   flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  0 · error: 0
+INFJ    17 / 23   flujo nuevo:  4 · por pasar al nuevo: 13 · bajados sin resumen:  0 · error: 6
+INFP     3 / 18   flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  2 · error: 1
+INTJ    37 / 45   flujo nuevo:  4 · por pasar al nuevo: 33 · bajados sin resumen:  0 · error: 8
+INTP    14 / 30   flujo nuevo:  4 · por pasar al nuevo: 10 · bajados sin resumen: 13 · error: 3
+ISFJ     4 / 13   flujo nuevo:  4 · por pasar al nuevo:  0 · bajados sin resumen:  5 · error: 0
+ISFP     3 / 18   flujo nuevo:  3 · por pasar al nuevo:  0 · bajados sin resumen:  3 · error: 0
+ISTJ     1 / 19   flujo nuevo:  1 · por pasar al nuevo:  0 · bajados sin resumen:  5 · error: 1
+ISTP     0 / 34   flujo nuevo:  0 · por pasar al nuevo:  0 · bajados sin resumen:  5 · error: 4
+
+DETALLE (números de entrevista)
+  ENFP transcripción bajada, falta el resumen: 02, 24, 37, 44
+  ENTJ transcripción bajada, falta el resumen: 10, 11, 18, 20, 23, 24
+  ENTP por pasar al flujo nuevo: 01, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 15, 17, 20, 21, 22, 23, 25, 26, 27, 28, 29, 31, 32
+  ESFP transcripción bajada, falta el resumen: 03, 04, 35, 37, 41, 46, 49
+  ESTJ transcripción bajada, falta el resumen: 06, 14, 17, 19
+  INFJ por pasar al flujo nuevo: 05, 06, 07, 12, 13, 14, 16, 17, 19, 20, 21, 22, 23
+  INFP transcripción bajada, falta el resumen: 14, 18
+  INTJ por pasar al flujo nuevo: 03, 06, 07, 08, 11, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 29, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44
+  INTP por pasar al flujo nuevo: 01, 02, 03, 04, 05, 06, 07, 10, 11, 12
+  INTP transcripción bajada, falta el resumen: 16, 17, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30
+  ISFJ transcripción bajada, falta el resumen: 03, 08, 11, 12, 13
+  ISFP transcripción bajada, falta el resumen: 07, 10, 18
+  ISTJ transcripción bajada, falta el resumen: 01, 02, 03, 10, 14
+  ISTP transcripción bajada, falta el resumen: 01, 02, 04, 09, 34
+
+Paneles (sin asignar): 4
+Excluidos (no son entrevistas): 70
+
+NOTAS
+- Para después (decisión del usuario, 2026-10-25): grafo de etiquetas (buscar.py --grafo, HTML interactivo con filtro) u Obsidian (propiedad tags: + Dataview). No se implementa por ahora.
+- Censurados (decisión del usuario, 2026-10-25): los resúmenes del flujo nuevo escritos antes de la pauta 1.10 reducen temas personales. Quedan pendientes de regenerar sin censura; lista en _censurados.txt y aviso al principio de cada archivo.
+- En pausa a pedido del usuario: no se lanzan entrevistas nuevas hasta que lo indique. La descarga sigue en segundo plano.

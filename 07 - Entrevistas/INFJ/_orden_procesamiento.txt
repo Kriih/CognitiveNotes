@@ -1,0 +1,27 @@
+ENTREVISTAS INDIVIDUALES — INFJ
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | g7BmGhG-ghY | 81 min | FF-Ni/Fe-BS/C(P) | Resumen - Frank James (INFJ Ni-Fe BS-C(P) FF) Interviewed By ENFP Male - PersonalityTrainer.txt
+02 | vJNY5Muh27o | 62 min | MF-Ni/Fe-BP/C(S) | Resumen - INFJ Male Kevin Starkey Ni-Fe BP-C(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | gnVCNh6iztA | 88 min | MF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Garrett House Ni-Ti SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | 2DW6NhR6XJ8 | 84 min | FF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Alexander Schanne Ni-Ti SC-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | ZuNCKxJLcp4 | 68 min | FF-Ni/Ti-SC/P(B) | Resumen - INFJ Female Joyce Meng Ni-Ti SC-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | DvarTSzlI8w | 75 min | FF-Ni/Fe-BP/C(S) | Resumen - INFJ Male Rick Callahan Ni-Fe BP-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | 37WJqk_jsDs | 89 min | MF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Chris Sims Ni-Ti SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | M5C2HniEplA | 101 min | MF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Manny Ni-Ti SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | rbPgOgTSnV8 | 99 min | FF-Ni/Fe-BS/C(P) | Resumen - INFJ Female Karin S. Ni-Fe BS-C(P) FF (Possibly MF) Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | jJckcnDPyjY | 100 min | MF-Ni/Ti-SB/P(C) | Resumen - INFJ Male Darryl W. Ni-Ti SB-P(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | wQ5kyRk385s | 65 min | MF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Ahmed I. Ni-Ti SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | J8ds6MxETyg | 148 min | MF-Ni/Fe-BP/C(S) | Resumen - INFJ Male Cole M. INFJ Ni-Fe BP-C(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | MgAYA8315DU | 57 min | FM-Ni/Ti-SC/P(B) | Resumen - INFJ Male Zachary C. Ni-Ti SC-P(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | 6sqOiNEJg5Y | 78 min | MF-Ni/Fe-BS/P(C) | Resumen - INFJ Male Dan H. Ni-Fe BS-P(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | wqlk9HKUy04 | 48 min | MF-Ni/Fe-BP/C(S) | Resumen - INFJ Male Will J. Ni-Fe BP-C(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | nsAxOHG9xAE | 48 min | MF-Ni/Ti-SB/P(C) | Resumen - INFJ Male Pranav Ni-Ti SB-P(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | BVij6as5kqI | 59 min | FF-Ni/Fe-BS/C(P) | Resumen - INFJ Female Karin Ni-Fe BS-C(P) FF Social Type 3 Interviewed by ENFP Male (Follow Up) - PersonalityTrainer.txt
+18 | yIPFcc9kRKs | 58 min | FM-Ni/Ti-SC/P(B) | Resumen - INFJ Male Zachary Ni-Ti SC-P(B) FM Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | u9NG8H_eV3g | 77 min | sin código en el título | Resumen - Frank James INFJ Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | 3bFFHkYdXDU | 66 min | FF-Ni/Fe-BS/C(P) | Resumen - INFJ Male Greg Ni-Fe BS-C(P) FF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | Nws3Q9Ahrig | 52 min | MF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Manny Ni-Ti SC-P(B) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | TVh0bbesWQ8 | 61 min | FF-Ni/Ti-SC/P(B) | Resumen - INFJ Male Alexander Ni-Ti SC-P(B) FF Social Type 2 or 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | UKdkvhdfw2U | 81 min | FF-Ni/Ti-SC/P(B) | Resumen - INFJ Female Joyce Ni-Ti SC-P(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt

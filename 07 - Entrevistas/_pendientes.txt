@@ -1,0 +1,42 @@
+PENDIENTES — videos salteados por error al bajar los subtítulos
+Regla: ver "Pauta de entrevistas.txt", Método 5b. No se reintentan
+hasta que el usuario lo pida. Al resolver uno, se borra de esta lista y
+se actualiza "_progreso.txt".
+Formato: tipo/N | id | error | fecha
+
+INFJ/01 | g7BmGhG-ghY | HTTP Error 429: Too Many Requests | 2026-10-25
+INFJ/03 | gnVCNh6iztA | HTTP Error 429: Too Many Requests | 2026-10-25
+INFJ/08 | M5C2HniEplA | HTTP Error 429: Too Many Requests | 2026-10-25
+INFJ/11 | wQ5kyRk385s | HTTP Error 429: Too Many Requests | 2026-10-25
+INFJ/15 | wqlk9HKUy04 | HTTP Error 429: Too Many Requests | 2026-10-25
+INFJ/18 | yIPFcc9kRKs | HTTP Error 429: Too Many Requests | 2026-10-25
+ENTP/13 | rB-NZ8EEYA8 | HTTP Error 429: Too Many Requests | 2026-10-25
+ENTP/18 | jm-xVagd3-Q | HTTP Error 429: Too Many Requests | 2026-10-25
+ENTP/19 | LXRDFBupGPk | HTTP Error 429: Too Many Requests | 2026-10-25
+ENTP/24 | l3VT0RwgnJE | HTTP Error 429: Too Many Requests | 2026-10-25
+ENTP/30 | uAUGrhVQ5DM | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/02 | LKx6cHFY7E4 | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/09 | KNOlQ7bts6c | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/12 | EvCqqBoAu2M | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/16 | gbEMfIbmYt8 | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/25 | uQmhz8q_up8 | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/30 | 82_4DDJsZaY | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/35 | tHdgrxU7lhw | HTTP Error 429: Too Many Requests | 2026-10-25
+INTJ/45 | 8XC34uKWaWg | HTTP Error 429: Too Many Requests | 2026-10-25
+INTP/08 | s0DwMpkka0M | HTTP Error 429: Too Many Requests | 2026-10-25
+INTP/09 | -404eNbA4Ws | HTTP Error 429: Too Many Requests | 2026-10-25
+INTP/22 | kKMJFekFO_w | HTTP Error 429: Too Many Requests | 2026-10-25
+ENFJ/04 | 7pTivo70pIw | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ENFP/13 | ZGXy5eJiDBA | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ENTJ/01 | UV64Eo6CCxE | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ESFP/06 | iegX7L2PgkI | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ISTP/10 | F7DrNY5mUmM | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ISTP/14 | DwDV5cQ9eUA | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ISTP/05 | Db7MDBAKf3g | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ISTP/07 | OTsOCZBENjY | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ENFP/29 | VPBwzLc-aCc | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ENTJ/13 | BR_pPET8JOw | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ENTJ/25 | WjeoTsCRYAQ | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ESFP/18 | Zo1fykpR2o4 | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+INFP/17 | tOxpeRMSJ-c | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ISTJ/09 | V-lQOU7ySUg | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25

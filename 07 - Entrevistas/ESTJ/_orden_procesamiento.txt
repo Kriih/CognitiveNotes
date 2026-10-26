@@ -1,0 +1,26 @@
+ENTREVISTAS INDIVIDUALES — ESTJ
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | 56o4QQxtJvg | 72 min | FM-Te/Ne-PB/C(S) | Resumen - ESTJ Female Monica Gill Te-Ne PB-C(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | M3MyHGH9BsQ | 67 min | FF-Te/Ne-PC/S(B) | Resumen - ESTJ Female Nina Erichson Te-Ne PC-S(B) FF Interviewed By ENFP Male - PersonalityTrainer.txt
+03 | 7VwCNsAykMQ | 79 min | FF-Te/Ne-PB/C(S) | Resumen - ESTJ Female Ashlee M. Te-Ne PB-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | 9-U6so9Bg-c | 102 min | MM-Te/Si-BP/S(C) | Resumen - ESTJ Female Heather R. Te-Si BP-S(C) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | CyfvnjT2lzg | 75 min | MF-Te/Si-BP/S(C) | Resumen - ESTJ Male Jonathan Peirce Te-Si BP-S(C) MF - Most likely Te-Ne PB-S(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | IMgrcKlA0jU | 58 min | FM-Te/Ne-PC/S(B) | Resumen - ESTJ Male Andrew Shaw Te-Ne PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | 9BYiE7o_vVU | 62 min | FF-Te/Ne-PC/B(S) | Resumen - ESTJ Male Xavier Guillaume Te-Ne PC-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | 4xLmXKERK90 | 18 min | FF-Te/Si-BS/C(P) | Resumen - ESTJ Male Charlie Wallace Te-Si BS-C(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | fngVLESlvH0 | 80 min | FF-Te/Si-BS/C(P) | Resumen - ESTJ Katie Tobey Te-Si BS-C(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | tJNliEB6IhQ | 54 min | MM-Te/Si-BP/C(S) | Resumen - ESTJ Female Kim Jansen Te-Si BP-C(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | vyQ8NxMA9uM | 78 min | MM-Te/Si-BP/S(C) | Resumen - ESTJ Female Sam K. Te-Si BP-S(C) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | IUQguC8whs4 | 56 min | FF-Te/Ne-PC/S(B) | Resumen - ESTJ Male Daniel K. Te-Ne PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | tx2qUY-XZJM | 46 min | FF-Te/Ne-PC/S(B) | Resumen - ESTJ Female Amy C. ESTJ Te-Ne PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | ufJG3AulGAE | 74 min | FM-Te/Ne-PC/S(B) | Resumen - ESTJ Female Holly M. Te-Ne PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | t4ogsat6KnQ | 45 min | FF-Te/Si-BP/C(S) | Resumen - ESTJ Male Brian B. Te-Si BP-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | XvmqabQFdOs | 57 min | MF-Te/Si-BP/S(C) | Resumen - ESTJ Male Jason W. Te-Si BP-S(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | b0B-6M6l0OA | 53 min | FM-Te/Si-BS/C(P) | Resumen - ESTJ Female Anna Te-Si BS-C(P) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | 1ebkMp11jrs | 55 min | FF-Te/Ne-PC/B(S) | Resumen - ESTJ Jumper Xavier Te-Ne PC-B(S) FF Social #4 Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | gGW1YT3CpUg | 87 min | FM-Te/Si-BS/C(P) | Resumen - ESTJ Female Lisa Te-Si BS-C(P) FM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | JTesQrDoqoQ | 56 min | FF-Te/Ne-PC/S(B) | Resumen - ESTJ Male Shane Te-Ne PC-S(B) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | M-cEYPTGsuA | 60 min | FF-Te/Ne-PB/C(S) | Resumen - ESTJ Male Micaiah Te-Ne PB-C(S) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | J8YprRN15oo | 51 min | MF-Te/Ne-PC/S(B) | Resumen - ESTJ Male Jonah Te-Ne PC-S(B) MF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt

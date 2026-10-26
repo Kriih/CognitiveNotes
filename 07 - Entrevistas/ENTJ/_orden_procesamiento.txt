@@ -1,0 +1,29 @@
+ENTREVISTAS INDIVIDUALES — ENTJ
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | UV64Eo6CCxE | 30 min | FM-Te/Se-PC/S(B) | Resumen - Shannon Renee From Objective Personality - Davesuperpowers ENTJ Te-Se PC-S(B) FM Interviewed by ENFP - PersonalityTrainer.txt
+02 | 0bwpFLsPT-s | 49 min | FM-Te/Se-PB/S(C) | Resumen - ENTJ Female Savannah Koskovich Te-Se PB-S(C) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | ud1m4gv9Pd8 | 41 min | FF-Te/Se-PC/S(B) | Resumen - ENTJ Female Alex Rogers Te-Se PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | fdW-c_dpLBw | 97 min | MF-Te/Se-PC/S(B) | Resumen - ENTJ Female Erin G. Te-Se PC-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | qu4w1Ik2Oj4 | 50 min | FM-Te/Se-PC/B(S) | Resumen - ENTJ Female Amanda Peterson Te-Se PC-B(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | vKmF3HWXNhs | 84 min | MM-Te/Se-PC/S(B) | Resumen - ENTJ Male Alan M. Te-Se PC-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | LhJg4mkMmpY | 100 min | MM-Te/Se-PB/S(C) | Resumen - ENTJ Female Gray Capen Cietek Te-Se PB-S(C) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | W7tZaZZ4NM8 | 65 min | FF-Te/Se-PC/S(B) | Resumen - ENTJ Female Maddie Avolio Te-Se PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | _PMZW2vxNBg | 81 min | FF-Te/Se-PC/S(B) | Resumen - ENTJ Male Nicôlas Patient Te-Se PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | O_3UN0zPbTM | 56 min | FM-Te/Ni-BP/C(S) | Resumen - ENTJ Female Mary Mercer Te-Ni BP-C(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | t80sxcf3mD4 | 66 min | FM-Te/Se-PC/B(S) | Resumen - ENTJ Female Lise Sundell Te-Se PC-B(S) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | 8DX93IRR0Ps | 56 min | FF-Te/Se-PC/S(B) | Resumen - ENTJ Male Adam K. Te-Se PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | BR_pPET8JOw | 89 min | FM-Te/Se-PC/S(B) | Resumen - ENTJ Female Whitney D. Te-Se PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | -jw5JDkUldc | 131 min | MF-Te/Ni-BS/P(C) | Resumen - ENTJ Female Jeanette H. Te-Ni BS-P(C) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | KBs0EivBDEM | 42 min | MF-Te/Se-PC/B(S) | Resumen - ENTJ Male Mathew M. Te-Se PC-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | ZzP1DNSKfMc | 76 min | MM-Te/Se-PB/S(C) | Resumen - ENTJ Female Nikolina Te-Se PB-S(C) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | hhAPJAi0Ako | 52 min | MF-Te/Ni-BS/P(C) | Resumen - ENTJ Female Amanda Te-Ni BS-P(C) MF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | Yqs_kmuccJ8 | 41 min | FM-Te/Ni-BS/P(C) | Resumen - ENTJ Female Maartje Te-Ni BS-P(C) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | WOfD75uk3WY | 34 min | FF-Te/Se-PC/S(B) | Resumen - ENTJ Male Esteban Te-Se PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | VhUxvcJpJTk | 55 min | FM-Te/Se-PC/S(B) | Resumen - ENTJ Female Amy Te-Se PC-S(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | kK4IDyf6BLA | 81 min | MM-Te/Se-PC/S(B) | Resumen - ENTJ Male Alan Te-Se PC-S(B) MM Social Type #1 Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | OeG5f9tMOlk | 45 min | FF-Te/Ni-BS/C(P) | Resumen - ENTJ Female Holly Te-Ni BS-C(P) FF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | h9ap6i4z5LQ | 56 min | FM-Te/Se-PB/S(C) | Resumen - ENTJ Female Savannah Te-Se PB-S(C) FM Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+24 | BPvRFv2c56E | 63 min | FM-Te/Se-PC/B(S) | Resumen - ENTJ Female Ashleigh Te-Se PC-B(S) FM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+25 | WjeoTsCRYAQ | 65 min | FM-Te/Se-PC/S(B) | Resumen - ENTJ Female Miranda Te-Se PC-S(B) FM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt

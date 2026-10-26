@@ -1,0 +1,22 @@
+ENTREVISTAS INDIVIDUALES — INFP
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | yaAyxVsV1Xs | 69 min | FF-Fi/Ne-CP/B(S) | Resumen - INFP Female J. W. Fi-Ne CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | HLkVYNh4n0Y | 76 min | MF-Fi/Si-SC/P(B) | Resumen - INFP Female Tamara I. Fi-Si SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | uEmyW4undkE | 54 min | MM-Fi/Ne-CP/S(B) | Resumen - INFP Female Natacha Barreto Fi-Ne CP-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | 7CWMkS0665o | 49 min | FF-Fi/Ne-CS/B(P) | Resumen - INFP Female Sara de Hond Fi-Ne CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | EkE5NHBEnek | 76 min | FF-Fi/Ne-CP/S(B) | Resumen - INFP Female Elsa INFP Fi-Ne CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | -QYYsKKW124 | 88 min | FF-Fi/Ne-CP/B(S) | Resumen - INFP Male John Nolan Fi-Ne CP-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | LHVWH341c0I | 48 min | FF-Fi/Ne-CP/B(S) | Resumen - INFP Female Courtney R. Fi-Ne CP-B(S) FF Interviewed By ENFP Male - PersonalityTrainer.txt
+08 | BZamx7PF_oc | 58 min | MM-Fi/Ne-CS/P(B) | Resumen - INFP Female Caroline W. Fi-Ne CS-P(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | oeP5zOr2w5s | 41 min | FF-Fi/Ne-CP/S(B) | Resumen - INFP Female Marlies B. Fi-Ne CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | 7uRAgIYFKJY | 29 min | MM-Fi/Ne-CP/S(B) | Resumen - INFP Female Jordan Fi-Ne CP-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | jUA0p75t054 | 57 min | FF-Fi/Si-SC/P(B) | Resumen - INFP Female Manthy Fi-Si SC-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | KIauhGnYG78 | 74 min | FF-Fi/Ne-CS/P(B) | Resumen - INFP Female Irina Fi-Ne CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | 8jniKE4AZjc | 48 min | MM-Fi/Ne-CP/S(B) | Resumen - INFP Female Natacha Fi-Ne CP-S(B) MM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | Y58tAi_vrpo | 64 min | FM-Fi/Si-SC/B(P) | Resumen - INFP Male Clare Fi-Si SC-B(P) FM Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | MnhyDPlkbSo | 63 min | MF-Fi/Si-SB/C(P) | Resumen - INFP Male Zuriel Fi-Si SB-C(P) MF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | IabG53sGlwA | 46 min | FF-Fi/Ne-CS/P(B) | Resumen - INFP Female Adrian Fi-Ne CS-P(B) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | tOxpeRMSJ-c | 85 min | FM-Fi/Ne-CS/P(B) | Resumen - INFP Female Kamila Fi-Ne CS-P(B) FM Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | JuU28IoRaXA | 41 min | FM-Fi/Ne-CP/S(B) | Resumen - INFP Male Mason Fi-Ne CP-S(B) FM Interviewed by ENFP Male (Potentially re-typed as an INTP) - PersonalityTrainer.txt

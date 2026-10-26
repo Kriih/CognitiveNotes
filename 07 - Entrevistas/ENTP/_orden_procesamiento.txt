@@ -1,0 +1,36 @@
+ENTREVISTAS INDIVIDUALES — ENTP
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | -l1nqbpVtZg | 50 min | FF-Ne/Ti-CS/B(P) | Resumen - ENTP Male Marcel Jaworski Ne-Ti CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | SDGdYgOI-3Q | 43 min | MF-Ne/Ti-CP/B(S) | Resumen - ENTP Male Ezequiel Alvarez Ne-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | T3Yat9TpLHs | 62 min | FF-Ne/Ti-CP/S(B) | Resumen - ENTP Male Leury Kerpen Ne-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | 7CGs3_gv620 | 74 min | MF-Ne/Ti-CP/B(S) | Resumen - ENTP Male Tony Pun Ne-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | EdAdsgUB9yc | 39 min | MF-Ne/Ti-CP/B(S) | Resumen - ENTP Male Bley Ne-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | Fj7QHnH53iw | 36 min | FF-Ne/Fe-PC/S(B) | Resumen - ENTP Male Jacob Thayer Ne-Fe PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | YqreKA0eQag | 36 min | MM-Ne/Ti-CP/B(S) | Resumen - ENTP Female Emily Weber Ne-Ti CP-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | kiOvePEXg8o | 72 min | MF-Ne/Ti-CP/B(S) | Resumen - ENTP Male Prem Shanker Ne-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | FwO12jz5I2g | 52 min | MM-Ne/Ti-CP/S(B) | Resumen - ENTP Female Noor Malhotra Ne-Ti CP-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | EvJY628f0so | 56 min | MF-Ne/Ti-CP/S(B) | Resumen - ENTP Chelsea Frost Ne-Ti CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | 68GoSbu8TwY | 57 min | FF-Ne/Fe-PB/C(S) | Resumen - ENTP Male Joel Beyst Ne-Fe PB-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | y65iJSXv1PM | 48 min | FF-Ne/Ti-CS/P(B) | Resumen - ENTP Male Asees Sarkaria Ne-Ti CS-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | rB-NZ8EEYA8 | 84 min | MF-Ne/Ti-CP/B(S) | Resumen - ENTP Male Curtis Lewis Ne-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+14 | hAZiU5A2c5w | 103 min | FF-Ne/Fe-PC/B(S) | Resumen - ENTP Male Mike Silberstein Ne-Fe PC-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | nGC21mqqG0M | 90 min | MF-Ne/Ti-CS/P(B) | Resumen - ENTP Male Deon Doxie Ne-Ti CS-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | bNwaPNba3xI | 60 min | FF-Ne/Ti-CS/B(P) | Resumen - ENTP Male Drew Cietek Ne-Ti CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | FqvIGi3AaSQ | 87 min | FF-Ne/Ti-CP/S(B) | Resumen - ENTP Male Justin A. Ne-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | jm-xVagd3-Q | 79 min | MM-Ne/Ti-CP/B(S) | Resumen - ENTP Male Darrell C. Ne-Ti CP-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | LXRDFBupGPk | 106 min | MF-Ne/Fe-PC/S(B) | Resumen - ENTP Male Payton S. Ne-Fe PC-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | 97CB4D2mt9Y | 59 min | MM-Ne/Ti-CP/S(B) | Resumen - ENTP Male Jake S. Ne-Ti CP-S(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | hqAXB9TMkdU | 84 min | FF-Ne/Fe-PC/B(S) | Resumen - ENTP Male Darren C. Ne-Fe PC-B(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | hy8i3Sb1sm0 | 49 min | FF-Ne/Ti-CS/B(P) | Resumen - ENTP Male Ezra Ne-Ti CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | W6AzmrSYQ0Q | 32 min | FF-Ne/Ti-CP/S(B) | Resumen - ENTP Male Xavier R. Ne-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+24 | l3VT0RwgnJE | 81 min | FF-Ne/Fe-PB/C(S) | Resumen - ENTP Male Joel Ne-Fe PB-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+25 | jj5Eejn9G2E | 35 min | MM-Ne/Ti-CS/P(B) | Resumen - ENTP Male David Ne-Ti CS-P(B) MM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+26 | Lb8ka1RfoK0 | 66 min | FF-Ne/Fe-PC/S(B) | Resumen - ENTP Male Jacob Ne-Fe PC-S(B) FF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+27 | 2_23R6KYkfQ | 57 min | FF-Ne/Fe-PB/C(S) | Resumen - ENTP Male Ethan Ne-Fe PB-C(S) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+28 | DRgrpRZFsNk | 98 min | MM-Ne/Ti-CS/P(B) | Resumen - ENTP Male Nico Ne-Ti CS-P(B) MM Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+29 | -_neJ-461XU | 63 min | FF-Ne/Fe-PB/C(S) | Resumen - ENTP Male Ben Ne-Fe PB-C(S) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+30 | uAUGrhVQ5DM | 60 min | FF-Ne/Fe-PC/S(B) | Resumen - ENTP Male Hazy Ne-Fe PC-S(B) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+31 | xKrf1MGrODk | 123 min | FF-Ne/Fe-PC/B(S) | Resumen - ENTP Male Tennessee Ne-Fe PC-B(S) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+32 | TOsJqRdkKVs | 52 min | MM-Ne/Ti-CS/P(B) | Resumen - ENTP Male Nico Ne-Ti CS-P(B) MM Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt

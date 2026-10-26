@@ -1,0 +1,27 @@
+ENTREVISTAS INDIVIDUALES — ESTP
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | Hl8Dc5hXfFo | 51 min | FF-Se/Fe-PC/S(B) | Resumen - ESTP Female Keagan Se-Fe PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+02 | 1SI3uduHNds | 59 min | FF-Se/Ti-CP/S(B) | Resumen - ESTP Female Lauren Hunt Se-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | hqT8XbRTvSo | 52 min | FF-Se/Fe-PC/S(B) | Resumen - ESTP Male Ian Se-Fe PC-S(B) FF Social Type 2 Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | X2FZHOfKPpE | 59 min | MF-Se/Ti-CP/S(B) | Resumen - ESTP Male Luan M. Se-Ti CP-S(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | 1MsG7-taZBo | 54 min | FF-Se/Ti-CP/S(B) | Resumen - ESTP Male Gus S. Se-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | MeukdQ_iXT8 | 61 min | MF-Se/Fe-PC/B(S) | Resumen - ESTP Male Samuel Gyasi Se-Fe PC-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | i6oNKipxr7M | 58 min | FF-Se/Ti-CS/B(P) | Resumen - ESTP Male Vic Ruiz Se-Ti CS-B(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | XcswS1znKIE | 50 min | FF-Se/Ti-CP/S(B) | Resumen - ESTP Male Ryan Woodward Se-Ti CP-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | jbnHqCtLGC4 | 87 min | MF-Se/Ti-CP/B(S) | Resumen - ESTP Male Viktor R. Se-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | zscAu-W3loU | 50 min | FF-Se/Fe-PC/S(B) | Resumen - ESTP Male Ian Theron Se-Fe PC-S(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | C-JMvYpHU0Q | 54 min | FF-Se/Fe-PB/C(S) | Resumen - ESTP Male Theodore Mason Se-Fe PB-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | fxPbB9xYr_c | 74 min | MM-Se/Ti-CS/P(B) | Resumen - ESTP Female Nora Al Se-Ti CS-P(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | Uli5QEYcYlI | 60 min | FF-Se/Ti-CP/S(B) | Resumen - ENFP Male Interviewing ESTP Male Manley Se-Ti CP-S(B) FF - PersonalityTrainer.txt
+14 | RoELgdls__0 | 64 min | MM-Se/Ti-CP/B(S) | Resumen - ESTP Male Shane S. Se-Ti CP-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+15 | qP-hg8ekApU | 70 min | MM-Se/Ti-CP/B(S) | Resumen - ESTP Male Matt T. Se-Ti CP-B(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+16 | EqZMupOQhRY | 90 min | MM-Se/Ti-CS/B(P) | Resumen - ESTP Male Chris O. Se-Ti CS-B(P) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+17 | Pb7htOAq-Z8 | 49 min | MM-Se/Ti-CS/P(B) | Resumen - ESTP Male Joaquin Se-Ti CS-P(B) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+18 | 8q0kvaF1QRM | 59 min | FF-Se/Ti-CP/S(B) | Resumen - ESTP Male Manley Se-Ti CP-S(B) FF Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+19 | dXrYma6I9Cg | 66 min | MF-Se/Ti-CP/B(S) | Resumen - ESTP Male Viktor ESTP Se-Ti CP-B(S) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+20 | W_TvXWEJWio | 64 min | MF-Se/Ti-CS/B(P) | Resumen - ESTP Male Vic Se-Ti CS-B(P) MF Social Type #4 Interviewed by ENFP Male - PersonalityTrainer.txt
+21 | tYWzaiJdpcg | 56 min | MM-Se/Ti-CP/B(S) | Resumen - ESTP Male Laith Se-Ti CP-B(S) MM Social Type 1 Interviewed by ENFP Male - PersonalityTrainer.txt
+22 | e8iCv9Ou7iQ | 54 min | FF-Se/Ti-CS/P(B) | Resumen - ESTP Male Kari Se-Ti CS-P(B) FF Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+23 | EgXCBsiQ7mo | 51 min | FF-Se/Ti-CS/B(P) | Resumen - ESTP Male Abdullah Se-Ti CS-B(P) FF Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt

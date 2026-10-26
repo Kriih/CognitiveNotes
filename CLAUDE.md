@@ -23,6 +23,7 @@ Este CLAUDE.md es solo un mapa. Si contradice una pauta, la que vale es la pauta
 | `04 - TypeCastHeroes/` | Fuente 2: dos presentadoras, contenido sistemático (Hero/Parent/Child/Inferior). 77 videos. |
 | `05 - ObjectivePersonality/` | Fuente 3: sistema OPS (Saviors/Demons, monedas, Animals, Sexuals, Socials). 63 videos + `Documentos/OPS traducido.pdf`. |
 | `06 - PersonalityTrainer/` | Fuente 4: enseña el mismo sistema OPS. 45 videos. |
+| `07 - Entrevistas/` | Entrevistas individuales del canal PersonalityTrainer, con una carpeta por cada uno de los 16 tipos (426 videos). Casos reales que ilustran cada moneda. Lee `Pauta de entrevistas.txt`. Flujo automatizado: `_herramientas/entrevista.py` (bajar / preparar / finalizar), búsqueda por etiquetas con `_herramientas/buscar.py` + un subagente por video con `_herramientas/prompt-resumen.md`; la sesión principal no lee transcripciones. Excepción a la regla de borrar temporales: por pedido del usuario las transcripciones se conservan en `<TIPO>/Transcripciones/` (en `.gitignore`, no se publican ni se citan) hasta que pida borrarlas. |
 | `Libro <Fuente>/` | Un libro por fuente que **cita** explícitamente sus fuentes. |
 | `Skimmerlit Pure/` | Reescritura en primera persona de `Libro Skimmerlit`, con el mismo contenido y la misma honestidad sobre los límites. |
 | `Libro+/` | El libro integrador: las cuatro fuentes + Jung en **una sola voz, sin atribución** (como un tratado). |
@@ -53,16 +54,7 @@ Nombre de archivo: `Resumen - <Título> - <Fuente>.txt`. El nivel de detalle var
 
 Notas **crudas y atómicas**: una idea por entrada, sin interpretar y sin conectar con Jung. En las fuentes de modelo estándar hay un archivo por función (`Apuntes Ti - <Fuente>.txt`, etc.) más `Conceptos e ideas - <Fuente>.txt`. OPS suma archivos por moneda (`Apuntes O vs D.txt`...) y por capa (Animals, Sexuals, Socials, Tipos, Metodología, Crecimiento).
 
-Formato de cada entrada:
-```
-[#N] Tema breve (3-8 palabras)
-"Cita o paráfrasis cercana del resumen"
-Fuente: Resumen - <Título exacto> - <Fuente>.txt
-Ver también: Apuntes <Otra función> - <Fuente>.txt   (si es comparación o va duplicada)
-```
-- `[#N]` es correlativo dentro de cada archivo. La línea `Fuente:` es obligatoria.
-- Una comparación entre dos funciones se duplica en ambos archivos.
-- En esta etapa se anota **todo**, sin filtrar por "regla de tres". El filtro se aplica después.
+Formato y reglas de cada entrada: ver la `Pauta de apuntes` de cada fuente.
 
 ### Paso 3 — Documentos redactados
 
@@ -100,11 +92,3 @@ Ver también: Apuntes <Otra función> - <Fuente>.txt   (si es comparación o va 
 - `Libro+/` mezcla archivos de la estructura v1 (fechados 2026-09-11) con los de la v2 (2026-09-17). Por eso hay números de capítulo repetidos (dos "02", dos "03", etc.). Los válidos son los que lista "ESTRUCTURA GENERAL DEL LIBRO" en `Pauta del libro+.txt`. Las Partes 3 y 4 todavía no están escritas. Varios capítulos de la Parte 2 (Te, Ti, Fe, Fi, Se, Si) tienen pendientes las correcciones de la 4ª a la 6ª pasada del historial de la pauta (sacar siglas de tipo y vocabulario OPS, agregar ejemplos concretos); `16 - Ne` ya está corregido.
 - Las fichas de Animales y Modalidades de `descripciones/` se adelantaron a la Parte 4 de `Libro+`. Cuando esa parte exista, hay que revisarlas para que no se contradigan.
 - `.claude/settings.local.json` está en `.gitignore` (configuración local de Claude Code).
-
-## Sumar una fuente nueva (lista rápida)
-
-1. Crear `0N - <Fuente>/` con `01 - Resumenes/`, `02 - Apuntes/`, `03 - Funciones Cognitivas/`.
-2. Copiar las pautas de `02 - Base/`, reemplazar `[CANAL]` y quitar "(plantilla)" del nombre. Copiar tal cual `Las 4 posiciones - que implica cada una.txt`.
-3. Escribir `Pauta de resumenes.txt` para la fuente (qué es el canal, alcance, terminología propia).
-4. Pasos 1 → 2 → 3, en tandas, actualizando `_progreso.txt`.
-5. Opcional: `Libro <Fuente>/`. Después, integrar a `Libro+/` según su pauta.

@@ -1,0 +1,75 @@
+VIDEOS DE LAS PLAYLISTS POR TIPO QUE NO SON ENTREVISTAS
+(explicativos, discusiones grupales, comparaciones). Fuera del alcance de esta carpeta.
+Algunos pueden estar ya resumidos en "06 - PersonalityTrainer/01 - Resumenes/".
+Formato: id | duración | playlists | título original
+
+8Tg1RSC53SM | 2 min | ENFJ, ENFP, ENTJ, ENTP, ESFJ, ESFP, ESTJ, ESTP, INFJ, INFP, INTJ, INTP, ISFJ, ISFP, ISTJ, ISTP | Introverted Intuition (Ni) Planning vs Extroverted Intuition (Ne) Planning
+fiF1xUdQln4 | 10 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How to Use ST (Se+Ti) Consume Last or Demon
+jsTntag8Kk4 | 7 min | ENFJ, ESTP, INFJ, ISTP | ISTP, ESTP, ENFJ, INFJ - How To Use NF (Ni+Fe) Blast
+6dD2y-0Nqw0 | 8 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use SF (Se+Fe) Play
+wHorEHWFKqE | 98 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use NT Sleep Group Discussion
+n9HdCF_2aHI | 9 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use NT (Ni+Ti) Sleep
+e3hMCG-pC9g | 30 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use SF Play Group Discussion
+s1Xvjo57OB8 | 59 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use NF Blast Group Discussion
+S4pLZfX5HQs | 34 min | ENFJ, ESTP, INFJ, ISTP | INFJ, ENFJ, ISTP, ESTP - How To Use ST Consume Group Discussion
+r1U69cegOfc | 117 min | ENFJ, ESTP, INFJ, ISTP | INFJ ENFJ ISTP ESTP - How They Use Their Fe, Ti, Se, and Ni
+cgLqDlgo7DM | 136 min | ENFJ, ENTJ, ESFJ, ESTJ | ENFJ vs ENTJ vs ESFJ vs ESTJ - How Are They Different and Similar?
+kNwserzwB4Q | 85 min | ENFP | ENFP Standard vs Jumper ENFP - What is the Difference? (With Ashli and Annie)
+SnY0qVuu_YE | 131 min | ENFP, ENTP, ESFP, ESTP | ENFP vs ENTP vs ESFP vs ESTP - How Are They Different And Similar
+h39mBtZFwzQ | 11 min | ENFP, ESTJ, INFP, ISTJ | ENFP, ESTJ, ISTJ, INFP - How to Use NT (Ne+Te) Play
+BM6so6Q-VWk | 21 min | ENFP, ESTJ, INFP, ISTJ | ENFP, ESTJ, ISTJ, INFP - How To Use SF (Si+Fi) Sleep Last
+_lomB1IsLC0 | 6 min | ENFP, ESTJ, INFP, ISTJ | ISTJ, ESTJ, INFP, ENFP - How To Use NF (Ne+Fi) Consume Last
+aRKuAUT3yKI | 7 min | ENFP, INFP | ENFPs and INFPs - How to Use Te, Si, and ST Blast (Learn How To Be an Effective Communicator)
+zKlOGrJie1k | 62 min | ENFP, ESTJ, INFP, ISTJ | ENFP, INFP, ISTJ, ESTJ - How To Use SF Sleep Group Discussion
+FV0-IM9Nqbw | 16 min | ENFP, ESTJ, INFP, ISTJ | ENFP, INFP, ISTJ, ESTJ - How To Use NT Play Group Discussion
+huSb6n7tzLs | 34 min | ENFP, ESTJ, INFP, ISTJ | ENFP, INFP, ISTJ, ESTJ - How To Use ST Blast Group Discussion
+bjhQcPnXg4o | 34 min | ENFP, ESTJ, INFP, ISTJ | ENFP, INFP, ISTJ, ESTJ - How To Use NF Consume Group Discussion
+hvDwi1OBLCI | 79 min | ENFP | Introverted and Extroverted ENFPs Discuss Their Demons and Social Needs
+QaNwQblOtXQ | 13 min | ENFP | ENFP - My Demon NF (Ne+Fi) Consume Progress For The Last 3 Years
+pKGe8tc_SaI | 12 min | ENFP | ENFP - My Demon SF (Si+Fi) Sleep Last Progress For The Last 3 Years
+Jn5koE8Fzh4 | 7 min | ENTJ, ESFP, INTJ, ISFP | INTJ and ENTJ - How to Use SF (Se+Fi) Consume Last
+UM1sK6GfxN4 | 7 min | ENTJ, ESFP, INTJ, ISFP | INTJ, ESFP, ENTJ, and ISFP - How ST Play Works (ST = Se+Te)
+z2bkOcAPj2I | 6 min | ENTJ, ESFP, INTJ, ISFP | ISFP, ESFP, ENTJ, INTJ - How To Use NT (Ni+Te) Blast If You Have It In A Demon State
+IGclXt1BWh0 | 9 min | ENTJ, ESFP, INTJ, ISFP | INTJ, ENTJ, ESFP, ISFP - How to Use NF (Ni+Fi) Sleep
+WRG0qp13gl8 | 67 min | ENTJ, ESFP, INTJ, ISFP | INTJ, ENTJ, ISFP, ESFP - How To Use NF Sleep Group Discussion
+t9Ym9Wudj4g | 38 min | ENTJ, ESFP, INTJ, ISFP | ENTJ, INTJ, ISFP, ESFP - How To Use SF Consume Group Discussion
+SfwNe8pG7VM | 26 min | ENTJ, ESFP, INTJ, ISFP | ISFP, INTJ, ENTJ, ESFP - How To Use ST Play Group Discussion
+nuB9FiyqqyQ | 52 min | ENTJ, ESFP, INTJ, ISFP | INTJ, ENTJ, ISFP, ESFP - How To Use NT Blast Group Discussion
+9SKZafNgK04 | 85 min | ENTJ | ENTJ Standard vs Jumper ENTJ - What's the Difference? (with Jeanette and Savannah)
+LD4O7lxYBSM | 114 min | ENTJ, ESFP, INTJ, ISFP | INTJ ENTJ ESFP ISFP - How They Use Their Fi, Te, Ni, and Se
+wOFeVxlrz_Y | 9 min | ENTP, ESFJ, INTP, ISFJ | ENTP, INTP, ESFJ, ISFJ - How To Use SF (Si+Fe) Blast
+JllQVPabCcg | 14 min | ENTP, ESFJ, INTP, ISFJ | INTP, ENTP, ESFJ, ISFJ - How To Use NF (Ne+Fe) Play
+zOqXaieqVfA | 9 min | ENTP, ESFJ, INTP, ISFJ | ENTP, ESFJ, INTP, ISFJ - How To Use ST (Si+Ti) Sleep
+Usa6zuIofz8 | 43 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How To Use ST Sleep Group Discussion
+eqV6Rhq_Gis | 21 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How to Use NF (Ne+Fe) Play Group Discussion
+XJX0rXpeFu8 | 43 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Group Discussion
+MRadpHNIOmo | 18 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How to Use SF (Si+Fe) Blast Group Discussion
+DTA-ACklsew | 123 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How They Use Their Fe, Ti, Ne, and Si
+nLxzWvlnKa0 | 54 min | ENTP | ENTP Standard Vs Jumper ENTP - What is the Difference? (With Emily and Darren)
+RByJGqRftzo | 10 min | ENTP, ESFJ, INTP, ISFJ | ISFJ, ESFJ, INTP, ENTP - How to Use NT (Ne+Ti) Consume Last
+qEl0GtKdM2M | 1 min | ENTP, ESFP | ENTP Ellen DeGeneres Ask ESFP Drake Who He's Dated - Fe Invades Fi #mbti #ellendegeneres #drake
+LV5sCtsFoKM | 70 min | ESFJ | ESFJ Standard vs Jumper ESFJ - What's the Difference? (with Julia and Maggie)
+L6KHnfm8V1A | 56 min | ESFP | ESFP Standard vs ESFP Jumper - What's the Difference? (with Jany and Tiana)
+OuklRTMF-YA | 68 min | ESTJ | ESTJ Standard vs Jumper ESTJ - What's the Difference? (With Heather and Holly)
+mSYOxXrzzeY | 64 min | ESTP | ESTP Standard vs Jumper ESTP - What's the Difference? (With Lauren and Samuel)
+PmCQ-H0lfZ0 | 115 min | INFJ, INTJ, ISFJ, ISTJ | INFJ vs INTJ vs ISFJ vs ISTJ - How Are They Different and Similar?
+QF8q4e3eASs | 59 min | INFJ | Frank James INFJ vs Jumper INFJ Joyce Meng - What's the Difference?
+OFUwsmbs0Yw | 86 min | INFJ | INFJ and ENFP Talk About Demons and Social Types
+Jyu_PtPcd3I | ? min | INFJ | NA
+-fxaed-2BH4 | 6 min | INFP, ISFP | ISFP and INFP - How To Use Extroverted Thinking (Te)
+75a8BMoKoAQ | 131 min | INFP, INTP, ISFP, ISTP | INFP vs INTP vs ISFP vs ISTP - How Are They Different and Similar?
+-tXsABBjPeY | 58 min | INFP | INFP Standard vs Jumper INFP - What is the Difference? (With Courtney and Tamara)
+tILSvmfbJSE | 15 min | INFP | I Analyze the INFP Personality Type's Biggest WEAKNESS and Found SOLUTIONS
+zvMYdmiEzJc | 86 min | INTJ | INTJ Standard vs Jumper INTJ - What's the Difference? (With Vivian and Avis)
+12mBbTFa39g | 63 min | INTJ | INTJ Female Rachel Discusses Her Demons and Social Types with ENFP Male
+_Eu845AnEJ4 | 20 min | INTJ | INTJ - BP vs BS vs SC - All the Different INTJ Saviour Animal Combinations
+pRwG6G_-p_E | 25 min | INTJ | INTJ - Consume Last vs Blast Last vs Play Last vs Sleep Last
+-ia3sOrrlAA | 15 min | INTJ | INTJ - Their Pros and Cons of Being Info Dominant vs Energy Dominant
+AgLRlsa2VJU | 30 min | INTJ | How INTJ's Prepare For Chaos From Extroverted Sensing Panel Discussion
+OI62_gIGrTw | 67 min | INTP | INTP Standard vs Jumper INTP - What is the Difference? (with Yvonne and Jessica)
+Dv-7CJKIGbA | 19 min | INTP | I Analyze the INTP Weakness And Found An Unexpected Solution
+sxGTNdTLJnY | 64 min | ISFJ | ISFJ Standard vs Jumper ISFJ - What's the Difference? (With Claire and Lynda)
+B8Dj3Czk3XU | 82 min | ISTJ | ISTJ Standard vs Jumper ISTJ - What is the Difference? (With Cherie and Jamie)
+NXNV7hHVuFk | 75 min | ISTJ | ISTJ and ENFP Talk About Their Demons And Social Needs
+f88G0AXEbsA | 60 min | ISTJ | ISTJ Female Cherie PRETENDS to Be an ENFP and TRICKS Real ENFP
+kbpEio1gG60 | 58 min | ISTP | ISTP Standard vs Jumper ISTP - What's the Difference? (With Brennen and Love)

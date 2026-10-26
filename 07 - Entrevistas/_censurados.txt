@@ -1,0 +1,32 @@
+CENSURADOS — resúmenes escritos con la regla de privacidad anterior a la
+pauta 1.10 (temas personales reducidos o generalizados). Decisión del
+usuario (2026-10-25): quedan pendientes de regenerar sin censura desde sus
+transcripciones, que están en <TIPO>/Transcripciones/. Cada archivo lleva
+una línea "AVISO: resumen con censura" al principio del cuerpo. Al
+regenerar uno (finalizar --forzar), se borra de esta lista.
+
+ENFJ/01 | 2026-10-25
+ENFJ/03 | 2026-10-25
+ENFJ/05 | 2026-10-25
+ENFP/01 | 2026-10-25
+ENFP/04 | 2026-10-25
+ENFP/18 | 2026-10-25
+ENTJ/02 | 2026-10-25
+ENTJ/03 | 2026-10-25
+ENTJ/05 | 2026-10-25
+ENTJ/22 | 2026-10-25
+ENTP/02 | 2026-10-25
+ENTP/03 | 2026-10-25
+ENTP/16 | 2026-10-25
+ESFJ/01 | 2026-10-25
+ESFJ/02 | 2026-10-25
+ESFJ/03 | 2026-10-25
+ESFP/01 | 2026-10-25
+ESFP/02 | 2026-10-25
+ESFP/10 | 2026-10-25
+ESFP/14 | 2026-10-25
+ESTJ/01 | 2026-10-25
+ESTJ/02 | 2026-10-25
+ESTJ/08 | 2026-10-25
+ESTP/01 | 2026-10-25
+ESTP/07 | 2026-10-25

@@ -1,0 +1,17 @@
+ENTREVISTAS INDIVIDUALES — ISFJ
+Orden de la playlist del canal. Formato: N | id | duración | código en notación del proyecto | archivo de resumen
+URL: https://www.youtube.com/watch?v=<id>
+
+01 | vaH3G0U4c-Q | 54 min | MF-Si/Fe-BP/S(C) | Resumen - ISFJ Female Bella Si-Fe BP-S(C) MF Social Type 2 interviewed by ENFP Male - PersonalityTrainer.txt
+02 | jgGWj07hD9E | 55 min | FF-Si/Ti-SB/P(C) | Resumen - ISFJ Female Nicole Si-Ti SB-P(C) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+03 | Z38uc_n-RZA | 55 min | FM-Si/Ti-SB/P(C) | Resumen - ISFJ Female Jane Si-Ti SB-P(C) FM Social #3 Interviewed by ENFP Male - PersonalityTrainer.txt
+04 | y0w-UDyNzFk | 43 min | FF-Si/Fe-BP/C(S) | Resumen - ISFJ Female Klara K. Si-Fe BP-C(S) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+05 | 8lisDtMXmsI | 43 min | FM-Si/Ti-SC/P(B) | Resumen - ISFJ Female Lynda Peirce Si-Ti SC-P(B) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+06 | L6DL9KWSBVQ | 65 min | FF-Si/Fe-BS/C(P) | Resumen - ISFJ Female Claire Kolvites Si-Fe BS-C(P) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+07 | 1xe2p_hY9AQ | 56 min | MM-Si/Fe-BP/C(S) | Resumen - ISFJ Female Orsi O. Si-Fe BP-C(S) MM Interviewed by ENFP Male - PersonalityTrainer.txt
+08 | Ao1_hNMrlCY | 46 min | FM-Si/Ti-SB/C(P) | Resumen - ISFJ Female Jessie Si-Ti SB-C(P) FM Interviewed by ENFP Male - PersonalityTrainer.txt
+09 | GL62hc7a6vU | 84 min | MF-Si/Ti-SC/P(B) | Resumen - ISFJ Male Ravi R. Si-Ti SC-P(B) MF Interviewed by ENFP Male - PersonalityTrainer.txt
+10 | futCm7Kponc | 56 min | FF-Si/Ti-SC/P(B) | Resumen - ISFJ Male Mingdi L. Si-Ti SC-P(B) FF Interviewed by ENFP Male - PersonalityTrainer.txt
+11 | gGqRYjVYGnM | 67 min | FM-Si/Fe-BP/S(C) | Resumen - ISFJ Female Shayne Si-Fe BP-S(C) FM Social Type 4 Interviewed by ENFP Male - PersonalityTrainer.txt
+12 | kais8H1u7Uk | 66 min | FM-Si/Ti-SC/P(B) | Resumen - ISFJ Male Elvis Si-Ti SC-P(B) FM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
+13 | CVHLxXqwdrI | 53 min | FM-Si/Ti-SC/P(B) | Resumen - ISFJ Male Elvis Si-Ti SC-P(B) FM Social Type 3 Interviewed by ENFP Male - PersonalityTrainer.txt
