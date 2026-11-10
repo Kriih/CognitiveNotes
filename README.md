@@ -142,3 +142,28 @@ El detalle está en `02 - Base (plantilla para nuevas fuentes)/README - Como usa
 ## Licencia
 
 El repositorio no tiene licencia definida. Los resúmenes y los libros son paráfrasis propias, y las transcripciones no se publican.
+
+## Fuentes
+
+### Texto base
+
+- Carl Gustav Jung, *Tipos psicológicos* (1921), capítulo "Descripción general de los tipos". Está en `00 - Fuente Original de Jung/`, en PDF y en transcripción con párrafos numerados.
+- `01 - Edicion Comentada de Jung/` es una edición anotada propia del libro de Jung. No cruza ninguna de las fuentes de YouTube.
+
+### Canales de YouTube
+
+| Fuente | Canal | Material procesado |
+|---|---|---|
+| Skimmerlit | Canal de una sola persona | 127 resúmenes de videos. El canal no tiene una URL registrada en el repositorio. |
+| TypeCastHeroes | https://www.youtube.com/@TypeCastHeroes | 77 videos de las playlists de cada tipo y de "Comparing the Functions". |
+| ObjectivePersonality | https://www.youtube.com/@ObjectivePersonality | 63 videos de la playlist [NEW OPS PLAYLIST (2026)](https://www.youtube.com/playlist?list=PL4xdmElBVuNGD_RS8hW4Cw8c7Y_IT1wNM). |
+| PersonalityTrainer | https://www.youtube.com/@PersonalityTrainer | 45 videos de la playlist [Explainer Videos - MBTI, Objective Personality](https://www.youtube.com/playlist?list=PLKVpuhWj-e4d_1I-eGloLNrL_K_89lX1L). Además, 426 entrevistas individuales, una por cada video de las 16 playlists por tipo. |
+
+### Documentos de Objective Personality
+
+- Preguntas frecuentes de https://www.objectivepersonality.com/faq. El proyecto las tiene parafraseadas en `05 - ObjectivePersonality/Documentos/`.
+- `05 - ObjectivePersonality/Documentos/OPS traducido.pdf` y `checklist.pdf`, documentos de referencia del sistema.
+
+### Autores mencionados
+
+Myers y Beebe aparecen como origen del modelo de cuatro posiciones. No son fuentes de contenido procesadas en este proyecto.
