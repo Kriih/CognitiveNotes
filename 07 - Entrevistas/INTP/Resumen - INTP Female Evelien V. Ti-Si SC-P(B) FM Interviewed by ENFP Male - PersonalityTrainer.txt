@@ -5,163 +5,267 @@ Tipo declarado en el título: Ti-Si SC/P(B) FM
 Código (notación del proyecto): FM-Ti/Si-SC/P(B)
 Monedas: D/Di/Oi/S/T/S/C/ENERGY/I/F-S/M-De
 Funciones: [ F-Ti / M-Ne / F-Si / M-Fe ]   (jumper: Savior en 1ª y 3ª)
-Modalidad: FM ("Visual") · Escala del totem: -5 (Hedgehogs)
+Posiciones: [1.Hero Ti] [2.Parent Si] [3.Child Ne] [4.Inferior Fe]   · letras clásicas: [IxxP]
+Animales: [FF ST Sleep] > [MF NT Consume] > [MM NF Play] > [FM SF Blast]
+Modalidad: FM ("Visual") · Visual > Tester > Kinesthetic > Audio · Escala del totem: -5 (Hedgehogs)
+Etiquetas: [1.Hero Ti] [2.Parent Si] [3.Child Ne] [4.Inferior Fe] [IxxP] [Sav F-Ti] [Sav F-Si] [Dem M-Ne] [Dem M-Fe] [FF ST Sleep] [MF NT Consume] [MM NF Play] [FM SF Blast] [Sleep > Consume] [Consume > Play] [Blast last] [Consume doblemente activado] [FM Visual/Tester] [Energy dom] [Introverted] [Jumper]
 Género del entrevistado: femenino
 Entrevistador: presentador del canal (ENFP Male) — MF-Ne/Te-PB/C(S)
 ==============================================================
 
+0. LO QUE ESPERARÍA PARA ESTE TIPO (ANTES DE LEER)
+--------------------------------------------------
+Al ser un [IxxP] con stack jumper [Sav F-Ti] y [Sav F-Si], esperaría una
+fuerte introspección volcada a organizar y depurar sus propios marcos
+lógicos y rutinas conocidas. La combinación de [Sleep > Consume] en cabeza
+refuerza una tendencia a procesar en soledad antes de interactuar,
+mientras que [Blast last] postergará sistemáticamente la transmisión
+organizada y la directividad hacia el grupo. Con [Dem M-Fe] en posición
+[4.Inferior Fe], es esperable que viva los requerimientos tribales con
+ansiedad o fricción brusca, defendiendo un [Sav F-Ti] internamente
+flexible pero hiperanalítico. Como [hipótesis], el [Consume doblemente
+activado] impulsará una búsqueda constante de novedades conceptuales
+vía [Dem M-Ne], pero anclada a la preservación y control de [Sav F-Si].
+
 1. CONTEXTO
 -----------
-INTP jumper (Ti-Si), modalidad FM (visual), con Sleep y Consume arriba y
-Blast último. Trabaja en informática (programación, bases de datos,
-administración, soporte) y produce música como pasatiempo (un estilo
-gótico, "underground"). Se había autotipificado como INTJ jumper:
-acertó animales, Di y Oi, pero erró todas las funciones y pensaba ser
-doble femenina. En los tests clásicos le salía INTJ o INFP. Lo más
-sorprendente fue ser Decider; revisando sus publicaciones de años vio
-que todo era sobre personas y valores.
+Entrevista virtual de unos 66 minutos con una mujer adulta que trabaja en
+el sector informático desempeñando tareas de programación, bases de datos
+y soporte técnico. Fuera del empleo, compone y produce música de corte
+gótico como proyecto personal. Al recibir su mecanografía oficial en OPS
+resultó ser una jumper [IxxP] con fórmula [FM-Ti/Si-SC/P(B)], lo que le
+causó un profundo impacto porque se creía una jumper [INTJ] y en pruebas
+habituales oscilaba entre [INTJ] e [INFP]. El asombro principal provino de
+descubrirse Decider con dominancia [Di] en lugar de [Oi], aunque luego
+constató que su historial de publicaciones en redes sociales giraba de
+forma obsesiva en torno a la condición humana y los valores.
 
 2. PREGUNTAS Y RESPUESTAS (INTERPRETADAS)
 -----------------------------------------
 
-2.1 Ti y Si femeninos (Savior)
-R.  Compara todo el tiempo ideas, su lógica y otros puntos de vista
-    ("esto tiene sentido, esto no"), pero con Ti femenino nunca está
-    segura del resultado. Creía que ese adivinar era Ni.
-R.  No veía su Si, aunque al contar una historia va paso a paso. Con los
-    dos Savior femeninos siente que busca algo que funcione y nunca
-    termina de funcionar: "no tengo nada firme donde pararme". Olvida
-    datos, ortografía y contraseñas; anota todo.
-R.  Se autotipificó por sus funciones masculinas (Ne y Fe), por eso se
-    creyó NF.
+2.1 Autotipificación errónea y sorpresa ante la condición de Decider
+P.  ¿Cómo reaccionaste al recibir tu resultado oficial y qué falló en
+    tu evaluación previa?
+R.  Me causó una conmoción absoluta porque estaba convencida de ser una
+    jumper [INTJ]. Acerté los animales y los polos [Di] y [Oi], pero
+    erré todas las funciones cognitivas. Pensaba que era doble femenina
+    con intuición y sensorial cambiados, y en cuestionarios solía obtener
+    [INTJ] o a veces [INFP]. El mayor impacto fue descubrirme Decider con
+    [1.Hero Ti] y [4.Inferior Fe]. Al revisar mis publicaciones de años en
+    redes vi que todo versaba sobre personas y valores, un indicio que
+    debí haber advertido antes. Mis manos revelaron luego que mi
+    modalidad real era [FM Visual/Tester].
+Lectura del entrevistador: destaca que la persona detectó componentes
+    aislados de su perfil, pero la inversión entre juicio y percepción
+    transformó por completo su autopercepción.
 
-2.2 Sleep ST doble femenino primero
-R.  No es consciente de su Sleep: consume, se detiene a "procesar", y de
-    pronto pasó mucho tiempo sin saber qué hizo. Lo que construye se
-    deshace rápido ("es movible"). Tiene muchísimas páginas de notas, pero
-    necesitaría "un sistema para el sistema"; lo sigue armando.
-R.  Casi no habla: de chica no hablaba ni en la escuela ni en casa, así
-    que tampoco tiene práctica. En las reuniones escribe y espera oír su
-    nombre para prestar atención; también le cuesta escuchar: se
-    desconecta a los diez minutos. Ve películas siempre con subtítulos.
-    En la escuela solo aprendía si lo escribían en el pizarrón.
-R.  Le cuesta despertarse; tiene más energía después de las diez de la
-    noche. Siente que nunca tuvo energía para "preservar".
+2.2 [Sav F-Ti] y la continua relatividad de los marcos lógicos
+P.  ¿Cómo experimentas en tu rutina mental el funcionamiento de
+    [Sav F-Ti]?
+R.  Comparo constantemente ideas, mi propia lógica y puntos de vista
+    ajenos. Integro múltiples perspectivas simultáneas y evalúo si tienen
+    sentido o no. Al ser [Sav F-Ti] con polaridad femenina, jamás tengo
+    certeza del resultado; vivo en una incertidumbre teórica continua
+    donde nada queda fijado. Antes creía que esa conjetura incesante era
+    intuición introvertida, confundiendo la maleabilidad lógica con
+    percepción abstracta.
 
-2.3 Modalidad FM (visual)
-R.  Aprende con videos y dibujando los conceptos; tiene muchos
-    cuadernos. Antes experimentaba más; con los años "ya eligió" y no
-    prueba tanto.
+2.3 [Sav F-Si] jumper y la fragilidad organizativa de los datos
+P.  ¿Cómo vives la presencia de [Sav F-Si] como segundo Savior?
+R.  Reconozco con claridad el polo [Oi], pero no me veía en [Sav F-Si].
+    Solo lo noto al narrar hechos de forma secuencial paso a paso. Siento
+    responsabilidad por organizar, pero parece que las estructuras nunca
+    se afirman. Con ambos Saviors femeninos ([Sav F-Ti] y [Sav F-Si]) no
+    tengo suelo sólido donde pararme. Olvido datos concretos, ortografía
+    y contraseñas, lo que me obliga a escribirlo todo. Al estar en un
+    solo animal, [Sav F-Si] se siente muy endeble.
 
-2.4 Consume NT doblemente activado
-R.  Es una adicción: consume divulgación científica y psicología, no
-    retiene nada y se angustia porque su lista de pendientes crece cada
-    día.
-R.  El Ne masculino lo siente demon: asocia datos equivocados a un
-    concepto; si tiene que adivinar, lo hace bien, pero suele "apagar"
-    esa parte porque las posibilidades le dan miedo. Está demasiado
-    segura de lo que junta y suele equivocarse.
+2.4 [FF ST Sleep] primero y la disolución inconsciente del tiempo
+P.  ¿Cómo se manifiesta en tu día a día el animal [FF ST Sleep]?
+R.  Proceso de forma inconsciente. Mientras consumo información me detengo
+    a procesar y, al mirar el reloj, descubro que pasaron horas sin saber
+    qué hice. Lo que elaboro mentalmente se disuelve rápido por su doble
+    feminidad. Acumulo miles de páginas anotadas, pero necesito un sistema
+    adicional para organizar las notas y todo termina disperso. Mantener
+    la homeostasis es vital: si oigo pasos cerca de mi mesa de trabajo me
+    inquieto por temor a interrupciones.
 
-2.5 Fe masculino (demon)
-R.  Bastante inamovible: si un chiste no le causa gracia, no se ríe. Casi
-    nunca registra sus sentimientos ni los ajenos. No adhiere a los
-    valores del grupo; es solitaria. Siente que juzga rápido que los
-    valores del grupo están mal sin haberlo pensado a fondo.
+2.5 Reserva extrema, dificultades auditivas y modalidad [Visual]
+P.  ¿De qué forma inciden tu baja energía social y la modalidad [Visual]
+    en tu aprendizaje y trabajo?
+R.  En el trabajo casi nunca hablo; de niña no hablaba ni en la escuela ni
+    en casa, por lo que carezco de práctica. En reuniones escribo y solo
+    atiendo si mencionan mi nombre. Me desconecto a los diez minutos de
+    escucha oral; los audiolibros me resultan insoportables y en la
+    escuela solo aprendía si escribían en la pizarra. En el cine requiero
+    subtítulos para no perder la trama. Aprendo mediante vídeos y dibujando
+    diagramas conceptuales en cuadernos.
 
-2.6 Play NF doble masculino
-R.  No es agresivo, es débil: a veces quiere hacer Play y no lo hace;
-    le gusta mirar cuando otros lo hacen ("mosca en la pared"), pero no
-    escuchar: prefiere leer o buscar videos. Prefiere charlas sobre
-    metas y sentido antes que charla trivial, pero necesita prepararse.
-R.  Cuando hace Play, a veces es demasiado agresivo; entonces se retira,
-    "reconstruye" su identidad y vuelve. Ve más fácil su Blast en
-    escribir y producir música.
+2.6 [MF NT Consume] voraz y la acumulación desbordada de información
+P.  ¿Cómo gestionas la absorción continua de contenidos con
+    [MF NT Consume] doblemente activado?
+R.  Es una adicción incontrolable. Consumo sin pausa material científico,
+    física y psicología, pero me frustra olvidar luego los datos
+    específicos. Siento una ansiedad constante ante listas de vídeos y
+    lecturas que crecen sin cesar y nunca alcanzo a agotar. Tiendo a creer
+    que siempre requiero acumular más base teórica antes de poder
+    comunicar o cerrar un asunto práctico.
 
-2.7 Blast SF último
-R.  No hace nada de "Blast SF": odia decirle a la gente qué hacer, aun en
-    forma positiva.
+2.7 [Dem M-Ne] y la incomodidad ante la especulación abierta
+P.  ¿Cómo experimentas [Dem M-Ne] dentro de tu bloque de Consume?
+R.  Lo vivo como un Demon que procuro apagar. Conectar datos sueltos con
+    conceptos me resulta temible porque abre un abanico desmedido de
+    opciones. Si me fuerzan a especular capto bien patrones globales, pero
+    mi polaridad masculina en [Dem M-Ne] me vuelve demasiado confiada y a
+    menudo me equivoco. Prefiero guiarme por lo ya acotado antes que
+    abrirme a posibilidades caóticas.
 
-2.8 Miedo al grupo
-R.  Es la razón principal de su soledad: le cuesta hablar y escuchar, y
-    así es difícil conectar; igual está bien sola.
-R.  Esos días tuvo discusiones en la comunidad: generalizó sin aclarar
-    "en general" y su mensaje sonó duro (Fe masculino directo). Alguien
-    con Ti masculino le dijo que no diera opiniones sin estadísticas; ella
-    contestó que nunca recuerda los datos (Si femenino), y le dijeron
-    que no les importaba su Ti. Reconoce que tienen razón: tiene que
-    aprender a matizar.
-Lectura del entrevistador: el Blast se aprende con repetición y con la
-corrección del grupo; como IP, se retira al primer rechazo.
-R.  Siente que no sabe nada; tiene miles de páginas organizadas pero
-    sigue consumiendo. No duda de su inteligencia para entender y
-    analizar en el momento; su inseguridad está en todo lo que sea
-    Blast: aunque sepa la respuesta, no suena convincente.
-R.  Practicar el Blast le resulta agotador y poco gratificante, y siente
-    que perdería tiempo con tanto por consumir. Además su Ti quiere
-    pelear con los mensajes positivos de la comunidad (por ejemplo, "la
-    esperanza lo es todo") y sabe que eso no es lo que la gente quiere
-    oír.
-R.  Percibe al grupo como agresivo: al cruzarse con gente por la calle se
-    aparta más de lo necesario. Los que más la asustan son quienes tienen
-    Fe masculino Savior: le mueven el estado aunque no quiera, y eso la
-    irrita; el Te masculino le resulta más gracioso.
-Lectura del entrevistador: con Sleep primero, cuida la homeostasis.
-R.  Sola en la oficina, si oye a alguien ya se inquieta por si va a
-    entrar. Prefiere el orden; de joven equilibraba mejor orden y caos.
+2.8 [Dem M-Fe] inferior, rigidez de valores y distancia física
+P.  ¿De qué manera se manifiesta [Dem M-Fe] en tu trato con el entorno?
+R.  Con una rigidez tajante. Si un chiste no me hace gracia, no finjo la
+    risa. Permanezco ajena al espectro de valores de los grupos sociales y
+    vivo aislada. A diferencia de mi duda en la lógica personal, dictamino
+    con excesiva seguridad que los valores del grupo están errados sin
+    profundizar en ellos. En la calle me aparto físicamente al cruzarme
+    con personas por rechazo corporal a cualquier contacto imprevisto.
 
-2.9 Para qué
-P.  ¿Cuál es el objetivo de todo esto?
-R.  Creía que quería sacar un álbum; el primero le costó mucho (es
-    visual, no oye bien la afinación, Blast último). Ahora estudia
-    tipología sin saber para qué. No quiere hacer carrera en la música:
-    le gusta el proceso. Está contenta con su trabajo y va a rendir un
-    examen para ascender.
-Lectura del entrevistador: la música (y cantar) es su Blast SF último.
-R.  Detesta cantar, pero le daba vergüenza pedirle a otro que cante lo
-    que compuso. Para el segundo álbum pide ayuda con técnica, letras y
-    mezcla; la retroalimentación del primero la sintió errada (le
-    señalaban como fallas cosas hechas a propósito), pero ahora acepta
-    probar a la manera de otros.
-Lectura del entrevistador: que le falta conocer la perspectiva del
-grupo, y que la consiga con Play; publicar mucho para encontrar dónde se
-cruzan su gusto y el del público.
+2.9 [MM NF Play] pasivo y maremoto tribal por falta de matización
+P.  ¿Cómo vives la interacción social en [MM NF Play] y qué crisis has
+    enfrentado con la tribu?
+R.  Prefiero ser una espectadora que observa el juego ajeno sin
+    participar. Si entro en interacción, mi doble masculinidad en
+    [Dem M-Ne] y [Dem M-Fe] me hace sonar agresiva, obligándome a
+    retirarme para recomponer mi estado. Hace días tuve un choque en un
+    foro de tipología: emití una conclusión lógica demasiado cortante sin
+    matizar con fórmulas prudentes. Un usuario con pensamiento masculino
+    me exigió estadísticas que no poseo por mi [Sav F-Si] y el grupo me
+    atacó en bloque, desestabilizando intensamente mi seguridad.
+Lectura del entrevistador: explica que la práctica reiterada de [Blast]
+    hacia la tribu genera incomodidad inicial, pero constituye el camino
+    indispensable para pulir el mensaje y perder el miedo al colectivo.
+
+2.10 [FM SF Blast] último, fobia a dirigir y proyecto musical
+P.  ¿Cómo experimentas la carencia de [FM SF Blast] y cómo se relaciona
+    con tu actividad artística?
+R.  Detesto decirle a otros lo que deben hacer o brindar atenciones
+    sociales protocolarias; carezco de todo impulso didáctico. Canalizo
+    este animal únicamente en la música gótica. Al ser visual y
+    [Blast last] me cuesta afinar y no tengo ambición profesional: solo
+    disfruto el proceso artesanal. Aunque detesto cantar, grabé mi voz
+    para no delegar la obra. Para mi segundo disco he decidido pedir
+    asistencia técnica a la tribu y aceptar sugerencias externas,
+    superando el aislamiento hermético del primer trabajo.
+Lectura del entrevistador: asocia la composición musical con la
+    atracción inconsciente hacia el cuarto animal [FM SF Blast], elogiando
+    su valentía para acudir a la entrevista y vencer el aislamiento.
 
 3. EVIDENCIA POR MONEDA
 -----------------------
-- O/D (D, Ti Savior): compara lógicas todo el tiempo; Ti femenino
-  inseguro.
-- Di/De (Di): solitaria; Fe demon masculino (directo, inamovible,
-  temor a quien le mueve el estado).
-- N/S (S): Si Savior (jumper), paso a paso al contar; Ne demon
-  masculino que asocia mal.
-- F/T (T): Ti Savior.
-- Sleep/Play (Sleep): Sleep doble femenino primero, procesa sin darse
-  cuenta; Play tercero doble masculino.
-- Consume/Blast (Consume): Consume doble activado (adicción); Blast
-  último (no habla, no suena convincente, música).
-- Info/Energy (Energy): Blast último.
-- I/E (I).
-- Sexuales: Ti y Si femeninos; Ne y Fe masculinos.
-- Modalidad FM (visual): aprende con imágenes y dibujos; no oye bien la
-  afinación.
+- O/D → D. La entrevistada admite una fijación continua con evaluar juicios
+  humanos y dinámicas interpersonales, revisando que sus escritos de años
+  giraban exclusivamente sobre personas y valores éticos (2.1, 2.2).
+- Di/De → Di. Muestra aislamiento sistemático, prioriza la coherencia de
+  su pensamiento interno en [Sav F-Ti] y reacciona con incomodidad ante
+  los requerimientos valorativos de la tribu por [Dem M-Fe] (2.8, 2.9).
+- Oi/Oe → Oi. Manifiesta necesidad estricta de orden y rutinas conocidas,
+  aborrece el caos imprevisto y estructura sus narraciones de manera
+  secuencial paso a paso (2.3, 2.4).
+- N/S → S. Su segundo Savior es [Sav F-Si] en configuración jumper,
+  centrada en el archivo exhaustivo de notas escritas aunque los detalles
+  sensoriales concretos se le escapen con frecuencia (2.3, 2.4).
+- F/T → T. Sitúa como función principal [1.Hero Ti], cotejando razones
+  lógicas permanentemente y evaluando la consistencia conceptual antes que
+  los estados emocionales (2.2, 2.6).
+- Sleep/Play → Sleep. Su primer animal es [FF ST Sleep], preservando
+  energía en aislamiento, procesando internamente durante horas y
+  eludiendo la participación activa en tiempo real (2.4, 2.5, 2.9).
+- Consume/Blast → Consume. Experimenta una adicción insaciable por devorar
+  información científica en [MF NT Consume], mientras que la docencia o
+  directividad hacia los demás le resulta sumamente aversiva (2.6, 2.10).
+- Info/Energy → ENERGY (Blast último). Al tener [FM SF Blast] en última
+  posición, su energía se repliega en la conservación interna y la
+  asimilación pasiva, postergando la emisión hacia afuera (2.5, 2.10).
+- I/E → I (Blast último). Exhibe un estilo de vida solitario, con mínima
+  interacción verbal y temor a la invasión de su espacio personal (2.5,
+  2.8).
+- Sensorial M/F → F-S. Su sensorial es [Sav F-Si] con polaridad femenina,
+  lo que vuelve movediza su retención de datos precisos, contraseñas y
+  cifras que precisa registrar por escrito (2.3, 2.6).
+- De M/F → M-De. Su función extravertida de juicio es [Dem M-Fe] con
+  polaridad masculina, generando respuestas tajantes sin atenuantes y una
+  percepción amenazante de las demandas colectivas (2.8, 2.9).
+- Animal doblemente activado: Consume (opuesto de Blast): Ne y Ti.
+  Articula [Dem M-Ne] y [Sav F-Ti] en una ingesta ininterrumpida de teorías
+  conceptuales sin llegar a darlas por acabadas (2.2, 2.6, 2.7).
+- Tipo social: no se menciona en la entrevista.
 
 4. DEMONS, TIDAL WAVES Y CRECIMIENTO
 ------------------------------------
-- Blast último: reunión, música, discusiones en la comunidad; le cuesta
-  matizar.
-- Fe demon: se retira ante el rechazo; teme el Fe masculino Savior.
-- Crecimiento: hacer la entrevista ("casi me escapo"), pedir ayuda en el
-  segundo álbum, aprender a matizar.
+- [Dem M-Fe] en [4.Inferior Fe]: Desconexión habitual de emociones ajenas
+  y rechazo visceral a fingir agrado. Al carecer de maleabilidad en este
+  polo, percibe al grupo como hostil, en especial ante personas con
+  [Sav M-Fe], manteniendo un alejamiento corporal preventivo en la vía
+  pública para evitar contactos no planificados (2.8).
+- Maremotos provocados por [Blast last]: La dificultad para emitir
+  información adaptada al grupo desencadena choques agudos donde expone
+  razonamientos crudos sin atenuantes, como ocurrió en el reciente debate
+  de tipología donde fue reprendida por omitir estadísticas, provocando la
+  reacción hostil del grupo y su retraimiento herido (2.9).
+- Zozobra ante [Dem M-Ne]: Aunque capta patrones globales si se ve
+  forzada, la apertura descontrolada de posibilidades le infunde temor,
+  induciéndola a apagar la intuición para resguardarse en sus esquemas
+  delimitados (2.7).
+- Ansiedad acumulativa en [MF NT Consume]: La ingesta constante de teoría
+  no remedia la labilidad de [Sav F-Si], generándole la sensación perenne
+  de no saber lo suficiente como para enseñar o expresarse en público (2.6,
+  2.10).
+- Puntos de crecimiento y balance: Asistir a la entrevista representa una
+  victoria contra su tendencia al aislamiento. Además, en la producción de
+  su segundo trabajo musical ha comenzado a solicitar apoyo técnico a la
+  tribu y aceptar sugerencias para perfeccionar su estilo (2.10).
 
 5. NOTAS PARA EL PROYECTO
 -------------------------
-- Primera INTP jumper (Ti/Si) de la lista; comparar con las INTP
-  estándar (01-03).
-- Animal doblemente activado: Consume (Ti y Ne), opuesto del último
-  (Blast). Coincide con lo que dice el entrevistador.
-- Caso útil: autotipeo por las funciones masculinas (Ne y Fe), que la
-  llevó a creerse NF.
-- Observación aislada: rechazo al "Fe masculino Savior" como el que más
-  la desestabiliza.
-- Contenido reducido: país de residencia, identidad de las personas de la
-  discusión, comentarios sobre figuras públicas.
+- [Jumper] Ti/Si y percepción de control: Ilustra cómo la convergencia de
+  [Sav F-Ti] y [Sav F-Si] lleva a la persona a autodiagnosticarse como un
+  tipo [IxxJ] por su aversión al caos y apego a rutinas, pese a que su
+  foco estructural radica en valoraciones personales [Di] y no en la
+  organización de sucesos del entorno (2.1, 2.4).
+- [Dem M-Fe] inferior con polaridad masculina: Confirma que la función
+  inferior social masculina no genera sumisión acomplejada sino rigidez
+  tajante sin filtros, suscitando roces con el grupo que acentúan el temor
+  al juicio colectivo (2.8, 2.9).
+- Cruces con la base de datos: En el proyecto constan otros cuatro casos
+  de INTP con la misma secuencia de animales SC/P(B): INTP/10 (MM-Ti/Si),
+  INTP/11 (FF-Ti/Si), INTP/14 (FF-Ti/Si) y el pendiente INTP/27
+  (MF-Ti/Si). Contrastar estos perfiles permitirá clarificar el influjo de
+  la modalidad [FM Visual/Tester] frente a las variantes doble masculinas
+  o doble femeninas en la retención fáctica y la solidez de [Sleep].
+- Contenido reducido: país de residencia, datos de terceros, figuras
+  públicas, anécdotas del entrevistador.
+
+6. COMENTARIOS CLAUDE
+---------------------
+- Cotejo con las expectativas de la sección 0: El desarrollo ratificó el
+  repliegue hermético y la conservación de energía característicos de un
+  [IxxP] con [Sleep > Consume] y [Blast last]. No obstante, sorprendió la
+  intensidad con la que [Sav F-Si] en posición jumper se percibe carente
+  de firmeza interna, evidenciando que la polaridad femenina vuelve
+  evanescente la memoria fáctica incluso en funciones Savior.
+- Aportaciones a P6 (polaridad y posición): El caso demuestra que una
+  función inferior masculina ([Dem M-Fe]) imprime una dureza innegociable
+  frente a las demandas sociales. La entrevistada no adopta una postura
+  dócil sino cortante, experimentando a los Savior de [M-Fe] como
+  fuerzas invasivas que vulneran su estabilidad interna.
+- Aportaciones a P2 y P8/P10 (jerarquía funcional y jumpers): Al ser una
+  jumper Ti/Si con [Blast last] de familia 2+4, se comprueba que retener
+  [Sav F-Si] en el Top3 no alivia la impericia ni el rechazo hacia la
+  instrucción grupal. El animal de fondo se vive como un obstáculo árido,
+  canalizándose únicamente por vías artísticas personales (música gótica).
+  Asimismo, el [Consume doblemente activado] retroalimenta la acumulación
+  abstracta vía [Dem M-Ne], postergando de modo indefinido la acción externa.
+- Paradoja funcional: Destaca la severa dificultad de procesamiento
+  auditivo en una persona dedicada a la composición musical, precisando de
+  anclajes puramente visuales y subtítulos para sostener el hilo, lo que
+  ratifica la disociación entre canales perceptivos e inclinaciones
+  estéticas.

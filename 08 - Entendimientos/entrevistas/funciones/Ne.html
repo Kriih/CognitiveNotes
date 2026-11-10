@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Ne] Intuición extravertida como función dominante</title>
+<style>
+  :root {
+    color-scheme: light;
+    --rotulo-tema: "Tema oscuro";
+    --fondo: #fbfaf7;
+    --texto: #1f2126;
+    --tenue: #5a5e66;
+    --linea: #dedbd2;
+    --panel: #f4f2eb;
+    --acento: #8c6802;
+    --tinte: color-mix(in srgb, var(--acento) 8%, var(--fondo));
+    /* Un color por función (pauta, criterio visual 3) */
+    --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --medida: 41rem;
+    --medida-ancha: 62rem;
+  }
+  /* El tema sigue al sistema; el botón de la cabecera lo invierte. */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #f5ba26;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+    :root:has(#tema:checked) {
+      color-scheme: light;
+      --rotulo-tema: "Tema oscuro";
+      --fondo: #fbfaf7;
+      --texto: #1f2126;
+      --tenue: #5a5e66;
+      --linea: #dedbd2;
+      --panel: #f4f2eb;
+      --acento: #8c6802;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #f5ba26;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--serif);
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+    line-height: 1.65;
+  }
+  .hoja { padding: 0 1.25rem 5rem; }
+  .col { max-width: var(--medida); margin-inline: auto; }
+  .ancho { max-width: var(--medida-ancha); margin-inline: auto; }
+
+  p { margin: 0 0 1.1em; }
+  em { font-style: italic; }
+  a { color: inherit; }
+
+  /* Funciones entre corchetes */
+  .fn {
+    font-family: var(--sans);
+    font-size: 0.88em;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  /* Rótulos */
+  .rotulo {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--acento);
+    margin: 0 0 0.5rem;
+  }
+  .rotulo .fn { font-size: 1em; letter-spacing: 0.04em; text-transform: none; }
+
+  /* ---------- Cabecera ---------- */
+  .portada { padding: 4.5rem 0 2.5rem; }
+  .sobretitulo {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(2.1rem, 1.5rem + 3vw, 3.1rem);
+    line-height: 1.12;
+    margin: 0 0 2.2rem;
+    text-wrap: balance;
+  }
+  h1 .fn { color: var(--acento); font-size: 0.82em; font-weight: 700; margin-right: 0.1em; }
+
+  .ficha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem 2rem;
+    margin: 0 0 2.2rem;
+    padding: 1.3rem 0;
+    border-top: 1px solid var(--linea);
+    border-bottom: 1px solid var(--linea);
+    font-family: var(--sans);
+  }
+  .ficha dt {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin-bottom: 0.2rem;
+  }
+  .ficha dd { margin: 0; font-size: 0.98rem; line-height: 1.4; }
+  .ficha .pila { color: var(--tenue); white-space: nowrap; }
+
+  .eje { margin: 0 0 2.4rem; font-family: var(--sans); }
+  .eje-barra {
+    display: flex;
+    gap: 3px;
+    height: 0.7rem;
+  }
+  .eje-barra span { border-radius: 2px; }
+  .eje-90 { flex: 90; background: var(--acento); }
+  .eje-10 { flex: 10; background: color-mix(in srgb, var(--texto) 30%, var(--fondo)); }
+  .eje figcaption {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--tenue);
+  }
+  .eje figcaption span:last-child { text-align: right; }
+
+  .indice { font-family: var(--sans); font-size: 0.92rem; }
+  .indice ol { margin: 0; padding: 0; list-style: none; counter-reset: sec; }
+  .indice li { counter-increment: sec; border-top: 1px solid var(--linea); }
+  .indice li:last-child { border-bottom: 1px solid var(--linea); }
+  .indice a {
+    display: flex;
+    gap: 0.9rem;
+    padding: 0.55rem 0;
+    text-decoration: none;
+    color: var(--texto);
+  }
+  .indice a::before {
+    content: counter(sec);
+    color: var(--acento);
+    font-weight: 700;
+    min-width: 1ch;
+  }
+  .indice a:hover, .indice a:focus-visible { color: var(--acento); }
+
+  /* ---------- Secciones ---------- */
+  section { padding-top: 3.6rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.65rem);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 1.5rem;
+    padding-top: 1.4rem;
+    border-top: 2px solid var(--texto);
+    text-wrap: balance;
+  }
+  h2 .num {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    color: var(--acento);
+    margin-bottom: 0.35rem;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-size: 1.08rem;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 0 0 0.6rem;
+  }
+
+  /* Bloque destacado */
+  .destacado {
+    margin: 1.8rem 0;
+    padding: 1.2rem 1.4rem 0.3rem;
+    border-left: 3px solid var(--acento);
+    background: var(--tinte);
+  }
+
+  /* Comparación de polaridades: una encima de la otra */
+  .pareja {
+    display: grid;
+    gap: 1.2rem;
+    margin: 0.6rem auto 2rem;
+  }
+  .panel {
+    padding: 1.4rem 1.5rem 0.4rem;
+    background: var(--panel);
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+  }
+  .panel .sub {
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    color: var(--tenue);
+    margin: -0.3rem 0 1rem;
+  }
+
+  /* Ramas */
+  .ramas { display: grid; gap: 1.5rem; margin: 0.6rem auto 2.4rem; }
+  .rama { border: 1px solid var(--linea); border-radius: 6px; overflow: hidden; }
+  .rama-cabeza {
+    padding: 1.3rem 1.5rem 1.1rem;
+    background: var(--panel);
+    border-bottom: 1px solid var(--linea);
+  }
+  .rama-cabeza .tipo {
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 0.15rem;
+  }
+  .rama-cabeza .pila {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    color: var(--tenue);
+    margin: 0 0 0.7rem;
+  }
+  .rama-cabeza .lema { margin: 0; font-size: 0.98em; }
+  .variantes { display: grid; grid-template-columns: 1fr 1fr; }
+  .variante { padding: 1.3rem 1.5rem 0.4rem; }
+  .variante + .variante { border-left: 1px solid var(--linea); }
+  .variante h4 {
+    font-family: var(--sans);
+    font-size: 0.98rem;
+    font-weight: 700;
+    margin: 0 0 0.55rem;
+  }
+  .orden {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0 0 1rem;
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--tenue);
+  }
+  .orden .fn {
+    font-size: 1em;
+    color: var(--texto);
+    padding: 0.1rem 0.4rem;
+    border: 1px solid var(--linea);
+    border-radius: 4px;
+    background: var(--fondo);
+  }
+  .orden .fn.propia { border-color: currentColor; }
+
+  .factor { padding-top: 1.3rem; margin-top: 0.4rem; border-top: 1px solid var(--linea); }
+
+  /* Confusiones */
+  .confusion { padding-top: 1.3rem; margin-top: 0.4rem; border-top: 1px solid var(--linea); }
+  h2 + .factor, h2 + .confusion { border-top: none; padding-top: 0; margin-top: 0; }
+  .confusion .sub {
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    color: var(--tenue);
+    margin: -0.35rem 0 0.7rem;
+  }
+  .desempate { margin-top: 2.6rem; }
+  .desempate ol { margin: 0 0 1.4rem; padding: 0; list-style: none; counter-reset: clave; }
+  .desempate li {
+    counter-increment: clave;
+    position: relative;
+    padding: 0.9rem 0 0.9rem 2.6rem;
+    border-top: 1px solid var(--linea);
+  }
+  .desempate li::before {
+    content: counter(clave);
+    position: absolute;
+    left: 0;
+    top: 0.95rem;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 50%;
+    border: 1px solid var(--acento);
+    color: var(--acento);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.6rem;
+    text-align: center;
+  }
+  .desempate .destacado { padding-bottom: 0.3rem; margin-bottom: 0; }
+
+  /* Color de cada función (va después del resto para ganar a los colores genéricos) */
+  .te, .fn.te, .orden .fn.te { color: var(--c-te); }
+  .ti, .fn.ti, .orden .fn.ti { color: var(--c-ti); }
+  .fe, .fn.fe, .orden .fn.fe { color: var(--c-fe); }
+  .fi, .fn.fi, .orden .fn.fi { color: var(--c-fi); }
+  .se, .fn.se, .orden .fn.se { color: var(--c-se); }
+  .si, .fn.si, .orden .fn.si { color: var(--c-si); }
+  .ne, .fn.ne, .orden .fn.ne { color: var(--c-ne); }
+  .ni, .fn.ni, .orden .fn.ni { color: var(--c-ni); }
+
+  footer {
+    margin-top: 4.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--linea);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--tenue);
+  }
+
+  /* ---------- Botón de tema (sin JavaScript: casilla oculta + :has) ---------- */
+  .arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 1rem;
+  }
+  .arriba .sobretitulo { margin: 0; }
+  .tema-casilla {
+    position: absolute;
+    width: 1px; height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tema-boton {
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--tenue);
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .tema-boton::after { content: var(--rotulo-tema); }
+  .tema-boton:hover { color: var(--texto); border-color: var(--tenue); }
+  .tema-casilla:focus-visible + .tema-boton { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  /* ---------- Adaptación ---------- */
+  @media (max-width: 45rem) {
+    .portada { padding-top: 2.8rem; }
+    .ficha, .variantes { grid-template-columns: 1fr; }
+    .variante + .variante { border-left: none; border-top: 1px solid var(--linea); }
+    .eje figcaption { font-size: 0.76rem; }
+  }
+
+  /* ---------- Impresión ---------- */
+  @page { size: A4; margin: 2.2cm; }
+  @media print {
+    :root, :root:has(#tema:checked) {
+      color-scheme: light;
+      --fondo: #fff; --texto: #000; --tenue: #444; --linea: #bbb;
+      --panel: #fff; --acento: #5c4b00; --tinte: #fff;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+    body { font-size: 10.5pt; line-height: 1.5; }
+    .hoja { padding: 0; }
+    .indice, .tema-boton { display: none; }
+    .portada { padding-top: 0; }
+    section { padding-top: 1.6rem; }
+    .col, .ancho { max-width: none; }
+    .panel, .rama, .destacado, .confusion, .factor, .desempate li { break-inside: avoid; }
+    h2, h3, h4 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Entendimiento de la función como dominante</p>
+    <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+    <label for="tema" class="tema-boton"></label>
+  </div>
+  <h1><span class="fn ne">[Ne]</span> Intuición extravertida</h1>
+
+  <dl class="ficha">
+    <div>
+      <dt>Tipo de función</dt>
+      <dd>Percepción, extravertida</dd>
+    </div>
+    <div>
+      <dt>Opuesta polar</dt>
+      <dd><span class="fn si">[Si]</span>, en cuarta posición</dd>
+    </div>
+    <div>
+      <dt>Primera rama</dt>
+      <dd>ENTP <span class="pila fn">[<span class="ne">Ne</span>, <span class="ti">Ti</span>, <span class="fe">Fe</span>, <span class="si">Si</span>]</span></dd>
+    </div>
+    <div>
+      <dt>Segunda rama</dt>
+      <dd>ENFP <span class="pila fn">[<span class="ne">Ne</span>, <span class="fi">Fi</span>, <span class="te">Te</span>, <span class="si">Si</span>]</span></dd>
+    </div>
+  </dl>
+
+  <figure class="eje">
+    <div class="eje-barra" aria-hidden="true"><span class="eje-90"></span><span class="eje-10"></span></div>
+    <figcaption>
+      <span><span class="fn ne">[Ne]</span> dominante · 90%</span>
+      <span><span class="fn si">[Si]</span> cuarta posición · 10%</span>
+    </figcaption>
+  </figure>
+
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#definicion">Definición de la función como dominante y su sombra polar</a></li>
+      <li><a href="#adentro">Mirada desde adentro</a></li>
+      <li><a href="#ramas">Las dos ramas y sus variantes</a></li>
+      <li><a href="#afuera">Cómo se ve desde afuera</a></li>
+      <li><a href="#confusiones">Confusiones frecuentes</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ 1 ============ -->
+<section id="definicion">
+  <div class="col">
+    <h2><span class="num">1</span>Definición de la función como dominante (90%) y su sombra polar (10%)</h2>
+
+    <p><span class="fn ne">[Ne]</span> es la percepción extravertida y abstracta. En lugar de detenerse en el hecho tal como se presenta hoy, capta de inmediato la red de posibilidades, asociaciones, intenciones ocultas y trayectorias futuras que se abren a partir de él. Cuando ocupa la primera posición, no es un recurso que se encienda a voluntad, sino el estado natural de vigilia de la persona: un radar permanente que salta de un patrón a otro buscando novedad, sentido y libertad de exploración.</p>
+
+    <p>Quien tiene <span class="fn ne">[Ne]</span> dominante vive con la sensación de que cada cosa concreta es solo el punto de partida de algo más grande. Una conversación, un objeto o una situación se convierten en una pregunta sobre cómo podría ser. Su inteligencia no se mide por la cantidad de datos que retiene, sino por la facilidad con que conecta áreas distintas. Puede saltar de la biología a la historia y de ahí a una metáfora sobre la vida cotidiana, y encontrar en esa cadena algo que a otros les parece imposible de unir.</p>
+
+    <p>Como las funciones de decisión van en el medio de la pila, esta persona no se queda solo en la especulación. Sus dos funciones de juicio, de peso equilibrado, filtran sus ideas y las convierten en decisiones. Por eso quien tiene <span class="fn ne">[Ne]</span> dominante puede pasar de una hipótesis brillante a una acción concreta, siempre que alguna de sus funciones de juicio le indique que vale la pena. El riesgo está en la otra cara: las ideas se acumulan más rápido de lo que se realizan.</p>
+
+    <aside class="destacado">
+      <p class="rotulo">Sombra polar: <span class="fn si">[Si]</span> en cuarta posición</p>
+      <p>La sombra de esta posición aparece en el extremo opuesto. La función polar es <span class="fn si">[Si]</span>, que queda en cuarta posición con apenas un diez por ciento de la energía espontánea. Mientras <span class="fn ne">[Ne]</span> mantiene todas las puertas abiertas, la capacidad de fijar un dato exacto, sostener una rutina física, seguir un procedimiento paso a paso y tolerar que alguien controle su tiempo queda en el mínimo. De ahí vienen sus tropiezos más visibles: olvidos de fechas, objetos que se pierden, rutinas que no se sostienen y una incomodidad profunda cuando el orden material se impone desde afuera. Sus grandes crisis no suelen nacer de conflictos con las personas, sino del choque con la constancia física y el paso del tiempo.</p>
+    </aside>
+
+    <p>Desde la primera posición, el mundo se organiza como un mapa de posibilidades. Lo que está quieto resulta aburrido o amenazante, y lo que se mueve parece lleno de sentido.</p>
+  </div>
+</section>
+
+<!-- ============ 2 ============ -->
+<section id="adentro">
+  <div class="col">
+    <h2><span class="num">2</span>Qué entiende quien tiene <span class="fn ne">[Ne]</span> como dominante (mirada desde adentro)</h2>
+
+    <p>Desde adentro, el mundo concreto se vive como un borrador. Quien tiene <span class="fn ne">[Ne]</span> dominante siente que los hechos son el inicio de una conversación, no el final. Entender algo no es memorizar el texto palabra por palabra, sino captar el concepto general y ver cómo se conecta con otras áreas. Por eso elegir una sola opción puede provocar vértigo. Al cruzar una puerta, siente que se cierran casi todas las demás, y solo después comprende que no elegir nada significa perderlas todas.</p>
+
+    <p>Esa vivencia cambia mucho según la polaridad de la función.</p>
+  </div>
+
+  <div class="pareja col">
+    <div class="panel">
+      <h3>Polaridad femenina</h3>
+      <p class="sub">Abierta, adaptable y fluida</p>
+      <p>Con <span class="fn ne">[Ne]</span> de polaridad femenina, la intuición es abierta, adaptable y fluida. Funciona como una corriente porosa que recibe información sin filtrarla demasiado. La persona no se molesta con los cambios de plan sobre la marcha. Disfruta el imprevisto y puede pasar años explorando disciplinas distintas, combinando trabajos de medio tiempo y postergando una elección definitiva. Esa curiosidad es genuina, pero también es volátil: lo que entusiasma hoy puede soltarse mañana, sin culpa. Algunas personas con esta polaridad sienten que sus propios conceptos se les desvanecen de un día para otro, porque su intuición no busca fijar una sola visión, sino mantener todas las puertas abiertas. Cuando además su función de juicio es suave, nunca se siente que sus ideas sean excéntricas, porque descarta casi todas antes de decirlas.</p>
+    </div>
+    <div class="panel">
+      <h3>Polaridad masculina</h3>
+      <p class="sub">Firme, proyectiva y aferrada al concepto</p>
+      <p>Con <span class="fn ne">[Ne]</span> de polaridad masculina, la intuición es firme, proyectiva y aferrada al concepto. Funciona como un proyector potente que se clava en la idea central y empuja una visión hacia adelante. Puede olvidar fechas y nombres de un libro de historia, pero recuerda la tesis con nitidez y puede escribir páginas que la expliquen. Cuando traza un plan a futuro, se involucra tanto en esa proyección que le molesta mucho que alguien lo cambie a último momento. Y cuando le falta anclaje sensorial, o vive aislada, esa fuerza para adivinar tramas a partir de indicios mínimos puede disparar espirales de desconfianza: ver una grieta en una pared y temer que el edificio se caiga, o imaginar conspiraciones antes de verificar un hecho. Es una intuición que sabe mucho, pero que también puede anticipar demasiado.</p>
+    </div>
+  </div>
+
+  <div class="col">
+    <p>En ambos casos, la persona siente que la realidad inmediata es menos interesante que el mapa de lo que podría pasar. La curiosidad es su motor principal, y la vida se vuelve una exploración continua.</p>
+  </div>
+</section>
+
+<!-- ============ 3 ============ -->
+<section id="ramas">
+  <div class="col">
+    <h2><span class="num">3</span>Cómo se bifurca en sus dos tipos dominantes y en sus variantes</h2>
+
+    <p><span class="fn ne">[Ne]</span> como dominante aparece en dos tipos distintos. Ambos comparten la primera función y la cuarta, pero el eje medio cambia y con él cambia la forma de la curiosidad.</p>
+  </div>
+
+  <div class="ramas ancho">
+
+    <article class="rama">
+      <div class="rama-cabeza">
+        <p class="rotulo">Primera rama</p>
+        <h3 class="tipo">ENTP</h3>
+        <p class="pila"><span class="fn">[<span class="ne">Ne</span>, <span class="ti">Ti</span>, <span class="fe">Fe</span>, <span class="si">Si</span>]</span></p>
+        <p class="lema">La primera rama: el tipo que tiene <span class="fn ne">[Ne]</span> dominante y <span class="fn ti">[Ti]</span> y <span class="fn fe">[Fe]</span> en el medio (ENTP).</p>
+      </div>
+      <div class="variantes">
+        <div class="variante">
+          <h4>Variante estándar</h4>
+          <p class="orden" aria-label="Orden de apoyo: Ne, Ti, Fe, Si"><span class="fn ne propia">[Ne]</span><span aria-hidden="true">→</span><span class="fn ti">[Ti]</span><span aria-hidden="true">→</span><span class="fn fe">[Fe]</span><span aria-hidden="true">→</span><span class="fn si">[Si]</span></p>
+          <p>En la variante estándar, <span class="fn ne">[Ne]</span> va seguida de <span class="fn ti">[Ti]</span>. La persona usa la lógica interna como filtro de sus ideas. Explora posibilidades, pero las somete a un examen de coherencia: qué sostiene un argumento, qué lo derrumba, qué se puede deducir a partir de él. Su curiosidad se vuelve investigación sistemática y se alimenta de la discusión. <span class="fn fe">[Fe]</span> queda en tercera posición como radar social, como forma de hacer reír, de bajar la tensión y de cuidar el vínculo en la conversación.</p>
+        </div>
+        <div class="variante">
+          <h4>Variante <em>jumper</em></h4>
+          <p class="orden" aria-label="Orden de apoyo: Ne, Fe, Ti, Si"><span class="fn ne propia">[Ne]</span><span aria-hidden="true">→</span><span class="fn fe">[Fe]</span><span aria-hidden="true">→</span><span class="fn ti">[Ti]</span><span aria-hidden="true">→</span><span class="fn si">[Si]</span></p>
+          <p>En la variante <em>jumper</em>, <span class="fn ne">[Ne]</span> va seguida de <span class="fn fe">[Fe]</span>. La persona siente el deber de cuidar la armonía del grupo, de agradar y de conectar con todos. Su lógica personal (<span class="fn ti">[Ti]</span> en tercera posición) trabaja por debajo como un juez silencioso. En esta variante la curiosidad se vuelve social: quiere saber qué piensa cada persona, qué necesita y cómo se siente, y la idea se prueba en la interacción.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="rama">
+      <div class="rama-cabeza">
+        <p class="rotulo">Segunda rama</p>
+        <h3 class="tipo">ENFP</h3>
+        <p class="pila"><span class="fn">[<span class="ne">Ne</span>, <span class="fi">Fi</span>, <span class="te">Te</span>, <span class="si">Si</span>]</span></p>
+        <p class="lema">La segunda rama: el tipo que tiene <span class="fn ne">[Ne]</span> dominante y <span class="fn fi">[Fi]</span> y <span class="fn te">[Te]</span> en el medio (ENFP).</p>
+      </div>
+      <div class="variantes">
+        <div class="variante">
+          <h4>Variante estándar</h4>
+          <p class="orden" aria-label="Orden de apoyo: Ne, Fi, Te, Si"><span class="fn ne propia">[Ne]</span><span aria-hidden="true">→</span><span class="fn fi">[Fi]</span><span aria-hidden="true">→</span><span class="fn te">[Te]</span><span aria-hidden="true">→</span><span class="fn si">[Si]</span></p>
+          <p>En la variante estándar, <span class="fn ne">[Ne]</span> va seguida de <span class="fn fi">[Fi]</span>. La persona filtra cada posibilidad por su autenticidad y su valor personal. Puede abandonar una idea prometedora si siente que traiciona algo que le importa, y puede entusiasmarse con una idea modesta si resuena con su historia. <span class="fn te">[Te]</span> queda en tercera posición como brazo ejecutor: sirve para resolver lo práctico cuando la idea ya tiene dirección.</p>
+        </div>
+        <div class="variante">
+          <h4>Variante <em>jumper</em></h4>
+          <p class="orden" aria-label="Orden de apoyo: Ne, Te, Fi, Si"><span class="fn ne propia">[Ne]</span><span aria-hidden="true">→</span><span class="fn te">[Te]</span><span aria-hidden="true">→</span><span class="fn fi">[Fi]</span><span aria-hidden="true">→</span><span class="fn si">[Si]</span></p>
+          <p>En la variante <em>jumper</em>, <span class="fn ne">[Ne]</span> va seguida de <span class="fn te">[Te]</span>. La persona siente que debe hacer que las cosas funcionen para el grupo, resolver los enredos ajenos y filtrar cada idea por su utilidad. Su identidad emocional (<span class="fn fi">[Fi]</span> en tercera posición) queda protegida bajo una coraza práctica, o se expresa en silencio cuando la dejan de lado. En esta variante la intuición se vuelve un mapa de soluciones: la persona explora para llegar a un resultado útil.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="col">
+    <div class="factor">
+      <p class="rotulo">Los animales</p>
+      <p>En ambas ramas, <span class="fn ne">[Ne]</span> se ve distinto según cuál es el último animal y cuál queda doblemente activado. Cuando el último animal reúne <span class="fn ne">[Ne]</span> con una de las funciones de decisión más introvertidas, la persona se vuelve más reservada: explora en silencio, debate en su interior y se agota con las reuniones improvisadas. Cuando el último animal reúne <span class="fn ne">[Ne]</span> con una función de decisión más extravertida, la persona puede volverse muy ejecutiva o muy social, pero pierde la capacidad de cerrar sus propias ideas. Y cuando <span class="fn ne">[Ne]</span> queda doblemente activado, aparecen los rasgos más llamativos del tipo: un intercambio incesante de ideas, una dificultad para aterrizar y una alta sensibilidad a lo que se considera un plan sin sentido.</p>
+    </div>
+
+    <div class="factor">
+      <p class="rotulo">La polaridad del medio</p>
+      <p>La polaridad de las funciones del medio también modula a <span class="fn ne">[Ne]</span>. En la rama de <span class="fn ti">[Ti]</span> y <span class="fn fe">[Fe]</span>, con <span class="fn ti">[Ti]</span> masculina, la persona es tajante en sus conclusiones y puede discutir durante horas sin ceder. Con <span class="fn ti">[Ti]</span> femenina, revisa sus modelos continuamente y cambia de opinión con más facilidad. En la rama de <span class="fn fi">[Fi]</span> y <span class="fn te">[Te]</span>, con <span class="fn fi">[Fi]</span> masculina, la persona defiende sus valores con firmeza y puede aislarse para proteger su identidad. Con <span class="fn fi">[Fi]</span> femenina, la sensibilidad es más permeable y puede cambiar de postura según la persona que tenga enfrente.</p>
+    </div>
+
+    <div class="factor">
+      <p class="rotulo">El ritmo de energía</p>
+      <p>El ritmo de energía marca otra diferencia. Quien prioriza la exploración de ideas en soledad puede parecer un pensador reservado que investiga durante días sin hablar. Quien prioriza el intercambio social parece un conversador brillante, capaz de pasar horas en un debate. Ambas versiones son <span class="fn ne">[Ne]</span> dominante. Lo que cambia es el lugar donde se procesa la intuición.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 ============ -->
+<section id="afuera">
+  <div class="col">
+    <h2><span class="num">4</span>Cómo se ve desde afuera en la vida cotidiana</h2>
+
+    <div class="factor">
+      <p class="rotulo">Conversación</p>
+      <p>Quien conversa con una persona con <span class="fn ne">[Ne]</span> dominante nota enseguida su velocidad asociativa y su necesidad de pensar en voz alta. Interrumpe o completa las frases ajenas cuando recibe demasiados detalles concretos, y a veces dice "ya sé a dónde vas". Si falla en la conjetura, lanza otra hipótesis en el segundo siguiente. Su conversación salta de un tema a otro con una lógica propia, que solo se entiende si uno sigue el hilo de las asociaciones.</p>
+    </div>
+    <div class="factor">
+      <p class="rotulo">Proyectos</p>
+      <p>En su entorno se ve una mente que salta de un proyecto entusiasta a otro. Empieza a criar animales y luego vende objetos hechos a mano por internet. Remodela la casa mientras aprende un instrumento y canto al mismo tiempo. O arma una escenografía elaborada para una fiesta de disfraces, y después la desarma para empezar otra cosa. Cada proyecto es real y se vive con intensidad, pero el interés puede cambiar cuando aparece una idea más atractiva.</p>
+    </div>
+    <div class="factor">
+      <p class="rotulo">Trabajo</p>
+      <p>En el trabajo tiende a preferir los entornos donde pueda explorar, cambiar de tarea y conectar áreas distintas. Le cuesta mantenerse en una rutina estable, y puede sentir que la repetición le apaga la mente. Pero cuando encuentra un problema que le interesa de verdad, puede trabajar durante horas con una concentración notable. Su mayor desafío es terminar lo que empezó, porque la fase de exploración le resulta más estimulante que la fase de ejecución.</p>
+    </div>
+    <div class="factor">
+      <p class="rotulo">Vínculos</p>
+      <p>En las relaciones se muestra curioso, generoso con las ideas y muy hábil para ver el potencial de otras personas. Puede ser el primero en reconocer el talento de alguien o en proponer un proyecto conjunto. La dificultad aparece cuando el vínculo se vuelve rutinario o cuando alguien le pide compromisos que cierran opciones. En esos casos, puede parecer distante o distraído, aunque en realidad sigue pensando en lo que podría pasar.</p>
+    </div>
+    <div class="factor">
+      <p class="rotulo">Cuidado personal</p>
+      <p>En el cuidado personal, la mente se acelera con facilidad. Puede pasar mucho tiempo navegando de enlace en enlace, sin dormir lo suficiente, o planear a futuro con tanto detalle que el presente se le escapa. Cuando se descuida el cuerpo, aparece cansancio, dispersión y una sensación de inquietud que solo se calma con movimiento o con una conversación profunda.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section id="confusiones">
+  <div class="col">
+    <h2><span class="num">5</span>Confusiones frecuentes con otras funciones y tipos (y cómo distinguirla)</h2>
+
+    <div class="confusion">
+      <h3>Con <span class="fn ni">[Ni]</span> dominante</h3>
+      <p class="sub">La más habitual</p>
+      <p>La confusión más habitual es con <span class="fn ni">[Ni]</span> dominante, porque ambas son funciones de percepción intuitiva y pueden parecer profundas y visionarias. Una persona con <span class="fn ne">[Ne]</span> dominante puede defender una tesis con firmeza, y eso la hace parecer convergente. La diferencia está en el proceso. <span class="fn ne">[Ne]</span> abre ramas, cruza áreas y prueba varias hipótesis en voz alta antes de decidirse. <span class="fn ni">[Ni]</span> reduce el ruido hasta quedarse con una sola visión que sostiene durante años y que procesa en silencio. Quien tiene <span class="fn ne">[Ne]</span> dominante cambia de tesis a medida que conversa. Quien tiene <span class="fn ni">[Ni]</span> dominante llega a una conclusión y se mantiene en ella, aunque tarde en comunicarla.</p>
+    </div>
+
+    <div class="confusion">
+      <h3>Con <span class="fn se">[Se]</span> dominante</h3>
+      <p>Otra confusión aparece con <span class="fn se">[Se]</span> dominante, porque ambas funciones cambian de interés con facilidad. La clave está en qué busca cada una. <span class="fn se">[Se]</span> cambia de interés para tocar y probar algo distinto. <span class="fn ne">[Ne]</span> cambia de interés para conectar ideas y explorar posibilidades. Si alguien describe su cambio de rumbo con lugares, sabores, prácticas y cosas concretas, es <span class="fn se">[Se]</span>. Si lo describe con teorías, hipótesis y conexiones entre áreas, es <span class="fn ne">[Ne]</span>.</p>
+    </div>
+
+    <div class="confusion">
+      <h3>Con <span class="fn ti">[Ti]</span> dominante</h3>
+      <p class="sub">En la variante estándar del ENTP</p>
+      <p>También se confunde con <span class="fn ti">[Ti]</span> en la variante estándar de los ENTP, porque ambas pueden parecer muy analíticas. <span class="fn ti">[Ti]</span> verifica la coherencia de un sistema interno y se detiene en las premisas. <span class="fn ne">[Ne]</span> las usa como trampolín para pensar qué más podría ser cierto. Quien tiene <span class="fn ti">[Ti]</span> dominante se queda en la definición precisa y la revisa hasta que cierra. Quien tiene <span class="fn ne">[Ne]</span> dominante la usa para abrir preguntas.</p>
+    </div>
+
+    <div class="confusion">
+      <h3>Con <span class="fn fe">[Fe]</span> dominante</h3>
+      <p class="sub">En la variante <em>jumper</em> del ENTP</p>
+      <p>Por último, puede confundirse con <span class="fn fe">[Fe]</span> en la variante <em>jumper</em> de los ENTP, porque ambas son sociales y tienen mucho impulso hacia el grupo. La diferencia está en que <span class="fn ne">[Ne]</span> juega con las ideas del grupo y las mueve de un lado a otro, mientras que <span class="fn fe">[Fe]</span> se concentra en el clima emocional y en cómo se siente cada persona. Quien tiene <span class="fn ne">[Ne]</span> dominante disfruta de la discusión por la discusión misma. Quien tiene <span class="fn fe">[Fe]</span> dominante la usa para cuidar el vínculo.</p>
+    </div>
+
+    <div class="desempate">
+      <p class="rotulo">Claves de desempate</p>
+      <p>Para desempatar en la vida real conviene observar tres cosas.</p>
+      <ol>
+        <li>Qué hace cuando una idea parece buena: la sigue hasta el final, la prueba en voz alta o la abandona por otra mejor.</li>
+        <li>Qué tipo de información le atrae con más fuerza: la que abre posibilidades, la que cierra un patrón o la que ancla algo en el presente.</li>
+        <li>Cómo reacciona cuando alguien le pide que se concentre en un solo camino: se siente encerrada, o encuentra en ese límite un punto de partida.</li>
+      </ol>
+      <aside class="destacado">
+        <p>Si la respuesta apunta de forma consistente a la exploración, la conexión de ideas y la apertura de posibilidades, la función dominante es <span class="fn ne">[Ne]</span>.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="col">
+  <p>Versión de lectura de <code>Ne.md</code>. Pauta de html por función 1.6.</p>
+</footer>
+
+</div>
+</body>
+</html>

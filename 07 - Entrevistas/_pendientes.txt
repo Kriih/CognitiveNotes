@@ -40,3 +40,5 @@ ENTJ/25 | WjeoTsCRYAQ | Unable to download video subtitles for 'en': HTTP Error 
 ESFP/18 | Zo1fykpR2o4 | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
 INFP/17 | tOxpeRMSJ-c | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
 ISTJ/09 | V-lQOU7ySUg | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-25
+ESTP/02 | 1SI3uduHNds | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-26
+ESTP/04 | X2FZHOfKPpE | Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests | 2026-10-26

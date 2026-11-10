@@ -5,189 +5,215 @@ Tipo declarado en el título: Ni-Fi SC/B(P) FM
 Código (notación del proyecto): FM-Ni/Fi-SC/B(P)
 Monedas: O/Di/Oi/N/F/S/C/INFO/I/F-S/M-De
 Funciones: [ M-Ni / M-Te / F-Fi / F-Se ]   (jumper: Savior en 1ª y 3ª)
-Modalidad: FM ("Visual") · Escala del totem: -7 (Owls)
+Posiciones: [1.Hero Ni] [2.Parent Fi] [3.Child Te] [4.Inferior Se]   · letras clásicas: [IxxJ]
+Animales: [MF NF Sleep] > [FF SF Consume] > [MM NT Blast] > [FM ST Play]
+Modalidad: FM ("Visual") · Visual > Tester > Kinesthetic > Audio · Escala del totem: -7 (Owls)
+Etiquetas: [1.Hero Ni] [2.Parent Fi] [3.Child Te] [4.Inferior Se] [IxxJ] [Sav M-Ni] [Sav F-Fi] [Dem M-Te] [Dem F-Se] [MF NF Sleep] [FF SF Consume] [MM NT Blast] [FM ST Play] [Sleep > Consume] [Consume > Blast] [Play last] [Sleep doblemente activado] [FM Visual/Tester] [Info dom] [Introverted] [Jumper]
 Género del entrevistado: masculino
 Entrevistador: presentador del canal (ENFP Male) — MF-Ne/Te-PB/C(S)
 ==============================================================
 
+0. LO QUE ESPERARÍA PARA ESTE TIPO (ANTES DE LEER)
+--------------------------------------------------
+Al ser un [IxxJ] jumper con [Sav M-Ni] y [Sav F-Fi], esperaría una
+conducta replegada hacia adentro, centrada en sintetizar patrones y
+proteger valores personales con su [Sleep doblemente activado]. Por ser
+[Info dom] con [Play last], tenderá a cuidar su energía y rehuir la
+interacción en tiempo real con la tribu. Las tensiones vendrán de sus
+demonios: un [Dem M-Te] que puede ser tajante bajo presión, y una
+[4.Inferior Se] ([Dem F-Se]) expuesta a marejadas ante el caos sensorial
+o la exigencia de improvisar en el mundo físico.
+
 1. CONTEXTO
 -----------
-INTJ jumper (Ni-Fi), modalidad FM (visual), con Sleep y Consume arriba y
-Play último. Tiene 38 años. Conoció el sistema dos años antes de decidir
-tipificarse; durante unos quince años se consideró INTP. Recibió el
-resultado una semana antes de la entrevista, en una sesión grupal en
-línea donde varios habían apostado por su tipo: lo IJ no lo sorprendió
-(la mayoría lo veía ISTJ). Trabaja en tecnología y medios para una
-empresa de servicios fúnebres y alquila habitaciones de su casa a
-huéspedes temporales. Hace la entrevista para que otros vean un INTJ
-poco común.
-Nota: el entrevistador confunde al principio el orden de animales (cree
-que el segundo es Blast) y se corrige.
+El entrevistado tiene treinta y ocho años y trabaja en soporte técnico,
+diseño gráfico y producción audiovisual en una empresa funeraria, elaborando
+homenajes en vídeo, retratos y sitios web para cementerios, labor que
+combina con el arriendo de habitaciones en su hogar. Conoce la tipología
+humana desde hace más de quince años, habiéndose identificado antes con la
+lógica introspectiva, y siguió este sistema dos años antes de solicitar su
+evaluación formal. La conversación se realiza por vía remota junto a Kendrick,
+quien orienta las preguntas hacia las dinámicas de este perfil infrecuente.
 
 2. PREGUNTAS Y RESPUESTAS (INTERPRETADAS)
 -----------------------------------------
 
-2.1 Te masculino y el grupo como amenaza
-P.  ¿Se identifica con ver al grupo como amenaza y ser, a la vez, alguien
-    sensible?
-R.  Tiene un lado sensible, sobre todo de joven. No se reconocía en el
-    Te de las descripciones clásicas, pero sí en el del sistema: "ver la
-    tarea, hacer la tarea", sin rodeos. Y sí: la gente le parece caos;
-    la tipología lo ayudó mucho a entenderla.
-P.  Con Play último, ¿le asusta más el caos de la gente que el de los
-    objetos?
-R.  Claramente el de la gente, por impredecible. No entiende qué
-    problema le traerían los objetos. Por eso al principio se creyó
-    Decider.
+2.1 Asimilación del resultado oficial y visibilidad en la comunidad
+P.  Cómo recibió el informe de su tipificación y qué lo impulsó a exponer
+    su caso públicamente en el canal.
+R.  Recibí el dictamen formal hace una semana y fue algo intenso. Me conecté
+    a Discord con compañeros que intentaban anticipar mi tipo; el resultado
+    de [IxxJ] no sorprendió a nadie, pues todos me ubicaban allí. Conocía el
+    sistema desde hacía dos años, pero me tomo tiempo para actuar. Participo
+    de forma altruista para dar una referencia a la comunidad sobre cómo
+    opera un [Jumper] con [Play last] y modalidad [FM Visual/Tester].
+Lectura del entrevistador: Kendrick resalta la rareza de esta combinación y
+el valor de contar con testimonios que muestren su dinámica.
 
-2.2 Doble Decider y Play último
-P.  ¿Cómo vive ser doble Decider?
-R.  Todavía no lo procesó (lleva una semana). Reconoce el patrón que le
-    describen: primero se enoja y, con el tiempo, entiende la
-    perspectiva del otro.
-P.  ¿Qué problema concreto tiene con la gente?
-R.  No sigue bromas que no le causan gracia ni las finge, y la gente se
-    molesta. En el trabajo es muy serio; en un contexto sin nada en
-    juego afloja un poco.
-R.  Su familia ya está acostumbrada; los amigos actuales no parecen
-    molestarse. Perdió amistades cercanas en la secundaria y la
-    universidad; siente que maduró en eso y ahora procura no perder a
-    nadie. A veces simplemente no tiene ganas de hacer cosas, algo que
-    asocia con el Sleep primero.
+2.2 Percepción de la tribu como amenaza y concepción operativa de [Dem M-Te]
+P.  Cómo experimenta [Dem M-Te] y la percepción del entorno colectivo como
+    un peligro para su vulnerabilidad.
+R.  Tengo un costado muy sensible desde joven. En la tipología clásica no me
+    reconocía en [Te] por describirse con aspereza, pero aquí entiendo que
+    es ejecutar tareas concretas sin rodeos ni contemplaciones de [Fe]. Veo a
+    la tribu como una amenaza: la gente suele ser caótica e impredecible, lo
+    que me incomoda. El marco teórico me ayuda a sobrellevar esa fricción.
+Lectura del entrevistador: Kendrick apunta que el temor del [IxxJ] es el
+caos, indagando si en su caso se enfoca en las personas sobre los objetos.
 
-2.3 Sleep NF doble activado ("hippie")
-R.  Se da cuenta de que se presenta como "hippie", pero detrás no lo es:
-    puede ser cortante. Le incomoda sentirse en parte falso. Quiere que
-    todos se lleven bien en el trato, pero si alguien lo trata mal, se
-    enoja.
-P.  ¿Se pone una máscara para el grupo y eso lo agota?
-R.  De joven más; ahora es más despreocupado. El problema aparece con
-    mucha gente: ahí no puede ser auténtico y necesita la máscara porque
-    es caótico. Uno a uno baja la guardia. Con la familia también puede
-    ponerse un personaje. Lo vincula con el carácter reservado del Ni.
+2.3 Dificultad con personas sobre objetos y condición de doble decisor
+P.  Cómo se manifiesta su mayor roce con la gente frente a las cosas y cómo
+    asume su cualidad de doble decisor.
+R.  Mis problemas siempre han sido con las personas, nunca con los objetos,
+    que siguen leyes fijas y lógicas. Por eso creí durante años que era un
+    decisor central. Asimilo ser doble decisor al notar que, tras enojarme
+    por actitudes ajenas, al reflexionar a solas el enfado cede y logro
+    comprender los motivos del otro sin alimentar resentimientos.
+Lectura del entrevistador: Kendrick señala que el doble decisor equilibra
+ambas ópticas tras la reacción inicial, disipando la tensión defensiva.
 
-2.4 Ni masculino con Consume segundo
-P.  ¿Cómo convive una proyección firme del futuro con datos nuevos que
-    pueden derribarla?
-R.  Prefiere las rutinas; los imprevistos no lo alteran mucho. Ejemplo:
-    si un huésped trae a alguien no anunciado, no le gusta, pero es
-    raro. Siente que anticipa muchas cosas.
-R.  El Consume le parece su animal más fuerte: investiga todo. Antes de
-    la entrevista investigó al entrevistador y vio varias entrevistas
-    para saber qué le iba a preguntar.
-P.  Con Consume doble femenino, ¿vuelve sobre lo ya investigado?
-R.  No repite películas, pero le sorprendió que su Consume sea doble
-    femenino porque siente que es lo único que quiere hacer en su tiempo
-    libre. Lo asocia con olvidar y volver a revisar cosas, algo que no
-    le molesta aunque no es ideal.
-Lectura del entrevistador: con Fi femenino quizás "olvida cuál era su
-favorito" y por eso salta a lo nuevo. Lo presenta como una hipótesis.
-R.  Tiene sus cajas: bolsa de valores, novelas gráficas, tipología y
-    deportes. El entrevistador lo ve como intereses diversos para un
-    INTJ.
+2.4 Desgaste social, máscara adaptativa y efecto de [Play last]
+P.  Cuáles son sus principales trabas en el contacto social por [Play last]
+    y qué impacto tuvieron en sus vínculos personales.
+R.  Si alguien bromea en el trabajo y no me causa gracia, no finjo la risa;
+    pido con seriedad que se detenga, lo que suele incomodar. En grupos
+    numerosos me pongo una máscara, pues ser auténtico allí me agota de
+    inmediato. Esa reserva ligada a [Play last] y [Sleep] me costó amistades
+    en la juventud al rehusarme a salir; hoy cuido mejor esos lazos.
+Lectura del entrevistador: Kendrick recalca que el cansancio en [Play last]
+surge de sostener una fachada adaptativa frente a la multitud.
 
-2.5 Blast NT doble masculino
-R.  La gente lo percibe así: en la sesión grupal soltó tanta información
-    que le pidieron que frenara. Llega preparado y "descarga" todo.
-Lectura del entrevistador: además de ser sus dos primeras funciones, el
-Sleep doble activado le permite pulir lo que va a decir.
-R.  Coincide: dedica la primera hora del día, todavía acostado, a pensar
-    qué va a decir y qué podría pasar, para reaccionar. Pocas cosas lo
-    sorprenden.
+2.5 Fachada apacible frente a firmeza interna en [MF NF Sleep]
+P.  Cómo concilia la imagen de persona pacífica propia de [MF NF Sleep] con
+    su verdadera postura interior.
+R.  Hacia afuera proyecto una actitud tranquila y tolerante para facilitar la
+    convivencia y eludir discusiones vanas. Sin embargo, detrás no hay
+    debilidad: ante faltas de respeto o trampas actúo con severidad y
+    frialdad. Uso esa fachada como recurso práctico, pero conservo pautas
+    rígidas que no ceden frente a abusos.
+Lectura del entrevistador: Kendrick destaca la conveniencia de adoptar
+personajes sociales para resguardar la intimidad sin transigir en lo propio.
 
-2.6 Ni/Fi: anticipar para no quedar expuesto emocionalmente
-P.  ¿Planifica para que nada lo tome desprevenido emocionalmente?
-R.  Le sigue costando cuando algo le pasa por primera vez. Ejemplo:
-    invierte desde hace cinco años con su propio método, y este es el
-    primer año de pérdidas. Sabía en teoría que iba a pasar, pero los
-    primeros meses le costó; después se volvió "más de lo mismo".
-    Cuanto más se repite algo, menos lo afecta.
-Lectura del entrevistador: compara con figuras públicas que no toleran
-mirar las caídas y con inversores que confían en el proceso.
-R.  Estudió a inversores de largo plazo y adoptó esa mentalidad; para él
-    es práctica emocional: si uno se asusta por perder, no rinde en el
-    largo plazo.
-P.  Con Fi femenino, ¿en casa le resulta fácil emocionarse?
-R.  No llora hace tiempo, pero se emociona a solas y no muestra ese
-    lado. En casa tiene emociones distintas que en público.
+2.6 Mantenimiento de rutinas, anticipación y control de imprevistos
+P.  Cómo interactúan su orden en [Sav M-Ni] y los datos nuevos al encarar
+    contingencias del día a día.
+R.  Sigo rutinas estrictas y me anticipo a casi cualquier hecho, por lo que
+    rara vez algo me toma por sorpresa. Acojo huéspedes en dos piezas de mi
+    vivienda; si alguno ingresa a alguien no registrado me molesta, pero es
+    raro gracias a mis reglas claras. Prever escenarios me aporta control.
 
-2.7 Modalidad FM: visual
-R.  Aprende mejor solo que en clases teóricas: muchas lecciones de la
-    universidad no le quedaron. En el trabajo es el referente de
-    tecnología: diseño gráfico para publicidad, presentaciones con cientos
-    de fotos, retratos del personal, el sitio web de un cementerio. Lo
-    disfruta y "se pone en modo máquina". Todo lo aprendió por su cuenta.
-P.  ¿Se dedicaría al arte si tuviera dinero?
-R.  Le interesaría (gráfica por computadora), pero hoy no tiene la
-    energía y no le cierra en términos Te.
-R.  Lee el texto de Jung sobre tipos y le sirve de ancla; recuerda que
-    Jung asocia el introvertido intuitivo con artistas, poetas y
-    visionarios. Se reconoce malhumorado a veces.
-R.  Las novelas gráficas le dan mucha alegría; cree que viven una época
-    dorada poco conocida. Le gusta la fantasía y la ciencia ficción.
+2.7 Investigación autónoma y focos temáticos en [FF SF Consume]
+P.  Cómo opera su necesidad de asimilación en [FF SF Consume] y cómo
+    distribuye sus intereses personales.
+R.  Investigar en soledad es mi inclinación más marcada; al evaluarme,
+    [Consume] parecía mi proceso más potente. Dedico mis descansos a temas
+    definidos: bolsa, novelas gráficas y deportes. Me sorprendió tener
+    [FF SF Consume], pues no suelo releer libros ni volver a ver películas,
+    aunque no me pesa repasar conceptos. De hecho, antes de esta charla
+    indagué a fondo los contenidos y viajes de Kendrick para anticipar todo.
+Lectura del entrevistador: Kendrick sugiere que el rasgo sensorial femenino
+permite alternar con soltura entre diversos focos temáticos de interés.
 
-2.8 Videojuegos
-R.  En la adolescencia pasó por una etapa de uso excesivo de videojuegos
-    en línea; llegó a vender sus personajes, y al calcularlo vio que le
-    rendía muy poco por hora. Hoy prefiere no jugar y reemplazó eso por
-    los libros y el gimnasio en casa.
-Lectura del entrevistador: cuenta su propia experiencia generacional con
-los videojuegos (se omite).
+2.8 Descarga estructurada de datos y proyección de [MM NT Blast]
+P.  Cómo se manifiesta la fuerza de su [MM NT Blast] terciario al transmitir
+    información a otros.
+R.  Durante años creí tener preferencia por la lógica introvertida ([Ti]) por
+    mi apego al estudio. En debates la gente se abruma por el volumen y
+    solidez de mis datos; me piden que baje el ritmo porque suelto bloques
+    masivos de información preparada. En mi video de prueba me creyeron
+    usuario de sensorial introvertido ([Si]) por los detalles que aporté.
+Lectura del entrevistador: Kendrick apunta que este [MM NT Blast] gana
+contundencia al alimentarse de un [Sleep doblemente activado] muy pulido.
 
-2.9 Modalidad tester
-R.  Con el olfato no tanto; lo asocia con probar dietas. Es delgado y
-    probó muchas dietas para ganar peso; descubrió que le funcionan
-    muchos carbohidratos. También ayunó varios días. No le da miedo
-    probar cosas extremas y "testear los límites".
-Lectura del entrevistador: relaciona la experimentación con el
-dominio Info; cuenta su propio caso con un test genético (se omite).
+2.9 Preprocesamiento matutino y choque financiero en [Sav F-Fi]
+P.  De qué forma usa la soledad para ordenar su día y cómo asimila las
+    pérdidas imprevistas del entorno.
+R.  Paso la primera hora del día en cama planificando la jornada y mis
+    reacciones. Pese a ello, las contingencias inéditas me golpean en lo
+    afectivo. Llevo un lustro invirtiendo en bolsa y este año los índices
+    cayeron un veinte por ciento; aunque la teoría preveía la baja, sufrir la
+    pérdida real me desestabilizó semanas. Al repetirse el hecho recuperé la
+    calma. En privado vivo emociones hondas, pero las mantengo reservadas.
+Lectura del entrevistador: Kendrick equipara este hábito a un entrenamiento
+que mitiga el impacto emocional ante situaciones no vividas antes.
 
-2.10 Visualizar
-P.  (De Paul) ¿Es cierto que el entrevistador no puede visualizar?
-R.  (Entrevistador) Casi nada; de joven, nada, y cuando empezó a ver
-    imágenes no tenían emoción. Sus emociones van ligadas al audio.
-R.  Paul visualiza bien y le cuesta imaginar no hacerlo.
+2.10 Aprendizaje visual autodidacta y tarea técnica laboral
+P.  Cómo interviene su canal visual en el aprendizaje y en su desempeño en
+    servicios fúnebres.
+R.  En la facultad las cátedras orales se me escapaban al no tener base
+    concreta; todo lo aprendí de forma autodidacta y visual. En la funeraria
+    hago retoques fotográficos, homenajes en vídeo, retratos y sitios web.
+    Me aboco a ello con precisión mecánica, disfrutando editar imágenes. El
+    puesto calza a la perfección con mis dones visuales y mi autonomía.
+Lectura del entrevistador: Kendrick observa que muchos perfiles similares
+vuelcan su visión interior en realizaciones gráficas aplicadas.
+
+2.11 Afición a la narrativa gráfica y abandono de adicciones juveniles
+P.  Cómo orienta sus gustos actuales y cómo superó hábitos compulsivos del
+    pasado.
+R.  Disfruto leyendo novelas gráficas de autor de ciencia ficción y drama, un
+    género en plena madurez. Esto reemplazó una severa adicción a los
+    videojuegos de rol en mi adolescencia, donde jugaba catorce horas al día.
+    Vendí cuentas por miles de dólares a los quince años, pero vi que ganaba
+    muy poco por hora y perjudicaba mi desarrollo. A los veintiún años corté
+    con eso y me volqué al gimnasio y a la lectura.
+Lectura del entrevistador: Kendrick destaca la decisión de frenar evasiones
+virtuales para canalizar la disciplina en hábitos formativos.
+
+2.12 Experimentación física y tanteo corporal en modalidad tester
+P.  De qué modo se expresa la dimensión tester en sus hábitos físicos y qué
+    pruebas corporales efectúa.
+R.  Canalizo esa faceta ensayando planes de alimentación y entrenamiento en mi
+    casa. Siendo delgado, probé dietas cetogénicas, hiperproteicas y altas en
+    carbohidratos, viendo que estas últimas rinden mejor. También he hecho
+    ayunos de varios días sin comer. Me gusta probar en mi propio cuerpo para
+    constatar qué métodos producen cambios tangibles.
+Lectura del entrevistador: Kendrick relaciona esto con el afán de perfiles
+analíticos de experimentar metabólicamente sobre sí mismos.
+
+2.13 Visualización interior vívida frente a memoria auditiva
+P.  Cómo vive su imaginación visual interna frente a la experiencia auditiva
+    que relata el entrevistador.
+R.  Me sorprendió que el entrevistador no pueda visualizar con claridad y que
+    sus recuerdos no lleven carga afectiva inmediata al operar por lo
+    auditivo. En mi caso, generar imágenes mentales es espontáneo, nítido y
+    cargado de emoción. Esta facilidad visual ([FM Visual/Tester]) me resulta
+    vital para diseñar y anticipar mentalmente los hechos.
+Lectura del entrevistador: Kendrick reflexiona sobre el contraste entre la
+fijación auditiva y la vivencia de quienes reconstruyen recuerdos de modo visual.
 
 3. EVIDENCIA POR MONEDA
 -----------------------
-- O/D (O, Ni Savior): prefiere rutinas, anticipa, el caos de la gente
-  es su principal temor.
-- Di/De (Di, Fi Savior): emociones a solas, no las muestra; se incomoda
-  por sentirse "falso". Jumper: Ni y Fi ambos introvertidos.
-- N/S (N): Ni que pre-procesa el día; intereses en cajas.
-- F/T (F): Fi Savior; Te demon que ve como "ver la tarea, hacer la
-  tarea".
-- Sleep/Play (Sleep): Sleep primero; Play último (bromas que no sigue,
-  amistades perdidas, máscara en grupos).
-- Consume/Blast (Consume): investiga todo, lo siente su animal más
-  fuerte; Blast tercero pero doble masculino (descarga información).
-- Info/Energy (Info): Play último.
-- I/E (I): reservado; la gente lo leía como ISTJ.
-- Sexuales: Ni masculino (proyección firme), Te masculino (directo);
-  Fi femenino (cambiante, emotivo a solas), Se femenino.
-- Modalidad FM (visual): aprende solo mirando, trabajo en diseño y
-  fotografía.
+- O/D → O. Su mayor tensión proviene de la conducta caótica e impredecible de las personas frente a la estabilidad de los objetos (2.2, 2.3).
+- Di/De → Di. Antepone sus convicciones íntimas, su criterio personal y su tiempo a solas a las imposiciones grupales (2.4, 2.5).
+- Oi/Oe → Oi. Se aferra a rutinas metódicas, anticipa contingencias futuras y controla las variables de su entorno (2.6, 2.9).
+- N/S → N. Sintetiza patrones abstractos con soltura, proyecta escenarios a largo plazo y estudia marcos conceptuales (2.1, 2.6).
+- F/T → F. Experimenta una profunda emotividad privada, rigiendo sus decisiones por valores propios antes que por metas frías (2.2, 2.9).
+- Sleep/Play → Sleep. Dedica la primera hora del día a planificar en cama y resguarda su energía, evitando desgaste social (2.4, 2.9).
+- Consume/Blast → Consume. Dedica sus fines de semana a investigar de forma solitaria bolsa, narrativa gráfica y tipología (2.7, 2.8).
+- Info/Energy → INFO (Play último). Su meta es acumular y verificar información precisa, sufriendo agotamiento al interactuar en grupos (2.4, 2.7).
+- I/E → I (Play último). Su retiro al ámbito privado es rotundo, requiriendo una máscara para tolerar muchedumbres (2.4, 2.5).
+- Sensorial M/F → F-S. Se muestra maleable al explorar temas variados y ensayar dietas diversas sin rigidez física (2.7, 2.12).
+- De M/F → M-De. Recurre a [M-Te] de modo cortante e inflexible cuando fija límites a impertinencias en el trabajo (2.2, 2.4).
+- Animal doblemente activado: Sleep (opuesto de Play): Ni y Fi. Invierte gran parte de su día en procesar ideas y calibrar emociones en soledad (2.5, 2.9).
+- Tipo social: no se menciona
 
 4. DEMONS, TIDAL WAVES Y CRECIMIENTO
 ------------------------------------
-- Play último: perdió amistades en la juventud; dice haber crecido y
-  ahora cuida los vínculos. La máscara en grupos le cuesta energía.
-- Se demon: tolera mal los imprevistos con gente (huéspedes); las
-  primeras pérdidas de inversión lo afectaron.
-- Crecimiento: la exposición repetida reduce la reacción emocional;
-  la tipología lo ayudó a entender a la gente.
+- Manifestación de demonios: [Dem M-Te] surge con aspereza ante la impertinencia laboral para cuidar su concentración (2.2, 2.4). Su [Dem F-Se] asoma en el malestar frente a visitas imprevistas en su hogar que alteran la previsión (2.6).
+- Crisis y marejadas: Su condición de [Play last] le causó pérdida de amistades juveniles al no querer participar en actividades grupales (2.4). Su mayor crisis fue la caída bursátil: pese a dominar el modelo abstracto, la pérdida material real constituyó un impacto fáctico y emocional no vivido antes que le provocó semanas de perturbación (2.9).
+- Crecimiento: Como doble decisor logra relativizar desacuerdos, apaciguando la irritación al entender el punto de vista ajeno (2.3). Además, sustituyó la adicción juvenil a los videojuegos por musculación, lecturas y diseño gráfico metódico (2.10, 2.11, 2.12).
 
 5. NOTAS PARA EL PROYECTO
 -------------------------
-- Stack Ni/Fi jumper como INTJ/26 e INTJ/27, pero con Consume arriba y
-  Play último: comparar el miedo al caos "de la gente" (Play último)
-  con el caos físico de los Consume último.
-- Animal doblemente activado: Sleep (Ni y Fi), opuesto del último
-  (Play). Coincide con lo que dice el entrevistador.
-- Caso que se creyó INTP durante años (Ti demon leído como dominante).
-- Observación aislada: la hipótesis del entrevistador de que el Fi
-  femenino facilita consumir cosas nuevas no tiene respaldo de otras
-  entrevistas.
-- Contenido reducido: eneagrama, uso excesivo de videojuegos (reducido
-  al mecanismo), comentarios sobre figuras públicas y anécdotas del
-  entrevistador (videojuegos, test genético, dietas).
+- [Jumper] y [Sleep doblemente activado]: Confirma que enlazar [Sav M-Ni] y [Sav F-Fi] con [Sleep doblemente activado] concentra la energía en esquemas internos, volviendo indispensable la planificación solitaria diaria (2.5, 2.9).
+- [MM NT Blast]: Demuestra que un tercer animal con polaridad doble masculina proyecta tanta solidez argumental que induce a atribuirle juicio dominante ([Ti]) o sensorial tradicional ([Si]), desafiando la idea de debilidad en el tercer animal (2.8). Cruce con INTJ/36 para evaluar si se repite esta contundencia.
+- [Play last]: Refleja que el desgaste en [Info dom] con [Play last] proviene de sostener máscaras adaptativas ante grupos más que de fatiga física directa (2.4).
+- [FM Visual/Tester]: Confirma que la modalidad tester motiva la experimentación biológica directa (dietas, ayunos) sin alterar el temperamento (2.12).
+- Contenido reducido: anécdotas del entrevistador, figuras públicas, zonas muertas.
+
+6. COMENTARIOS CLAUDE
+---------------------
+- Coincidencias con lo esperado: El diálogo confirma plenamente lo previsto en la sección 0: un repliegue marcado propio de un [Jumper] con [Sav M-Ni], [Sav F-Fi] y [Sleep doblemente activado], junto a la preservación energética de [Info dom] con [Play last]. Sus roces sociales y la necesidad de rutinas ratifican el temor al desorden del temperamento [IxxJ].
+- Matices y sorpresas: Llama la atención la potencia de su [MM NT Blast] terciario ([Consume > Blast]). Su capacidad de emitir bloques macizos de datos preprocesados hizo que por quince años se creyera tipo analítico ([Ti]) y que en la comunidad lo confundieran con un usuario de [Si]. Además, su marejada no vino de torpeza física, sino del choque real de un marco conceptual contra la pérdida financiera concreta en [4.Inferior Se], exigiendo vivencia fáctica reiterada para extinguir el impacto en [Sav F-Fi].
+- Aportes al marco teórico: El caso aporta a P2 al evidenciar cómo la doble masculinidad en un tercer animal ([MM NT Blast]), nutrida por un [Sleep doblemente activado], confiere un peso persuasivo superior a su posición secuencial. Ilustra también la modalidad sensorial (P8), combinando memoria visual nítida con exploración corporal activa. Por último, aporta al estudio de los sesgos de autodiagnóstico (P10), donde el roce con el caos humano en sujetos con déficit de juego colectivo se malinterpreta como un dilema de decisor.

@@ -5,147 +5,285 @@ Tipo declarado en el título: Ni-Te BP/S(C) FM
 Código (notación del proyecto): FM-Ni/Te-BP/S(C)
 Monedas: O/De/Oi/N/T/P/B/ENERGY/E/F-S/M-De
 Funciones: [ M-Ni / M-Te / F-Fi / F-Se ]
-Modalidad: FM ("Visual") · Escala del totem: +4 (Otters)
+Posiciones: [1.Hero Ni] [2.Parent Te] [3.Child Fi] [4.Inferior Se]   · letras clásicas: [IxxJ]
+Animales: [MM NT Blast] > [FM ST Play] > [MF NF Sleep] > [FF SF Consume]
+Modalidad: FM ("Visual") · Visual > Tester > Kinesthetic > Audio · Escala del totem: +4 (Otters)
+Etiquetas: [1.Hero Ni] [2.Parent Te] [3.Child Fi] [4.Inferior Se] [IxxJ] [Sav M-Ni] [Sav M-Te] [Dem F-Fi] [Dem F-Se] [MM NT Blast] [FM ST Play] [MF NF Sleep] [FF SF Consume] [Blast > Play] [Play > Sleep] [Consume last] [Blast doblemente activado] [FM Visual/Tester] [Energy dom] [Extraverted]
 Género del entrevistado: femenino
 Entrevistador: presentador del canal (ENFP Male) — MF-Ne/Te-PB/C(S)
 ==============================================================
 
+0. LO QUE ESPERARÍA PARA ESTE TIPO (ANTES DE LEER)
+--------------------------------------------------
+Siendo una [IxxJ] con [Blast > Play] y [Consume last], se espera una
+conducta volcada a la acción ([Energy dom] y [Extraverted]), donde la
+urgencia por estructurar y comunicar supera la pausa para absorber
+datos. Su [MM NT Blast] doblemente activado (1+2) proyectará fuerte
+contundencia directiva mediante [Sav M-Ni] y [Sav M-Te]. El mayor punto
+ciego provendrá de su [Consume last] y sus Demons [Dem F-Fi] y
+[Dem F-Se]: resistencia a incorporar datos nuevos y descuido del
+detalle fáctico, con crisis cuando la realidad desmonte sus planes.
+
 1. CONTEXTO
 -----------
-Primera entrevista a la misma persona de INTJ/01 (que es la de
-seguimiento, cuatro años después). En ese momento es directora creativa
-en un centro de salud holística (medios, marketing, web). Está casada
-con un ENFP. Practica artes circenses acrobáticas. Es INTJ con Blast y
-Play arriba y Consume último; modalidad FM (visual). Tiene un canal de
-YouTube sobre el INTJ.
+Entrevista de 74 minutos conducida por Kendrick ([MF-Ne/Te-PB/C(S)]).
+La entrevistada es directora creativa en un centro de salud holística
+(medios, mercadotecnia y diseño web), practica acrobacia aérea de circo
+y gestiona un canal de YouTube bajo la marca LJ. Conoce a fondo [OPS],
+marco en el que fue tipificada por Dave y Shannon, y está casada con un
+hombre también evaluado dentro del sistema.
 
 2. PREGUNTAS Y RESPUESTAS (INTERPRETADAS)
 -----------------------------------------
 
-2.1 Extravertida pero callada
-R.  Con Blast y Play arriba sería de las INTJ más extravertidas, pero en
-    persona es de las más calladas. Cree que en los INTJ depende de hacia
-    dónde se dirige la energía: hacia su visión, mucha; fuera de eso,
-    muy poca.
-P.  ¿Por qué Play antes que Sleep?
-R.  Se sale de su camino para ayudar a otro antes que para sí misma: si
-    alguien necesita que algo funcione y ella puede llenar ese vacío, se
-    siente obligada (Te). No por diversión. Si no puede ayudar, se siente
-    mal. En el trabajo es la que "arregla": junta las piezas rotas y
-    hace funcionar el conjunto.
-R.  Su lugar de trabajo es muy NF (cuenta anécdotas muy "esotéricas" de
-    compañeros).
+2.1 Identificación tipológica y comparación con perfiles afines [FM-Ni/Te-BP/S(C)]
+P.  ¿Cuál es tu tipo exacto en el sistema y cómo te distingues de perfiles
+    similares?
+R.  Tengo las funciones estándar de un INTJ: [Sav M-Ni] y [Sav M-Te] arriba,
+    con [Dem F-Fi] y [Dem F-Se] al fondo. Mis animales son [MM NT Blast],
+    [FM ST Play], [MF NF Sleep] y [FF SF Consume] último, en modalidad
+    [FM Visual/Tester]. Frente a Tai Lopez, compartimos funciones pero él es
+    [MF Audio/Kinesthetic] con [Blast > Sleep > Play > Consume], mientras yo
+    tengo [FM ST Play] sobre [MF NF Sleep]. Además, en mis miniaturas uso
+    plantillas para cuidar la estética sin gastar energía diseñando de cero.
 
-2.2 Ni masculino y Se femenino demon
-R.  El Ni masculino es "un poco psicótico": ignora lo sensorial al
-    extremo. Con Se masculino, aunque fuera demon, se atendería lo
-    sensorial; con Se femenino se lo ignora el mayor tiempo posible para
-    llegar a la meta: prefiere tropezar y arrastrarse antes que frenar.
-R.  Ha trabajado nueve horas seguidas sin ir al baño, comer ni tomar agua
-    porque veía el final. El Se femenino puede chocar diez veces con lo
-    mismo sin sentirlo.
-R.  Eligió las artes circenses porque le costaban: un rompecabezas 3D en
-    el aire. Es muy doloroso al principio.
-P.  ¿Tidal waves?
-R.  Las pequeñas: el burrito que termina boca abajo en el piso sin saber
-    cómo. Las grandes: imaginar la visión completa es fácil; hacerla real
-    agota.
-R.  El Blast le permite arrancar, pero ejecutar en lo sensorial le cuesta
-    tanto como empezar.
+2.2 Preferencia de [FM ST Play] sobre [MF NF Sleep] y servicio tribal [Sav M-Te]
+P.  ¿Qué te confirmó que tu segundo animal es [FM ST Play] y no [MF NF Sleep]?
+R.  Lo confirmé al notar que siempre me desgasto por otros antes que por mí.
+    Si me piden apoyo, aparco mis tareas personales para que su plan marche.
+    No es empatía de [Fe] ni busco diversión; brota de [Sav M-Te], que se
+    siente obligado a intervenir si ve un fallo funcional exterior que
+    puede resolver. Si no logro subsanarlo, me queda un molesto sentido de
+    deuda con la tribu.
 
-2.3 Blast NT doble masculino
-P.  ¿Por qué no parece tan contundente?
-R.  Su primera función es Ni: blastea solo si hay un para qué. Si el
-    tema no le importa o no cambia nada, no habla. Ser visual también
-    influye: los visuales suelen ser más reservados; si habla fuerte
-    treinta minutos, se queda sin voz.
-P.  ¿Cuándo sale fuerte el Blast?
-R.  Cuando alguien le pide algo sin saber qué quiere: le hace definir el
-    objetivo. No le dice el resultado, sino que lo lleva paso a paso para
-    que el otro lo descubra ("¿qué pasaría si...?"). A menudo el otro
-    cambia o abandona la idea. Lo hace con jefes y pares, sobre todo con
-    quienes toman decisiones grandes, para no tener que arreglar después
-    una mala decisión.
+2.3 Rol operativo de «reparadora» en un entorno laboral intuitivo [Sav M-Te]
+P.  ¿Cómo ejerces esa necesidad de intervenir en tu empleo cotidiano?
+R.  En un complejo de salud holística actúo como reparadora sistémica:
+    cuando los procesos fallan, intervengo para ordenar el mecanismo y que
+    funcione. El entorno es muy intuitivo: el 75 % del personal es [NF]
+    (abundan [ENFP] e [INFJ]), con terapias insólitas como canalizar
+    mensajes de delfines con cristales. Mi labor aporta la base fáctica,
+    interfaces y soporte operativo necesario.
 
-2.4 Fi femenino y Sleep
-R.  Le cuesta relacionarse con las emociones ajenas. Con Fi femenino es
-    flexible en lo propio: "si a vos te sirve, está bien".
-R.  Se siente muy conectada con su Sleep y lo trabaja: preguntarse "¿qué
-    sentí cuando pasó esto?", algo que con Te y Ni masculinos salteaba
-    porque la emoción "no tenía sentido" en ese momento.
-R.  Su marido (ENFP) decide por "¿me gusta, me divierte?"; ella decide
-    por "¿funciona?". Está practicando hacer cosas solo porque le gustan
-    y le resulta raro.
+2.4 Concentración de [Sav M-Ni] y desconexión somática de [Dem F-Se]
+P.  ¿Cómo experimentas [Sav M-Ni] y cómo impacta en tu registro corporal?
+R.  La dupla de [Sav M-Ni] y [Dem F-Se] causa una desconexión física radical.
+    A diferencia de un sensorial masculino, que siente el choque y se para,
+    con [Dem F-Se] prefiero tropezar con tal de cruzar la meta. Si me enfoco
+    en un proyecto, paso nueve horas seguidas sin ir al baño, comer ni beber
+    agua. Mi mente apaga el cuerpo para sostener el flujo mental y culminar
+    la visión.
 
-2.5 La pareja
-R.  Lo conoció por internet antes de saber de tipología; estuvieron cinco
-    años a distancia. Su animal stack y su modalidad son exactamente los
-    opuestos de los de ella.
-R.  Ella es Se: podría tirar casi todo lo que tiene; él es Si y cuida lo
-    suyo. Tuvieron conflictos cuando ella tiró cosas que a él le
-    importaban.
-R.  Aunque él sea Consume-Sleep, en lo social todos lo ven más
-    extravertido: lo atribuye a su Fi masculino (le gusta la gente). Ella
-    es Energy dominante y necesita recargar. Cuando un vecino los para,
-    ella se va y él conversa.
+2.5 Desafío físico en la acrobacia circense como estructura espacial
+P.  ¿Cómo se traduce esa falta de registro corporal en tus prácticas deportivas?
+R.  Elegí acrobacias aéreas de circo por su extrema dificultad. Para mi
+    mente, hacer figuras en el aire es resolver un rompecabezas espacial en
+    3D. Conlleva caídas de altura y dolor articular agudo. Sin embargo, con
+    [Dem F-Se] me desentiendo del dolor físico; asumo los golpes sin tomarlos
+    como freno personal, viéndolos como un costo secundario para dominar el
+    patrón abstracto.
 
-2.6 Doble Decider: "Suiza"
-R.  Desde siempre la llaman "Suiza": ve los puntos fuertes de ambas
-    posturas; no puede pensar como un Decider simple.
+2.6 Maremotos de [Dem F-Se]: accidentes cotidianos y agotamiento ante la ejecución
+P.  ¿Bajo qué formas emergen las crisis asociadas a tu sensorial inferior?
+R.  En lo diario sufro torpezas continuas: estoy en el sofá y la comida cae
+    al piso sin advertir el fallo. El maremoto grave surge al ejecutar grandes
+    proyectos. Con [Sav M-Ni] concibo la visión sin fricción; pero aterrizar
+    todo en el mundo fáctico de [Dem F-Se] me drena por completo. [MM NT Blast]
+    inicia el esquema, pero implementar cada paso físico me agota la batería.
 
-2.7 Miedo y proyectos
-R.  Trabaja en un proyecto propio grande: tiene todos los pasos claros,
-    pero la implementación sensorial la abruma; se dio cuenta de que le
-    teme a organizar el mundo real. Lo divide en hitos y en pasos aún
-    más chicos. También quiere aflojar los plazos rígidos de su Ni
-    masculino.
-R.  Su misión: facilitar la comprensión entre personas; reconocer qué
-    función pide el otro ("me está pidiendo Si") para darle lo que
-    necesita.
-R.  Con su marido, él procesa en silencio y le devuelve lo que entendió
-    meses después. Con otros INTJ puede hablar "su idioma nativo" sin
-    tener que volver a la superficie.
+2.7 Expresión de [MM NT Blast] y modulación por la modalidad [FM Visual/Tester]
+P.  Al tener [MM NT Blast] doblemente activado, ¿te perciben como alguien avasalladora?
+R.  No en lo cotidiano. Mi función líder es [1.Hero Ni] y no [Sav M-Te]: para
+    activar [MM NT Blast] requiero un propósito estratégico claro; si el tema
+    es banal, callo. Además, por mi modalidad [FM Visual/Tester], los perfiles
+    visuales somos más reservados al interactuar. Si hablo fuerte media hora
+    en un grupo, pierdo la voz por fatiga.
 
-2.8 Consejo
-R.  A los INTJ con Ni masculino: cuidar lo cotidiano junto con la
-    visión (desayunar, caminar quince minutos). Antes pensaba "no estoy
-    muerta todavía". Son hábitos chicos que suman a largo plazo.
+2.8 Fluidez e indeterminación identitaria en [Dem F-Fi]
+P.  ¿Cómo afecta [Dem F-Fi] tu sentido de identidad y preferencias personales?
+R.  Es un gran punto ciego: carezco de posturas rígidas sobre mí misma. A
+    diferencia de quienes portan [M-Fi], mi [Dem F-Fi] es maleable. Si me
+    preguntan qué prefiero, suelo adaptarme a lo que le sirva al otro. Me
+    cuesta conectar con mis emociones presentes y supedito mis deseos al
+    funcionamiento armónico de los sistemas colectivos.
+
+2.9 Ejercitación de [MF NF Sleep] y transición del criterio técnico al afectivo
+P.  ¿Cómo has ido integrando la práctica de [MF NF Sleep] en tus deliberaciones?
+R.  Antes descartaba toda emoción por inútil mediante [Sav M-Te] y [Sav M-Ni].
+    Ahora ejercito [MF NF Sleep] retrospectivo, pausando tras situaciones
+    para revisar qué sentí y atender mi [Dem F-Fi]. Descubrí que mi esposo
+    decide según si algo le gusta, mientras yo solo evaluaba si funcionaba.
+    Empecé a hacer cosas por mero agrado, aunque me resulte ajeno.
+
+2.10 Contraste conyugal complementario y pugna espacial entre [Dem F-Se] y [Dem M-Si]
+P.  ¿Cómo conviven siendo polos opuestos en animales y modalidades sensoriales?
+R.  Nos complementamos muy bien compartiendo intuición y el eje [Te]-[Fi]
+    invertido. Él es [ENFP] con [MM-Ne/Fi-CS/P(B)], mi opuesto exacto:
+    [Blast last] y modalidad [MM Kinesthetic/Audio]. En lo social parece el
+    extrovertido por su [Sav M-Fi], mientras yo, como [Energy dom], gasto
+    energía rápido y requiero retiro. El roce surge con los objetos: con
+    [Dem F-Se] tiro pertenencias sin dudar, pero él cuida con celo sus enseres
+    por su [Dem M-Si]. Aprendí a respetar ese apego.
+
+2.11 La condición mediadora de [Double Decider] («Suiza») en las discrepancias
+P.  Al situar tus funciones decisorias en el centro, ¿cómo vives las tensiones humanas?
+R.  Desde niña me apodan «Suiza». Como [Double Decider], no caigo en la
+    rigidez de un Decider terminal; capto los argumentos de ambas partes sin
+    sentir amenazada mi valía. Ello me facilita mediar en el trabajo sin
+    tomar conflictos como afrentas personales. La gente no es mi problema; la
+    complejidad real está en ordenar el mundo material.
+
+2.12 Interpelación socrática mediante [Sav M-Te] ante la falta de dirección
+P.  ¿Cómo reaccionas ante quienes impulsan propuestas laborales sin un objetivo claro?
+R.  No tolero actuar sin propósito nítido. Mi [Sav M-Te] y [Sav M-Ni] exigen
+    definir el desenlace. Para no chocar, aplico un método socrático:
+    pregunto las consecuencias de su plan hasta que ellos mismos descubren el
+    fallo y corrigen el rumbo. Esta deducción propia es mucho más persuasiva
+    y me evita reparar desastres operativos después.
+
+2.13 Angustia ante la dispersión de [Dem F-Se] al emprender un negocio propio
+P.  Mencionaste sentir temor ante un nuevo proyecto independiente; ¿cómo se
+    liga ese miedo con tu estructura cognitiva?
+R.  Es la vulnerabilidad del [Double Decider] ante el desorden fáctico.
+    Montando un negocio nuevo, tengo clara la visión de [Sav M-Ni] y las fases
+    de [Sav M-Te], pero la masa de trámites y datos de [Dem F-Se] me produce
+    pánico. Sentir que debo ordenar esa nube me bloquea. Lo gestiono dividiendo
+    metas en pasos sensoriales mínimos y flexibilizando plazos para no colapsar.
+
+2.14 El canal digital y la tipología como herramientas de traducción humana
+P.  ¿Con qué fin creaste tu canal de YouTube y qué utilidad le das al marco?
+R.  Abrí el canal para asentar mi marca antes de lanzar mi empresa, probando
+    diez meses temáticas con la tribu; los videos de INTJ fueron los más
+    vistos. Mi fin es facilitar la comprensión entre formas dispares de
+    pensar. [OPS] me sirve de mapa: si alguien precisa datos de [Si] o
+    validación de [Fe], calibro mi energía para aportarlo, eludiendo roces al
+    comprender su demanda objetiva.
+
+2.15 Pautas preventivas para eludir el quebranto físico en perfiles [Sav M-Ni]
+P.  ¿Qué recomendación darías a otros usuarios de [Sav M-Ni] para cuidar su salud?
+R.  Que no descuiden las necesidades biológicas básicas ante la visión mental.
+    Con [Sav M-Ni] y [Dem F-Se] ignoramos el cuerpo mientras sigamos vivos,
+    arriesgando colapsar en la madurez. Es vital fijar hábitos sensoriales
+    innegociables, como desayunar a diario o caminar quince minutos. No frenan
+    la meta: son el sustento indispensable para que la visión perdure.
+
+2.16 Indagación sobre las dificultades tribales del entrevistador [MF NT Play]
+P.  Para cerrar la entrevista, ¿qué inquietud tienes sobre las funciones del entrevistador?
+R.  Le consulté cómo administra sus decisiones respecto a la tribu desde su rol extrovertido.
+Lectura del entrevistador: Kendrick expone que con [Dem F-Te] siente constante
+    inseguridad práctica en el mundo exterior, requiriendo validación directiva
+    para ejecutar planes. En contraste, su [Sav M-Fi] le otorga plena certeza
+    sobre sus deseos. Sus mayores roces ocurren con usuarios de [Fe] que
+    imponen normas grupales, ante quienes reacciona cuestionando su carencia
+    de identidad propia.
 
 3. EVIDENCIA POR MONEDA
 -----------------------
-- O/D → O. Ignora lo sensorial por la visión (2.2).
-- Di/De → De. Llena vacíos funcionales para otros (2.1).
-- Oi/Oe → Oi. Necesita el para qué antes de hablar (2.3).
-- N/S → N. La visión completa fácil, la ejecución difícil (2.2).
-- F/T → T. Decide por "¿funciona?" (2.4).
-- Sleep/Play → P. Prioriza el proyecto del otro (2.1).
-- Consume/Blast → B. Blast para definir objetivos (2.3).
-- Info/Energy → ENERGY (Consume último). Necesita recargar (2.5).
-- I/E → E (Consume último). Totem +4.
-- Sensorial M/F → F-S. No siente el dolor; tira posesiones (2.2, 2.5).
-- De M/F → M-De. Blast fuerte con quienes deciden (2.3).
-- Animal doblemente activado: Blast (opuesto de Consume): Ni y Te.
-- Tipo social: no se menciona (en INTJ/01 es 3).
-- Modalidad FM: visual; pierde la voz si habla mucho (2.3).
+- O/D → O. Adopta una postura natural de mediadora neutral («Suiza») sin ver
+  a la gente como amenaza (2.11), mientras sus temores se centran en el caos
+  del mundo material (2.6, 2.13).
+- Di/De → De. Prioriza la resolución práctica para otros, postergando tareas
+  propias para cubrir vacíos funcionales en la tribu con [Sav M-Te] (2.2, 2.3).
+- Oi/Oe → Oi. Desarrolla planificaciones lineales con visión a largo plazo y
+  muestra rigidez para variar el rumbo una vez fijada la meta (2.4, 2.12, 2.13).
+- N/S → N. Habita en el plano conceptual y de patrones abstractos globales,
+  desconectándose de los datos sensitivos del presente (2.4, 2.6, 2.14).
+- F/T → T. Toma decisiones basándose en la funcionalidad objetiva y logística,
+  prescindiendo al inicio de evaluar gustos personales (2.2, 2.9, 2.12).
+- Sleep/Play → Play. Vuelca su energía al exterior coordinando recursos para
+  la tribu antes de resguardar tiempo para el descanso propio (2.2, 2.8, 2.10).
+- Consume/Blast → Blast. Comunica, enseña y formula directivas sistemáticas a
+  los demás con total soltura antes de asimilar nueva información externa
+  (2.7, 2.12, 2.14).
+- Info/Energy → ENERGY (Consume último). Al ser [Consume last], gasta energía
+  sin pausa organizando el entorno exterior hasta quedar exhausta, requiriendo
+  retiro intenso para recargarse (2.6, 2.10).
+- I/E → E (Consume último). Aunque en privado mantiene un perfil reservado,
+  su energía dominante se vuelca a la acción hacia la tribu por encima de sus
+  procesos de absorción interna (2.2, 2.10).
+- Sensorial M/F → F-S. Su sensorial es móvil, frágil y desprovisto de registro
+  del dolor corporal; olvida alertas físicas y sufre tropiezos motrices sin
+  advertirlos (2.4, 2.5, 2.6).
+- De M/F → M-De. Su extroversión de decisión ejerce una presión directiva firme
+  e inamovible, exigiendo a otros clarificar metas y ordenar procesos con
+  rigor (2.3, 2.12).
+- Animal doblemente activado: Blast (opuesto de Consume): Ni y Te. Dispone de
+  activación máxima en [Sav M-Ni] y [Sav M-Te], sus dos funciones superiores,
+  otorgándole solvencia directiva contundente y pedagógica al intervenir en lo
+  colectivo (2.7, 2.12).
+- Tipo social: no se menciona formalmente en la entrevista, aunque se aborda
+  la necesidad de recarga en el tótem energético.
 
 4. DEMONS, TIDAL WAVES Y CRECIMIENTO
 ------------------------------------
-- Se femenino demon: tropezar sin frenar; ejecución agotadora (2.2, 2.7).
-- Fi en 3º: aprender a decidir por gusto (2.4).
-- Herramientas: hitos pequeños; hábitos sensoriales mínimos (2.7, 2.8);
-  preguntarse qué sintió (2.4).
+- [Dem F-Se] como desconexión física: desatención de necesidades fisiológicas
+  primarias (nueve horas seguidas sin ir al baño, comer ni beber al
+  concentrarse) y torpeza motriz cotidiana (caída involuntaria de comida al
+  suelo) (2.4, 2.6).
+- [Dem F-Fi] e indeterminación identitaria: subordinación de inclinaciones
+  personales ante la conveniencia ajena, cediendo ante los deseos del resto e
+  ignorando por años el agrado propio en favor de la funcionalidad externa
+  (2.2, 2.8, 2.9).
+- Maremotos ante la dispersión fáctica: crisis de parálisis y agotamiento ante
+  la ejecución práctica de proyectos amplios. Si bien la visión abstracta en
+  [Sav M-Ni] se articula fluidamente, la gestión de detalles concretos de
+  [Dem F-Se] drena velozmente su vitalidad (2.6, 2.13).
+- Riesgo de colapso orgánico: hábito de avanzar hacia las metas desatendiendo
+  el desgaste físico bajo la premisa de seguir viva, con riesgo de sufrir un
+  quiebre severo de salud en la madurez (2.15).
+- Rutas de crecimiento e integración de [MF NF Sleep]: ejercitación
+  retrospectiva para identificar el impacto afectivo de las vivencias y
+  revalidar su [Dem F-Fi]; adopción consciente de tareas por simple deleite;
+  fraccionamiento de metas complejas en pasos sensoriales mínimos; y fijación
+  de rutinas corporales no negociables (desayuno diario y caminatas) para
+  sostener la salud (2.9, 2.13, 2.15).
 
 5. NOTAS PARA EL PROYECTO
 -------------------------
-- [Seguimiento] Ver INTJ/01: cuatro años después cambió su enfoque del
-  último animal.
-- [Se femenino demon] "Puede chocar diez veces sin sentir dolor" (2.2).
-  Útil para la ficha de modalidades.
-- [Blast guiado por Ni] Blastea solo si hay propósito; guía al otro con
-  preguntas en lugar de dar la conclusión (2.3).
-- [Si vs Se] Conflicto de pareja por los objetos: ella puede tirar todo,
-  él los vive como propios (2.5).
-- Contenido reducido: anécdotas del entrevistador sobre su pareja,
-  sobre jefes con generalizaciones por tipo y sobre conflictos con
-  otros tipos, omitidas; comentario sobre la salud de una figura
-  pública, omitido.
+- [Blast doblemente activado] y jerarquía funcional: Ratifica el principio de
+  potencial derivado de las posiciones. Al basarse en [1.Hero Ni] y [2.Parent Te]
+  (ambas en el Top 3), [MM NT Blast] muestra solvencia organizativa total:
+  estructura visiones y coordina sistemas sin titubeos al intervenir (2.7, 2.12).
+- [Blast > Play] y contención comunicativa: Pese a calificar como [Energy dom],
+  [Extraverted] y poseer dos animales masculinos en extroversión, la entrevistada
+  es quieta y reservada socialmente. Esto prueba que [1.Hero Ni] impone un filtro
+  estricto de finalidad que frena la emisión de [Sav M-Te]; sumado a la modalidad
+  [FM Visual/Tester], donde el canal visual atenúa la locuacidad frente a
+  perfiles auditivos (2.7, cruce con INTJ/01 e INTJ/15).
+- [Dem F-Se] frente a [Dem M-Se]: Aporta una distinción valiosa sobre las
+  polaridades en los Demons. Mientras un sensorial masculino reacciona al
+  choque físico con enfado y parada forzada, el sensorial femenino se adormece
+  ante el dolor corporal e ignora el tropiezo con tal de cruzar la meta mental
+  (2.4, 2.5).
+- Contraste conyugal exacto y extroversión real: Convivir con un [ENFP] opuesto
+  [MM-Ne/Fi-CS/P(B)] prueba que la sociabilidad no deriva linealmente de los
+  animales: el marido ([Blast last], [Consume > Sleep]) actúa como elemento
+  sociable por su [Sav M-Fi], mientras ella ([Blast > Play], [Consume last])
+  acusa un veloz vaciamiento de energía como [Energy dom] (2.10).
+- Contenido reducido: anécdotas domésticas del entrevistador sobre vajilla y
+  limpieza con su pareja, digresiones sobre MySpace, comentarios cómicos sobre
+  terapias con delfines y cristales en el centro laboral, y menciones al
+  eneagrama omitidas por directriz metodológica.
+
+6. COMENTARIOS CLAUDE
+---------------------
+- La entrevista coincide plenamente con lo esperado a ciegas en la sección 0:
+  ejecutora volcada a resolver contingencias exteriores con [Sav M-Te], vacío
+  crítico de asimilación informativa ([Consume last]) y descuido notable del
+  registro corporal presente ([Dem F-Se]).
+- Resulta muy instructiva su explicación de por qué un perfil con [Blast > Play]
+  y [Blast doblemente activado] se muestra socialmente silencioso. La primacía de
+  [1.Hero Ni] opera como filtro que restringe el uso de [Sav M-Te] a demandas
+  estratégicas, mientras la modalidad visual atenúa el impulso de hablar. Ello
+  matiza la idea de que [Extraverted] o [MM NT Blast] impliquen una presencia
+  invasiva.
+- Aporta evidencia valiosa para P6 y P8 al mostrar cómo el carácter femenino de
+  [Dem F-Se] adormece el dolor físico en favor de la abstracción de [Sav M-Ni],
+  permitiendo esfuerzos extremos como acrobacias aéreas o jornadas de nueve
+  horas sin comer ni beber.
+- Para P2, se comprueba que [1.Hero Ni] manda sobre el empuje comunicativo de
+  [MM NT Blast]: el animal posee un potencial intachable, pero su activación
+  queda subordinada al criterio de necesidad de la primera función.
+- El contraste con su cónyuge ofrece una confirmación metodológica clave: la
+  condición de [Energy dom] frente a [Info dom] predice el ritmo de fatiga y la
+  exigencia de recarga con mayor exactitud que la extroversión clásica.

@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pauta de html por función</title>
+<style>
+  :root {
+    color-scheme: light;
+    --rotulo-tema: "Tema oscuro";
+    --fondo: #fbfaf7;
+    --texto: #1f2126;
+    --tenue: #5a5e66;
+    --linea: #dedbd2;
+    --panel: #f4f2eb;
+    --acento: #3b4250;
+    --tinte: color-mix(in srgb, var(--acento) 6%, var(--fondo));
+    --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --medida: 41rem;
+  }
+  /* El tema sigue al sistema; el botón de la cabecera lo invierte. */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #c9ccd3;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+    :root:has(#tema:checked) {
+      color-scheme: light;
+      --rotulo-tema: "Tema oscuro";
+      --fondo: #fbfaf7;
+      --texto: #1f2126;
+      --tenue: #5a5e66;
+      --linea: #dedbd2;
+      --panel: #f4f2eb;
+      --acento: #3b4250;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #c9ccd3;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--serif);
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+    line-height: 1.65;
+  }
+  .hoja { padding: 0 1.25rem 5rem; }
+  .col { max-width: var(--medida); margin-inline: auto; }
+
+  p { margin: 0 0 1.1em; }
+  a { color: inherit; }
+  strong { font-family: var(--sans); font-size: 0.94em; font-weight: 700; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.82em;
+    padding: 0.05em 0.3em;
+    border-radius: 3px;
+    background: var(--panel);
+    border: 1px solid var(--linea);
+    overflow-wrap: anywhere;
+  }
+
+  .fn {
+    font-family: var(--sans);
+    font-size: 0.88em;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  .rotulo {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--acento);
+    margin: 0 0 0.5rem;
+  }
+
+  /* ---------- Cabecera ---------- */
+  .portada { padding: 4.5rem 0 2.5rem; }
+  .sobretitulo {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(2.1rem, 1.5rem + 3vw, 3.1rem);
+    line-height: 1.12;
+    margin: 0 0 0.6rem;
+    text-wrap: balance;
+  }
+  .ruta { font-family: var(--sans); font-size: 0.9rem; color: var(--tenue); margin: 0 0 2rem; }
+
+  .ficha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem 2rem;
+    margin: 0 0 2.2rem;
+    padding: 1.3rem 0;
+    border-top: 1px solid var(--linea);
+    border-bottom: 1px solid var(--linea);
+    font-family: var(--sans);
+  }
+  .ficha dt {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin-bottom: 0.2rem;
+  }
+  .ficha dd { margin: 0; font-size: 0.98rem; line-height: 1.4; }
+
+  .indice { font-family: var(--sans); font-size: 0.92rem; }
+  .indice ol { margin: 0; padding: 0; list-style: none; counter-reset: sec; }
+  .indice li { counter-increment: sec; border-top: 1px solid var(--linea); }
+  .indice li:last-child { border-bottom: 1px solid var(--linea); }
+  .indice a { display: flex; gap: 0.9rem; padding: 0.55rem 0; text-decoration: none; color: var(--texto); }
+  .indice a::before { content: counter(sec); color: var(--acento); font-weight: 700; min-width: 1ch; }
+  .indice a:hover, .indice a:focus-visible { color: var(--acento); }
+
+  /* ---------- Secciones ---------- */
+  section { padding-top: 3.6rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.65rem);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 1.5rem;
+    padding-top: 1.4rem;
+    border-top: 2px solid var(--texto);
+    text-wrap: balance;
+  }
+  h2 .num { display: block; font-size: 0.78rem; letter-spacing: 0.12em; color: var(--acento); margin-bottom: 0.35rem; }
+  h3 { font-family: var(--sans); font-size: 1.08rem; line-height: 1.3; font-weight: 700; margin: 0 0 0.6rem; }
+
+  .destacado {
+    margin: 1.8rem 0;
+    padding: 1.2rem 1.4rem 0.3rem;
+    border-left: 3px solid var(--acento);
+    background: var(--tinte);
+  }
+
+  /* Listas numeradas de criterios */
+  .criterios { margin: 0 0 1.4rem; padding: 0; list-style: none; counter-reset: crit; }
+  .criterios > li {
+    counter-increment: crit;
+    position: relative;
+    padding: 0.9rem 0 0.2rem 2.6rem;
+    border-top: 1px solid var(--linea);
+  }
+  .criterios > li::before {
+    content: counter(crit);
+    position: absolute;
+    left: 0;
+    top: 0.95rem;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 50%;
+    border: 1px solid var(--acento);
+    color: var(--acento);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.6rem;
+    text-align: center;
+  }
+  .criterios > li > p:last-child { margin-bottom: 0.7rem; }
+
+  /* Bloques del orden del documento */
+  .bloque { padding-top: 1.3rem; margin-top: 0.4rem; border-top: 1px solid var(--linea); }
+  h2 + .bloque { border-top: none; padding-top: 0; margin-top: 0; }
+  .bloque h3 .num {
+    display: inline-block;
+    min-width: 1.6rem;
+    color: var(--acento);
+  }
+  .bloque ul { margin: 0 0 1.1em; padding-left: 1.2rem; }
+  .bloque li { margin-bottom: 0.45em; }
+  .bloque li::marker { color: var(--acento); }
+
+  /* Paleta */
+  .paleta { margin: 1.2rem 0 1.4rem; border: 1px solid var(--linea); border-radius: 6px; overflow: hidden; }
+  .paleta table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.9rem; }
+  .paleta th {
+    text-align: left;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    padding: 0.7rem 0.9rem;
+    background: var(--panel);
+    border-bottom: 1px solid var(--linea);
+  }
+  .paleta td { padding: 0.55rem 0.9rem; border-top: 1px solid var(--linea); vertical-align: middle; }
+  .paleta tr:first-child td { border-top: none; }
+  .paleta td .fn { font-size: 1.02rem; }
+  .muestra {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.2rem 0.55rem 0.2rem 0.25rem;
+    border-radius: 4px;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .muestra i { width: 1.1rem; height: 1.1rem; border-radius: 3px; display: inline-block; }
+  .muestra.claro { background: #fbfaf7; color: #1f2126; border: 1px solid #dedbd2; }
+  .muestra.oscuro { background: #16171a; color: #e6e4df; border: 1px solid #34363c; }
+  .fondos { font-family: var(--sans); font-size: 0.88rem; color: var(--tenue); }
+
+  .subcriterios { margin: 0.4rem 0 0.8rem; padding-left: 1.2rem; }
+  .subcriterios li { margin-bottom: 0.6em; }
+  .subcriterios li::marker { color: var(--acento); }
+
+  .historial { margin: 0; padding: 0; list-style: none; }
+  .historial li { padding: 0.9rem 0 0.2rem; border-top: 1px solid var(--linea); }
+  .historial .ver { font-family: var(--sans); font-weight: 700; color: var(--acento); margin-right: 0.4rem; }
+
+  footer {
+    margin-top: 4.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--linea);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--tenue);
+  }
+
+  /* Color de cada función */
+  .te, .fn.te { color: var(--c-te); }
+  .ti, .fn.ti { color: var(--c-ti); }
+  .fe, .fn.fe { color: var(--c-fe); }
+  .fi, .fn.fi { color: var(--c-fi); }
+  .se, .fn.se { color: var(--c-se); }
+  .si, .fn.si { color: var(--c-si); }
+  .ne, .fn.ne { color: var(--c-ne); }
+  .ni, .fn.ni { color: var(--c-ni); }
+
+  /* Moléculas: un círculo por función, unido al de su misma letra */
+  .moleculas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.4rem 1rem;
+    margin: 0.6rem 0 1.6rem;
+    padding: 1.4rem 1rem 1.1rem;
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+    background: var(--panel);
+  }
+  .familia { margin: 0; text-align: center; }
+  .familia .par { display: flex; align-items: center; justify-content: center; }
+  .familia .enlace { width: 0.55rem; height: 3px; background: var(--linea); flex: none; }
+  .molecula {
+    width: 3.5rem; height: 3.5rem;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--sans); font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em;
+    color: var(--fondo);
+    flex: none;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .molecula.te { background: var(--c-te); } .molecula.ti { background: var(--c-ti); }
+  .molecula.fe { background: var(--c-fe); } .molecula.fi { background: var(--c-fi); }
+  .molecula.se { background: var(--c-se); } .molecula.si { background: var(--c-si); }
+  .molecula.ne { background: var(--c-ne); } .molecula.ni { background: var(--c-ni); }
+  .familia figcaption {
+    margin-top: 0.55rem;
+    font-family: var(--sans); font-size: 0.78rem; color: var(--tenue); line-height: 1.35;
+  }
+  .familia figcaption b { color: var(--texto); }
+
+  /* ---------- Botón de tema (sin JavaScript: casilla oculta + :has) ---------- */
+  .arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 1rem;
+  }
+  .arriba .sobretitulo { margin: 0; }
+  .tema-casilla {
+    position: absolute;
+    width: 1px; height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tema-boton {
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--tenue);
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .tema-boton::after { content: var(--rotulo-tema); }
+  .tema-boton:hover { color: var(--texto); border-color: var(--tenue); }
+  .tema-casilla:focus-visible + .tema-boton { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  /* ---------- Adaptación ---------- */
+  @media (max-width: 45rem) {
+    .portada { padding-top: 2.8rem; }
+    .ficha { grid-template-columns: 1fr; }
+    .paleta { overflow-x: auto; }
+    .paleta td, .paleta th { padding-inline: 0.6rem; }
+    .paleta .nombre { display: none; }
+    .moleculas { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* ---------- Impresión ---------- */
+  @page { size: A4; margin: 2.2cm; }
+  @media print {
+    :root, :root:has(#tema:checked) {
+      color-scheme: light;
+      --fondo: #fff; --texto: #000; --tenue: #444; --linea: #bbb;
+      --panel: #fff; --acento: #333; --tinte: #fff;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+    body { font-size: 10.5pt; line-height: 1.5; }
+    .hoja { padding: 0; }
+    .indice, .tema-boton { display: none; }
+    .portada { padding-top: 0; }
+    section { padding-top: 1.6rem; }
+    .col { max-width: none; }
+    .bloque, .criterios > li, .paleta, .moleculas, .destacado { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+    .muestra { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Pauta del proyecto</p>
+    <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+    <label for="tema" class="tema-boton"></label>
+  </div>
+  <h1>Pauta de html por función</h1>
+  <p class="ruta"><code>08 - Entendimientos/entrevistas/funciones/&lt;FUNCION&gt;.html</code></p>
+
+  <dl class="ficha">
+    <div>
+      <dt>Versión</dt>
+      <dd>1.6 (2026-11-10)</dd>
+    </div>
+    <div>
+      <dt>Fuente</dt>
+      <dd><code>Pauta de html por funcion.md</code></dd>
+    </div>
+  </dl>
+
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#proposito">Propósito y alcance</a></li>
+      <li><a href="#tipo">Tipo de archivo</a></li>
+      <li><a href="#contenido">Criterios de contenido</a></li>
+      <li><a href="#orden">Orden del documento</a></li>
+      <li><a href="#visual">Criterios visuales</a></li>
+      <li><a href="#verificacion">Verificación antes de dar por terminado un archivo</a></li>
+      <li><a href="#historial">Historial de cambios</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main class="col">
+
+<!-- ============ 1 ============ -->
+<section id="proposito">
+  <h2><span class="num">1</span>Propósito y alcance</h2>
+
+  <p>Cada <code>&lt;FUNCION&gt;.html</code> es la versión de lectura del <code>&lt;FUNCION&gt;.md</code> que está en la misma carpeta. Presenta el mismo entendimiento de la función como dominante, con una estructura visual que deja ver de un vistazo lo que en el <code>.md</code> está en prosa corrida: el eje 90/10, las dos polaridades, las dos ramas con sus variantes y las confusiones.</p>
+
+  <aside class="destacado">
+    <p class="rotulo">Regla de fuente</p>
+    <p>El <code>.md</code> es la fuente. El <code>.html</code> no agrega contenido ni lo corrige. Si el texto cambia, se cambia primero el <code>.md</code> y después se regenera el <code>.html</code>.</p>
+  </aside>
+
+  <p>Esta misma pauta tiene su versión de lectura en <code>Pauta de html por funcion.html</code>, con el mismo estilo visual. La regla es la misma: se edita este <code>.md</code> y después se regenera el <code>.html</code>.</p>
+</section>
+
+<!-- ============ 2 ============ -->
+<section id="tipo">
+  <h2><span class="num">2</span>Tipo de archivo</h2>
+
+  <ol class="criterios">
+    <li><p><strong>Un solo archivo autónomo.</strong> Todo el CSS va dentro del <code>&lt;style&gt;</code> del propio archivo. No hay hojas de estilo, fuentes, imágenes ni scripts externos. Debe abrirse sin conexión con doble clic.</p></li>
+    <li><p><strong>Sin JavaScript.</strong> La página es estática. El índice funciona con anclas y el botón de tema, con CSS.</p></li>
+    <li><p><strong>HTML semántico.</strong> <code>lang="es"</code>, un solo <code>&lt;h1&gt;</code>, secciones con <code>&lt;section&gt;</code> y <code>&lt;h2&gt;</code>, subsecciones con <code>&lt;h3&gt;</code>. Las listas son listas y las fichas son <code>&lt;dl&gt;</code>.</p></li>
+    <li><p><strong>Nombre y lugar.</strong> Mismo nombre que el <code>.md</code>, con extensión <code>.html</code>, en la misma carpeta: <code>Fi.md</code> y <code>Fi.html</code>.</p></li>
+    <li><p><strong>Lectura en pantalla primero, impresión después.</strong> Se adapta al ancho del teléfono (una sola columna) y trae estilos de impresión para pasarlo a PDF en A4.</p></li>
+    <li><p><strong>Tema claro y oscuro, con botón para alternar.</strong> Al abrir, la página sigue la preferencia del sistema (<code>prefers-color-scheme</code>). Un botón en la cabecera pasa al otro tema y vuelve. Funciona sin JavaScript: es una casilla oculta y el selector <code>:has()</code> de CSS. La elección no se guarda, así que al volver a abrir el archivo se ve otra vez el tema del sistema. En un navegador sin <code>:has()</code> el botón no hace nada y la página sigue el tema del sistema.</p></li>
+  </ol>
+</section>
+
+<!-- ============ 3 ============ -->
+<section id="contenido">
+  <h2><span class="num">3</span>Criterios de contenido</h2>
+
+  <ol class="criterios">
+    <li><p><strong>Texto íntegro.</strong> Todos los párrafos del <code>.md</code> aparecen completos y en el mismo orden. No se resume, no se amplía y no se reescribe.</p></li>
+    <li><p><strong>Solo se agregan rótulos.</strong> El HTML puede sumar títulos cortos de bloque ("Polaridad femenina", "Variante estándar", "En el trabajo") y los datos de la ficha inicial, que salen del propio texto. Ningún rótulo afirma algo que el <code>.md</code> no diga.</p></li>
+    <li><p><strong>Ajustes mínimos permitidos.</strong> Cuando un párrafo pasa a ser una lista o se parte en dos bloques, se pueden quitar los conectores que la estructura vuelve redundantes ("Primero,", "Segundo,") y ajustar la mayúscula inicial. Nada más.</p></li>
+    <li><p><strong>Reglas heredadas de la pauta de funciones.</strong> Solo las funciones cognitivas van entre corchetes. No se citan números de entrevista, videos ni nombres propios. No hay siglas técnicas ni marcas de estado.</p></li>
+    <li><p><strong>Sin emojis ni iconos decorativos.</strong></p></li>
+  </ol>
+</section>
+
+<!-- ============ 4 ============ -->
+<section id="orden">
+  <h2><span class="num">4</span>Orden del documento</h2>
+
+  <p>El orden es fijo y sigue las cinco secciones de la pauta de entendimiento por función.</p>
+
+  <div class="bloque">
+    <h3><span class="num">0</span>Cabecera</h3>
+    <ul>
+      <li>Sobretítulo: "Entendimiento de la función como dominante". En la misma línea, alineado a la derecha de la columna, el <strong>botón de tema</strong>, que dice a qué tema pasa ("Tema oscuro" o "Tema claro").</li>
+      <li>Título (<code>&lt;h1&gt;</code>): la función entre corchetes y su nombre completo.</li>
+      <li><strong>Ficha</strong> con cuatro datos: tipo de función (decisión o percepción, extravertida o introvertida), opuesta polar en cuarta posición, y los dos tipos que la tienen como dominante, cada uno con su pila de cuatro funciones.</li>
+      <li><strong>Barra del eje polar</strong>: un segmento de 90% para la función dominante y uno de 10% para la opuesta.</li>
+      <li><strong>Índice</strong> con enlaces a las cinco secciones.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">1</span>Definición de la función como dominante y su sombra polar</h3>
+    <ul>
+      <li>Párrafos en prosa.</li>
+      <li>El párrafo de la sombra polar va en un <strong>bloque destacado</strong>, rotulado con la función opuesta.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">2</span>Mirada desde adentro</h3>
+    <ul>
+      <li>Párrafos de apertura en prosa.</li>
+      <li><strong>Comparación de polaridades</strong> en dos paneles, uno encima del otro y dentro de la columna de texto: masculina y femenina, en el orden en que aparecen en el <code>.md</code>. Cada panel lleva un título y una línea con sus adjetivos. No van en paralelo, para que se lean de corrido.</li>
+      <li>Párrafo de cierre en prosa.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">3</span>Las dos ramas y sus variantes</h3>
+    <ul>
+      <li><strong>Una tarjeta por rama.</strong> El encabezado de la tarjeta dice el tipo y su pila.</li>
+      <li>Dentro de cada tarjeta, <strong>dos bloques</strong>: variante estándar y variante <em>jumper</em>. Cada bloque muestra el orden de apoyo de las cuatro funciones en esa variante y, debajo, su texto.</li>
+      <li>Después de las tarjetas, <strong>tres bloques de factores</strong> que modulan la función: los animales (último y doblemente activado), la polaridad de las funciones del medio y el ritmo de energía.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">4</span>Cómo se ve desde afuera</h3>
+    <ul>
+      <li><strong>Un bloque por ámbito</strong>, con un rótulo corto encima del párrafo que nombra lo que describe (por ejemplo: valores, normas, vínculos, trabajo, cuidado personal). El rótulo va dentro de la columna de texto, alineado con el párrafo, igual que en los factores de la sección 3. Los ámbitos son los que trae el <code>.md</code>, en su orden.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">5</span>Confusiones frecuentes</h3>
+    <ul>
+      <li><strong>Un bloque por confusión</strong>, titulado "Con [X] dominante". El orden es el del <code>.md</code>, que va de la confusión más habitual a la menos. Debajo del título puede ir una línea corta de contexto si el párrafo la da ("La más habitual", "En la variante <em>jumper</em> del INFP").</li>
+      <li><strong>Claves de desempate</strong> como lista numerada de tres preguntas, con la conclusión debajo en un bloque destacado.</li>
+    </ul>
+  </div>
+
+  <div class="bloque">
+    <h3><span class="num">–</span>Pie</h3>
+    <ul>
+      <li>Una línea que dice de qué archivo es versión y con qué versión de esta pauta se hizo.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section id="visual">
+  <h2><span class="num">5</span>Criterios visuales</h2>
+
+  <ol class="criterios">
+    <li><p><strong>Tipografía.</strong> Cuerpo en serif del sistema (Georgia y equivalentes), entre 17 y 19 px, interlineado 1,65. Títulos y rótulos en sans del sistema. Es la misma pareja que usa <code>01 - Edicion Comentada de Jung/build/libro.html</code>.</p></li>
+
+    <li><p><strong>Ancho de lectura y alineación.</strong> La columna de texto no pasa de unos 70 caracteres por línea y va centrada. Todo lo que pertenece al texto (títulos, rótulos, párrafos, listas, bloques destacados) se alinea a esa misma columna: nada sobresale hacia los márgenes ni queda colgado a un costado. La única pieza más ancha son las tarjetas de las ramas, con sus dos variantes en paralelo, centradas sobre el mismo eje para que la página se lea como un solo bloque.</p></li>
+
+    <li>
+      <p><strong>Un color por función.</strong> Cada una de las ocho funciones tiene un color fijo, con un tono para el tema claro y otro para el oscuro. Hacen falta los dos porque un tono que se lee bien sobre fondo claro queda apagado y sin contraste sobre fondo oscuro, y al revés: el tono oscuro es más profundo y el claro, más luminoso, pero los dos son el mismo color. Al imprimir se usan los tonos del tema claro.</p>
+
+      <div class="paleta">
+        <table>
+          <thead>
+            <tr><th>Función</th><th class="nombre">Color</th><th>Tema claro</th><th>Tema oscuro</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="fn te">[Te]</span></td><td class="nombre">azul intenso</td><td><span class="muestra claro"><i style="background:#0a64b2"></i>#0a64b2</span></td><td><span class="muestra oscuro"><i style="background:#67b0f9"></i>#67b0f9</span></td></tr>
+            <tr><td><span class="fn ti">[Ti]</span></td><td class="nombre">azul índigo</td><td><span class="muestra claro"><i style="background:#3d4f8f"></i>#3d4f8f</span></td><td><span class="muestra oscuro"><i style="background:#9fb0ee"></i>#9fb0ee</span></td></tr>
+            <tr><td><span class="fn fe">[Fe]</span></td><td class="nombre">rojo vivo</td><td><span class="muestra claro"><i style="background:#be241f"></i>#be241f</span></td><td><span class="muestra oscuro"><i style="background:#fb8274"></i>#fb8274</span></td></tr>
+            <tr><td><span class="fn fi">[Fi]</span></td><td class="nombre">rojo frambuesa</td><td><span class="muestra claro"><i style="background:#a23b63"></i>#a23b63</span></td><td><span class="muestra oscuro"><i style="background:#ee92b3"></i>#ee92b3</span></td></tr>
+            <tr><td><span class="fn se">[Se]</span></td><td class="nombre">verde vivo</td><td><span class="muestra claro"><i style="background:#227637"></i>#227637</span></td><td><span class="muestra oscuro"><i style="background:#73d484"></i>#73d484</span></td></tr>
+            <tr><td><span class="fn si">[Si]</span></td><td class="nombre">verde esmeralda</td><td><span class="muestra claro"><i style="background:#2b6e4f"></i>#2b6e4f</span></td><td><span class="muestra oscuro"><i style="background:#7fd1a6"></i>#7fd1a6</span></td></tr>
+            <tr><td><span class="fn ne">[Ne]</span></td><td class="nombre">amarillo dorado</td><td><span class="muestra claro"><i style="background:#8c6802"></i>#8c6802</span></td><td><span class="muestra oscuro"><i style="background:#f5ba26"></i>#f5ba26</span></td></tr>
+            <tr><td><span class="fn ni">[Ni]</span></td><td class="nombre">amarillo ocre</td><td><span class="muestra claro"><i style="background:#8a5a00"></i>#8a5a00</span></td><td><span class="muestra oscuro"><i style="background:#e3b560"></i>#e3b560</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Debajo de la tabla, la versión HTML de esta pauta muestra cada función como una molécula: un círculo pintado con su color y con su nombre adentro, unido a la otra función de su misma letra. Las moléculas siguen el tema elegido, así que con el botón se ven en claro y en oscuro.</p>
+
+      <div class="moleculas">
+        <figure class="familia">
+          <div class="par"><span class="molecula te">[Te]</span><span class="enlace" aria-hidden="true"></span><span class="molecula ti">[Ti]</span></div>
+          <figcaption><b>T</b> · azul<br>azul intenso y azul índigo</figcaption>
+        </figure>
+        <figure class="familia">
+          <div class="par"><span class="molecula fe">[Fe]</span><span class="enlace" aria-hidden="true"></span><span class="molecula fi">[Fi]</span></div>
+          <figcaption><b>F</b> · rojo<br>rojo vivo y rojo frambuesa</figcaption>
+        </figure>
+        <figure class="familia">
+          <div class="par"><span class="molecula se">[Se]</span><span class="enlace" aria-hidden="true"></span><span class="molecula si">[Si]</span></div>
+          <figcaption><b>S</b> · verde<br>verde vivo y verde esmeralda</figcaption>
+        </figure>
+        <figure class="familia">
+          <div class="par"><span class="molecula ne">[Ne]</span><span class="enlace" aria-hidden="true"></span><span class="molecula ni">[Ni]</span></div>
+          <figcaption><b>N</b> · amarillo<br>amarillo dorado y amarillo ocre</figcaption>
+        </figure>
+      </div>
+
+      <p class="fondos">Fondo claro <code>#fbfaf7</code>, texto <code>#1f2126</code>. Fondo oscuro <code>#16171a</code>, texto <code>#e6e4df</code>.</p>
+
+      <ul class="subcriterios">
+        <li><strong>Una familia por letra.</strong> Las dos funciones de cada letra comparten familia de color: F en rojos (<span class="fn fe">[Fe]</span> rojo vivo, <span class="fn fi">[Fi]</span> rojo frambuesa), N en amarillos (<span class="fn ne">[Ne]</span> amarillo dorado, <span class="fn ni">[Ni]</span> amarillo ocre), S en verdes (<span class="fn se">[Se]</span> verde vivo, <span class="fn si">[Si]</span> verde esmeralda) y T en azules (<span class="fn te">[Te]</span> azul intenso, <span class="fn ti">[Ti]</span> azul índigo). Así se reconoce de un vistazo de qué letra es cada función.</li>
+        <li><strong>Extravertidas más intensas.</strong> Dentro de cada familia, la función extravertida tiene un tono un poco más fuerte que la introvertida: más saturado y vivo, mientras que la introvertida es más sobria. Las introvertidas son la base de cada familia, y cada extravertida se elige en su misma familia con más intensidad de color y un contraste parecido.</li>
+        <li><strong>Opuestos en familias distintas.</strong> Cada pareja de opuestos fijos cambia de letra (<span class="fn te">[Te]</span> y <span class="fn fi">[Fi]</span>, <span class="fn ti">[Ti]</span> y <span class="fn fe">[Fe]</span>, <span class="fn se">[Se]</span> y <span class="fn ni">[Ni]</span>, <span class="fn si">[Si]</span> y <span class="fn ne">[Ne]</span>), así que los opuestos quedan siempre en familias distintas: azul frente a rojo y verde frente a amarillo.</li>
+        <li><strong>Contraste.</strong> Todos los tonos tienen un contraste de al menos 4,5:1 con el fondo de su tema, así que se leen bien dentro del texto. Medido, va de 4,9:1 en el peor caso del tema claro (<span class="fn ne">[Ne]</span>) a 10,2:1 en el mejor del oscuro (también <span class="fn ne">[Ne]</span>).</li>
+        <li><strong>Acento del archivo.</strong> El color de la función del archivo es además su acento: se usa en el título, la barra 90/10, los rótulos y los bordes de los bloques destacados. En <code>Fi.html</code> el acento es el rojo frambuesa y en <code>Ne.html</code>, el amarillo dorado. El resto de la página es neutro.</li>
+        <li><strong>Puntos débiles conocidos.</strong> El amarillo tiene que ser oscuro para leerse sobre fondo claro, y tan oscuro casi no admite más intensidad: en el tema claro <span class="fn ne">[Ne]</span> es apenas más vivo y más amarillo que <span class="fn ni">[Ni]</span>, y la diferencia se nota sobre todo en el tema oscuro. Además, dentro de cada familia los dos tonos se parecen a propósito. Si hace falta separar más dos funciones de la misma familia, se ajusta el tono de una sin salir de la familia, y se registra en el historial.</li>
+      </ul>
+    </li>
+
+    <li><p><strong>Funciones entre corchetes, cada una con su color.</strong> Cada <span class="fn fi">[Fi]</span>, <span class="fn te">[Te]</span>, etc. va en un <code>&lt;span class="fn xx"&gt;</code> (donde <code>xx</code> es la función en minúscula: <code>fi</code>, <code>te</code>...), con letra sans, sin corte de línea y pintada con el color de esa función según la tabla del punto 3, en claro, en oscuro y al imprimir. Vale para todas las funciones del documento, no solo la del archivo: en <code>Fi.html</code>, <span class="fn te">[Te]</span> va en azul y <span class="fn ne">[Ne]</span> en amarillo. En las pilas de cuatro (<span class="fn">[<span class="fi">Fi</span>, <span class="ne">Ne</span>, <span class="si">Si</span>, <span class="te">Te</span>]</span>) cada función lleva su color y los corchetes y comas quedan en el color del texto que las rodea.</p></li>
+
+    <li><p><strong>Jerarquía sobria.</strong> Bordes finos y fondos apenas teñidos. Sin sombras fuertes, sin degradados, sin animaciones.</p></li>
+
+    <li><p><strong>Adaptación.</strong> Por debajo de 720 px de ancho, las dos columnas y las tarjetas pasan a una sola columna. No hay desplazamiento horizontal.</p></li>
+
+    <li><p><strong>Impresión.</strong> Fondo blanco, texto negro, sin índice ni botón de tema, cualquiera sea el tema elegido en pantalla. Las tarjetas y los bloques no se cortan entre páginas cuando es posible.</p></li>
+  </ol>
+</section>
+
+<!-- ============ 6 ============ -->
+<section id="verificacion">
+  <h2><span class="num">6</span>Verificación antes de dar por terminado un archivo</h2>
+
+  <ol class="criterios">
+    <li><p>Todas las oraciones del <code>.md</code> están en el <code>.html</code> (se comprueba con un script temporal en el scratchpad, que no se guarda en el proyecto).</p></li>
+    <li><p>No hay recursos externos (<code>http</code>, <code>&lt;script&gt;</code>, <code>&lt;link&gt;</code>).</p></li>
+    <li><p>Se abre en el navegador y se revisa en ancho de escritorio y de teléfono.</p></li>
+  </ol>
+</section>
+
+<!-- ============ 7 ============ -->
+<section id="historial">
+  <h2><span class="num">7</span>Historial de cambios</h2>
+
+  <ul class="historial">
+    <li><p><span class="ver">1.0 (2026-11-10).</span> Primera versión. Se define con <code>Fi.html</code> como primer caso.</p></li>
+    <li><p><span class="ver">1.1 (2026-11-10).</span> A pedido del usuario, los rótulos de la sección 4 dejan de ir al margen izquierdo y pasan encima de cada párrafo, dentro de la columna. Se agrega la regla de que nada sobresale de la columna centrada. <code>Fi.html</code> regenerado.</p></li>
+    <li><p><span class="ver">1.2 (2026-11-10).</span> A pedido del usuario: cada función entre corchetes se pinta con su propio color de la tabla (antes iban todas en el color del texto); las polaridades pasan de dos columnas en paralelo a dos paneles apilados dentro de la columna. <code>Fi.html</code> regenerado.</p></li>
+    <li><p><span class="ver">1.3 (2026-11-10).</span> A pedido del usuario, el criterio visual 3 suma el nombre de cada color y los motivos de la paleta (opuestos en familias distintas, contraste medido, acento del archivo y el punto débil entre <span class="fn te">[Te]</span> e <span class="fn ni">[Ni]</span>). La pauta pasa a tener su propia versión en <code>Pauta de html por funcion.html</code>.</p></li>
+    <li><p><span class="ver">1.4 (2026-11-10).</span> A pedido del usuario, se agrega un botón para alternar entre tema claro y oscuro (antes la página solo seguía al sistema). Se hace con CSS, sin JavaScript. El criterio visual 3 explica por qué cada color tiene dos tonos. <code>Fi.html</code> y <code>Pauta de html por funcion.html</code> regenerados.</p></li>
+    <li><p><span class="ver">1.5 (2026-11-10).</span> A pedido del usuario, los colores se ordenan por familias según la letra de la función: F rojo, N amarillo, S verde, T azul. Se conservan seis tonos de la paleta anterior, reasignados (<span class="fn ti">[Ti]</span> pasa al índigo y <span class="fn ni">[Ni]</span> al ocre), y se suman dos: verde esmeralda para <span class="fn se">[Se]</span> y amarillo dorado para <span class="fn ne">[Ne]</span>. Salen el verde azulado y el violeta. <code>Fi.html</code>, <code>Ne.html</code> y <code>Pauta de html por funcion.html</code> regenerados.</p></li>
+    <li><p><span class="ver">1.6 (2026-11-10).</span> A pedido del usuario, las funciones extravertidas pasan a tener un tono un poco más fuerte que las introvertidas de su familia. Las introvertidas quedan como base: <span class="fn fi">[Fi]</span> y <span class="fn ni">[Ni]</span> se mantienen, <span class="fn si">[Si]</span> toma el verde esmeralda que tenía <span class="fn se">[Se]</span> y <span class="fn ti">[Ti]</span> sigue en índigo. Las extravertidas se recalculan más intensas: <span class="fn te">[Te]</span> azul intenso, <span class="fn fe">[Fe]</span> rojo vivo, <span class="fn se">[Se]</span> verde vivo y <span class="fn ne">[Ne]</span> amarillo dorado más vivo. Sale el verde oliva. La versión HTML de la pauta suma una molécula por función debajo de la tabla. <code>Fi.html</code>, <code>Ne.html</code> y <code>Pauta de html por funcion.html</code> regenerados.</p></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="col">
+  <p>Versión de lectura de <code>Pauta de html por funcion.md</code>, versión 1.6.</p>
+</footer>
+
+</div>
+</body>
+</html>

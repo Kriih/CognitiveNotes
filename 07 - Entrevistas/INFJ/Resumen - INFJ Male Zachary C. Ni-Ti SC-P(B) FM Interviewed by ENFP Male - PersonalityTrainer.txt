@@ -5,224 +5,288 @@ Tipo declarado en el título: Ni-Ti SC/P(B) FM
 Código (notación del proyecto): FM-Ni/Ti-SC/P(B)
 Monedas: O/Di/Oi/N/T/S/C/ENERGY/I/F-S/M-De
 Funciones: [ M-Ni / M-Fe / F-Ti / F-Se ]   (jumper: Savior en 1ª y 3ª)
-Modalidad: FM ("Visual") · Escala del totem: -5 (Hedgehogs)
+Posiciones: [1.Hero Ni] [2.Parent Ti] [3.Child Fe] [4.Inferior Se]   · letras clásicas: [IxxJ]
+Animales: [MF NT Sleep] > [FF ST Consume] > [FM SF Play] > [MM NF Blast]
+Modalidad: FM ("Visual") · Visual > Tester > Kinesthetic > Audio · Escala del totem: -5 (Hedgehogs)
+Etiquetas: [1.Hero Ni] [2.Parent Ti] [3.Child Fe] [4.Inferior Se] [IxxJ] [Sav M-Ni] [Sav F-Ti] [Dem M-Fe] [Dem F-Se] [MF NT Sleep] [FF ST Consume] [FM SF Play] [MM NF Blast] [Sleep > Consume] [Consume > Play] [Blast last] [Consume doblemente activado] [FM Visual/Tester] [Energy dom] [Introverted] [Jumper] [Inferior doblemente activada]
 Género del entrevistado: masculino
 Entrevistador: presentador del canal (ENFP Male) — MF-Ne/Te-PB/C(S)
 ==============================================================
 
+0. LO QUE ESPERARÍA PARA ESTE TIPO (ANTES DE LEER)
+--------------------------------------------------
+Al ser un [IxxJ] [Jumper] con [Sav M-Ni] y [Sav F-Ti], se esperaría una
+marcada introversión orientada a organizar conceptos y marcos lógicos
+mediante [MF NT Sleep], con alto potencial al unir dos funciones Savior.
+Con [Blast last], enseñar y comunicar a la tribu mediante [MM NF Blast]
+será su mayor Demon, postergando la interacción social de [Dem M-Fe].
+Al tener [Consume doblemente activado], su [Inferior doblemente activada]
+en [Dem F-Se] ([abierta P4], hipótesis) forzará el consumo de datos
+sensoriales concretos pero con la torpeza e inseguridad de su posición.
+
 1. CONTEXTO
 -----------
-Entrevista uno a uno de la serie del canal. El entrevistado fue tipado
-unos tres años y medio antes de la entrevista; se creía INTP (Ti y Ne).
-Es Visual (FM), una combinación que el entrevistador dice no haber visto
-antes en un INFJ. Menciona que tiene un récord mundial de pogo (salto
-con saltador). Tiene una entrevista de seguimiento en INFJ/18.
-
-Mismas Savior y animales que INFJ/04, 05 y 07 (Ni/Ti-SC/P(B)), con la
-modalidad FM: el Decider extravertido (Fe) es masculino y el Ti,
-femenino.
+Entrevista individual por videollamada de 57 minutos en el canal
+PersonalityTrainer, conducida por el entrevistador ([MF-Ne/Te-PB/C(S)]).
+El entrevistado es un adulto joven de perfil analítico y técnico,
+poseedor de un récord en pogo saltarín. Fue tipado formalmente por Dave y
+Shan hace tres años y medio como [FM-Ni/Ti-SC/P(B)]; antes se consideraba
+[INTP], desconociendo su estructura [IxxJ] [Jumper].
 
 2. PREGUNTAS Y RESPUESTAS (INTERPRETADAS)
 -----------------------------------------
 
-2.1 El resultado
-P.  ¿Qué sintió al recibir el tipo?
-R.  No era lo que esperaba: estaba aferrado a INTP. Entendía bien sus
-    animales y que era Ti, pero ser Single Observer con Ni lo
-    sorprendió. En las semanas siguientes empezó a verlo. Ser "el tipo
-    que todos quieren ser" le resulta divertido, sin tomárselo en serio.
+2.1 Reacción al resultado oficial y confusión previa con [INTP]
+P.  Cómo recibiste el resultado de [FM-Ni/Ti-SC/P(B)] y qué te hacía creer
+    que eras [INTP].
+R.  Fue una sorpresa porque estaba convencido de ser [INTP] por mi uso de
+    [Ti] y [Ne]. Poco antes sospechaba que era [Oi], pero saber que mi
+    función principal era [1.Hero Ni] supuso un giro. Entendía mis
+    animales y priorizaba la lógica subjetiva [Ti], pero no me veía como el
+    [IxxJ] organizador típico. Me tomó semanas asimilar el código en mi vida.
+Lectura del entrevistador: Bromea sobre la fascinación con este tipo y lo
+raro de su variante visual.
 
-2.2 Consume doblemente activado (doble femenino)
-P.  ¿Cómo vive tener Se y Ti doblemente activados en el Consume?
-R.  Por eso no se veía IJ: asociaba a los IJ con Blast. Consume todo el
-    tiempo y lo que le cuesta es devolver. Como es doble femenino, es
-    muy "movible": eso lo hace selectivo con lo que deja entrar, porque
-    sabe que le va a mover la identidad, y a la vez crédulo: en el
-    momento toma en serio todo lo que le dicen y recién después lo
-    filtra. También es fácil tomarle el pelo, porque no está atento al
-    juego social.
+2.2 La condición de «lagarto de cristal» por [Consume doblemente activado]
+P.  Qué implica tener [FF ST Consume] doblemente activado y doble femenino
+    siendo [IxxJ].
+R.  Aclara por qué no me veía como un [IxxJ]. Se los asocia con emitir
+    directrices, mientras que mi impulso es absorber datos con [Consume] sin
+    ordenar a otros. Al ser doble femenino, mi identidad lógica y la
+    asimilación sensorial son maleables; soy selectivo con lo que consumo
+    porque altera mis esquemas. Al inicio soy crédulo y acepto los datos, y
+    solo después me detengo a cribarlos.
+Lectura del entrevistador: Explica que al activar [Dem F-Se] y [Sav F-Ti],
+el sujeto aparenta ser un [ExxP] o [IxxP], ocultando su base organizadora.
 
-2.3 Autoconciencia (Sleep + Consume)
-P.  Con Sleep y Consume arriba, ¿es consciente de sí todo el tiempo?
-R.  Sí, como un fantasma que se mira desde afuera; lo da por sentado y se
-    sorprende cuando otros no lo tienen. El costo es que casi toda su
-    atención apunta a sí mismo, y eso deja vacíos: no ve el mundo ni a
-    la gente alrededor.
-P.  ¿Eso le genera inseguridad frente a la tribu?
-R.  Mucha. Como solo se mira a sí mismo, no sabe cómo lo perciben los
-    otros, y de eso sale mucho miedo. Su respuesta es presentar la
-    versión más perfecta de sí para ser "a prueba de balas", y ahí se
-    mete en problemas.
-P.  ¿Es el escudo del De masculino sobre un Di femenino?
-R.  Totalmente. Envidia a la gente que transmite calma y una base
-    sólida. Él está nervioso y "empujando hacia afuera" para que nada
-    pase el escudo, porque cualquier crítica que llegue se le clava en
-    la identidad y la sobreanaliza.
+2.3 La autoconciencia dual mediante [MF NT Sleep] y [FF ST Consume]
+P.  De qué forma experimentas la observación simultánea de tu interior y de
+    tu conducta externa.
+R.  La imagen del fantasma que se mira desde fuera refleja mi vivencia. Casi
+    toda mi atención está volcada hacia adentro, vigilando mis pensamientos
+    y actos. Esto crea puntos ciegos: desconecto del entorno físico y apenas
+    percibo las señales de quienes me rodean, pues mi energía está
+    absorbida por este escaneo interior.
+Lectura del entrevistador: Plantea que [MF NT Sleep] y [FF ST Consume]
+delanteros generan un autoanálisis agudo pero restan presencia exterior.
 
-2.4 Quienes están dentro del escudo
-P.  ¿Cómo es con la gente cercana?
-R.  Los percibe distinto: son parte de su identidad, de su "caja de lo
-    conocido"; ya tiene una versión de ellos en la mente, así que no hay
-    miedo. Uno a uno siempre le resulta más fácil que en grupo.
-P.  ¿Cambia de energía según el lugar?
-R.  Mucho, es un "cambio de código" severo. Con familia o amigos íntimos
-    está en su burbuja y puede soltarse y ser muy divertido. Con gente
-    nueva o en grupo, se cierra, y a veces elige a propósito situaciones
-    uno a uno. Las situaciones con gente nueva directamente las evita.
+2.4 Inseguridad social y la función protectora de [Dem M-Fe]
+P.  Cómo afrontas el contacto con la tribu teniendo identidad sensible y
+    función social masculina.
+R.  Estar centrado en mí mismo me genera desconocimiento sobre lo que otros
+    piensan. Al temer ser juzgado, busco proyectar una imagen impecable que
+    me blinde. Es un escudo rígido: si una opinión ajena supera esa barrera,
+    la herida cala hondo y me causa dolor prolongado, obligándome a estar en
+    alerta defensiva.
+Lectura del entrevistador: Asocia esto a [Dem M-Fe], que opera como coraza
+dura para resguardar una identidad maleable.
 
-2.5 Double Decider: el freno
-P.  ¿Cómo maneja conocer gente nueva?
-R.  Se estresa (¿podrá entenderlos?, ¿les caerá bien?), pero no se
-    desboca: cuando esos pensamientos suben mucho los nota y les pone
-    tope. Aprendió a simular la perspectiva del otro: el empleado de
-    atención al público trata con gente más difícil todo el día y no
-    piensa mucho en él; los demás están preocupados por sí mismos, no
-    por lo que hace él.
+2.5 Contraste entre el círculo íntimo y los contextos desconocidos
+P.  Cómo cambia tu energía con personas de confianza frente a grupos nuevos.
+R.  El contraste es drástico. Mis allegados están integrados en mi marco
+    seguro y con ellos me muestro animado, bromista y sociable. En cambio,
+    ante un grupo nuevo me repliego de golpe y paso a un modo silencioso.
+    Prefiero encuentros individuales para conectar con un interlocutor a la
+    vez sin sobrecargarme.
+Lectura del entrevistador: Compara este cambio con otros perfiles que
+alternan entre vitalidad íntima e inhibición pública.
 
-2.6 Ti femenino y los elogios
-P.  ¿Le gusta que lo elogien por inteligente?
-R.  Le resulta neutro: ya lo sabe y no busca nada en ese elogio. Lo que
-    le importa es conectar con la persona. Le gustaría más que lo
-    elogien por enseñar (su Blast último), porque es en lo que se
-    esfuerza; por recolectar lo nuevo, menos, porque sabe que no lo hace
-    bien y sentiría que miente.
+2.6 El freno regulador del [Double Decider] ante la ansiedad social
+P.  Cómo controlas la inseguridad social cuando tratas con desconocidos.
+R.  Mis temores sociales no caen en espirales paranoicas. Aunque al inicio
+    tema causar mala impresión, mi autoconciencia frena esa inquietud. Me
+    recuerdo que los demás están en sus propios asuntos y no me juzgan con
+    dureza; asumir esa perspectiva me tranquiliza y normaliza el contacto.
+Lectura del entrevistador: Considera esta relativización una muestra de
+equilibrio relacional propia de un [Double Decider].
 
-2.7 Blast último doblemente masculino
-P.  ¿Cómo vive su Blast (Ni + Fe, los dos masculinos)?
-R.  No lo desarrolla, pero lo siente siempre presente, como un bloque
-    abstracto "justo delante de la frente". Del otro lado, su Se femenino
-    hace que el mundo real le resulte dudoso, menos real que su
-    imaginación. Esa presencia del Fe no le gusta: él quiere jugar con
-    sus aparatos, construir y entender cómo funcionan las cosas, pero no
-    puede ignorar lo abstracto y lo emocional; lo siente como un peso que
-    arrastra.
-Lectura del entrevistador: imagen de globos de distinto tamaño según el
-    orden del stack; el Fe tiene un recipiente grande pero poco inflado,
-    y podría llegar a superar al Ti y al Se si lo practicara.
-R.  Le gusta la idea: el Ti "solo llega hasta cierto punto" y siente que
-    en el Fe está la vida, aunque practicarlo le resulte muy incómodo.
+2.7 Recepción de elogios y vivencia de las funciones Demon
+P.  Qué sientes ante elogios a tu inteligencia frente a los dirigidos a
+    funciones Demon.
+R.  Que alaben mi lógica en [Sav F-Ti] me es indiferente porque ya la doy
+    por sentada. En cambio, cuando valoran mis esfuerzos por comunicar o
+    desenvolverme en tareas prácticas, el impacto es grato porque reconoce
+    un empeño deliberado. Si el elogio apunta a mi destreza física, temo
+    engañar al otro por mis limitaciones sensoriales.
+Lectura del entrevistador: Señala que los elogios a los Demons provocan
+mayor gratificación por el esfuerzo consciente que implican.
 
-2.8 Confianza con el Ti en 3er lugar
-P.  Otra entrevistada con su tipo dice sentirse insegura aun con Ti
-    Savior. ¿Le pasa?
-R.  Depende del contexto. Solo, haciendo lo suyo, se siente muy seguro.
-    Con gente le cuesta tener convicción y sostener una postura; los Ti
-    dominantes lo hacen sin problema y los envidia, aunque ve que a
-    veces se pasan. Ser complaciente lo hace agradable, pero también se
-    pasa de complaciente. Prefiere "esconderse en la oscuridad": dice
-    que probablemente no le mostrará este video a nadie.
+2.8 El peso de [MM NF Blast] como cuarto animal
+P.  Cómo vives la comunicación estructurada teniendo [MM NF Blast] último.
+R.  La siento como una presencia ineludible, como un bloque macizo frente a
+    mi frente. No la busco de forma espontánea; prefiero mecanismos técnicos,
+    pero no puedo eludir esa responsabilidad abstracta y social. Es un peso
+    muerto que arrastro, aunque sé que encierra un enorme potencial de
+    crecimiento si la ejercito.
+Lectura del entrevistador: Usa la analogía de globos para explicar que las
+funciones altas de la base conservan gran potencial aun sin entrenamiento.
 
-2.9 Fe masculino como Demon
-P.  ¿Cómo vive los valores de la tribu?
-R.  Distingue lo Savior (lo que quiere desarrollar: su identidad) de lo
-    Demon e inamovible (los valores del grupo). En grupo se alinea con
-    lo que hace el grupo o la persona más respetada; no se siente como
-    fingir, aunque lo es. Siempre registra que hay valores de tribu en
-    juego, aunque no sepa leerlos bien.
-P.  ¿Haría cumplir la conducta apropiada, como suele hacer el Fe
-    masculino?
-R.  Solo si estuviera muy seguro de que es un problema o muy acorralado.
-    Lo que le preocupa es no ser él el inapropiado; le incomoda que otro
-    lo sea, aunque no diría nada. Con alguien de su círculo íntimo sí
-    podría intervenir, porque lo siente parte de sí mismo y se siente
-    responsable.
+2.9 Falta de convicción identitaria en [Sav F-Ti] y normas de [Dem M-Fe]
+P.  Cómo se manifiesta tu postura lógica individual frente a las normas de
+    la tribu.
+R.  A solas me siento seguro de mis ideas, pero en un diálogo me cuesta
+    sostener una postura firme. Suelo ser complaciente para evitar roces.
+    Ante la tribu, percibo los valores grupales como algo pétreo a lo que
+    debo amoldarme. Solo corregiría a un amigo íntimo si actúa mal, pues lo
+    siento como parte de mi propia identidad.
+Lectura del entrevistador: Observa que un criterio femenino con función
+social masculina produce flexibilidad mental pero rigidez en el decoro grupal.
 
-2.10 Play en 3er lugar
-P.  ¿Cómo vive el Play (Se + Fe)?
-R.  Es incómodo pero alcanzable, mejor en un espacio seguro. Su "vigilante"
-    interno nunca se apaga: aun bebiendo sigue evaluando todo lo que
-    dice. Antes, ver a un amigo EP soltarse le daba miedo de que se
-    pasara; con los años siente más envidia de poder hacerlo. Tiene
-    algunos contextos donde se suelta, como el pogo, en el que se siente
-    libre; pero no se tiraría de una roca al agua.
-P.  ¿Qué sería "soltarse del todo"?
-R.  Le cuesta siquiera imaginarlo. Cuando se acerca a un riesgo, lo
-    imagina en el cuerpo: al borde de una altura le duelen los dedos;
-    tras una caída en bicicleta, cada bajada se veía cayendo otra vez.
-    Lo que sí le gustaría es más libertad social: preocuparse menos por
-    lo que dice y no ser tan callado y correcto.
+2.10 Vigilancia interna durante [FM SF Play] y riesgo físico controlado
+P.  Cómo compaginas la distensión lúdica con evitar el descontrol sensorial.
+R.  El juego en [FM SF Play] es una afición menor que solo disfruto en
+    confianza. Mi monitor interno nunca se apaga; incluso relajado vigilo mis
+    actos. En lo físico, canalizo energía en actividades dominadas, como mi
+    récord en pogo saltarín. Fuera de ese control, rehúyo riesgos; tras caer
+    en bicicleta, imaginar el choque en cada bajada me obligaba a evitarla.
+Lectura del entrevistador: Plantea que el pogo saltarín canaliza la energía
+sensorial en un marco técnico cerrado sin exponerse al descontrol exterior.
 
-2.11 Miedo al caos y Ni masculino
-P.  ¿Cómo lo frena el miedo al caos?
-R.  Es miedo a perder el control, a la incertidumbre, a desorientarse.
-    Imagina todo antes de hacerlo; si no puede imaginarlo, no lo hace.
-    Aprendió que muchas cosas se logran sin verse antes haciéndolas.
-P.  ¿Qué hace su Ni masculino?
-R.  Simula lo que va a pasar: esta entrevista ya estaba "pasando" en su
-    cabeza. Esa simulación le resulta más real que hacerse un sándwich.
-    Le alegra haber olvidado la entrevista hasta pocas horas antes,
-    porque si no la habría estado viendo todo el día. Una posibilidad
-    futura lo tranquiliza; una realidad futura agendada lo presiona,
-    porque siente que es "lo que va a pasar" y teme no poder adaptarse a
-    tiempo. Imagina lo peor para estar preparado, y por eso vive en una
-    versión más estrecha y más negativa que la realidad; con los años,
-    la mayoría de las sorpresas son agradables.
-
-2.12 Visual y Tester
-P.  ¿Cómo es ser Visual?
-R.  Gesticula para explicar, necesita una imagen (en la cabeza o
-    afuera) para entender, y siente que tiende a sobreusar lo visual.
-P.  ¿Y Tester?
-R.  Le gustan los olores y las texturas variados, aun los raros; a veces
-    quiere oler una comida sin comerla. No tolera la comida picante ni
-    las sensaciones demasiado intensas.
-
-2.13 Consejo: el equilibrio de Observer
-P.  ¿Cómo trabaja el desequilibrio entre organizar y recolectar?
-R.  Tomar información nueva le resulta casi imposible si no conecta con
-    lo que ya sabe; por eso arma categorías lo más amplias posible (OPS
-    le sirve para eso). La trampa es creer que ya consideró todo. Para él
-    crecer es ampliar esa porción estrecha de la realidad y poder pasar
-    con comodidad de "lo que sé" a "salgamos a recolectar algo nuevo",
-    para no quedarse en la misma rutina, los mismos hobbies y los mismos
-    amigos.
+2.11 Simulaciones de [Sav M-Ni], modalidad y balance como [Single Observer]
+P.  Cómo operan tus proyecciones abstractas, tu modalidad y tu crecimiento.
+R.  Mi mente corre simulaciones anticipando lo peor para no ser sorprendido;
+    luego la realidad física resulta mucho más suave. En mi modalidad [FM
+    Visual/Tester], uso apoyos visuales y aprecio olores sutiles, pero evito
+    sabores agresivos como el picante. Como observador desbalanceado, me
+    cuesta aceptar datos que no encajen en mis casillas previas. Madurar
+    exige alternar entre lo conocido y la recopilación sensorial con mayor
+    calma, viendo los tropiezos como hechos asimilables.
+Lectura del entrevistador: Concluye que percances menores frecuentes
+permiten calibrar los esquemas mentales con la realidad práctica.
 
 3. EVIDENCIA POR MONEDA
 -----------------------
-- O/D → O. Simula todo antes de hacerlo (2.11); le cuesta lo nuevo que no
-  entra en sus categorías (2.13).
-- Di/De → Di. Casi toda su atención está en sí mismo (2.3); se alinea con
-  el grupo sin hacerlo propio (2.9).
-- Oi/Oe → Oi. Rutinas, mismos hobbies y amigos por defecto (2.13).
-- N/S → N. La imaginación le resulta más real que el mundo (2.7, 2.11).
-- F/T → T. Se creía INTP; construir y entender cómo funcionan las cosas
-  (2.1, 2.7).
-- Sleep/Play → S. "Vigilante" interno que nunca se apaga (2.10).
-- Consume/Blast → C. Consume todo el tiempo y le cuesta devolver (2.2).
-- Info/Energy → ENERGY (Blast último). No se discute en el video.
-- I/E → I (Blast último). Totem -5. Cambio de código severo entre su
-  burbuja y los grupos (2.4).
-- Sensorial M/F → F-S. El mundo real le resulta dudoso (2.7); tolera
-  variedad de olores y texturas (2.12).
-- De M/F → M-De. Escudo de De masculino sobre un Ti femenino movible
-  (2.2, 2.3); haría cumplir normas solo en su círculo (2.9).
-- Animal doblemente activado: Consume (opuesto de Blast). Se y Ti, como
-  dice el entrevistador (2.2).
-- Tipo social: no se menciona (sí en INFJ/18).
-- Modalidad FM ("Visual"): Visual primero, Tester segundo (2.12).
+- O/D → O. Su conflicto prioritario gira en torno a la anticipación del
+  caos, la pérdida de control y la incertidumbre física, mientras que las
+  relaciones interpersonales no le generan una fijación persecutoria
+  desmedida (2.6, 2.10, 2.11).
+- Di/De → Di. Construye su criterio e identidad técnica en soledad,
+  mostrando reticencia a exponer sus conclusiones frente a las demandas
+  colectivas de la tribu (2.4, 2.7, 2.9).
+- Oi/Oe → Oi. Muestra una necesidad imperiosa de organizar la realidad en
+  marcos previos fijos y simular mentalmente los sucesos antes de que
+  ocurran para evitar sobresaltos (2.1, 2.11).
+- N/S → N. Vive absorto en simulaciones abstractas y conceptos generales,
+  sintiendo que las ideas en su imaginación son más reales que el entorno
+  físico tangible (2.8, 2.11).
+- F/T → T. Estructura su mundo a través de la comprensión lógica de
+  mecanismos, análisis de tipología y aparatos técnicos, postergando el
+  manejo de los vínculos sociales (2.2, 2.7, 2.9).
+- Sleep/Play → Sleep. Recarga y preserva su energía en la reflexión
+  solitaria de [MF NT Sleep], experimentando la interacción social activa
+  de [FM SF Play] como una labor supervisada por un juez interno (2.3,
+  2.5, 2.10).
+- Consume/Blast → Consume. Dedica gran parte de su tiempo a recopilar e
+  integrar información mediante [FF ST Consume], mientras que la
+  enseñanza o comunicación directiva de [MM NF Blast] representa su mayor
+  resistencia (2.2, 2.8, 2.11).
+- Info/Energy → ENERGY (Blast último). Su ordenamiento prioriza la
+  gestión y conservación de la energía personal, dejando la entrega de
+  información estructurada hacia la tribu en último lugar (2.8, 2.9).
+- I/E → I (Blast último). Tiende a retraerse hacia su espacio interno
+  seguro y solo se manifiesta con soltura expansiva cuando se encuentra
+  en absoluta confianza (2.3, 2.5, 2.10).
+- Sensorial M/F → F-S. Muestra apertura y tolerancia hacia una variedad de
+  sensaciones como texturas y olores sutiles, pero esquiva el choque de
+  estímulos físicos intensos o dolorosos (2.10, 2.11).
+- De M/F → M-De. Experimenta los requerimientos sociales de la tribu como
+  una entidad compacta y pesada, utilizando un blindaje firme para evitar
+  que vulneren su intimidad (2.4, 2.8, 2.9).
+- Animal doblemente activado: Consume (opuesto de Blast): Se y Ti. Utiliza
+  continuamente [Dem F-Se] y [Sav F-Ti] para absorber datos y analizar
+  procesos técnicos, asimilando hechos concretos aunque sin sentirse
+  plenamente diestro en su ejecución (2.2, 2.7, 2.11).
+- Tipo social: no se menciona en la entrevista.
 
 4. DEMONS, TIDAL WAVES Y CRECIMIENTO
 ------------------------------------
-- Blast último doblemente masculino: un peso abstracto siempre presente
-  que no quiere desarrollar (2.7); evita mostrarse (2.8).
-- Fe en 2º (Demon, jumper): inseguridad frente a cómo lo perciben (2.3).
-- Se en 4º: miedo físico anticipado (2.10); el mundo le parece menos real
-  (2.7).
-- Herramientas: poner tope a los pensamientos ansiosos y simular la
-  perspectiva del otro (2.5), expandir sus categorías (2.13).
+- Demons:
+  - [Dem M-Fe]: Miedo persistente a comportarse de forma inadecuada frente
+    al grupo social, sentirse obligado a amoldarse rígidamente a los valores
+    colectivos y percibir las demandas de la tribu como una amenaza
+    invasiva contra su intimidad (2.4, 2.8, 2.9).
+  - [Dem F-Se]: Ansiedad ante imprevistos en el entorno sensorial,
+    sensación de torpeza física y temor constante a sufrir accidentes o
+    daño corporal al interactuar con situaciones no controladas (2.10, 2.11).
+  - [MM NF Blast]: Resistencia profunda a organizar y empaquetar ideas
+    para compartirlas con otros, sintiendo la comunicación estructurada
+    hacia la tribu como un peso muerto insostenible (2.8, 2.11).
+- Tidal waves:
+  - Oleadas de anticipación catastrófica originadas en simulaciones
+    mentales pesimistas que generan parálisis antes de afrontar una
+    situación real (2.11).
+  - Puntos ciegos de desconexión del entorno inmediato provocados por un
+    ensimismamiento absoluto en su autobservación (2.3, 2.4).
+- Crecimiento:
+  - Ampliar de manera deliberada los marcos conceptuales de [Sav M-Ni]
+    para aceptar datos sensoriales novedosos sin desecharlos de forma
+    defensiva (2.11).
+  - Flexibilizar la alternancia perceptiva de observador balanceado,
+    transitando con mayor soltura entre lo conocido y la exploración del
+    mundo exterior (2.11).
+  - Atreverse a asumir riesgos de exposición interpersonal sin esperar a
+    construir una imagen perfecta o invulnerable (2.6, 2.9, 2.10).
 
 5. NOTAS PARA EL PROYECTO
 -------------------------
-- Cuarto caso de Ni/Ti-SC/P(B) (con INFJ/04, 05, 07): todos se tipaban o
-  se veían NT/INTP; todos se describen como muy enfocados en sí mismos y
-  con dificultad para comunicar. Este es el primero con FM: aparece el
-  "escudo" del De masculino sobre una identidad (Ti femenino) muy
-  movible, tal como lo describe el material de modalidades. Caso
-  aislado para la ficha [M-De].
-- [Consume doblemente femenino]: "selectivo y crédulo a la vez" es una
-  descripción útil del Consume con Se F + Ti F.
-- [Ni masculino]: "una realidad futura agendada" presiona más que una
-  posibilidad; imagina lo peor para no ser sorprendido.
-- Afirmación del entrevistador: el elogio que más gusta es sobre el
-  último animal o función. El entrevistado lo confirma a medias (sí para
-  el Blast, no para el Se). Una sola fuente.
+- [Jumper] Confirma de forma nítida la manifestación de un perfil
+  organizador que recurre preferentemente a [Sav F-Ti] antes que a la
+  función colectiva, lo que provocó que se identificara inicialmente como
+  un tipo analítico perceptivo [INTP] antes de su tipificación formal.
+- [Consume doblemente activado] Ilustra el fenómeno del «lagarto de
+  cristal»: al activar reiteradamente [FF ST Consume] como segundo animal,
+  adopta una conducta exploratoria y recopiladora que disfraza su base
+  [IxxJ] frente a la mirada externa y ante sí mismo.
+- [Inferior doblemente activada] Muestra que la activación constante de
+  [Dem F-Se] a través del consumo no se traduce en soltura física
+  generalizada, sino en una canalización hiperespecífica en aficiones
+  controladas (como el pogo saltarín), coexistiendo con un marcado temor al
+  caos sensorial abierto.
+- [Dem M-Fe] Evidencia cómo una función colectiva en posición intermedia
+  con polaridad masculina es vivida como una armadura protectora que
+  intenta contener las demandas de la tribu para resguardar la identidad.
+- [Cruces] Este caso comparte código exacto con INFJ/18 (donde figura la
+  misma persona, presumiblemente en un seguimiento posterior). Asimismo,
+  comparte orden de animales [Sleep > Consume] y [Blast last] con INFJ/03,
+  INFJ/04, INFJ/05, INFJ/07, INFJ/08, INFJ/11, INFJ/21, INFJ/22 e INFJ/23,
+  lo que permitirá contrastar el peso de las modalidades sensoriales en
+  esta misma configuración de funciones.
+- Contenido reducido: bromas iniciales y analogías informales del
+  entrevistador respecto a figuras históricas, referencias anecdóticas a
+  reuniones presenciales y anécdotas extensas del entrevistador sobre sus
+  propios conocidos y amistades de otros tipos.
+
+6. COMENTARIOS CLAUDE
+---------------------
+- La entrevista coincide plenamente con lo anticipado en la sección 0 en
+  cuanto a la fuerte introversión analítica de [MF NT Sleep], la extrema
+  reticencia a estructurar y enseñar hacia la tribu por causa de
+  [Blast last] y la vivencia de [Dem M-Fe] como una imposición externa que
+  obliga a una conformidad protectora.
+- Respecto a P4 ([Inferior doblemente activada]), el testimonio aporta un
+  matiz revelador: el entrevistado utiliza intensamente [Dem F-Se] debido a
+  [Consume doblemente activado], pero ese uso constante no se traduce en
+  confianza ni en desarrollo armónico de la función inferior. Por el
+  contrario, genera una alta presión interna que él mitiga reduciendo su
+  despliegue sensorial a ámbitos meticulosamente controlados (el récord de
+  pogo saltarín), mientras que en entornos abiertos persiste un temor agudo
+  al desorden físico imprevisto. Esto respalda la hipótesis de que la
+  doble activación incrementa la exigencia pero no altera el límite de
+  potencial inherente a la cuarta posición.
+- En cuanto a P2 (peso relativo entre animales y posiciones), el orden de
+  animales [Sleep > Consume] predomina notablemente en la conducta visible:
+  el constante ingreso de datos técnicos y el rechazo a la emisión directiva
+  hicieron que el sujeto se percibiera como un explorador analítico y no
+  como un organizador arquetípico, lo que explica su identificación previa
+  con [INTP].
+- En relación con P6 (polaridad frente a posición), resulta muy elocuente
+  el contraste entre [Sav F-Ti] y [Dem M-Fe]: a pesar de que el marco
+  lógico es una función Savior, su polaridad femenina le confiere una
+  notable maleabilidad y falta de convicción pública; en cambio, la función
+  colectiva Demon, al ser masculina, se manifiesta como una muralla rígida
+  e innegociable frente a la cual solo le queda acatar o esconderse.
+- Sorprende la lucidez con la que describe el mecanismo de profecía
+  negativa de [Sav M-Ni]: anticipar con rigor simulado los peores
+  desenlaces posibles funciona como una estrategia deliberada para tolerar
+  el impacto sensorial de la realidad, la cual casi siempre resulta menos
+  traumática de lo proyectado.

@@ -28,7 +28,7 @@ avance se lleva en la columna Estado.
 | ISTJ | 01 | FF-Si/Fi-SB/P(C) | hecho 2026-10-26 · 2.811 palabras · VÁLIDO |
 | ISTJ | 03 | FF-Si/Te-BP/C(S) | hecho 2026-10-26 · 2.902 palabras · VÁLIDO |
 | ISTP | 02 | FF-Ti/Se-CP/S(B) | hecho 2026-10-26 · 2.536 palabras · VÁLIDO |
-| ISTP | 01 | MF-Ti/Ni-SC/B(P) | pendiente |
+| ISTP | 01 | MF-Ti/Ni-SC/B(P) | hecho 2026-10-26 · 2.699 palabras · VÁLIDO |
 
 Hazlas de a una y en ese orden. Termina cada una del todo antes de pasar a
 la siguiente.
@@ -154,9 +154,31 @@ control que puedes editar.
   palabras). Archivo:
   `ISTJ/Resumen - ISTJ Female Hannah H. Si-Fi SB-P(C) FF
   Interviewed by ENFP Male - PersonalityTrainer.txt`.
-- Hecho: ISTJ/03 (2.902 palabras) e ISTP/02 (2.536 palabras), ambos
+- Hecho: ISTJ/03 (2.901 palabras) e ISTP/02 (2.536 palabras), ambos
   `VÁLIDO`.
-- Siguiente: ISTP/01.
+- Hecho: ISTP/01, resumen guardado y `validar` da `VÁLIDO` (2.699
+  palabras). Archivo:
+  `ISTP/Resumen - ISTP Male Uzair H. Ti-Ni SC-B(P) MF Interviewed by ENFP
+  Male - PersonalityTrainer.txt`.
+- Hecho: ISTP/04, resumen guardado y `validar` da `VÁLIDO` (2.735
+  palabras). Archivo:
+  `ISTP/Resumen - ISTP Male Michael Reif Ti-Se CS-B(P) FM Interviewed by ENFP
+  Male - PersonalityTrainer.txt`.
+- Hecho: ISTP/09, resumen guardado y `validar` da `VÁLIDO` (2.773
+  palabras). Archivo:
+  `ISTP/Resumen - ISTP Female Heather Hatherly Ti-Se CS-B(P) FM Interviewed by ENFP
+  Male - PersonalityTrainer.txt`.
+- Tanda de 10 entrevistas adicionales completadas y validadas (`VÁLIDO`):
+  * ISTP/34 (2.343 palabras)
+  * ISTJ/10 (2.217 palabras)
+  * ISTJ/14 (2.646 palabras)
+  * ISFP/07 (2.522 palabras)
+  * ISFP/10 (2.774 palabras)
+  * ISFP/18 (2.675 palabras)
+  * ISFJ/03 (2.694 palabras)
+  * ISFJ/08 (2.566 palabras)
+  * ISFJ/11 (2.673 palabras)
+  * ISFJ/12 (2.671 palabras)
 - Nota de entorno: en esta máquina `/tmp/claude-1000/entrevistas/` no
   persiste entre un comando y el siguiente. El `.header.txt` que escribe
   `preparar` se pierde, así que hay que correr `preparar` y `guardar` en
