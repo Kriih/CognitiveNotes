@@ -7,6 +7,7 @@ es un cuaderno de trabajo. Cada afirmación lleva su estado:
 - **[usuario]**: lo dijo o lo confirmó el usuario.
 - **[derivado]**: sale de las reglas del código y lo verifiqué con `tipo.py`
   sobre los 424 títulos con código.
+- **[OPS]**: lo dicen los documentos de OPS (`05 - ObjectivePersonality/03 - Documentos/`).
 - **[hipótesis]**: interpretación mía, sin confirmar.
 - **[abierta]**: pregunta pendiente (ver al final).
 
@@ -106,6 +107,18 @@ Play. **[usuario] + [derivado]**
 `preparar` imprime todo esto para cada entrevista (bloque "LECTURA
 ESTRUCTURAL").
 
+**Dos sentidos de "Top3".** **[derivado]** En las entrevistas se usa para
+dos cosas distintas: las **tres primeras funciones** (posiciones 1 a 3) y
+los **tres primeros animales** (los que no quedan últimos). Conviene
+nombrarlos así para no mezclarlos.
+- Con las tres primeras funciones se arman dos animales: el 1+2, que va
+  siempre 1º, y el 1+3.
+- Los dos sentidos señalan los mismos animales salvo cuando el 1+3 queda
+  último (familia 1+3, sección 5).
+- El lugar del 1+3 es el nivel del modelo de `08 - Entendimientos/teorico/`:
+  2º central, 3º medio, 4º extremo. Es la misma regla que el uso de la
+  Inferior, dicha por posiciones (pestaña Reglas, "Los tres Top 3").
+
 ## 3. Dos "introversiones" distintas
 
 - Letras clásicas: dependen de la 1ª función. Un Ne/Ti es [ExxP].
@@ -115,16 +128,21 @@ ESTRUCTURAL").
 
 Van las dos etiquetas. **[usuario]**
 
-## 4. Modalidades
+## 4. Sexualidad y modalidades
 
-Orden de cercanía. La regla la saqué de un solo ejemplo del usuario (FF),
-así que es **[hipótesis]**:
+**Nombres.** **[usuario]** (2026-11-15) **Sexualidad** es FF, FM, MF o MM
+(las dos monedas sexuales; en OPS, "combinación sexual"). **Modalidad**
+es Tester, Visual, Audio o Kinesthetic.
+
+Orden de cercanía. La regla la saqué de un solo ejemplo del usuario (FF), y
+coincide en las cuatro sexualidades con la tabla de
+`Sexuals/Sexuals.txt`, sección 5 **[OPS]** (revisado el 2026-11-15):
 1. la propia;
 2. la que comparte la letra sensorial (la 1ª);
 3. la que comparte la letra del De (la 2ª);
 4. la opuesta.
 
-| Modalidad | Orden | Etiqueta |
+| Sexualidad | Orden de las modalidades | Etiqueta |
 |---|---|---|
 | FF | Tester > Visual > Audio > Kinesthetic | [FF Tester/Visual] |
 | FM | Visual > Tester > Kinesthetic > Audio | [FM Visual/Tester] |
@@ -132,9 +150,16 @@ así que es **[hipótesis]**:
 | MM | Kinesthetic > Audio > Visual > Tester | [MM Kinesthetic/Audio] |
 
 Lo confirmado **[usuario]**: con [FF Tester/Visual] hay más facilidad en
-Tester y Visual, las dos con sensorial F. Eso apoya los puestos 1 y 2. El
-orden de los puestos 3 y 4 (Audio antes que Kinesthetic) es solo
-inferencia mía. Ver P5.
+Tester y Visual, las dos con sensorial F. Eso apoya los puestos 1 y 2, y
+la tabla de OPS confirma también el 3 y el 4 (Audio antes que
+Kinesthetic en un FF). OPS separa las dos primeras como dominantes y las
+dos últimas como inferiores.
+
+**[hipótesis]** Leído como Top3, igual que los animales: cada modalidad
+combina la letra sensorial y la del De, como cada animal combina una O y
+una D, y la que queda afuera es siempre la opuesta. Las dos letras propias
+aparecen dos veces en el Top3, así que la modalidad propia es la más
+reforzada. OPS no habla de un Top3 en las modalidades.
 
 ## 5. Tres familias según qué animal queda último
 
@@ -196,9 +221,9 @@ clásicas. **[derivado]**
 - **P4. Inferior doblemente activada.** ¿Más presión sin más capacidad, o
   más uso y por lo tanto desarrollo con el tiempo? A buscar: entrevistas de
   seguimiento de una misma persona y personas mayores frente a jóvenes.
-- **P5. Modalidades 3ª y 4ª.** ¿Audio antes que Kinesthetic en un FF, o los
-  dos puestos de abajo no tienen orden entre sí? ¿Qué es en concreto el
-  canal Tester?
+- **P5. Canal Tester.** ¿Qué es en concreto? (El orden de la 3ª y la 4ª
+  modalidad quedó resuelto con la tabla de OPS el 2026-11-15; ver
+  sección 4.)
 - **P6. Polaridad y posición.** Cuando una Inferior se ve débil, ¿cuánto
   explica la polaridad (por ejemplo [F-Si] frente a [M-Si]) y cuánto la
   posición? A buscar: un [4.Inferior M-Si] frente a un

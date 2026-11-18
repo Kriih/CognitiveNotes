@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Límites y preguntas abiertas · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html" aria-current="page">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Modelo de configuraciones OPS</p>
+  </div>
+  <h1>Límites y preguntas abiertas</h1>
+  <p class="etiquetas"><span class="etiqueta abierto">abierto</span></p>
+</header>
+
+<main>
+
+<section id="limites">
+  <ol>
+    <li><strong>σ no es un dato.</strong> El valor 1,5 es una elección. Con uno más chico, los órdenes extremos serían más raros; con uno más grande, todos los órdenes tenderían a pesar igual.</li>
+    <li><strong>Pesos iguales.</strong> Cada tipo pesa 1/16 y cada pareja 1/32, sin prevalencias reales.</li>
+    <li><strong>Independencia.</strong> La sexualidad se supone independiente del tipo y del orden.</li>
+    <li><strong>La regla del uso de la inferior es una hipótesis.</strong> Sale de la lógica del sistema y de los ejemplos que dieron origen a este documento. No está confirmada por una fuente sin sesgo.</li>
+    <li><strong>Peso por tipo.</strong> Cada pareja tiene el mismo reparto de niveles, así que el modelo no distingue tipos por cuánto usan su inferior. Si se quiere un peso distinto por tipo, hay que definirlo.</li>
+    <li><strong>Animales con el mismo nivel.</strong> Dos órdenes del mismo nivel reciben el mismo peso aunque el animal sea distinto (por ejemplo <span class="notacion">CP/S(B)</span> y <span class="notacion">CP/B(S)</span>).</li>
+    <li><strong>Crianza.</strong> Si usar la inferior pronto produce presión sin desarrollo (pregunta P4 del cuaderno), la crianza puede pesar en cuánto se usa la inferior. Queda abierto: el modelo no distingue entre estructura y crianza.</li>
+    <li><strong>Muestra.</strong> No entra en ningún número. Para afinar σ o probar la regla de uso de la inferior hace falta una fuente que el canal no haya elegido.</li>
+    <li><strong>Cuaderno.</strong> La definición de lagarto de cristal del cuaderno <a href="../../workflow/02%20-%20Entendimiento%20del%20sistema/entendimiento.md">entendimiento.md</a> sigue en términos de la familia 1+3. Convendría actualizarla con la regla de uso de la inferior.</li>
+  </ol>
+  <h3 id="despues">Qué leer después</h3>
+  <p>Las páginas de <code>entrevistas/</code> miran el sistema desde los casos, función por función. Por ahora están en HTML <a href="../entrevistas/funciones/Fi.html"><span class="fn fi">Fi</span></a> y <a href="../entrevistas/funciones/Ne.html"><span class="fn ne">Ne</span></a>; las demás funciones y las fichas por tipo siguen en Markdown en la misma carpeta. Salen de la misma muestra elegida por el canal, así que sirven de referencia, no de prueba.</p>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">← Mismo orden, dos grupos</a> <a class="siguiente" href="comentarios.html">Comentarios →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, que calcula todas las cifras de estas páginas. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

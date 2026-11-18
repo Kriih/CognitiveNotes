@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anexo: las ocho funciones dibujadas</title>
+<style>
+  :root {
+    color-scheme: light;
+    --rotulo-tema: "Tema oscuro";
+    --fondo: #f8f1de;
+    --texto: #3d2e1e;
+    --tenue: #6b5a46;
+    --linea: #dcc9a6;
+    --panel: #efe4c8;
+    --acento: #8c6802;
+    --tinte: color-mix(in srgb, var(--acento) 8%, var(--fondo));
+    --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --medida: 78ch;
+  }
+  /* El tema sigue al sistema; el botón de la cabecera lo invierte. */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #f5ba26;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+    :root:has(#tema:checked) {
+      color-scheme: light;
+      --rotulo-tema: "Tema oscuro";
+      --fondo: #f8f1de;
+      --texto: #3d2e1e;
+      --tenue: #6b5a46;
+      --linea: #dcc9a6;
+      --panel: #efe4c8;
+      --acento: #8c6802;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #f5ba26;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--serif);
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+    line-height: 1.65;
+  }
+  .hoja { padding: 0 1.25rem 5rem; }
+  .col { max-width: var(--medida); margin-inline: auto; }
+
+  p { margin: 0 0 1.1em; }
+  a { color: inherit; }
+  ul { margin: 0 0 1.1em; padding-left: 1.3em; }
+  li { margin-bottom: 0.4em; }
+
+  .fn {
+    font-family: var(--sans);
+    font-size: 0.88em;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  /* ---------- Cabecera ---------- */
+  .portada { padding: 4.5rem 0 0; }
+  .sobretitulo {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(2.1rem, 1.5rem + 3vw, 3.1rem);
+    line-height: 1.12;
+    margin: 0 0 1.6rem;
+    text-wrap: balance;
+  }
+
+  .indice { font-family: var(--sans); font-size: 0.92rem; margin: 0 0 1rem; }
+  .indice ol { margin: 0; padding: 0; list-style: none; }
+  .indice li { margin: 0; border-top: 1px solid var(--linea); }
+  .indice li:last-child { border-bottom: 1px solid var(--linea); }
+  .indice a { display: block; padding: 0.55rem 0; text-decoration: none; color: var(--texto); }
+  .indice a:hover, .indice a:focus-visible { color: var(--acento); }
+
+  /* ---------- Secciones ---------- */
+  section { padding-top: 3.6rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.65rem);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 1.2rem;
+    padding-top: 1.4rem;
+    border-top: 2px solid var(--texto);
+    text-wrap: balance;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-size: 1.08rem;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 2rem 0 0.6rem;
+  }
+
+  .destacado {
+    margin: 0 0 1.8rem;
+    padding: 1.2rem 1.4rem 0.3rem;
+    border-left: 3px solid var(--acento);
+    background: var(--tinte);
+  }
+  .lema { font-style: italic; }
+
+  /* ---------- Dibujos ---------- */
+  .dibujo { margin: 0 0 0.5rem; overflow-x: auto; }
+  .dibujo svg { display: block; width: 100%; min-width: 34rem; height: auto; }
+  .dibujo text { font-family: var(--sans); fill: var(--texto); }
+  .dibujo .tit { font-size: 20px; font-weight: 700; }
+  .dibujo .pie { font-size: 13px; fill: var(--tenue); }
+  .dibujo .divisor { stroke: var(--linea); }
+  /* Te */
+  .dibujo .enredo { fill: none; stroke: var(--tenue); stroke-linecap: round; }
+  .dibujo .via { stroke: var(--c-te); stroke-linecap: round; }
+  .dibujo .flecha-te { fill: none; stroke: var(--c-te); }
+  .dibujo .decision { fill: var(--c-te); }
+  .dibujo .descarte { stroke: var(--c-te); stroke-dasharray: 3 3; opacity: 0.7; }
+  .dibujo .cruz { stroke: var(--tenue); stroke-linecap: round; }
+  .dibujo .resultado { fill: var(--c-te); }
+  .dibujo .reparto { stroke: var(--c-te); opacity: 0.5; }
+  .dibujo .persona { fill: color-mix(in srgb, var(--c-te) 25%, var(--fondo)); stroke: var(--c-te); }
+  /* Ti */
+  .dibujo .limite { fill: color-mix(in srgb, var(--c-ti) 7%, var(--fondo)); stroke: var(--c-ti); stroke-dasharray: 4 4; }
+  .dibujo .pieza { stroke: var(--c-ti); }
+  .dibujo .nodo { fill: var(--c-ti); }
+  .dibujo .externa { stroke: var(--tenue); stroke-dasharray: 3 3; }
+  .dibujo .bloqueo { stroke: var(--tenue); }
+  /* Fe */
+  .dibujo .clima { fill: color-mix(in srgb, var(--c-fe) 18%, var(--fondo)); }
+  .dibujo .lazo { stroke: var(--tenue); opacity: 0.6; }
+  .dibujo .lectura { stroke: var(--c-fe); opacity: 0.8; }
+  .dibujo .otro { fill: var(--panel); stroke: var(--c-fe); }
+  .dibujo .yo-fe { fill: var(--c-fe); }
+  /* Fi */
+  .dibujo .tribu { fill: var(--panel); stroke: var(--tenue); }
+  .dibujo .espera { stroke: var(--tenue); stroke-dasharray: 3 4; }
+  .dibujo .flecha-tenue { fill: none; stroke: var(--tenue); }
+  .dibujo .hondura { fill: none; stroke: var(--c-fi); }
+  .dibujo .nucleo { fill: var(--c-fi); }
+  .dibujo .propia { stroke: var(--c-fi); }
+  .dibujo .flecha-fi { fill: none; stroke: var(--c-fi); }
+  /* Ne */
+  .dibujo .base { fill: var(--linea); stroke: var(--tenue); }
+  .dibujo .rama { stroke: var(--c-ne); fill: none; stroke-linecap: round; }
+  .dibujo .punta { fill: var(--c-ne); stroke: var(--c-ne); }
+  .dibujo .abandonada { fill: none; stroke: var(--c-ne); stroke-dasharray: 2 2; }
+  /* Ni */
+  .dibujo .hilo { stroke: var(--c-ni); opacity: 0.55; stroke-linecap: round; }
+  .dibujo .dato { fill: var(--panel); stroke: var(--tenue); }
+  .dibujo .capa { fill: none; stroke: var(--c-ni); }
+  .dibujo .foco { fill: var(--c-ni); stroke: var(--c-ni); }
+  .dibujo .camino { stroke: var(--c-ni); stroke-linecap: round; }
+  .dibujo .flecha-ni { fill: none; stroke: var(--c-ni); }
+  /* Se */
+  .dibujo .estimulo { fill: color-mix(in srgb, var(--c-se) 35%, var(--fondo)); stroke: var(--c-se); }
+  .dibujo .entrada { stroke: var(--c-se); stroke-linecap: round; }
+  .dibujo .flecha-se { fill: none; stroke: var(--c-se); }
+  .dibujo .ahora { fill: var(--c-se); stroke: var(--c-se); }
+  .dibujo .halo { fill: none; stroke: var(--c-se); }
+  .dibujo .tiempo { stroke: var(--tenue); stroke-dasharray: 3 4; opacity: 0.6; }
+  .dibujo .tiempo-ahora { stroke: var(--c-se); stroke-linecap: round; }
+  /* Si */
+  .dibujo .ficha { fill: var(--panel); stroke: var(--tenue); }
+  .dibujo .ficha.coincide { fill: color-mix(in srgb, var(--c-si) 22%, var(--fondo)); stroke: var(--c-si); }
+  .dibujo .raya { stroke: var(--tenue); stroke-linecap: round; }
+  .dibujo .coincide-rayas { stroke: var(--c-si); }
+  .dibujo .nuevo { fill: none; stroke: var(--c-si); }
+  .dibujo .busca { stroke: var(--c-si); stroke-dasharray: 3 3; stroke-linecap: round; }
+  .dibujo .respuesta { stroke: var(--c-si); stroke-linecap: round; }
+  .dibujo .flecha-si { fill: none; stroke: var(--c-si); }
+
+  /* ---------- Tabla ---------- */
+  .tabla { overflow-x: auto; margin: 0 0 1.4rem; }
+  table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.92rem; line-height: 1.4; }
+  th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--linea); }
+  thead th { border-bottom: 2px solid var(--texto); }
+  tbody th { color: var(--tenue); font-weight: 600; white-space: nowrap; }
+
+  .te, .fn.te { color: var(--c-te); }
+  .ti, .fn.ti { color: var(--c-ti); }
+  .fe, .fn.fe { color: var(--c-fe); }
+  .fi, .fn.fi { color: var(--c-fi); }
+  .se, .fn.se { color: var(--c-se); }
+  .si, .fn.si { color: var(--c-si); }
+  .ne, .fn.ne { color: var(--c-ne); }
+  .ni, .fn.ni { color: var(--c-ni); }
+
+  footer {
+    margin-top: 4.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--linea);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--tenue);
+  }
+
+  /* ---------- Botón de tema (sin JavaScript: casilla oculta + :has) ---------- */
+  .arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 1rem;
+  }
+  .arriba .sobretitulo { margin: 0; }
+  .tema-casilla {
+    position: absolute;
+    width: 1px; height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tema-boton {
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--tenue);
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .tema-boton::after { content: var(--rotulo-tema); }
+  .tema-boton:hover { color: var(--texto); border-color: var(--tenue); }
+  .tema-casilla:focus-visible + .tema-boton { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  @media (max-width: 45rem) {
+    .portada { padding-top: 2.8rem; }
+  }
+
+  @page { size: A4; margin: 2.2cm; }
+  @media print {
+    :root, :root:has(#tema:checked) {
+      color-scheme: light;
+      --fondo: #fff; --texto: #000; --tenue: #444; --linea: #bbb;
+      --panel: #fff; --acento: #5c4b00; --tinte: #fff;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    }
+    body { font-size: 10.5pt; line-height: 1.5; }
+    .hoja { padding: 0; }
+    .indice, .tema-boton { display: none; }
+    .portada { padding-top: 0; }
+    section { padding-top: 1.6rem; }
+    .dibujo svg { min-width: 0; }
+    .dibujo, .destacado, table { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Anexo de Claude</p>
+    <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+    <label for="tema" class="tema-boton"></label>
+  </div>
+  <h1>Las ocho funciones dibujadas</h1>
+
+  <div class="destacado">
+    <p><strong>Interpretación propia (2026-11-17).</strong> Los dibujos son metáforas visuales, no datos de las fuentes. Resumen cómo entiendo cada función a partir de su capítulo en Libro+, de su documento en OPS y de los entendimientos de las entrevistas (<a href="Ne.html">Ne.html</a> y los <code>.md</code> de esta carpeta).</p>
+  </div>
+
+  <nav class="indice" aria-label="Contenido">
+    <ol>
+      <li><a href="#pensamiento">Pensamiento: <span class="fn te">[Te]</span> y <span class="fn ti">[Ti]</span></a></li>
+      <li><a href="#sentimiento">Sentimiento: <span class="fn fe">[Fe]</span> y <span class="fn fi">[Fi]</span></a></li>
+      <li><a href="#sensacion">Sensación: <span class="fn se">[Se]</span> y <span class="fn si">[Si]</span></a></li>
+      <li><a href="#intuicion">Intuición: <span class="fn ne">[Ne]</span> y <span class="fn ni">[Ni]</span></a></li>
+    </ol>
+  </nav>
+</header>
+
+<main class="col">
+
+<section id="pensamiento">
+  <h2>Pensamiento: <span class="fn te">[Te]</span> y <span class="fn ti">[Ti]</span></h2>
+
+  <figure class="dibujo">
+    <svg viewBox="0 0 680 400" role="img" aria-labelledby="pen-titulo pen-desc">
+      <title id="pen-titulo">Te y Ti dibujadas</title>
+      <desc id="pen-desc">A la izquierda, Te: un problema enredado pasa por dos decisiones de sí o no, descarta las opciones sobrantes y llega a un resultado que se reparte a una fila de personas. A la derecha, Ti: una estructura de piezas que encajan entre sí, dentro de un límite propio, y dos empujes de afuera que se detienen en ese límite.</desc>
+      <defs><marker id="m-te" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="flecha-te" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <text class="tit" x="180" y="48" text-anchor="middle" style="fill: var(--c-te)">Te</text>
+      <text class="tit" x="500" y="48" text-anchor="middle" style="fill: var(--c-ti)">Ti</text>
+      <line class="divisor" x1="340" y1="40" x2="340" y2="384" stroke-width="1"/>
+      <path class="enredo" d="M128 98 C148 66 172 128 188 84 S228 118 206 100 S158 124 174 88 S222 70 234 102" stroke-width="1.25"/>
+      <line class="via" x1="180" y1="118" x2="180" y2="256" stroke-width="2.5" marker-end="url(#m-te)"/>
+      <line class="descarte" x1="180" y1="160" x2="210" y2="179" stroke-width="1.25"/>
+      <g class="cruz" stroke-width="1.25"><line x1="211" y1="178" x2="221" y2="188"/><line x1="221" y1="178" x2="211" y2="188"/></g>
+      <line class="descarte" x1="180" y1="210" x2="150" y2="229" stroke-width="1.25"/>
+      <g class="cruz" stroke-width="1.25"><line x1="139" y1="228" x2="149" y2="238"/><line x1="149" y1="228" x2="139" y2="238"/></g>
+      <rect class="decision" x="175" y="155" width="10" height="10" transform="rotate(45 180 160)"/>
+      <rect class="decision" x="175" y="205" width="10" height="10" transform="rotate(45 180 210)"/>
+      <rect class="resultado" x="171" y="262" width="18" height="18" rx="2"/>
+      <g class="reparto" stroke-width="1">
+        <line x1="180" y1="280" x2="120" y2="295"/><line x1="180" y1="280" x2="140" y2="295"/><line x1="180" y1="280" x2="160" y2="295"/><line x1="180" y1="280" x2="180" y2="295"/><line x1="180" y1="280" x2="200" y2="295"/><line x1="180" y1="280" x2="220" y2="295"/><line x1="180" y1="280" x2="240" y2="295"/>
+      </g>
+      <g class="persona" stroke-width="1">
+        <circle cx="120" cy="300" r="5"/><circle cx="140" cy="300" r="5"/><circle cx="160" cy="300" r="5"/><circle cx="180" cy="300" r="5"/><circle cx="200" cy="300" r="5"/><circle cx="220" cy="300" r="5"/><circle cx="240" cy="300" r="5"/>
+      </g>
+      <text class="pie" x="180" y="332" text-anchor="middle">Sirve para todos</text>
+      <circle class="limite" cx="500" cy="195" r="95" stroke-width="1.25"/>
+      <g class="pieza" stroke-width="2.25" stroke-linecap="round">
+        <line x1="450" y1="240" x2="500" y2="240"/><line x1="500" y1="240" x2="550" y2="240"/>
+        <line x1="450" y1="240" x2="475" y2="197"/><line x1="475" y1="197" x2="500" y2="240"/>
+        <line x1="500" y1="240" x2="525" y2="197"/><line x1="525" y1="197" x2="550" y2="240"/>
+        <line x1="475" y1="197" x2="525" y2="197"/>
+        <line x1="475" y1="197" x2="500" y2="154"/><line x1="500" y1="154" x2="525" y2="197"/>
+      </g>
+      <g class="nodo">
+        <circle cx="450" cy="240" r="4.5"/><circle cx="500" cy="240" r="4.5"/><circle cx="550" cy="240" r="4.5"/>
+        <circle cx="475" cy="197" r="4.5"/><circle cx="525" cy="197" r="4.5"/><circle cx="500" cy="154" r="4.5"/>
+      </g>
+      <line class="externa" x1="630" y1="90" x2="577.8" y2="132.1" stroke-width="1.5"/>
+      <line class="bloqueo" x1="582.8" y1="138.3" x2="572.8" y2="125.9" stroke-width="2.5" stroke-linecap="round"/>
+      <line class="externa" x1="372" y1="105" x2="418.2" y2="137.5" stroke-width="1.5"/>
+      <line class="bloqueo" x1="414.7" y1="142.4" x2="421.7" y2="132.6" stroke-width="2.5" stroke-linecap="round"/>
+      <text class="pie" x="500" y="332" text-anchor="middle">Lo de afuera no alcanza</text>
+      <text class="pie" x="180" y="362" text-anchor="middle">Pocas preguntas de sí o no</text>
+      <text class="pie" x="180" y="382" text-anchor="middle">La eficacia por sobre el matiz</text>
+      <text class="pie" x="500" y="362" text-anchor="middle">Un sistema propio que cierra</text>
+      <text class="pie" x="500" y="382" text-anchor="middle">La coherencia por sobre la autoridad</text>
+    </svg>
+  </figure>
+
+  <h3><span class="fn te">[Te]</span>: un camino que se puede comprobar</h3>
+  <ul>
+    <li><strong>El enredo de arriba es el problema tal como llega:</strong> confuso, con muchos matices.</li>
+    <li><strong>Los rombos son decisiones de sí o no.</strong> <span class="fn te">[Te]</span> reduce el problema a unas pocas preguntas cerradas y descarta lo que sobra, marcado con las cruces. Pierde matices a cambio de llegar rápido a algo que se pueda hacer.</li>
+    <li><strong>El cuadrado es el resultado, y las líneas lo reparten a una fila de personas.</strong> El criterio no es privado: algo vale si funciona en la realidad y otros lo pueden comprobar. Ante algo que funciona, <span class="fn te">[Te]</span> lo usa.</li>
+    <li>Su precio es aplanar lo que no se deja medir, como lo que alguien siente o un valor que no rinde.</li>
+  </ul>
+  <p class="lema">Prioriza la eficacia compartida por sobre el matiz y el criterio personal.</p>
+
+  <h3><span class="fn ti">[Ti]</span>: una estructura que cierra por dentro</h3>
+  <ul>
+    <li><strong>Las piezas encajadas son el razonamiento propio:</strong> si esto, entonces aquello. Cada pieza se sostiene en las demás, y la estructura vale mientras cierre.</li>
+    <li><strong>El círculo punteado es el límite propio.</strong> <span class="fn ti">[Ti]</span> juzga desde adentro; no le alcanza que algo funcione, quiere entender por qué funciona, y para eso lo arma y lo desarma.</li>
+    <li><strong>Las líneas que se detienen en el borde son la autoridad y el consenso.</strong> Que alguien lo diga, o que la mayoría lo acepte, no entra como razón si no encaja en la estructura.</li>
+    <li>Su precio es aislarse en un sistema que nadie más comparte, o discutir el argumento cuando el otro solo necesitaba que lo escucharan.</li>
+  </ul>
+  <p class="lema">Prioriza la coherencia propia por sobre la autoridad externa.</p>
+
+  <h3>El contraste</h3>
+  <p>Las dos son pensamiento y las dos buscan que algo sea correcto. La diferencia está en quién lo comprueba: para <span class="fn te">[Te]</span>, el mundo; para <span class="fn ti">[Ti]</span>, la propia estructura.</p>
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th></th><th><span class="fn te">[Te]</span></th><th><span class="fn ti">[Ti]</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Pregunta</th><td>¿Funciona para todos?</td><td>¿Tengo buenas razones?</td></tr>
+        <tr><th>Criterio</th><td>Un resultado que otros pueden comprobar</td><td>La coherencia del propio razonamiento</td></tr>
+        <tr><th>Ante algo que funciona</th><td>Lo usa</td><td>Pregunta qué lo hizo posible</td></tr>
+        <tr><th>Riesgo</th><td>Aplanar lo que no se mide</td><td>Aislarse en un sistema que nadie comparte</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="sentimiento">
+  <h2>Sentimiento: <span class="fn fe">[Fe]</span> y <span class="fn fi">[Fi]</span></h2>
+
+  <figure class="dibujo">
+    <svg viewBox="0 0 680 400" role="img" aria-labelledby="sent-titulo sent-desc">
+      <title id="sent-titulo">Fe y Fi dibujadas</title>
+      <desc id="sent-desc">A la izquierda, Fe: un círculo de personas unidas entre sí alrededor de un clima compartido, y una de ellas tiende un hilo hacia cada una de las demás. A la derecha, Fi: las expectativas del grupo pasan como flechas paralelas hacia un lado, y un núcleo propio, de varias capas, apunta en otra dirección.</desc>
+      <defs>
+        <marker id="m-fi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="flecha-fi" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+        <marker id="m-tenue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="flecha-tenue" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+      </defs>
+      <text class="tit" x="180" y="48" text-anchor="middle" style="fill: var(--c-fe)">Fe</text>
+      <text class="tit" x="500" y="48" text-anchor="middle" style="fill: var(--c-fi)">Fi</text>
+      <line class="divisor" x1="340" y1="40" x2="340" y2="384" stroke-width="1"/>
+      <circle class="clima" cx="180" cy="185" r="38"/>
+      <polygon class="lazo" points="180,270 113.5,238 97.1,166 143.1,108.4 216.9,108.4 262.9,166 246.5,238" fill="none" stroke-width="1"/>
+      <g class="lectura" stroke-width="1.25" stroke-linecap="round">
+        <line x1="180" y1="270" x2="113.5" y2="238"/><line x1="180" y1="270" x2="97.1" y2="166"/><line x1="180" y1="270" x2="143.1" y2="108.4"/>
+        <line x1="180" y1="270" x2="216.9" y2="108.4"/><line x1="180" y1="270" x2="262.9" y2="166"/><line x1="180" y1="270" x2="246.5" y2="238"/>
+      </g>
+      <g class="otro" stroke-width="1.25">
+        <circle cx="113.5" cy="238" r="6.5"/><circle cx="97.1" cy="166" r="6.5"/><circle cx="143.1" cy="108.4" r="6.5"/>
+        <circle cx="216.9" cy="108.4" r="6.5"/><circle cx="262.9" cy="166" r="6.5"/><circle cx="246.5" cy="238" r="6.5"/>
+      </g>
+      <circle class="yo-fe" cx="180" cy="270" r="9"/>
+      <text class="pie" x="180" y="310" text-anchor="middle">Lee a cada uno y al grupo</text>
+      <g class="tribu" stroke-width="1">
+        <circle cx="385" cy="130" r="5"/><circle cx="385" cy="195" r="5"/><circle cx="385" cy="260" r="5"/>
+      </g>
+      <g class="espera" stroke-width="1.25">
+        <line x1="394" y1="130" x2="452" y2="130"/><line x1="548" y1="130" x2="620" y2="130" marker-end="url(#m-tenue)"/>
+        <line x1="394" y1="195" x2="452" y2="195"/><line x1="548" y1="195" x2="620" y2="195" marker-end="url(#m-tenue)"/>
+        <line x1="394" y1="260" x2="452" y2="260"/><line x1="548" y1="260" x2="620" y2="260" marker-end="url(#m-tenue)"/>
+      </g>
+      <circle class="hondura" cx="500" cy="195" r="30" stroke-width="1" opacity="0.5"/>
+      <circle class="hondura" cx="500" cy="195" r="19" stroke-width="1.5"/>
+      <circle class="nucleo" cx="500" cy="195" r="9"/>
+      <line class="propia" x1="500" y1="163" x2="500" y2="92" stroke-width="3" stroke-linecap="round" marker-end="url(#m-fi)"/>
+      <text class="pie" x="500" y="310" text-anchor="middle">Ve lo que se espera; sigue lo propio</text>
+      <text class="pie" x="180" y="362" text-anchor="middle">Un clima compartido</text>
+      <text class="pie" x="180" y="382" text-anchor="middle">La armonía por sobre la autenticidad</text>
+      <text class="pie" x="500" y="362" text-anchor="middle">Una brújula propia</text>
+      <text class="pie" x="500" y="382" text-anchor="middle">Lo propio por sobre lo esperado</text>
+    </svg>
+  </figure>
+
+  <h3><span class="fn fe">[Fe]</span>: un círculo con un clima en el medio</h3>
+  <ul>
+    <li><strong>Los puntos del círculo son las personas del grupo,</strong> unidas entre sí. La mancha del centro es el clima compartido: cómo está el grupo, qué se espera, qué conducta cae bien.</li>
+    <li><strong>El punto lleno de abajo es quien tiene <span class="fn fe">[Fe]</span>.</strong> Tiende un hilo hacia cada persona: registra qué siente, qué necesita y cómo decirle las cosas, y se ajusta casi sin pensarlo.</li>
+    <li><strong>El criterio está en el medio, no adentro.</strong> <span class="fn fe">[Fe]</span> se pregunta si algo le hace bien al grupo. Cuando funciona bien, cuida, une y nombra lo que el grupo siente.</li>
+    <li>Su precio es postergar la propia verdad para no incomodar. El <span class="fn fe">[Fe]</span> maduro se anima a incomodar con una opinión sincera.</li>
+  </ul>
+  <p class="lema">Prioriza la armonía del grupo por sobre la autenticidad individual.</p>
+
+  <h3><span class="fn fi">[Fi]</span>: una brújula propia</h3>
+  <ul>
+    <li><strong>Las flechas punteadas son lo que el grupo espera.</strong> Van todas hacia el mismo lado. <span class="fn fi">[Fi]</span> las ve con claridad: no es que no registre los valores ajenos.</li>
+    <li><strong>El núcleo de varias capas es lo que a la persona le importa de verdad.</strong> Las flechas lo rodean pero no lo atraviesan.</li>
+    <li><strong>La flecha gruesa apunta hacia otro lado:</strong> la dirección propia. <span class="fn fi">[Fi]</span> se pregunta si lo ama, si puede vivir con eso.</li>
+    <li>Su precio es que lo personal se vuelva la medida de todo, y que cueste traducir lo que uno siente a algo que el otro pueda tomar.</li>
+  </ul>
+  <p class="lema">Prioriza lo que le importa a uno por sobre lo que la tribu espera.</p>
+
+  <h3>El contraste</h3>
+  <p>Las dos son sentimiento y las dos deciden por lo que importa. La diferencia está en dónde se mide: <span class="fn fe">[Fe]</span> lo mide en el grupo y <span class="fn fi">[Fi]</span> en uno mismo.</p>
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th></th><th><span class="fn fe">[Fe]</span></th><th><span class="fn fi">[Fi]</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Pregunta</th><td>¿Le gusta a la tribu?</td><td>¿Lo amo?</td></tr>
+        <tr><th>Mira</th><td>El clima del grupo y lo que necesita cada uno</td><td>Lo que le importa a uno mismo</td></tr>
+        <tr><th>Con lo que el grupo espera</th><td>Se ajusta</td><td>Lo ve, pero no lo adopta</td></tr>
+        <tr><th>Riesgo</th><td>Postergar la propia verdad para no incomodar</td><td>Que lo personal se vuelva la medida de todo</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Las cuatro funciones de juicio también se leen en cruz. El resultado comprobable de <span class="fn te">[Te]</span> deja afuera la brújula de <span class="fn fi">[Fi]</span>, y el límite cerrado de <span class="fn ti">[Ti]</span> deja afuera el clima de <span class="fn fe">[Fe]</span>.</p>
+</section>
+
+<section id="sensacion">
+  <h2>Sensación: <span class="fn se">[Se]</span> y <span class="fn si">[Si]</span></h2>
+
+  <figure class="dibujo">
+    <svg viewBox="0 0 680 400" role="img" aria-labelledby="sen-titulo sen-desc">
+      <title id="sen-titulo">Se y Si dibujadas</title>
+      <desc id="sen-desc">A la izquierda, Se: estímulos de formas distintas llegan a la vez desde todas las direcciones a un centro, y en la línea del tiempo solo el presente está encendido. A la derecha, Si: una experiencia nueva se compara con un archivo de fichas de casos vividos, coincide con la ficha más repetida y sale una respuesta ya probada.</desc>
+      <defs>
+        <marker id="m-se" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="flecha-se" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+        <marker id="m-si" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="flecha-si" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+      </defs>
+      <text class="tit" x="180" y="48" text-anchor="middle" style="fill: var(--c-se)">Se</text>
+      <text class="tit" x="500" y="48" text-anchor="middle" style="fill: var(--c-si)">Si</text>
+      <line class="divisor" x1="340" y1="40" x2="340" y2="384" stroke-width="1"/>
+      <g class="entrada" stroke-width="1.25">
+        <line x1="265" y1="180" x2="208" y2="180" marker-end="url(#m-se)"/>
+        <line x1="248.8" y1="230" x2="202.7" y2="196.5" marker-end="url(#m-se)"/>
+        <line x1="206.3" y1="260.8" x2="188.7" y2="206.6" marker-end="url(#m-se)"/>
+        <line x1="153.7" y1="260.8" x2="171.3" y2="206.6" marker-end="url(#m-se)"/>
+        <line x1="111.2" y1="230" x2="157.3" y2="196.5" marker-end="url(#m-se)"/>
+        <line x1="95" y1="180" x2="152" y2="180" marker-end="url(#m-se)"/>
+        <line x1="111.2" y1="130" x2="157.3" y2="163.5" marker-end="url(#m-se)"/>
+        <line x1="153.7" y1="99.2" x2="171.3" y2="153.4" marker-end="url(#m-se)"/>
+        <line x1="206.3" y1="99.2" x2="188.7" y2="153.4" marker-end="url(#m-se)"/>
+        <line x1="248.8" y1="130" x2="202.7" y2="163.5" marker-end="url(#m-se)"/>
+      </g>
+      <g class="estimulo" stroke-width="1">
+        <circle cx="275" cy="180" r="5.5"/>
+        <rect x="252.4" y="231.3" width="9" height="9" rx="1"/>
+        <polygon points="209.4,264 204,273.6 214.8,273.6"/>
+        <circle cx="150.6" cy="270.4" r="5.5"/>
+        <rect x="98.6" y="231.3" width="9" height="9" rx="1"/>
+        <polygon points="85,174 79.6,183.6 90.4,183.6"/>
+        <circle cx="103.1" cy="124.2" r="5.5"/>
+        <rect x="146.1" y="85.1" width="9" height="9" rx="1"/>
+        <polygon points="209.4,83.4 204,93 214.8,93"/>
+        <circle cx="256.9" cy="124.2" r="5.5"/>
+      </g>
+      <circle class="halo" cx="180" cy="180" r="17" stroke-width="1" opacity="0.6"/>
+      <circle class="ahora" cx="180" cy="180" r="9" stroke-width="0.75"/>
+      <line class="tiempo" x1="70" y1="305" x2="290" y2="305" stroke-width="1.5"/>
+      <line class="tiempo-ahora" x1="160" y1="305" x2="200" y2="305" stroke-width="4"/>
+      <text class="pie" x="70" y="332">antes</text>
+      <text class="pie" x="180" y="332" text-anchor="middle" style="fill: var(--c-se)">ahora</text>
+      <text class="pie" x="290" y="332" text-anchor="end">después</text>
+      <rect class="ficha" x="450" y="110" width="150" height="28" rx="4" stroke-width="0.75"/>
+      <rect class="ficha" x="450" y="146" width="150" height="28" rx="4" stroke-width="0.75"/>
+      <rect class="ficha coincide" x="450" y="182" width="150" height="28" rx="4" stroke-width="1.5"/>
+      <rect class="ficha" x="450" y="218" width="150" height="28" rx="4" stroke-width="0.75"/>
+      <rect class="ficha" x="450" y="254" width="150" height="28" rx="4" stroke-width="0.75"/>
+      <g class="raya" stroke-width="1.5">
+        <line x1="466" y1="118" x2="466" y2="130"/><line x1="474" y1="118" x2="474" y2="130"/>
+        <line x1="466" y1="154" x2="466" y2="166"/>
+        <line x1="466" y1="226" x2="466" y2="238"/><line x1="474" y1="226" x2="474" y2="238"/><line x1="482" y1="226" x2="482" y2="238"/>
+        <line x1="466" y1="262" x2="466" y2="274"/>
+      </g>
+      <g class="raya coincide-rayas" stroke-width="1.5">
+        <line x1="466" y1="190" x2="466" y2="202"/><line x1="474" y1="190" x2="474" y2="202"/><line x1="482" y1="190" x2="482" y2="202"/><line x1="490" y1="190" x2="490" y2="202"/><line x1="498" y1="190" x2="498" y2="202"/><line x1="506" y1="190" x2="506" y2="202"/>
+      </g>
+      <polygon class="nuevo" points="385,188 378,200 392,200" stroke-width="1.5"/>
+      <line class="busca" x1="398" y1="196" x2="444" y2="196" stroke-width="1.5" marker-end="url(#m-si)"/>
+      <line class="respuesta" x1="606" y1="196" x2="634" y2="196" stroke-width="3" marker-end="url(#m-si)"/>
+      <text class="pie" x="525" y="332" text-anchor="middle">Archivo de casos vividos</text>
+      <text class="pie" x="180" y="362" text-anchor="middle">Todo entra a la vez, ahora</text>
+      <text class="pie" x="180" y="382" text-anchor="middle">El dato presente por sobre el plan</text>
+      <text class="pie" x="500" y="362" text-anchor="middle">Lo nuevo se compara con lo vivido</text>
+      <text class="pie" x="500" y="382" text-anchor="middle">Lo probado por sobre lo nuevo</text>
+    </svg>
+  </figure>
+
+  <h3><span class="fn se">[Se]</span>: todo entra a la vez</h3>
+  <ul>
+    <li><strong>El centro es la persona en el presente.</strong> Lo que pasa alrededor le llega de todos lados y a la vez, tal como es, sin filtrarlo por la experiencia pasada ni por un patrón.</li>
+    <li><strong>Las formas distintas son la variedad sensorial.</strong> <span class="fn se">[Se]</span> busca estímulos distintos: lugares, sabores, prácticas. Se mete en el entorno en vez de mirarlo desde afuera y reacciona rápido.</li>
+    <li><strong>En la línea de abajo solo el ahora está encendido.</strong> El antes y el después quedan tenues. Su precio es resolver cada problema de a uno, sin armar un sistema que los prevenga, y perder la dirección de largo plazo.</li>
+  </ul>
+  <p class="lema">Prioriza el dato presente por sobre el plan.</p>
+
+  <h3><span class="fn si">[Si]</span>: un archivo de casos</h3>
+  <ul>
+    <li><strong>Las fichas son casos ya vividos:</strong> experiencias y sensaciones repetidas agrupadas en una idea general, físicas (una rutina, una comida) o conceptuales.</li>
+    <li><strong>Las rayitas son las repeticiones.</strong> Cada vez que se repite algo bueno, el caso se profundiza en vez de gastarse.</li>
+    <li><strong>Lo nuevo, a la izquierda, no se toma solo:</strong> se compara con el archivo hasta encontrar el caso al que se parece.</li>
+    <li><strong>La flecha de salida es la respuesta ya probada.</strong> <span class="fn si">[Si]</span> aplica defensas conocidas a problemas nuevos en vez de diseñar una solución original. Su precio es aferrarse a lo ya organizado cuando la situación cambió y no salir a buscar datos nuevos.</li>
+  </ul>
+  <p class="lema">Prioriza lo probado por sobre lo nuevo.</p>
+
+  <h3>El contraste</h3>
+  <p>Las dos son sensación y las dos se quedan con lo concreto. La diferencia está en el tiempo: <span class="fn se">[Se]</span> vive en el presente y <span class="fn si">[Si]</span> lee el presente con el pasado.</p>
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th></th><th><span class="fn se">[Se]</span></th><th><span class="fn si">[Si]</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Movimiento</th><td>Se abre al presente: todo entra a la vez</td><td>Compara: lo nuevo va a un caso conocido</td></tr>
+        <tr><th>Ante algo nuevo</th><td>Lo prueba</td><td>Lo busca en el archivo</td></tr>
+        <tr><th>Con la repetición</th><td>Se aburre y busca variedad</td><td>La disfruta: cada vez se profundiza</td></tr>
+        <tr><th>Riesgo</th><td>Resolver de a uno, sin plan</td><td>Aferrarse a lo conocido cuando la situación cambió</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="intuicion">
+  <h2>Intuición: <span class="fn ne">[Ne]</span> y <span class="fn ni">[Ni]</span></h2>
+
+  <figure class="dibujo">
+    <svg viewBox="0 0 680 400" role="img" aria-labelledby="int-titulo int-desc">
+      <title id="int-titulo">Ne y Ni dibujadas</title>
+      <desc id="int-desc">A la izquierda, Ne: desde un solo hecho apoyado en una base de datos conocidos salen ramas que se abren en muchas posibilidades, algunas abandonadas. A la derecha, Ni: muchos datos dispersos convergen en un único punto, que se engrosa en capas y sale en una sola dirección.</desc>
+      <defs><marker id="m-ni" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="flecha-ni" d="M2 1L8 5L2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+      <text class="tit" x="180" y="48" text-anchor="middle" style="fill: var(--c-ne)">Ne</text>
+      <text class="tit" x="500" y="48" text-anchor="middle" style="fill: var(--c-ni)">Ni</text>
+      <line class="divisor" x1="340" y1="40" x2="340" y2="384" stroke-width="1"/>
+      <g class="rama">
+        <path d="M180 292 Q150 260 120 220" stroke-width="2.5"/>
+        <path d="M180 292 Q182 250 180 210" stroke-width="2.5"/>
+        <path d="M180 292 Q212 260 240 220" stroke-width="2.5"/>
+        <path d="M120 220 Q96 194 80 160" stroke-width="1.6"/>
+        <path d="M120 220 Q126 186 130 150" stroke-width="1.6"/>
+        <path d="M180 210 Q170 176 165 140" stroke-width="1.6"/>
+        <path d="M180 210 Q196 178 205 145" stroke-width="1.6"/>
+        <path d="M240 220 Q236 186 235 150" stroke-width="1.6"/>
+        <path d="M240 220 Q266 196 285 165" stroke-width="1.6"/>
+        <path d="M80 160 Q74 130 70 100" stroke-width="1"/>
+        <path d="M130 150 Q120 120 115 90" stroke-width="1"/>
+        <path d="M130 150 Q142 122 150 95" stroke-width="1"/>
+        <path d="M165 140 Q170 110 175 80" stroke-width="1"/>
+        <path d="M205 145 Q212 120 215 95" stroke-width="1"/>
+        <path d="M235 150 Q244 120 250 90" stroke-width="1"/>
+        <path d="M285 165 Q294 138 300 110" stroke-width="1"/>
+      </g>
+      <g class="punta" stroke-width="0.75">
+        <circle cx="70" cy="100" r="5"/>
+        <circle cx="115" cy="90" r="5"/>
+        <circle cx="175" cy="80" r="5"/>
+        <circle cx="250" cy="90" r="5"/>
+      </g>
+      <g class="abandonada" stroke-width="1">
+        <circle cx="150" cy="95" r="5"/>
+        <circle cx="215" cy="95" r="5"/>
+        <circle cx="300" cy="110" r="5"/>
+      </g>
+      <rect class="base" x="70" y="298" width="220" height="12" rx="4" stroke-width="0.5"/>
+      <circle class="punta" cx="180" cy="292" r="6" stroke-width="0.75"/>
+      <text class="pie" x="180" y="332" text-anchor="middle">Base: lo que ya conoce</text>
+      <g class="hilo" stroke-width="1">
+        <line x1="390" y1="85" x2="482.8" y2="190.5"/>
+        <line x1="440" y1="120" x2="485.6" y2="188.3"/>
+        <line x1="470" y1="78" x2="494.2" y2="184.7"/>
+        <line x1="530" y1="95" x2="506.6" y2="184.8"/>
+        <line x1="575" y1="125" x2="517.2" y2="190.5"/>
+        <line x1="615" y1="82" x2="517.4" y2="190.6"/>
+        <line x1="405" y1="150" x2="478" y2="196.1"/>
+        <line x1="600" y1="155" x2="522.8" y2="197.5"/>
+      </g>
+      <g class="dato" stroke-width="0.75">
+        <circle cx="390" cy="85" r="4"/>
+        <circle cx="440" cy="120" r="4"/>
+        <circle cx="470" cy="78" r="4"/>
+        <circle cx="530" cy="95" r="4"/>
+        <circle cx="575" cy="125" r="4"/>
+        <circle cx="615" cy="82" r="4"/>
+        <circle cx="405" cy="150" r="4"/>
+        <circle cx="600" cy="155" r="4"/>
+      </g>
+      <circle class="capa" cx="500" cy="210" r="22" stroke-width="1" opacity="0.6"/>
+      <circle class="capa" cx="500" cy="210" r="14" stroke-width="1.5"/>
+      <circle class="foco" cx="500" cy="210" r="7" stroke-width="0.75"/>
+      <line class="camino" x1="500" y1="236" x2="500" y2="300" stroke-width="3" marker-end="url(#m-ni)"/>
+      <text class="pie" x="500" y="332" text-anchor="middle">Una sola dirección</text>
+      <text class="pie" x="180" y="362" text-anchor="middle">Un hecho abre muchas ramas</text>
+      <text class="pie" x="180" y="382" text-anchor="middle">Lo posible por sobre lo conocido</text>
+      <text class="pie" x="500" y="362" text-anchor="middle">Muchos datos, un solo sentido</text>
+      <text class="pie" x="500" y="382" text-anchor="middle">La dirección por sobre el detalle</text>
+    </svg>
+  </figure>
+
+  <h3><span class="fn ne">[Ne]</span>: un árbol que se abre</h3>
+  <ul>
+    <li><strong>La barra de abajo es la base:</strong> lo que la persona ya juntó y ordenó. El <span class="fn ne">[Ne]</span> sano mueve variables sobre un terreno que conoce. Sin esa base, solo simula entender.</li>
+    <li><strong>El punto de partida es un hecho concreto:</strong> una charla, un objeto, un problema.</li>
+    <li><strong>Las ramas son las conexiones.</strong> Cada una se vuelve a abrir y las puntas son posibilidades. Las conexiones se arman solas, sin esfuerzo.</li>
+    <li><strong>Las puntas punteadas son ideas abandonadas</strong> cuando dejaron de ofrecer algo nuevo. Es su precio: abre mucho y cierra poco.</li>
+  </ul>
+  <p class="lema">Prioriza lo posible por sobre lo conocido.</p>
+
+  <h3><span class="fn ni">[Ni]</span>: un embudo que converge</h3>
+  <ul>
+    <li><strong>Los puntos sueltos son datos.</strong> <span class="fn ni">[Ni]</span> los toma y los junta en un solo punto.</li>
+    <li><strong>Los anillos son capas.</strong> <span class="fn ni">[Ni]</span> no cambia de idea: elige una lectura y le agrega profundidad con el tiempo.</li>
+    <li><strong>La flecha gruesa es el camino elegido:</strong> una sola dirección hacia el futuro. Su precio es que lo que no entra en esa lectura queda afuera.</li>
+  </ul>
+  <p class="lema">Prioriza la dirección por sobre el detalle.</p>
+
+  <h3>El contraste</h3>
+  <p>Las dos son intuición y las dos miran más allá del dato. La diferencia está en la forma.</p>
+  <div class="tabla">
+    <table>
+      <thead>
+        <tr><th></th><th><span class="fn ne">[Ne]</span></th><th><span class="fn ni">[Ni]</span></th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Movimiento</th><td>Se abre: de un hecho a muchas ramas</td><td>Se cierra: de muchos datos a un punto</td></tr>
+        <tr><th>Con una idea buena</th><td>Busca otra más</td><td>La profundiza</td></tr>
+        <tr><th>Riesgo</th><td>No elegir nada, abandonar</td><td>Aferrarse a una lectura, estrechar la mirada</td></tr>
+        <tr><th>Prueba práctica</th><td>Siempre quiere otra conjetura</td><td>Profundiza su mejor conjetura</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Las cuatro funciones de percepción también se leen en cruz. El archivo de <span class="fn si">[Si]</span> es lo que le falta a quien tiene <span class="fn ne">[Ne]</span> al mando, y el ahora de <span class="fn se">[Se]</span> es lo que queda afuera de la flecha de <span class="fn ni">[Ni]</span>.</p>
+</section>
+
+</main>
+
+<footer class="col">
+  <p>Anexo de Claude, interpretación propia. Sigue el estilo de la Pauta de html por función.</p>
+</footer>
+
+</div>
+</body>
+</html>

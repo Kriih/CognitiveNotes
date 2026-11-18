@@ -64,6 +64,15 @@ INTJ/26 → INTJ/44.
   last] y [Blast last] en [IxxJ] e [IxxP]. Respondí con la sección 5 de
   `entendimiento.md`: las tres familias según el último animal, con los
   conteos de los 424 títulos, y las preguntas P7 y P8.
+- **2026-11-15.** El usuario pregunta cómo entiendo la regla del Top3 en
+  cada parte del sistema. Respondí con funciones, modalidades y animales
+  como tres rankings de cuatro. Se agregó a `entendimiento.md`: los dos
+  sentidos de "Top3" y el lugar del 1+3 como nivel (sección 2), y la
+  lectura de las modalidades como Top3 (sección 4). Al revisar
+  `Sexuals.txt` apareció la tabla completa del orden de modalidades, que
+  confirma los puestos 3 y 4: P5 queda solo con la pregunta sobre Tester.
+  La explicación también va en la pestaña Reglas de
+  `08 - Entendimientos/teorico/`, y en el cuaderno `probar_regex.ipynb`.
 
 ## Hallazgos de la corrida base + FM (2026-10-25)
 

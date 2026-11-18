@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reglas del sistema · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html" aria-current="page">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Modelo de configuraciones OPS</p>
+  </div>
+  <h1>Reglas del sistema</h1>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#lectura">Cómo se lee una configuración</a></li>
+      <li><a href="#validez">Órdenes válidos y función inferior</a></li>
+      <li><a href="#top3">Los tres Top 3</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="lectura">
+  <h2><span class="num">1</span>Cómo se lee una configuración <span class="etiqueta derivado">derivado</span></h2>
+  <p>Así se lee la notación de los títulos, con el ejemplo <code>FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</code>:</p>
+  <dl class="formula">
+    <dt>FM</dt><dd>Sexualidad: si la función sensorial y el Decider extravertido son masculinos o femeninos. Hay cuatro: FF, FM, MF y MM. Cada una ordena las cuatro modalidades (pestaña <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>).</dd>
+    <dt><span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span></dt><dd>Pareja de Savior: las dos primeras funciones. <span class="fn ni">Ni</span> y <span class="fn ti">Ti</span> son ambas introvertidas, así que es un jumper.</dd>
+    <dt>SC/P(B)</dt><dd>Orden de animales: los dos primeros, luego el tercero, y entre paréntesis el último.</dd>
+  </dl>
+  <p>Una configuración tiene tres partes: la pareja de Savior (32 posibles), la sexualidad (4) y el orden de animales (4 válidos por pareja). Son 512 configuraciones en total.</p>
+</section>
+
+<section id="validez">
+  <h2><span class="num">2</span>Órdenes válidos y función inferior <span class="etiqueta derivado">derivado</span></h2>
+  <p>El primer animal es siempre el que forman las dos Savior. Los dos siguientes deben ser uno de Sleep o Play y uno de Consume o Blast. Esto deja cuatro órdenes válidos por cada Savior. Cada grupo por letra tiene dos Savior posibles (las dos parejas de cada tipo: estándar y jumper), así que ocho órdenes.</p>
+  <p>La función inferior siempre queda en cuarta posición. Su orientación define qué dos animales la contienen:</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th class="texto">Savior (ejemplo)</th><th>Inferior</th><th class="texto">Animales que la contienen</th><th class="texto">Tipos</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP</td><td class="texto">C (<span class="fn"><span class="ti">Ti</span>/<span class="se">Se</span></span>), S (<span class="fn"><span class="ti">Ti</span>/<span class="ni">Ni</span></span>)</td><td>De</td><td class="texto">Play y Blast</td><td class="texto">ISTP, INTP, ISFP, INFP</td></tr>
+      <tr><td>ExxP</td><td class="texto">C (<span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span>), P (<span class="fn"><span class="ne">Ne</span>/<span class="te">Te</span></span>)</td><td>Oi</td><td class="texto">Sleep y Blast</td><td class="texto">ENFP, ENTP, ESFP, ESTP</td></tr>
+      <tr><td>IxxJ</td><td class="texto">B (<span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span>), S (<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>)</td><td>Oe</td><td class="texto">Play y Consume</td><td class="texto">INFJ, INTJ, ISTJ, ISFJ</td></tr>
+      <tr><td>ExxJ</td><td class="texto">B (<span class="fn"><span class="te">Te</span>/<span class="ni">Ni</span></span>), P (<span class="fn"><span class="te">Te</span>/<span class="se">Se</span></span>)</td><td>Di</td><td class="texto">Sleep y Consume</td><td class="texto">ENTJ, ESTJ, ENFJ, ESFJ</td></tr>
+    </tbody>
+  </table></div>
+  <p>Ninguno de los dos animales con la inferior puede ser el Savior, así que siempre ocupan dos de las posiciones 2, 3 y 4.</p>
+</section>
+
+<section id="top3">
+  <h2><span class="num">3</span>Los tres Top 3 <span class="etiqueta derivado">derivado</span></h2>
+  <p>Funciones, modalidades y animales se ordenan igual: un ranking de cuatro. Las tres primeras posiciones son el Top 3 y la cuarta es lo que queda afuera. Las capas se diferencian en qué queda afuera y en si eso puede cambiar. Todos los ejemplos usan <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</span>, un INFJ jumper.</p>
+  <h3 id="tres-primeras-funciones">Tres primeras funciones</h3>
+  <p>Con la convención de posiciones (1ª Savior, 2ª Savior, opuesta de la 2ª, opuesta de la 1ª), el ejemplo queda <span class="fn ni">Ni</span>, <span class="fn ti">Ti</span>, <span class="fn fe">Fe</span> y <span class="fn se">Se</span>. El Top 3 son <span class="fn ni">Ni</span>, <span class="fn ti">Ti</span> y <span class="fn fe">Fe</span>; afuera queda <span class="fn se">Se</span>, la inferior. Lo que queda afuera es siempre la opuesta de la primera función: lo fija el tipo y no cambia.</p>
+  <h3 id="modalidades">Modalidades <span class="etiqueta hipotesis">hipótesis</span></h3>
+  <p>La sexualidad da dos letras: la de la función sensorial y la del Decider extravertido. Cada modalidad es una combinación de esas dos letras, igual que cada animal combina una letra Observer y una Decider: Tester es F+F, Visual es F+M, Audio es M+F y Kinesthetic es M+M. El orden que dan los documentos de OPS para cada sexualidad sigue una regla: primero la propia, después la que comparte la letra sensorial, después la que comparte la del De y al final la opuesta.</p>
+  <p>En FM el orden es Visual, Tester, Kinesthetic y Audio. Afuera queda Audio, la de las dos letras opuestas. Lo que queda afuera es siempre la opuesta y nunca cambia, así que las dos letras propias aparecen dos veces en el Top 3 y la modalidad propia es la más reforzada.</p>
+  <p class="nota">OPS no habla de un Top 3 en las modalidades: separa dos dominantes y dos inferiores. Esta lectura aplica la lógica de las otras dos capas.</p>
+  <h3 id="tres-primeros-animales">Tres primeros animales</h3>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Posición</th><th>1º</th><th>2º</th><th>3º</th><th>4º</th></tr></thead>
+      <tbody>
+        <tr><td>Animal</td><td>Sleep</td><td>Consume</td><td>Play</td><td>Blast</td></tr>
+        <tr><td>Funciones</td><td><span class="fn ni">Ni</span> + <span class="fn ti">Ti</span></td><td><span class="fn se">Se</span> + <span class="fn ti">Ti</span></td><td><span class="fn se">Se</span> + <span class="fn fe">Fe</span></td><td><span class="fn ni">Ni</span> + <span class="fn fe">Fe</span></td></tr>
+        <tr><td>Posiciones</td><td>1+2</td><td>4+2</td><td>4+3</td><td>1+3</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El Top 3 son Sleep, Consume y Play; afuera queda Blast. De lo que queda afuera salen dos monedas y el animal doblemente activado:</p>
+  <ul>
+    <li><strong>Introvertido o extravertido.</strong> Sleep y Consume entran completos en el Top 3, así que es introvertido. Con Play y Blast completos sería extravertido.</li>
+    <li><strong>Info o Energy.</strong> Sleep y Play entran completos, así que es Energy. Con Consume y Blast completos sería Info.</li>
+    <li><strong>Doblemente activado.</strong> Si se cuentan las funciones de los tres primeros animales, <span class="fn ti">Ti</span> y <span class="fn se">Se</span> aparecen dos veces. Se refuerza Consume, el opuesto del último.</li>
+  </ul>
+  <p>Es la única capa donde lo que queda afuera cambia: según el orden, el último animal puede ser el 4+3, el 4+2 o el 1+3.</p>
+  <h3 id="como-se-cruzan">Cómo se cruzan</h3>
+  <p>Con las tres primeras funciones se arman dos animales: el 1+2, que va siempre primero, y el 1+3. Dónde queda el 1+3 entre los animales es justamente el nivel de la sección anterior:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Lugar del 1+3</th><th>Nivel</th><th class="texto">Qué pasa</th></tr></thead>
+      <tbody>
+        <tr><td>2º</td><td><span class="n-central">central</span></td><td class="texto">Los dos animales hechos solo de las tres primeras funciones encabezan.</td></tr>
+        <tr><td>3º</td><td><span class="n-medio">medio</span></td><td class="texto">Sigue entre los tres primeros animales, detrás de uno con la inferior.</td></tr>
+        <tr><td>4º</td><td><span class="n-extremo">extremo</span></td><td class="texto">Queda afuera, y la inferior aparece dos veces en los tres primeros animales.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="bloque-destacado">
+    <p>El ejemplo es extremo: Blast (<span class="fn ni">Ni</span> + <span class="fn fe">Fe</span>, el 1+3) quedó último, y la función que se repite es <span class="fn se">Se</span>, la inferior, dentro de Consume. En <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SB/P(C)</span>, en cambio, Blast va 2º: <span class="fn ni">Ni</span> y <span class="fn fe">Fe</span> aparecen dos veces, el doblemente activado es Blast, hecho solo de las tres primeras funciones, y <span class="fn se">Se</span> aparece una sola vez. Ese orden es central.</p>
+  </div>
+  <p>En las funciones y en las modalidades lo que queda afuera es fijo, y las modalidades se comportan siempre como un orden de animales cuyo último es el opuesto del Savior. Los animales son la única capa que puede desordenarse respecto de las funciones, y el nivel mide cuánto.</p>
+  <p class="nota">En las entrevistas, "Top 3" se usa en los dos sentidos: los tres primeros animales y las tres primeras funciones. Los dos señalan los mismos animales salvo en el nivel extremo.</p>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="01%20-%20Necesidades%20humanas.html">← Necesidades humanas</a> <a class="siguiente" href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, que calcula todas las cifras de estas páginas. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

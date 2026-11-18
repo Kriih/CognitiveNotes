@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPS - Referencia por temas</title>
+<style>
+  /* Tokens de color: tema claro (sepia) por defecto.
+     Los tonos de función vienen de la Pauta de html por función, 1.6:
+     claro sobre fondo claro, oscuro sobre fondo oscuro. */
+  :root {
+    --fondo: #f8f1de;
+    --texto: #3d2e1e;
+    --tenue: #6b5a46;
+    --linea: #dcc9a6;
+    --acento: #6b4f2a;
+    --destacado: #efe4c8;
+    --te: #0a64b2;
+    --ti: #3d4f8f;
+    --fe: #be241f;
+    --fi: #a23b63;
+    --se: #227637;
+    --si: #2b6e4f;
+    --ne: #8c6802;
+    --ni: #8a5a00;
+  }
+  /* Tema oscuro según el sistema */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a4a7b0;
+      --linea: #33363d;
+      --acento: #9aaab8;
+      --destacado: #1f2126;
+      --te: #67b0f9;
+      --ti: #9fb0ee;
+      --fe: #fb8274;
+      --fi: #ee92b3;
+      --se: #73d484;
+      --si: #7fd1a6;
+      --ne: #f5ba26;
+      --ni: #e3b560;
+    }
+  }
+  /* Casilla oculta: invierte el tema elegido por el sistema */
+  :root:has(#tema:checked) {
+    --fondo: #16171a;
+    --texto: #e6e4df;
+    --tenue: #a4a7b0;
+    --linea: #33363d;
+    --acento: #9aaab8;
+    --destacado: #1f2126;
+    --te: #67b0f9;
+    --ti: #9fb0ee;
+    --fe: #fb8274;
+    --fi: #ee92b3;
+    --se: #73d484;
+    --si: #7fd1a6;
+    --ne: #f5ba26;
+    --ni: #e3b560;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:has(#tema:checked) {
+      --fondo: #f8f1de;
+      --texto: #3d2e1e;
+      --tenue: #6b5a46;
+      --linea: #dcc9a6;
+      --acento: #6b4f2a;
+      --destacado: #efe4c8;
+      --te: #0a64b2;
+      --ti: #3d4f8f;
+      --fe: #be241f;
+      --fi: #a23b63;
+      --se: #227637;
+      --si: #2b6e4f;
+      --ne: #8c6802;
+      --ni: #8a5a00;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .tema-casilla { position: absolute; opacity: 0; pointer-events: none; }
+  main { max-width: 78ch; margin: 0 auto; padding: 24px 16px 48px; }
+
+  /* Funciones entre corchetes, cada una con su color (Pauta de html por función, criterio 4) */
+  .fn { white-space: nowrap; font-weight: 600; }
+  .fn.te { color: var(--te); }
+  .fn.ti { color: var(--ti); }
+  .fn.fe { color: var(--fe); }
+  .fn.fi { color: var(--fi); }
+  .fn.se { color: var(--se); }
+  .fn.si { color: var(--si); }
+  .fn.ne { color: var(--ne); }
+  .fn.ni { color: var(--ni); }
+  .leyenda { list-style: none; padding: 0; margin: 12px 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 16px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; }
+  .leyenda li { border-left: 3px solid var(--linea); padding-left: 8px; }
+
+  header.cabecera { border-bottom: 1px solid var(--linea); padding-bottom: 16px; margin-bottom: 8px; }
+  .cabecera-fila { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .sobretitulo { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; color: var(--tenue); letter-spacing: .04em; text-transform: uppercase; }
+  .boton-tema {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px;
+    color: var(--acento);
+    border: 1px solid var(--linea);
+    background: transparent;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  h1 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 30px;
+    line-height: 1.2;
+    margin: 12px 0 8px;
+  }
+  h2 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 22px;
+    margin: 40px 0 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--linea);
+  }
+  h3 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 18px;
+    margin: 24px 0 6px;
+    color: var(--acento);
+  }
+  p { margin: 0 0 14px; }
+  .indice { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; margin: 16px 0 0; padding: 12px 16px; background: var(--destacado); border-radius: 8px; }
+  .indice ol { margin: 0; padding-left: 20px; }
+  .indice a { color: var(--acento); }
+
+  .destacado { background: var(--destacado); border-left: 3px solid var(--acento); padding: 12px 16px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+
+  dl.ficha { margin: 0 0 16px; }
+  dl.ficha dt { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 600; margin-top: 10px; }
+  dl.ficha dd { margin: 2px 0 0 0; }
+
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--linea); }
+  th { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; color: var(--tenue); font-weight: 600; }
+
+  footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--linea); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; color: var(--tenue); }
+
+  @media (max-width: 720px) {
+    body { font-size: 17px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 20px; }
+    /* Las tablas pasan a bloques, con la etiqueta de cada celda encima */
+    table, thead, tbody, tr, th, td { display: block; width: 100%; }
+    thead { display: none; }
+    tr { border-bottom: 1px solid var(--linea); padding: 8px 0; }
+    td { border: 0; padding: 4px 0; }
+    td::before {
+      content: attr(data-label);
+      display: block;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 13px;
+      color: var(--tenue);
+    }
+  }
+
+  @media print {
+    @page { size: A4; margin: 2cm; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .indice, .boton-tema, .tema-casilla { display: none !important; }
+    main { max-width: none; padding: 0; }
+    h2, h3 { break-after: avoid; }
+    table, .destacado, dl.ficha { break-inside: avoid; }
+    :root {
+      --fondo: #fff !important; --texto: #000 !important; --tenue: #333 !important;
+      --linea: #bbb !important; --acento: #000 !important; --destacado: #fff !important;
+      --te: #0a64b2 !important; --ti: #3d4f8f !important; --fe: #be241f !important; --fi: #a23b63 !important;
+      --se: #227637 !important; --si: #2b6e4f !important; --ne: #8c6802 !important; --ni: #8a5a00 !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<input type="checkbox" id="tema" class="tema-casilla" aria-hidden="true" tabindex="-1">
+
+<main>
+
+<header class="cabecera">
+  <div class="cabecera-fila">
+    <span class="sobretitulo">Objective Personality</span>
+    <label for="tema" class="boton-tema">Cambiar tema</label>
+  </div>
+  <h1>OPS: referencia por temas</h1>
+  <p>Este documento organiza las piezas del sistema en un orden de lectura: primero la división entre observar y decidir, después las monedas, los Salvadores y Demonios, las funciones, los animales y las modalidades. Cada tema se entiende mejor después del anterior.</p>
+
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#vocabulario">Vocabulario básico</a></li>
+      <li><a href="#observar-decidir">Observar y decidir</a></li>
+      <li><a href="#monedas">Las monedas</a></li>
+      <li><a href="#salvadores">Salvadores y Demonios</a></li>
+      <li><a href="#funciones">Las funciones</a></li>
+      <li><a href="#animales">Los animales</a></li>
+      <li><a href="#modalidades">Modalidades sexuales y sensoriales</a></li>
+      <li><a href="#orden">Orden para tipar</a></li>
+    </ol>
+  </nav>
+</header>
+
+<section id="vocabulario">
+  <h2>1. Vocabulario básico</h2>
+  <dl class="ficha">
+    <dt>Savior (Salvador)</dt>
+    <dd>Función que la persona usa en exceso y casi sin darse cuenta.</dd>
+    <dt>Demon (Demonio)</dt>
+    <dd>Función opuesta a un Savior. Se evita, se critica o se desea sin tenerla del todo.</dd>
+    <dt>Observer (Observador)</dt>
+    <dd>Mitad del sistema que se ocupa de la información, los caminos y los hechos.</dd>
+    <dt>Decider (Decisor)</dt>
+    <dd>Mitad del sistema que se ocupa de las personas, los juicios y la equidad.</dd>
+    <dt>Tribe (tribu o grupo)</dt>
+    <dd>Las personas del entorno cercano, a las que el sistema se refiere como grupo.</dd>
+    <dt>Feminine y Masculine (femenino y masculino)</dt>
+    <dd>Polaridad de cada función, en pares opuestos dentro de la persona.</dd>
+  </dl>
+</section>
+
+<section id="observar-decidir">
+  <h2>2. Observar y decidir</h2>
+  <p>El sistema divide las funciones en dos mitades. Los Observadores se ocupan de la información: quieren saber cómo son las cosas, qué caminos hay y qué falta por saber. Los Decisores se ocupan de las personas: quieren juzgar, establecer lo justo y entender qué pasa entre quienes forman el grupo.</p>
+  <p>Cada mitad se divide a su vez según la actitud. El Observador introvertido (Oi) sigue un camino, reduce las opciones y concluye; tiende a dejar de lado lo nuevo. El Observador extravertido (Oe) explora, cambia de canal con facilidad y busca control, aunque no siempre lo consigue. El Decisor introvertido (Di) parte de su propia historia: lo que quiere y lo que se le permite, con menos consulta al grupo. El Decisor extravertido (De) parte de una historia colectiva: incluye a otros, pide acuerdo y, cuando algo sale mal, tiende a atribuirlo al grupo.</p>
+  <div class="destacado">
+    <p>En resumen: Oi y Oe comparten la mitad de la información, y Di y De comparten la mitad de las personas. Lo que cambia es si la persona se orienta hacia adentro o hacia afuera.</p>
+  </div>
+</section>
+
+<section id="monedas">
+  <h2>3. Las monedas</h2>
+  <p>Las monedas son pares de opciones opuestas. Cada persona queda ubicada en un lado de cada moneda. La tabla resume cada lado con palabras propias.</p>
+
+  <table>
+    <thead>
+      <tr><th>Moneda</th><th>Un lado</th><th>El otro lado</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Moneda">N / S</td>
+        <td data-label="Un lado">N: trabaja con resúmenes, categorías y abstracciones, con pocos hechos de apoyo.</td>
+        <td data-label="El otro lado">S: prueba, da hechos y se apoya en lo ocurrido antes de concluir.</td>
+      </tr>
+      <tr>
+        <td data-label="Moneda">F / T</td>
+        <td data-label="Un lado">F: se orienta por valores, gustos y rechazos. Le cuesta llevar lo que valora a la práctica.</td>
+        <td data-label="El otro lado">T: se orienta a que las cosas funcionen, con lógica y razones. Las emociones suelen quedar sin nombrar.</td>
+      </tr>
+      <tr>
+        <td data-label="Moneda">Info / Energy</td>
+        <td data-label="Un lado">Info: equilibra aprender y compartir información, y alterna trabajo y descanso en oleadas.</td>
+        <td data-label="El otro lado">Energy: equilibra trabajo y descanso, y aprende y habla en oleadas.</td>
+      </tr>
+      <tr>
+        <td data-label="Moneda">I / E</td>
+        <td data-label="Un lado">I: necesita que el grupo lo impulse a hablar y moverse, y luego tiene estallidos.</td>
+        <td data-label="El otro lado">E: se cansa a sí mismo y al grupo, y después se derrumba.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Las monedas de animales (Sleep / Play, Consume / Blast) se describen más abajo, en la sección de animales. Las monedas de polaridad (femenina y masculina) están en la sección de modalidades.</p>
+</section>
+
+<section id="salvadores">
+  <h2>4. Salvadores y Demonios</h2>
+  <p>Cada persona tiene dos Salvadores: las funciones que más usa, casi sin notarlo. Sus opuestas son los Demonios. El sistema plantea que el Salvador se asume como responsabilidad y como la solución a los problemas, y que el Demonio se evita, se critica o se desea sin llegar a tenerlo.</p>
+  <p>Según el sistema, cuanto más dominante es un Salvador, más inconsciente resulta su opuesto y más se lo condena. Por eso la forma de pensar de una persona se puede leer observando dos cosas: lo que hace en exceso y lo que evita. El sistema propone que esa combinación explica por qué los mismos problemas vuelven con los años.</p>
+  <div class="destacado">
+    <p>Los Saviors no son lo que la persona cree que quiere ni lo que dice querer. Son lo que hace de forma constante, incluso cuando dice lo contrario.</p>
+  </div>
+</section>
+
+<section id="funciones">
+  <h2>5. Las funciones</h2>
+  <p>Cada función aparece aquí con dos datos: cómo se comporta cuando es Savior y cuál es su temor principal, según el sistema. Las funciones van entre corchetes y con su color.</p>
+  <ul class="leyenda" aria-label="Colores de las funciones">
+    <li><span class="fn te">[Te]</span> Pensamiento extravertido</li>
+    <li><span class="fn ti">[Ti]</span> Pensamiento introvertido</li>
+    <li><span class="fn fe">[Fe]</span> Sentimiento extravertido</li>
+    <li><span class="fn fi">[Fi]</span> Sentimiento introvertido</li>
+    <li><span class="fn se">[Se]</span> Sensación extravertida</li>
+    <li><span class="fn si">[Si]</span> Sensación introvertida</li>
+    <li><span class="fn ne">[Ne]</span> Intuición extravertida</li>
+    <li><span class="fn ni">[Ni]</span> Intuición introvertida</li>
+  </ul>
+
+  <h3>Intuición introvertida <span class="fn ni">[Ni]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Descarta los hechos nuevos que no encajan en sus patrones personales y acumula esos patrones en su visión del mundo. Al hablar repite la misma historia y da pocos detalles.</dd>
+    <dt>Temor principal</dt>
+    <dd>Que los hechos nuevos derrumben la visión abstracta que construyó.</dd>
+  </dl>
+
+  <h3>Sensación introvertida <span class="fn si">[Si]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Deja de lado conceptos y posibilidades nuevas para repasar y refinar lo que ya conoce. Controla su entorno de manera local y, al hablar, repite los mismos hechos sobre su vida.</dd>
+    <dt>Temor principal</dt>
+    <dd>Que ocurra algo aleatorio que no pueda prever y que destruya lo que construyó.</dd>
+  </dl>
+
+  <h3>Intuición extravertida <span class="fn ne">[Ne]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Le cuesta concentrarse en un solo tema. Explora conceptos y posibilidades y salta de una categoría a otra. Ofrece visión general y comprensión, pero pocos detalles concretos.</dd>
+    <dt>Temor principal</dt>
+    <dd>Ser controlado en su espacio físico o perder el acceso a lo que tiene.</dd>
+  </dl>
+
+  <h3>Sensación extravertida <span class="fn se">[Se]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Le cuesta centrarse en un tema y reducirlo. Busca hechos y ejemplos con la idea de encontrar control, y al hablar da más detalles de los necesarios.</dd>
+    <dt>Temor principal</dt>
+    <dd>Descubrir que, aunque cada experiencia parecía nueva, estaba dando vueltas en los mismos círculos.</dd>
+  </dl>
+
+  <h3>Sentimiento introvertido <span class="fn fi">[Fi]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Descarta el trabajo que el grupo necesita para dedicarse a lo que ama. Espera que otros vean su pasión y hagan lo práctico. Al hablar expresa lo que ama y lo que odia sin darse cuenta.</dd>
+    <dt>Temor principal</dt>
+    <dd>Que el grupo considere tonto lo que ama y que, para valer algo, tenga que hacer lo que odia.</dd>
+  </dl>
+
+  <h3>Pensamiento extravertido <span class="fn te">[Te]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Le cuesta elegir, entre todo lo que hay que hacer, la tarea que más le importa. Hace el trabajo del grupo esperando ser querido. Al hablar informa sobre lo que hacen los demás.</dd>
+    <dt>Temor principal</dt>
+    <dd>Trabajar mucho y, aun así, no ser querido.</dd>
+  </dl>
+
+  <h3>Pensamiento introvertido <span class="fn ti">[Ti]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Descarta lo que los demás aman para trabajar en lo que considera verdadero. Construye algo importante para que lo quieran. Al hablar no nota cuánto incomoda al grupo, porque solo habla de su trabajo.</dd>
+    <dt>Temor principal</dt>
+    <dd>Pasar años construyendo algo y descubrir que al grupo no le importa.</dd>
+  </dl>
+
+  <h3>Sentimiento extravertido <span class="fn fe">[Fe]</span></h3>
+  <dl class="ficha">
+    <dt>Como Savior</dt>
+    <dd>Le cuesta sostener lo que sabe que es verdad cuando el grupo lo rechaza. Intenta que todos estén contentos para que lo ayuden con su propio trabajo. No nota cuánto busca agradar.</dd>
+    <dt>Temor principal</dt>
+    <dd>Darse cuenta de que tanto cuidar a los demás lo dejó inseguro y sin capacidad de sostener sus propias decisiones.</dd>
+  </dl>
+</section>
+
+<section id="animales">
+  <h2>6. Los animales</h2>
+  <p>Cada animal combina una función de observar con una función de decidir. Son cuatro, y cada persona los ordena según su propia combinación de funciones.</p>
+
+  <table>
+    <thead>
+      <tr><th>Animal</th><th>Funciones</th><th>Cómo se nota</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Animal">Sleep</td>
+        <td data-label="Funciones">Di + Oi</td>
+        <td data-label="Cómo se nota">Procesa primero, frena y revisa lo ya conocido. Se nota en los momentos sin estímulos externos. Tiende a no probar cosas nuevas con el grupo.</td>
+      </tr>
+      <tr>
+        <td data-label="Animal">Play</td>
+        <td data-label="Funciones">De + Oe</td>
+        <td data-label="Cómo se nota">Aprende en interacción, probando y hablando. Aprende rápido, pero también olvida rápido y tiende a volver a aprender lo mismo.</td>
+      </tr>
+      <tr>
+        <td data-label="Animal">Consume</td>
+        <td data-label="Funciones">Di + Oe</td>
+        <td data-label="Cómo se nota">Aprende a solas, absorbiendo mucha información sobre un tema. Le cuesta reducirla y compartirla de forma clara.</td>
+      </tr>
+      <tr>
+        <td data-label="Animal">Blast</td>
+        <td data-label="Funciones">De + Oi</td>
+        <td data-label="Cómo se nota">Aprende probando y enseñando. Reduce y comparte rápido, muchas veces en forma de lección, y puede dar la impresión de hablar sin base suficiente.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Cómo se refleja en la conversación</h3>
+  <p>Según el sistema, la conversación de cada animal tiene un tema habitual. Sleep habla de lo que ya sabe de sí mismo. Play habla de información nueva sobre los demás. Consume habla de información nueva y dispersa sobre sus propios intereses. Blast habla de lo que ya sabe sobre los demás, en tono de lección.</p>
+
+  <div class="destacado">
+    <p>Al tipar, las monedas Sleep / Play y Consume / Blast se deciden en los pasos 6 y 7 del orden de la sección 8. Info / Energy se decide en el paso 8.</p>
+  </div>
+</section>
+
+<section id="modalidades">
+  <h2>7. Modalidades sexuales y sensoriales</h2>
+  <p>Cada persona tiene dos funciones femeninas y dos masculinas, en pares opuestos. Según el sistema, las dos funciones que determinan la polaridad de las demás son la Sensación y la función de decidir extravertida (De). Lo femenino se asocia con una manera flexible, tranquila, poco confrontativa y olvidadiza. Lo masculino, con una manera más rígida, directa, impositiva y persistente.</p>
+
+  <table>
+    <thead>
+      <tr><th>Código</th><th>Sensación y De</th><th>Modalidades dominantes</th><th>Modalidades inferiores</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="Código">FF</td>
+        <td data-label="Sensación y De">Femenina y femenina</td>
+        <td data-label="Modalidades dominantes">Tester y Visual</td>
+        <td data-label="Modalidades inferiores">Audio y Kinesthetic</td>
+      </tr>
+      <tr>
+        <td data-label="Código">FM</td>
+        <td data-label="Sensación y De">Femenina y masculina</td>
+        <td data-label="Modalidades dominantes">Visual y Tester</td>
+        <td data-label="Modalidades inferiores">Kinesthetic y Audio</td>
+      </tr>
+      <tr>
+        <td data-label="Código">MF</td>
+        <td data-label="Sensación y De">Masculina y femenina</td>
+        <td data-label="Modalidades dominantes">Audio y Kinesthetic</td>
+        <td data-label="Modalidades inferiores">Tester y Visual</td>
+      </tr>
+      <tr>
+        <td data-label="Código">MM</td>
+        <td data-label="Sensación y De">Masculina y masculina</td>
+        <td data-label="Modalidades dominantes">Kinesthetic y Audio</td>
+        <td data-label="Modalidades inferiores">Visual y Tester</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Las cuatro modalidades sensoriales</h3>
+  <dl class="ficha">
+    <dt>Tester</dt>
+    <dd>Atiende a la situación, a las vibraciones, a los olores y al movimiento. Recuerda los eventos de forma visual.</dd>
+    <dt>Visual</dt>
+    <dd>Prefiere ver para aprender. Convierte las historias en imágenes y es sensible a la luz y al color.</dd>
+    <dt>Audio</dt>
+    <dd>Prefiere escuchar para aprender. Convierte lo escrito en frases y es sensible a los sonidos.</dd>
+    <dt>Kinesthetic</dt>
+    <dd>Atiende al espacio, al peso, al impulso y al movimiento. Recuerda los eventos como una línea de tiempo.</dd>
+  </dl>
+</section>
+
+<section id="orden">
+  <h2>8. Orden para tipar</h2>
+  <p>El sistema decide las monedas en un orden fijo. Las dos monedas de polaridad van al final.</p>
+  <table>
+    <thead>
+      <tr><th>Número</th><th>Moneda</th><th>Lados</th></tr>
+    </thead>
+    <tbody>
+      <tr><td data-label="Número">01</td><td data-label="Moneda">O / D</td><td data-label="Lados">Observador / Decisor</td></tr>
+      <tr><td data-label="Número">02</td><td data-label="Moneda">Di / De</td><td data-label="Lados">Introvertido / extravertido</td></tr>
+      <tr><td data-label="Número">03</td><td data-label="Moneda">Oi / Oe</td><td data-label="Lados">Introvertido / extravertido</td></tr>
+      <tr><td data-label="Número">04</td><td data-label="Moneda">N / S</td><td data-label="Lados">Intuición / Sensación</td></tr>
+      <tr><td data-label="Número">05</td><td data-label="Moneda">F / T</td><td data-label="Lados">Sentimiento / Pensamiento</td></tr>
+      <tr><td data-label="Número">06</td><td data-label="Moneda">Sleep / Play</td><td data-label="Lados">Sleep / Play</td></tr>
+      <tr><td data-label="Número">07</td><td data-label="Moneda">Consume / Blast</td><td data-label="Lados">Consume / Blast</td></tr>
+      <tr><td data-label="Número">08</td><td data-label="Moneda">Info / Energy</td><td data-label="Lados">Info / Energy</td></tr>
+      <tr><td data-label="Número">09</td><td data-label="Moneda">I / E</td><td data-label="Lados">Introvertido / extravertido</td></tr>
+      <tr><td data-label="Número">10</td><td data-label="Moneda">Sensación M / F</td><td data-label="Lados">Masculina / femenina</td></tr>
+      <tr><td data-label="Número">11</td><td data-label="Moneda">De M / F</td><td data-label="Lados">Masculino / femenino</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  <p>Documento de referencia de Objective Personality. Versión 1.0, 2026-11-10. Redactado por temas: no reproduce el texto de ningún documento original.</p>
+</footer>
+
+</main>
+</body>
+</html>

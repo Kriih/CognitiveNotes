@@ -1,0 +1,818 @@
+<!--
+Texto de las pestañas de teorico. No es una página: _generar_pestanas.py toma cada <section id>
+y la pone en la pestaña que dice PAGINAS. Los títulos van sin número (se numeran por página).
+Para enlazar otra sección se escribe href="@id" (o "@python" para la pestaña Python); el
+generador lo cambia por el archivo y el ancla de la pestaña donde quedó esa sección.
+Las clases (etiqueta, notacion, seg, cruce, orden, nota...) están en estilo.css.
+-->
+
+<section id="breve">
+  <h2>En breve</h2>
+  <ul>
+    <li>Las probabilidades salen de la lógica del sistema, no de contar la muestra.</li>
+    <li>Cada orden de animales se clasifica por cuánto usa el tipo su función inferior en las posiciones 2 y 3: central, medio o extremo. Con un peso normal sobre esa distancia (σ = 1,5), dentro de una pareja de Savior cada orden central pesa 31,1 %, el medio 24,9 % y el extremo 12,8 %.</li>
+    <li>La sexualidad va aparte, con un reparto fijado de antemano: FF 38 %, MF 35 %, MM 20 % y FM 7 %.</li>
+    <li>Con eso, las 512 configuraciones se reducen a 12 valores (<a href="@prob">tabla del modelo</a>): desde 1,57 casos esperados en 424 títulos (FF central) hasta 0,12 (FM extremo).</li>
+    <li>Los dos ejemplos de INFJ caen en la celda más baja. Con los datos que hay no se pueden distinguir.</li>
+    <li>Cada código de animales aparece en dos grupos y es central en uno solo. <span class="notacion">CS/B(P)</span>, por ejemplo, es el orden más cargado para un ExxP y uno de los más cómodos para un IxxP (pestaña <a href="@cruces">Mismo orden, dos grupos</a>).</li>
+  </ul>
+  <h3>Etiquetas</h3>
+  <dl class="leyenda">
+    <dt><span class="etiqueta referencia">referencia</span></dt><dd>Viene de la muestra del canal. Solo cualitativa.</dd>
+    <dt><span class="etiqueta derivado">derivado</span></dt><dd>Sale de las reglas de OPS sin supuestos nuevos.</dd>
+    <dt><span class="etiqueta hipotesis">hipótesis</span></dt><dd>Depende de un supuesto de este modelo.</dd>
+    <dt><span class="etiqueta abierto">abierto</span></dt><dd>Sin resolver.</dd>
+  </dl>
+  <p>Cada sección lleva la etiqueta de su eslabón más débil.</p>
+</section>
+
+<section id="datos">
+  <h2>Datos <span class="etiqueta referencia">referencia</span></h2>
+  <p>La muestra tiene 424 títulos con código completo, de entrevistas que el canal eligió. No es una muestra de la población, por tres razones:</p>
+  <ul>
+    <li>El canal entrevista a unos tipos mucho más que a otros. ESFP tiene 60 títulos y ENFJ 8.</li>
+    <li>Algunos casos llaman más la atención. Los lagartos de cristal de INFJ, por ejemplo, son un tema que el propio cuaderno destaca.</li>
+    <li>Un título de la carpeta ENFP trae código ISFP (Fi-Se). El título dice "Interviewed by ENFP Male", y eso indica el entrevistador, no el tipo de la persona.</li>
+  </ul>
+  <p>Por eso ningún número de este documento sale de la muestra. Sirve para entender el sistema y para saber qué probar con datos sin sesgo (pestaña <a href="@limites">Límites</a>).</p>
+</section>
+
+<section id="glosario">
+  <h2>Glosario <span class="etiqueta derivado">derivado</span></h2>
+  <p>Los términos que usan estas pestañas, en el orden en que conviene aprenderlos.</p>
+  <h3 id="glosario-funciones">Funciones</h3>
+  <dl class="contenido">
+    <dt>Observer y Decider</dt><dd>Observers son las funciones de percepción: Ne, Ni, Se y Si. Deciders, las de juicio: Fe, Fi, Te y Ti. Cada tipo tiene dos de cada clase.</dd>
+    <dt>Oi, Oe, Di, De</dt><dd>Observer introvertido (Ni, Si) o extravertido (Ne, Se); Decider introvertido (Fi, Ti) o extravertido (Fe, Te).</dd>
+    <dt>Savior y Demon</dt><dd>Las dos Savior son las funciones del código, un Observer y un Decider: en <span class="notacion">FM-Ni/Ti</span>, Ni y Ti. Las otras dos funciones del tipo son Demon.</dd>
+    <dt>Posiciones</dt><dd>1ª y 2ª son las dos Savior, en el orden del código. La 3ª es la opuesta de la 2ª y la 4ª, la opuesta de la 1ª. En estas pestañas se cuentan así también en los jumpers.</dd>
+    <dt>Inferior</dt><dd>La 4ª función, opuesta de la primera. Los opuestos son fijos: Te y Fi, Ti y Fe, Se y Ni, Si y Ne.</dd>
+    <dt>Estándar y jumper</dt><dd>En un estándar, las dos Savior tienen actitud distinta (Ni/Te). En un jumper tienen la misma (Ni/Ti).</dd>
+    <dt>Grupo</dt><dd>Se fija por la primera función: IxxP si es Di, ExxP si es Oe, IxxJ si es Oi y ExxJ si es De.</dd>
+  </dl>
+  <h3 id="glosario-animales">Animales</h3>
+  <dl class="contenido">
+    <dt>Animal</dt><dd>Un Observer y un Decider juntos: Sleep es Oi + Di, Play es Oe + De, Consume es Oe + Di y Blast es Oi + De. Se escriben con su inicial: S, P, C y B.</dd>
+    <dt>Animal Savior</dt><dd>El que forman las dos Savior. Siempre va primero.</dd>
+    <dt>Orden de animales</dt><dd>Se escribe <span class="notacion">A1A2/A3(A4)</span>: los dos primeros, el tercero y, entre paréntesis, el último. El segundo es de la otra clase que el primero (Sleep y Play son una clase; Consume y Blast, la otra). Cada pareja de Savior tiene cuatro órdenes válidos.</dd>
+    <dt>Animal 1+3</dt><dd>El que forman la 1ª y la 3ª función. Comparte con el animal Savior la letra de la primera función y no tiene la inferior. También se lo llama gemelo del Savior.</dd>
+    <dt>Nivel</dt><dd>Central, medio o extremo, según el animal 1+3 quede 2º, 3º o 4º. Que el nivel mida cuánto se usa la inferior es la hipótesis del modelo (pestaña <a href="@uso">Uso de la inferior y niveles</a>).</dd>
+    <dt>Top 3</dt><dd>Tiene dos sentidos: las tres primeras funciones o los tres primeros animales. Coinciden salvo en el nivel extremo (pestaña <a href="@top3">Reglas</a>).</dd>
+  </dl>
+  <h3 id="glosario-sexualidad">Sexualidad y modalidad</h3>
+  <dl class="contenido">
+    <dt>Sexualidad</dt><dd>FF, FM, MF o MM: si la función sensorial (Se o Si) y el Decider extravertido (Fe o Te) son femeninos o masculinos.</dd>
+    <dt>Modalidad</dt><dd>Tester, Visual, Audio y Kinesthetic. Cada sexualidad las pone en un orden fijo (pestaña <a href="@modalidades">Sexualidad y modalidades</a>).</dd>
+  </dl>
+</section>
+
+<section id="lectura">
+  <h2>Cómo se lee una configuración <span class="etiqueta derivado">derivado</span></h2>
+  <p>Así se lee la notación de los títulos, con el ejemplo <code>FM-Ni/Ti-SC/P(B)</code>:</p>
+  <dl class="formula">
+    <dt>FM</dt><dd>Sexualidad: si la función sensorial y el Decider extravertido son masculinos o femeninos. Hay cuatro: FF, FM, MF y MM. Cada una ordena las cuatro modalidades (pestaña <a href="@modalidades">Sexualidad y modalidades</a>).</dd>
+    <dt>Ni/Ti</dt><dd>Pareja de Savior: las dos primeras funciones. Ni y Ti son ambas introvertidas, así que es un jumper.</dd>
+    <dt>SC/P(B)</dt><dd>Orden de animales: los dos primeros, luego el tercero, y entre paréntesis el último.</dd>
+  </dl>
+  <p>Una configuración tiene tres partes: la pareja de Savior (32 posibles), la sexualidad (4) y el orden de animales (4 válidos por pareja). Son 512 configuraciones en total.</p>
+</section>
+
+<section id="validez">
+  <h2>Órdenes válidos y función inferior <span class="etiqueta derivado">derivado</span></h2>
+  <p>El primer animal es siempre el que forman las dos Savior. Los dos siguientes deben ser uno de Sleep o Play y uno de Consume o Blast. Esto deja cuatro órdenes válidos por cada Savior. Cada grupo por letra tiene dos Savior posibles (las dos parejas de cada tipo: estándar y jumper), así que ocho órdenes.</p>
+  <p>La función inferior siempre queda en cuarta posición. Su orientación define qué dos animales la contienen:</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th class="texto">Savior (ejemplo)</th><th>Inferior</th><th class="texto">Animales que la contienen</th><th class="texto">Tipos</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP</td><td class="texto">C (Ti/Se), S (Ti/Ni)</td><td>De</td><td class="texto">Play y Blast</td><td class="texto">ISTP, INTP, ISFP, INFP</td></tr>
+      <tr><td>ExxP</td><td class="texto">C (Ne/Fi), P (Ne/Te)</td><td>Oi</td><td class="texto">Sleep y Blast</td><td class="texto">ENFP, ENTP, ESFP, ESTP</td></tr>
+      <tr><td>IxxJ</td><td class="texto">B (Ni/Fe), S (Ni/Ti)</td><td>Oe</td><td class="texto">Play y Consume</td><td class="texto">INFJ, INTJ, ISTJ, ISFJ</td></tr>
+      <tr><td>ExxJ</td><td class="texto">B (Te/Ni), P (Te/Se)</td><td>Di</td><td class="texto">Sleep y Consume</td><td class="texto">ENTJ, ESTJ, ENFJ, ESFJ</td></tr>
+    </tbody>
+  </table></div>
+  <p>Ninguno de los dos animales con la inferior puede ser el Savior, así que siempre ocupan dos de las posiciones 2, 3 y 4.</p>
+</section>
+
+<section id="uso">
+  <h2>Uso de la inferior <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Un animal usa la inferior si la contiene. Usarla pronto pesa, y usarla al final no:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Posición del animal</th><th>Peso del uso</th></tr></thead>
+      <tbody>
+        <tr><td>2º</td><td class="num">1</td></tr>
+        <tr><td>3º</td><td class="num">0,5</td></tr>
+        <tr><td>4º</td><td class="num">0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El uso de un orden es la suma de esos pesos. Como los dos animales con la inferior ocupan siempre dos de las posiciones 2 a 4, el uso va de 0,5 a 1,5 en todas las parejas. La distancia es d = 2 · (uso − 0,5), con tres niveles:</p>
+  <ul>
+    <li><strong>central</strong> (d = 0): un animal con la inferior en 3º y el otro en 4º. Dos órdenes por pareja.</li>
+    <li><strong>medio</strong> (d = 1): uno en 2º y el otro en 4º. Un orden por pareja.</li>
+    <li><strong>extremo</strong> (d = 2): uno en 2º y el otro en 3º. Un orden por pareja.</li>
+  </ul>
+  <p>De aquí en adelante se usa solo el nivel.</p>
+  <div class="bloque-destacado">
+    <p>Ejemplo: un ENFP, con inferior Oi y Savior C. Los órdenes con Sleep o Blast último, <span class="notacion">CP/S(B)</span> y <span class="notacion">CP/B(S)</span>, son centrales. <span class="notacion">CS/P(B)</span> es medio, porque Sleep queda en 2º. <span class="notacion">CS/B(P)</span> es extremo, porque la inferior ocupa 2º y 3º y el último es Play.</p>
+  </div>
+</section>
+
+<section id="top3">
+  <h2>Los tres Top 3 <span class="etiqueta derivado">derivado</span></h2>
+  <p>Funciones, modalidades y animales se ordenan igual: un ranking de cuatro. Las tres primeras posiciones son el Top 3 y la cuarta es lo que queda afuera. Las capas se diferencian en qué queda afuera y en si eso puede cambiar. Todos los ejemplos usan <span class="notacion">FM-Ni/Ti-SC/P(B)</span>, un INFJ jumper.</p>
+  <h3>Tres primeras funciones</h3>
+  <p>Con la convención de posiciones (1ª Savior, 2ª Savior, opuesta de la 2ª, opuesta de la 1ª), el ejemplo queda Ni, Ti, Fe y <span class="fn se">Se</span>. El Top 3 son Ni, Ti y Fe; afuera queda <span class="fn se">Se</span>, la inferior. Lo que queda afuera es siempre la opuesta de la primera función: lo fija el tipo y no cambia.</p>
+  <h3 id="modalidades">Modalidades <span class="etiqueta hipotesis">hipótesis</span></h3>
+  <p>La sexualidad da dos letras: la de la función sensorial y la del Decider extravertido. Cada modalidad es una combinación de esas dos letras, igual que cada animal combina una letra Observer y una Decider: Tester es F+F, Visual es F+M, Audio es M+F y Kinesthetic es M+M. El orden que dan los documentos de OPS para cada sexualidad sigue una regla: primero la propia, después la que comparte la letra sensorial, después la que comparte la del De y al final la opuesta.</p>
+  <p>En FM el orden es Visual, Tester, Kinesthetic y Audio. Afuera queda Audio, la de las dos letras opuestas. Lo que queda afuera es siempre la opuesta y nunca cambia, así que las dos letras propias aparecen dos veces en el Top 3 y la modalidad propia es la más reforzada.</p>
+  <p class="nota">OPS no habla de un Top 3 en las modalidades: separa dos dominantes y dos inferiores. Esta lectura aplica la lógica de las otras dos capas.</p>
+  <h3 id="tres-primeros-animales">Tres primeros animales</h3>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Posición</th><th>1º</th><th>2º</th><th>3º</th><th>4º</th></tr></thead>
+      <tbody>
+        <tr><td>Animal</td><td>Sleep</td><td>Consume</td><td>Play</td><td>Blast</td></tr>
+        <tr><td>Funciones</td><td>Ni + Ti</td><td><span class="fn se">Se</span> + Ti</td><td><span class="fn se">Se</span> + Fe</td><td>Ni + Fe</td></tr>
+        <tr><td>Posiciones</td><td>1+2</td><td>4+2</td><td>4+3</td><td>1+3</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El Top 3 son Sleep, Consume y Play; afuera queda Blast. De lo que queda afuera salen dos monedas y el animal doblemente activado:</p>
+  <ul>
+    <li><strong>Introvertido o extravertido.</strong> Sleep y Consume entran completos en el Top 3, así que es introvertido. Con Play y Blast completos sería extravertido.</li>
+    <li><strong>Info o Energy.</strong> Sleep y Play entran completos, así que es Energy. Con Consume y Blast completos sería Info.</li>
+    <li><strong>Doblemente activado.</strong> Si se cuentan las funciones de los tres primeros animales, Ti y <span class="fn se">Se</span> aparecen dos veces. Se refuerza Consume, el opuesto del último.</li>
+  </ul>
+  <p>Es la única capa donde lo que queda afuera cambia: según el orden, el último animal puede ser el 4+3, el 4+2 o el 1+3.</p>
+  <h3>Cómo se cruzan</h3>
+  <p>Con las tres primeras funciones se arman dos animales: el 1+2, que va siempre primero, y el 1+3. Dónde queda el 1+3 entre los animales es justamente el nivel de la sección anterior:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Lugar del 1+3</th><th>Nivel</th><th class="texto">Qué pasa</th></tr></thead>
+      <tbody>
+        <tr><td>2º</td><td><span class="n-central">central</span></td><td class="texto">Los dos animales hechos solo de las tres primeras funciones encabezan.</td></tr>
+        <tr><td>3º</td><td><span class="n-medio">medio</span></td><td class="texto">Sigue entre los tres primeros animales, detrás de uno con la inferior.</td></tr>
+        <tr><td>4º</td><td><span class="n-extremo">extremo</span></td><td class="texto">Queda afuera, y la inferior aparece dos veces en los tres primeros animales.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="bloque-destacado">
+    <p>El ejemplo es extremo: Blast (Ni + Fe, el 1+3) quedó último, y la función que se repite es <span class="fn se">Se</span>, la inferior, dentro de Consume. En <span class="notacion">FM-Ni/Ti-SB/P(C)</span>, en cambio, Blast va 2º: Ni y Fe aparecen dos veces, el doblemente activado es Blast, hecho solo de las tres primeras funciones, y <span class="fn se">Se</span> aparece una sola vez. Ese orden es central.</p>
+  </div>
+  <p>En las funciones y en las modalidades lo que queda afuera es fijo, y las modalidades se comportan siempre como un orden de animales cuyo último es el opuesto del Savior. Los animales son la única capa que puede desordenarse respecto de las funciones, y el nivel mide cuánto.</p>
+  <p class="nota">En las entrevistas, "Top 3" se usa en los dos sentidos: los tres primeros animales y las tres primeras funciones. Los dos señalan los mismos animales salvo en el nivel extremo.</p>
+</section>
+
+<section id="normal">
+  <h2>Curva normal <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Cuanto más lejos del centro está un orden, menos probable es. El peso baja siguiendo una curva normal. Su amplitud, σ, no sale de los datos: se fija en 1,5. Con ese valor, los cuatro órdenes de una pareja de Savior se reparten así:</p>
+  <figure class="figura">
+    <div class="reparto" role="img" aria-label="Central 31,1 %, central 31,1 %, medio 24,9 %, extremo 12,8 %">
+      <div class="seg n1" style="flex: 31.13">31,1 %</div>
+      <div class="seg n1" style="flex: 31.13">31,1 %</div>
+      <div class="seg n2" style="flex: 24.93">24,9 %</div>
+      <div class="seg n3" style="flex: 12.80">12,8 %</div>
+    </div>
+    <div class="reparto-etiquetas" aria-hidden="true">
+      <span style="flex: 62.26">central (dos órdenes)</span>
+      <span style="flex: 24.93">medio</span>
+      <span style="flex: 12.80">extremo</span>
+    </div>
+    <figcaption>Peso de cada uno de los cuatro órdenes dentro de su pareja. Suman 100 %.</figcaption>
+  </figure>
+  <p>Un orden central es 2,4 veces más probable que el extremo. Como hay dos órdenes centrales, el nivel central reúne el 62,3 % de la pareja. Ese peso por orden es el que usa la <a href="@prob">tabla del modelo</a>.</p>
+</section>
+
+<section id="grupos">
+  <h2>Niveles por grupo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Aplicando a cada grupo la regla del <a href="@uso">uso de la inferior</a>, los ocho órdenes quedan así. Dentro de un tipo, cada pareja pesa la mitad, así que cada orden central vale 15,6 %, cada medio 12,5 % y cada extremo 6,4 %. Los ocho suman 100.</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th class="texto">Central (4 × 15,6 %)</th><th class="texto">Medio (2 × 12,5 %)</th><th class="texto">Extremo (2 × 6,4 %)</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP<br><small>inferior De</small></td><td class="texto notacion">CS/P(B)<br>CS/B(P)<br>SC/P(B)<br>SC/B(P)</td><td class="texto notacion">CP/S(B)<br>SB/C(P)</td><td class="texto notacion">CP/B(S)<br>SB/P(C)</td></tr>
+      <tr><td>ExxP<br><small>inferior Oi</small></td><td class="texto notacion">CP/S(B)<br>CP/B(S)<br>PC/S(B)<br>PC/B(S)</td><td class="texto notacion">CS/P(B)<br>PB/C(S)</td><td class="texto notacion">CS/B(P)<br>PB/S(C)</td></tr>
+      <tr><td>IxxJ<br><small>inferior Oe</small></td><td class="texto notacion">BS/P(C)<br>BS/C(P)<br>SB/P(C)<br>SB/C(P)</td><td class="texto notacion">BP/S(C)<br>SC/B(P)</td><td class="texto notacion">BP/C(S)<br>SC/P(B)</td></tr>
+      <tr><td>ExxJ<br><small>inferior Di</small></td><td class="texto notacion">BP/S(C)<br>BP/C(S)<br>PB/S(C)<br>PB/C(S)</td><td class="texto notacion">BS/P(C)<br>PC/B(S)</td><td class="texto notacion">BS/C(P)<br>PC/S(B)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Los mismos órdenes cambian de nivel según el grupo. <span class="notacion">CS/P(B)</span> es medio en un ExxP y central en un IxxP, porque la inferior está en otros animales. La pestaña <a href="@cruces">Mismo orden, dos grupos</a> compara cada código en sus dos grupos.</p>
+</section>
+
+<section id="tipo">
+  <h2>Último animal por tipo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Los cuatro tipos de cada grupo tienen la misma distribución. El último animal es uno de los dos que contienen la inferior en el 87,2 % de los casos. Solo en los órdenes extremos (12,8 %) queda último uno de los otros dos.</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th>Sleep último</th><th>Blast último</th><th>Play último</th><th>Consume último</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td></tr>
+      <tr><td>ExxP</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td><td class="num">6,4</td></tr>
+      <tr><td>IxxJ</td><td class="num">6,4</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td></tr>
+      <tr><td>ExxJ</td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>Valores en %. En negrita, los animales que contienen la inferior.</p>
+</section>
+
+<section id="prob">
+  <h2>Tabla del modelo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Cada configuración combina un nivel de orden y una sexualidad. Las 512 configuraciones caen en 12 casilleros, y todas las de un mismo casillero valen lo mismo.</p>
+  <div class="tabla-envoltura"><table class="mapa-calor">
+    <thead><tr><th></th><th>FF<br><small>38 %</small></th><th>MF<br><small>35 %</small></th><th>MM<br><small>20 %</small></th><th>FM<br><small>7 %</small></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">central</th><td style="--p:1.00">1,57</td><td style="--p:0.92">1,44</td><td style="--p:0.53">0,83</td><td style="--p:0.18">0,29</td></tr>
+      <tr><th scope="row">medio</th><td style="--p:0.80">1,26</td><td style="--p:0.74">1,16</td><td style="--p:0.42">0,66</td><td style="--p:0.15">0,23</td></tr>
+      <tr><th scope="row">extremo</th><td style="--p:0.41">0,64</td><td style="--p:0.38">0,59</td><td style="--p:0.22">0,34</td><td class="marcada" style="--p:0.08">0,12</td></tr>
+    </tbody>
+  </table></div>
+  <p class="nota">Casos esperados de cada configuración en 424 títulos. Cada casillero de la fila central reúne 64 configuraciones; los de medio y extremo, 32.</p>
+  <p>Cada cifra es N × P: los 424 títulos por la probabilidad de una configuración de ese casillero, que es el producto de la pareja (1/32), el orden dentro de la pareja y la sexualidad. Para FF central: 424 × 1/32 × 31,1 % × 38 % ≈ 1,57.</p>
+  <p>La más probable es un orden central con FF, y la menos probable, uno extremo con FM, unas 13 veces menos. La sexualidad separa más que el nivel.</p>
+  <p>Los dos ejemplos de INFJ, <span class="notacion">FM-Ni/Ti-SC/P(B)</span> y <span class="notacion">FM-Ni/Fe-BP/C(S)</span>, caen en el casillero marcado. En el modelo son iguales, y con los datos que hay no se pueden separar.</p>
+</section>
+
+<section id="observaciones">
+  <h2>Observaciones por orden <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta referencia">referencia</span></h2>
+  <p>Para cada grupo, los ocho órdenes de central a extremo. El nivel y la posición de la inferior salen del modelo. Las lecturas son hipótesis: "Desde afuera" sale de la sección "cómo se ve desde afuera" de las guías de tipo (ISTP, ENFP, INFJ, ESTJ) y de las notas de los casos, no de cada entrevista. Donde un caso no encaja con el nivel, se marca como <span class="tension">tensión</span>.</p>
+
+  <h3>IxxP · inferior De (Play y Blast)</h3>
+  <div class="orden"><h4>CS/P(B) <span class="nivel">· central · inferior en 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Sleep segundo organiza; la inferior llega después y se nota como ajuste.</dd>
+    <dt>En la persona</dt><dd>Concentración en el criterio propio; la inferior aparece cuando el grupo lo exige.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven concentrado y poco expresivo al principio. El ajuste social llega tarde y puede parecer desconexión.</dd>
+  </dl></div>
+  <div class="orden"><h4>CS/B(P) <span class="nivel">· central · inferior en 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>La energía social aparece después de la lógica, y Play cierra. Escucha antes de hablar y se suelta cuando ya tiene el panorama.</dd>
+    <dt>En la persona</dt><dd>Sociabilidad sin urgencia; la inferior no pesa en el arranque, así que el desgaste social es moderado.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven tranquilo y de pocas palabras, y al final se integra a la conversación. La sociabilidad se nota aprendida, no como primera reacción.</dd>
+    <dt>Caso</dt><dd>ISTP/04 (Play último; sensibilidad al clima de la tribu).</dd>
+  </dl></div>
+  <div class="orden"><h4>SC/P(B) <span class="nivel">· central · inferior en 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume temprano, con foco en hechos y experiencias; Play tercero, con la inferior llegando tarde; Blast al final.</dd>
+    <dt>En la persona</dt><dd>La inferior aparece como ajuste. Se mueve más por datos y experiencias que por la imagen.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven involucrado con lo práctico, y se abre al grupo cuando hace falta.</dd>
+  </dl></div>
+  <div class="orden"><h4>SC/B(P) <span class="nivel">· central · inferior en 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume y Blast antes que la inferior; Play al final, como cierre social.</dd>
+    <dt>En la persona</dt><dd>Poco desgaste social: la energía de grupo sale al final.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven reservado al principio y luego sociable. El cierre es amable.</dd>
+  </dl></div>
+  <div class="orden"><h4>CP/S(B) <span class="nivel">· medio · inferior en 2º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play temprano: la preocupación por la tribu aparece antes que la lógica, y Sleep tercero la sostiene.</dd>
+    <dt>En la persona</dt><dd>Presión social temprana, con una lógica que ordena después.</dd>
+    <dt>Desde afuera</dt><dd>Se nota la fluidez social y el camuflaje. A veces lo ven como alguien que se adapta rápido, sin que se note el costo.</dd>
+    <dt>Caso</dt><dd>ISTP/02 (Play segundo; Fe dentro de Play como facilidad social, con oscilación emocional ante el conflicto).</dd>
+  </dl></div>
+  <div class="orden"><h4>SB/C(P) <span class="nivel">· medio · inferior en 2º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast temprano con Fe: se nota la tensión del grupo. Consume tercero y Play al cierre.</dd>
+    <dt>En la persona</dt><dd>Tensión moderada por el clima; el cierre social ayuda a descargar.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven atento a las tensiones y luego sociable. Puede pasar por reservado con momentos de estallido.</dd>
+    <dt>Caso</dt><dd>ISTP/01 (Play último, jumper; preocupación intensa por la reputación). <span class="tension">Tensión</span>: el modelo lo ubica medio.</dd>
+  </dl></div>
+  <div class="orden"><h4>CP/B(S) <span class="nivel">· extremo · inferior en 2º (Play) y 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Imagen y fluidez social como exigencia constante desde el inicio; Sleep queda como refugio que se usa poco.</dd>
+    <dt>En la persona</dt><dd>Desgaste alto: puede agotarse y necesitar descanso largo. La energía se gasta rápido en situaciones sociales intensas.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven muy atento al clima y al juicio ajeno. El cansancio se nota después de los eventos, y a veces se confunde con un ENFP o un INFJ.</dd>
+    <dt>Caso</dt><dd>ISTP/17 (Sleep último; Fe inferior entrenada como habilidad social estratégica).</dd>
+  </dl></div>
+  <div class="orden"><h4>SB/P(C) <span class="nivel">· extremo · inferior en 2º (Blast) y 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>El componente lento domina la secuencia: reacciona al clima del grupo y a las emociones ajenas antes de pensar. Consume queda como salida.</dd>
+    <dt>En la persona</dt><dd>Hipervigilancia del clima. Agotamiento y necesidad de recogerse; la lógica llega tarde.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven tenso o susceptible, con estallidos cortos. A veces brusco ante invasiones del grupo, con dificultad para explicarse.</dd>
+    <dt>Caso</dt><dd>ISTP/15 (Consume último; hipervigilancia del clima de la tribu y miedo a dañarla).</dd>
+  </dl></div>
+  <h3>ExxP · inferior Oi (Sleep y Blast)</h3>
+  <div class="orden"><h4>CP/S(B) <span class="nivel">· central · inferior en 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play temprano; Sleep tercero, con la inferior lejos del arranque; Blast al final.</dd>
+    <dt>En la persona</dt><dd>Desgaste moderado. La inferior aparece cuando hace falta, con el Savior sosteniendo.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven competente en las rutinas aunque no sean prioridad: las usa poco y le salen bien.</dd>
+    <dt>Caso</dt><dd>ESFP/02 (Blast último; competente sin prioridad, sale bien cuando sale).</dd>
+  </dl></div>
+  <div class="orden"><h4>CP/B(S) <span class="nivel">· central · inferior en 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play temprano; Blast tercero; Sleep último, donde queda el refugio de la rutina.</dd>
+    <dt>En la persona</dt><dd>Descansa poco en su propia rutina. Puede costarle dormir o cerrarse a solas.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven activo y sociable; cuando queda a solas se nota la fatiga. Puede parecer que nunca se detiene.</dd>
+    <dt>Caso</dt><dd>ESTP/06 (Sleep último; la inferior sale fluida en Blast y casi nula en Sleep).</dd>
+  </dl></div>
+  <div class="orden"><h4>PC/S(B) <span class="nivel">· central · inferior en 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume temprano, con conexión y recolección; Sleep tercero; Blast al final.</dd>
+    <dt>En la persona</dt><dd>La inferior aparece como ajuste después de Consume. Buen balance.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven con energía de conexión y luego con pausa. A veces la inferior se nota en la forma de planificar.</dd>
+    <dt>Caso</dt><dd>ENFP/01 (jumper, Blast último; el Fi se vive con claridad como Demon).</dd>
+  </dl></div>
+  <div class="orden"><h4>PC/B(S) <span class="nivel">· central · inferior en 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume temprano; Blast tercero; Sleep último.</dd>
+    <dt>En la persona</dt><dd>Como CP/B(S), pero con Consume al inicio: la rutina llega al final.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven muy activo socialmente y reservado en la rutina.</dd>
+  </dl></div>
+  <div class="orden"><h4>CS/P(B) <span class="nivel">· medio · inferior en 2º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Sleep temprano: rutina, orden y estado interno como exigencia. Play tercero y Blast último.</dd>
+    <dt>En la persona</dt><dd>Presión de rutina y cuidado personal. El cansancio llega cuando se rompe el orden.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven cuidadoso con hábitos y espacios, y se incomoda si le cambian el plan. Con Si masculino, la guía advierte que se confunde con un ISTJ o un ISFJ.</dd>
+  </dl></div>
+  <div class="orden"><h4>PB/C(S) <span class="nivel">· medio · inferior en 2º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast temprano, con la inferior en 2º; Consume tercero y Sleep último.</dd>
+    <dt>En la persona</dt><dd>La inferior presiona en la forma de lidiar con el grupo. Sleep es un refugio que cuesta.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven cuidadoso y tenso. El cansancio aparece cuando se le exige.</dd>
+    <dt>Caso</dt><dd>ESFP/01 (jumper, Sleep último; la inferior se nota en que no detecta patrones).</dd>
+  </dl></div>
+  <div class="orden"><h4>CS/B(P) <span class="nivel">· extremo · inferior en 2º (Sleep) y 3º (Blast)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Rutina y estado interno como exigencia desde el inicio. Play al final, como salida.</dd>
+    <dt>En la persona</dt><dd>Presión constante, con compensaciones fuertes desde la función demonio. El esfuerzo se ve y agota.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven ordenado con esfuerzo, rígido en lo cotidiano y muy exigente consigo mismo.</dd>
+    <dt>Caso</dt><dd>ENFP/18 (Play último; Si como presión constante y lucha por mejorar). ESFP/10 (Play último; Ni exigido, con resultados). <span class="tension">Tensión</span>: ESFP/10 apunta a desarrollo, no solo a desgaste.</dd>
+  </dl></div>
+  <div class="orden"><h4>PB/S(C) <span class="nivel">· extremo · inferior en 2º (Blast) y 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>La inferior dos veces en la ruta, con el clima y con la rutina. Consume como salida.</dd>
+    <dt>En la persona</dt><dd>Desgaste doble: puede necesitar retirarse para recuperarse.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven ansioso por la rutina y atento al grupo a la vez. Es difícil de leer por los cambios.</dd>
+  </dl></div>
+  <h3>IxxJ · inferior Oe (Play y Consume)</h3>
+  <div class="orden"><h4>BS/P(C) <span class="nivel">· central · inferior en 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Sleep y Blast tempranos, sin inferior. Play tercero y Consume último: la inferior llega tarde.</dd>
+    <dt>En la persona</dt><dd>Vida interna estable. La inferior se usa cuando hace falta, por ejemplo ante un cambio de plan.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven estable y con criterio, y a veces reacio a lo nuevo hasta que lo prueba. La guía de INFJ habla de un "no" automático a planes nuevos, que se ablanda si lo sorprenden.</dd>
+  </dl></div>
+  <div class="orden"><h4>BS/C(P) <span class="nivel">· central · inferior en 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume tercero y Play al cierre: la inferior se usa como cierre de la jornada.</dd>
+    <dt>En la persona</dt><dd>Pocas exigencias tempranas. La energía externa llega al final.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven reservado y luego curioso o sociable.</dd>
+    <dt>Caso</dt><dd>ISFJ/06 (Play último; inferior Ne vivida como certeza). INFJ/09 (Play último; ciclo de desgaste con Se). <span class="tension">Tensión</span>: el modelo ubica INFJ/09 como central.</dd>
+  </dl></div>
+  <div class="orden"><h4>SB/P(C) <span class="nivel">· central · inferior en 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast segundo: visión y marco interno primero. Play tercero y Consume al final.</dd>
+    <dt>En la persona</dt><dd>El criterio interno se activa primero; la inferior de experiencia llega tarde.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven con visión y poco práctico en lo inmediato, y luego se abre.</dd>
+    <dt>Caso</dt><dd>INFJ/10 (Consume último con Blast doble; Consume bloqueado, sin urgencia por salir a buscar datos).</dd>
+  </dl></div>
+  <div class="orden"><h4>SB/C(P) <span class="nivel">· central · inferior en 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast segundo; Consume tercero; Play al final.</dd>
+    <dt>En la persona</dt><dd>Poca presión de la inferior; el cierre social es amable.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven concentrado y luego conversador. Se abre de a poco.</dd>
+  </dl></div>
+  <div class="orden"><h4>BP/S(C) <span class="nivel">· medio · inferior en 2º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play segundo, con la inferior temprano en la energía social; Sleep tercero; Consume al final.</dd>
+    <dt>En la persona</dt><dd>Presión social. La inferior se nota en la exigencia de conexión y en el cansancio.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven sociable con esfuerzo; el cansancio es visible.</dd>
+  </dl></div>
+  <div class="orden"><h4>SC/B(P) <span class="nivel">· medio · inferior en 2º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume segundo, con la inferior temprano. Blast tercero y Play al cierre.</dd>
+    <dt>En la persona</dt><dd>Presión moderada en la energía externa; el cierre social ayuda.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven práctico y atento a lo que se puede medir. Luego se abre.</dd>
+  </dl></div>
+  <div class="orden"><h4>BP/C(S) <span class="nivel">· extremo · inferior en 2º (Play) y 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>La inferior en 2º y 3º. Sleep al final, donde queda la vida interna.</dd>
+    <dt>En la persona</dt><dd>Exigencia social y energética desde el inicio. El cansancio aparece y el descanso cuesta.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven muy sociable y a la vez agotado. Se nota el pánico ante cambios pequeños de plan que describe la guía de INFJ.</dd>
+    <dt>Caso</dt><dd>INFJ/02 (Sleep último; responde bien al caos grande, pero entra en pánico ante cambios pequeños de plan). ISTJ/03 (Sleep último; Play doble con Ne).</dd>
+  </dl></div>
+  <div class="orden"><h4>SC/P(B) <span class="nivel">· extremo · inferior en 2º (Consume) y 3º (Play)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume y Play tempranos; Blast al final. Es el lagarto de cristal: la inferior extravertida funciona como exigencia temprana.</dd>
+    <dt>En la persona</dt><dd>Sobrecarga de energía externa. La vida interna queda al final y se concentra en lo práctico con mucho esfuerzo.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven cálido y con mucha energía al principio, y luego como un bloque pesado que cuesta poner en marcha. La guía lo describe como saltar a conclusiones sin explicar el contexto ni avisar cuando cambia de plan.</dd>
+    <dt>Caso</dt><dd>INFJ/04 e INFJ/13 (Blast último; exigencia que se puede entrenar). INTJ/04 (Blast último; consumo intenso pero impreciso).</dd>
+  </dl></div>
+  <h3>ExxJ · inferior Di (Sleep y Consume)</h3>
+  <div class="orden"><h4>BP/S(C) <span class="nivel">· central · inferior en 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play segundo sostiene la energía. Sleep tercero, con la inferior; Consume último.</dd>
+    <dt>En la persona</dt><dd>Energía social primero, decisión interna después. Desgaste moderado.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven sociable y decidido. El criterio interno aparece después y sorprende.</dd>
+  </dl></div>
+  <div class="orden"><h4>BP/C(S) <span class="nivel">· central · inferior en 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Play temprano; Consume tercero, con la inferior; Sleep último.</dd>
+    <dt>En la persona</dt><dd>Con Sleep último cuesta dormirse y poner límites. Reacciona al cierre del día.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven con energía social y sensible a los límites. A veces se nota irritable al final del día.</dd>
+    <dt>Caso</dt><dd>ENTJ/05 (Sleep último; el último débil solo en la inferior Fi). <span class="tension">Tensión</span>: el modelo lo ubica central.</dd>
+  </dl></div>
+  <div class="orden"><h4>PB/S(C) <span class="nivel">· central · inferior en 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast segundo; Sleep tercero, con la inferior; Consume al final.</dd>
+    <dt>En la persona</dt><dd>Desgaste moderado. Las decisiones internas llegan después.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven práctico y con criterio, y luego reflexivo.</dd>
+  </dl></div>
+  <div class="orden"><h4>PB/C(S) <span class="nivel">· central · inferior en 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Blast segundo; Consume tercero, con la inferior; Sleep último.</dd>
+    <dt>En la persona</dt><dd>El descanso y el límite llegan tarde.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven activo. La reflexión aparece al final.</dd>
+  </dl></div>
+  <div class="orden"><h4>BS/P(C) <span class="nivel">· medio · inferior en 2º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Sleep temprano: decisiones internas, valores y coherencia pesan antes que la acción. Consume al final.</dd>
+    <dt>En la persona</dt><dd>Presión del valor propio, que se nota en la vida cotidiana y en los vínculos.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven serio, con criterio firme. Le cuesta responder qué siente: la guía de ESTJ habla de un rodeo teórico cuando se le pregunta por lo afectivo.</dd>
+    <dt>Caso</dt><dd>ESTJ/04 (Consume último; Sleep en 2º, con Fi inferior como herida y miedo a no valer). ENTJ/02 (Consume último; Fi inferior móvil, siempre cambiando de dirección).</dd>
+  </dl></div>
+  <div class="orden"><h4>PC/B(S) <span class="nivel">· medio · inferior en 2º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>Consume temprano, con la inferior en 2º; Blast tercero; Sleep último.</dd>
+    <dt>En la persona</dt><dd>Presión moderada del valor propio. El descanso llega con el cierre.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven sociable al inicio y sensible después.</dd>
+  </dl></div>
+  <div class="orden"><h4>BS/C(P) <span class="nivel">· extremo · inferior en 2º (Sleep) y 3º (Consume)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>La inferior en 2º y 3º; Play al final.</dd>
+    <dt>En la persona</dt><dd>Presión interna doble. El valor personal se vuelve exigencia y cuesta cambiar juicios.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven muy firme y con dificultad para expresar lo que siente. Si se lo presiona, se cierra.</dd>
+    <dt>Caso</dt><dd>ESTJ/08 (Play último; se ve competente sin prioridad). <span class="tension">Tensión</span>: el modelo lo ubica extremo.</dd>
+  </dl></div>
+  <div class="orden"><h4>PC/S(B) <span class="nivel">· extremo · inferior en 2º (Consume) y 3º (Sleep)</span></h4><dl>
+    <dt>Se manifiesta</dt><dd>La inferior dos veces cerca del inicio; Blast al final.</dd>
+    <dt>En la persona</dt><dd>Presión sobre el valor propio. Decide de forma tajante o se cierra.</dd>
+    <dt>Desde afuera</dt><dd>Lo ven muy conectado y con reserva interna. A veces no se sabe qué siente.</dd>
+    <dt>Caso</dt><dd>ESFJ/01 (Blast último, jumper; lo usa con naturalidad en versión suave). <span class="tension">Tensión</span>: el modelo lo ubica extremo.</dd>
+  </dl></div>
+</section>
+
+<section id="cruces">
+  <h2>El mismo orden en dos grupos <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta referencia">referencia</span></h2>
+  <p>Cada código de animales aparece en exactamente dos grupos: los que comparten el animal Savior. En uno de los dos grupos lidera el Observer del Savior, y en el otro, el Decider. Por eso la inferior cae en otra función y el mismo código se vive distinto. La estructura es derivada; las lecturas son las de la pestaña <a href="@observaciones">Observaciones por orden</a> puestas lado a lado.</p>
+  <figure class="figura diagrama-cruces">
+    <svg viewBox="0 0 530 384" role="img" aria-labelledby="cruces-titulo">
+      <title id="cruces-titulo">Los cuatro grupos unidos por el animal Savior que comparten</title>
+      <line class="diagonal" x1="265" y1="90" x2="265" y2="310"/>
+      <line class="diagonal" x1="143" y1="200" x2="387" y2="200"/>
+      <text class="diagonal-texto" x="272" y="150">inferior</text>
+      <text class="diagonal-texto" x="200" y="193" text-anchor="middle">inferior</text>
+      <line class="arista estandar" x1="251.7" y1="84.1" x2="138.3" y2="187.9"/>
+      <line class="arista jumper" x1="278.3" y1="84.1" x2="391.7" y2="187.9"/>
+      <line class="arista jumper" x1="138.3" y1="212.1" x2="251.7" y2="315.9"/>
+      <line class="arista estandar" x1="391.7" y1="212.1" x2="278.3" y2="315.9"/>
+      <a href="#consume"><text x="172" y="120" text-anchor="end"><tspan class="animal">Consume</tspan><tspan class="detalle" x="172" dy="17">Oe + Di · estándar</tspan></text></a>
+      <a href="#sleep"><text x="358" y="120" text-anchor="start"><tspan class="animal">Sleep</tspan><tspan class="detalle" x="358" dy="17">Oi + Di · jumper</tspan></text></a>
+      <a href="#play"><text x="172" y="272" text-anchor="end"><tspan class="animal">Play</tspan><tspan class="detalle" x="172" dy="17">Oe + De · jumper</tspan></text></a>
+      <a href="#blast"><text x="358" y="272" text-anchor="start"><tspan class="animal">Blast</tspan><tspan class="detalle" x="358" dy="17">Oi + De · estándar</tspan></text></a>
+      <circle class="nodo" cx="265" cy="72" r="11"/><text x="265" y="36" text-anchor="middle"><tspan class="nombre-grupo">IxxP</tspan><tspan class="detalle" x="265" dy="17">Di</tspan></text>
+      <circle class="nodo" cx="125" cy="200" r="11"/><text x="103" y="198" text-anchor="end"><tspan class="nombre-grupo">ExxP</tspan><tspan class="detalle" x="103" dy="17">Oe</tspan></text>
+      <circle class="nodo" cx="405" cy="200" r="11"/><text x="427" y="198" text-anchor="start"><tspan class="nombre-grupo">IxxJ</tspan><tspan class="detalle" x="427" dy="17">Oi</tspan></text>
+      <circle class="nodo" cx="265" cy="328" r="11"/><text x="265" y="362" text-anchor="middle"><tspan class="nombre-grupo">ExxJ</tspan><tspan class="detalle" x="265" dy="17">De</tspan></text>
+    </svg>
+    <figcaption>Cada vértice es un grupo y cada arista, un animal Savior que comparten los dos grupos que une. Un grupo toca dos aristas porque su primera función entra en dos animales: Di en Consume y Sleep, Oe en Consume y Play, Oi en Sleep y Blast, De en Play y Blast. Línea continua: en esa arista los dos grupos son estándar; discontinua: los dos son jumper. Las diagonales unen cada grupo con el que empieza por su inferior: IxxP (Di) con ExxJ (De) y ExxP (Oe) con IxxJ (Oi). Por eso no comparten ningún animal Savior. Cada animal lleva a su caso, más abajo.</figcaption>
+  </figure>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Savior</th><th class="texto">Primer grupo</th><th class="texto">Segundo grupo</th></tr></thead>
+    <tbody>
+      <tr><td>Consume</td><td class="texto">IxxP estándar<br><small>Fi/Ne, Ti/Ne, Fi/Se, Ti/Se · lidera el Decider</small></td><td class="texto">ExxP estándar<br><small>Ne/Fi, Ne/Ti, Se/Fi, Se/Ti · lidera el Observer</small></td></tr>
+      <tr><td>Sleep</td><td class="texto">IxxP jumper<br><small>Ti/Ni, Ti/Si, Fi/Ni, Fi/Si · lidera el Decider</small></td><td class="texto">IxxJ jumper<br><small>Ni/Ti, Ni/Fi, Si/Ti, Si/Fi · lidera el Observer</small></td></tr>
+      <tr><td>Play</td><td class="texto">ExxP jumper<br><small>Ne/Te, Ne/Fe, Se/Te, Se/Fe · lidera el Observer</small></td><td class="texto">ExxJ jumper<br><small>Te/Se, Te/Ne, Fe/Se, Fe/Ne · lidera el Decider</small></td></tr>
+      <tr><td>Blast</td><td class="texto">IxxJ estándar<br><small>Ni/Te, Ni/Fe, Si/Te, Si/Fe · lidera el Observer</small></td><td class="texto">ExxJ estándar<br><small>Te/Ni, Te/Si, Fe/Ni, Fe/Si · lidera el Decider</small></td></tr>
+    </tbody>
+  </table></div>
+  <p>Se cruzan estándar con estándar y jumper con jumper. Con las posiciones del cuaderno (1+2, 1+3, 4+2 y 4+3), en los dos grupos pasa lo mismo:</p>
+  <ul>
+    <li>El animal Savior es el 1+2 en los dos.</li>
+    <li>El 4+3, el más débil, es el mismo animal en los dos, pero lleva la inferior por una función distinta.</li>
+    <li>Los otros dos intercambian papeles: el 1+3 (Hero + Child) de un grupo es el 4+2 (Inferior + Parent) del otro.</li>
+  </ul>
+  <p>El segundo animal siempre es uno de esos dos que intercambian papeles. Por eso cada código es central en un solo grupo, el que tiene en 2º su 1+3. En el otro grupo, el código queda medio o extremo según lo que va último:</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th class="texto">Último animal</th><th class="texto">Grupo con el 1+3 en 2º</th><th class="texto">Grupo con el 4+2 en 2º</th></tr></thead>
+    <tbody>
+      <tr><td class="texto">el 4+3, compartido</td><td class="texto"><span class="n-central">central</span> (último 4+3)</td><td class="texto"><span class="n-medio">medio</span> (último 4+3)</td></tr>
+      <tr><td class="texto">el que intercambia papel</td><td class="texto"><span class="n-central">central</span> (último 4+2)</td><td class="texto"><span class="n-extremo">extremo</span> (último 1+3)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Esto conecta el modelo con las familias del cuaderno: el nivel extremo es exactamente la familia 1+3 (el último animal es Hero + Child). La familia 2+4 es siempre central, y la 3+4 es central o media según cuál sea el segundo animal. También es la forma estructural de las preguntas P2 y P8 del cuaderno: el mismo último animal puede apartar un animal fácil en un grupo y uno con la inferior en el otro.</p>
+  <p>En cada caso de abajo, la secuencia muestra las posiciones de los cuatro animales en orden, con el último entre paréntesis.</p>
+
+  <h3>Consume primero: IxxP estándar y ExxP estándar</h3>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Animal</th><th class="texto">IxxP (inferior Fe/Te)</th><th class="texto">ExxP (inferior Si/Ni)</th></tr></thead>
+    <tbody>
+      <tr><td>Consume</td><td class="texto">1+2 · Savior</td><td class="texto">1+2 · Savior</td></tr>
+      <tr><td>Play</td><td class="texto">4+2 · con la inferior</td><td class="texto">1+3 · Hero + Child</td></tr>
+      <tr><td>Sleep</td><td class="texto">1+3 · Hero + Child</td><td class="texto">4+2 · con la inferior</td></tr>
+      <tr><td>Blast</td><td class="texto">4+3 · inferior por Fe/Te</td><td class="texto">4+3 · inferior por Si/Ni</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cruce"><h4>CS/P(B) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Sleep segundo es la Hero (Ti/Fi) con la Child: organiza con soltura. La inferior llega en Play, tercero, como ajuste social.</p></div>
+    <div class="lado"><h5>ExxP · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Sleep segundo trae la Si/Ni inferior temprano: rutina y estado interno como exigencia.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Sleep temprano es exigencia para uno y apoyo natural para el otro. En los dos, Blast queda último como el animal más débil.</p></div>
+  <div class="cruce"><h4>CS/B(P) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Sleep fácil; Blast tercero con la Fe/Te inferior; Play, el otro con la inferior, al final. Caso ISTP/04.</p></div>
+    <div class="lado"><h5>ExxP · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Sleep y Blast, los dos con la Si/Ni inferior, ocupan 2º y 3º. Play, con la Hero, queda último. Casos ENFP/18 y ESFP/10.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Es el contraste más claro: para el ExxP es el orden más cargado posible y para el IxxP uno de los más cómodos. Play último significa cosas opuestas. En el ExxP se aparta un animal fácil, y en el IxxP, el que lleva la inferior.</p></div>
+  <div class="cruce"><h4>CP/S(B) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Play segundo trae la Fe/Te inferior temprano: la preocupación por el grupo llega antes que la lógica, y Sleep la ordena después. Caso ISTP/02.</p></div>
+    <div class="lado"><h5>ExxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Play segundo es la Hero (Ne/Se) con la Child: energía social sin costo. Sleep tercero trae la inferior tarde. Caso ESFP/02.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Es el espejo de CS/P(B). Lo que en el ExxP es soltura social, en el IxxP es fluidez con costo.</p></div>
+  <div class="cruce"><h4>CP/B(S) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Play y Blast, los dos con la Fe/Te inferior, en 2º y 3º. Sleep, la Hero con la Child, queda último. Caso ISTP/17.</p></div>
+    <div class="lado"><h5>ExxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Play fácil; Blast tercero con la inferior; Sleep, también con la inferior, al final. Caso ESTP/06.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Sleep queda último en los dos, y en los dos se usa poco como refugio. Pero en el ExxP lo que se aparta es la inferior, y en el IxxP es su animal más fácil, mientras la exigencia social ocupa el arranque.</p></div>
+  <h3>Sleep primero: IxxP jumper e IxxJ jumper</h3>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Animal</th><th class="texto">IxxP (inferior Fe/Te)</th><th class="texto">IxxJ (inferior Se/Ne)</th></tr></thead>
+    <tbody>
+      <tr><td>Sleep</td><td class="texto">1+2 · Savior</td><td class="texto">1+2 · Savior</td></tr>
+      <tr><td>Blast</td><td class="texto">4+2 · con la inferior</td><td class="texto">1+3 · Hero + Child</td></tr>
+      <tr><td>Consume</td><td class="texto">1+3 · Hero + Child</td><td class="texto">4+2 · con la inferior</td></tr>
+      <tr><td>Play</td><td class="texto">4+3 · inferior por Fe/Te</td><td class="texto">4+3 · inferior por Se/Ne</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cruce"><h4>SC/P(B) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Consume segundo es la Hero (Ti/Fi) con la Child: foco en hechos y experiencias. Play tercero con la inferior; Blast al final.</p></div>
+    <div class="lado"><h5>IxxJ · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Consume y Play, los dos con la Se/Ne inferior, en 2º y 3º. Blast, la Hero con la Child, queda último. Es el lagarto de cristal. Casos INFJ/04, INFJ/13 e INTJ/04.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El lagarto de cristal es un fenómeno del IxxJ. El mismo código en un IxxP es una configuración central, sin nada de raro.</p></div>
+  <div class="cruce"><h4>SC/B(P) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Consume fácil; Blast tercero con la Fe/Te inferior; Play al final, como cierre social.</p></div>
+    <div class="lado"><h5>IxxJ · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Consume segundo trae la Se/Ne inferior temprano: práctico y atento a lo medible. Blast tercero, fácil.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Consume temprano es cómodo para el IxxP y exigente para el IxxJ. En los dos, Play cierra.</p></div>
+  <div class="cruce"><h4>SB/P(C) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Blast y Play, los dos con la Fe/Te inferior, en 2º y 3º: hipervigilancia del clima del grupo. Consume, la Hero con la Child, queda último. Caso ISTP/15.</p></div>
+    <div class="lado"><h5>IxxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Blast segundo es la Hero (Ni/Si) con la Child: visión y marco interno primero. Play tercero con la inferior; Consume al final. Caso INFJ/10.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Es el espejo del lagarto de cristal. Con Consume último, el IxxJ aparta el animal con la inferior y el IxxP aparta su Hero en el registro de recolectar.</p></div>
+  <div class="cruce"><h4>SB/C(P) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxP · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Blast segundo trae la Fe/Te inferior temprano: se nota la tensión del grupo. Caso ISTP/01, con <span class="tension">tensión</span>.</p></div>
+    <div class="lado"><h5>IxxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Blast fácil; Consume tercero con la Se/Ne inferior; Play al final.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Blast temprano es concentración para el IxxJ y tensión con el grupo para el IxxP.</p></div>
+  <h3>Play primero: ExxP jumper y ExxJ jumper</h3>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Animal</th><th class="texto">ExxP (inferior Si/Ni)</th><th class="texto">ExxJ (inferior Fi/Ti)</th></tr></thead>
+    <tbody>
+      <tr><td>Play</td><td class="texto">1+2 · Savior</td><td class="texto">1+2 · Savior</td></tr>
+      <tr><td>Consume</td><td class="texto">1+3 · Hero + Child</td><td class="texto">4+2 · con la inferior</td></tr>
+      <tr><td>Blast</td><td class="texto">4+2 · con la inferior</td><td class="texto">1+3 · Hero + Child</td></tr>
+      <tr><td>Sleep</td><td class="texto">4+3 · inferior por Si/Ni</td><td class="texto">4+3 · inferior por Fi/Ti</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cruce"><h4>PC/S(B) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>ExxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Consume segundo es la Hero (Ne/Se) con la Child: conexión y recolección sin costo. Sleep tercero y Blast al final. Caso ENFP/01.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Consume y Sleep, los dos con la Fi/Ti inferior, en 2º y 3º. Blast, la Hero (Te/Fe) con la Child, queda último. Caso ESFJ/01, con <span class="tension">tensión</span>.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Consume temprano es recolección cómoda para el ExxP y presión sobre el valor propio para el ExxJ. Con Blast último, el ExxP aparta la inferior y el ExxJ aparta su Hero en el registro de hacer hacia afuera.</p></div>
+  <div class="cruce"><h4>PC/B(S) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>ExxP · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Consume fácil; Blast tercero con la inferior; Sleep al final.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Consume segundo trae la Fi/Ti inferior temprano; Blast tercero, fácil; Sleep al final.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Consume temprano: cómodo en el ExxP y con presión de valor propio en el ExxJ. En los dos, Sleep queda último y el descanso llega con el cierre.</p></div>
+  <div class="cruce"><h4>PB/S(C) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>ExxP · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Blast y Sleep, los dos con la Si/Ni inferior, en 2º y 3º. Consume, la Hero con la Child, queda último.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Blast segundo es la Hero (Te/Fe) con la Child: práctico y con criterio. Sleep tercero trae la inferior tarde; Consume al final.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Consume último. En el ExxP es apagar la Hero en su registro más natural, el de recolectar. En el ExxJ es apartar el animal con la inferior.</p></div>
+  <div class="cruce"><h4>PB/C(S) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>ExxP · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Blast segundo trae la Si/Ni inferior temprano; Consume tercero, fácil; Sleep al final. Caso ESFP/01.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Blast fácil; Consume tercero con la Fi/Ti inferior; Sleep al final.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Blast temprano es tenso para el ExxP y cómodo para el ExxJ.</p></div>
+  <h3>Blast primero: IxxJ estándar y ExxJ estándar</h3>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Animal</th><th class="texto">IxxJ (inferior Se/Ne)</th><th class="texto">ExxJ (inferior Fi/Ti)</th></tr></thead>
+    <tbody>
+      <tr><td>Blast</td><td class="texto">1+2 · Savior</td><td class="texto">1+2 · Savior</td></tr>
+      <tr><td>Sleep</td><td class="texto">1+3 · Hero + Child</td><td class="texto">4+2 · con la inferior</td></tr>
+      <tr><td>Play</td><td class="texto">4+2 · con la inferior</td><td class="texto">1+3 · Hero + Child</td></tr>
+      <tr><td>Consume</td><td class="texto">4+3 · inferior por Se/Ne</td><td class="texto">4+3 · inferior por Fi/Ti</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cruce"><h4>BS/P(C) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Sleep segundo es la Hero (Ni/Si) con la Child: vida interna estable. Play tercero trae la inferior tarde.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Sleep segundo trae la Fi/Ti inferior: valores y coherencia pesan antes que la acción. Casos ESTJ/04 y ENTJ/02.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Sleep temprano es la base estable del IxxJ y una exigencia de valor propio para el ExxJ.</p></div>
+  <div class="cruce"><h4>BS/C(P) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Sleep fácil; Consume tercero con la Se/Ne inferior; Play al final. Casos ISFJ/06 e INFJ/09, este con <span class="tension">tensión</span>.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Sleep y Consume, los dos con la Fi/Ti inferior, en 2º y 3º. Play, la Hero con la Child, queda último. Caso ESTJ/08, con <span class="tension">tensión</span>.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Play último. En el IxxJ queda abajo el animal con la inferior. En el ExxJ se apaga la Hero (Te/Fe) en su registro hacia el grupo.</p></div>
+  <div class="cruce"><h4>BP/S(C) <span class="nivel">· último el 4+3 compartido</span></h4><div class="lados">
+    <div class="lado"><h5>IxxJ · <span class="n-medio">medio</span></h5><p class="secuencia">1+2 › 4+2 › 1+3 › (4+3)</p><p>Play segundo trae la Se/Ne inferior temprano: sociable con esfuerzo, y el cansancio se ve.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+2 › (4+3)</p><p>Play segundo es la Hero (Te/Fe) con la Child: sociable y decidido. Sleep tercero trae la inferior tarde.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> El mismo Play temprano es soltura para el ExxJ y esfuerzo visible para el IxxJ.</p></div>
+  <div class="cruce"><h4>BP/C(S) <span class="nivel">· último el que intercambia papel</span></h4><div class="lados">
+    <div class="lado"><h5>IxxJ · <span class="n-extremo">extremo</span></h5><p class="secuencia">1+2 › 4+2 › 4+3 › (1+3)</p><p>Play y Consume, los dos con la Se/Ne inferior, en 2º y 3º. Sleep, la Hero con la Child, queda último. Casos INFJ/02 e ISTJ/03.</p></div>
+    <div class="lado"><h5>ExxJ · <span class="n-central">central</span></h5><p class="secuencia">1+2 › 1+3 › 4+3 › (4+2)</p><p>Play fácil; Consume tercero con la Fi/Ti inferior; Sleep, también con la inferior, al final. Caso ENTJ/05, con <span class="tension">tensión</span>.</p></div>
+  </div><p class="cambia"><strong>Qué cambia.</strong> Sleep último. En el ExxJ aparta la inferior, y cuesta poner límites al cierre del día. En el IxxJ aparta su propia Hero en el registro interno, y la vida interna queda para el final.</p></div>
+</section>
+
+<section id="necesidades">
+  <h2>Necesidades humanas <span class="etiqueta derivado">derivado</span></h2>
+  <p>En OPS, las necesidades humanas son las tres primeras monedas que se deciden al tipar: Observer o Decider, Di o De, y Oi u Oe. Van antes que las letras porque se observan más fácil que las funciones y porque son excluyentes: quien está de un lado no puede vivir del otro con el mismo detalle. Todo sale de los documentos de OPS; la tabla de la pareja de Savior es una derivación de sus reglas.</p>
+
+  <h3 id="observer-decider">Observer o Decider: en qué está atascada la persona</h3>
+  <ul>
+    <li><strong>Observer:</strong> atascado en la información y en los caminos (control, caos, lo que falta saber). Ve sin esfuerzo el punto de vista ajeno. Lo mueve el <strong>miedo</strong>.</li>
+    <li><strong>Decider:</strong> atascado en las personas (identidad, justicia, culpa, "yo frente a la tribu"). Está tranquilo con la información, pero le cuesta ver cómo afecta a otros. Lo mueve el <strong>dolor</strong>.</li>
+  </ul>
+  <p>El nombre dice qué funciones ocupan los extremos del stack, los que se viven con un desequilibrio de 90/10. En el Observer son las de percepción: los IxxJ y los ExxP. En el Decider son las de juicio: los IxxP y los ExxJ. Para OPS es la moneda más importante: si se acierta, el resto del tipo cae rápido.</p>
+
+  <h3 id="di-de">Di o De: yo o la tribu</h3>
+  <p>Pregunta qué Decider está en estado Savior.</p>
+  <ul>
+    <li><strong>Di</strong> (Fi o Ti): "yo por encima de la tribu". Cuenta una historia en primera persona: tiene un camino y se da permiso.</li>
+    <li><strong>De</strong> (Fe o Te): "la tribu por encima de mí". Cuenta una historia en plural: tiene un camino pero no se lo permite, consulta y pide permiso.</li>
+  </ul>
+  <div class="bloque-destacado">
+    <p>La compra de un auto: el Di ya sabe cuál quiere y no le importa la opinión ajena. El De también lo sabe, pero pregunta a diez personas esperando que le recomienden justo ese.</p>
+  </div>
+
+  <h3 id="oi-oe">Oi u Oe: organizar o juntar</h3>
+  <p>Pregunta qué Observer está en estado Savior.</p>
+  <ul>
+    <li><strong>Oi</strong> (Ni o <span class="fn si">Si</span>): organiza. Reduce opciones, concluye y vuelve siempre al mismo cauce.</li>
+    <li><strong>Oe</strong> (Ne o <span class="fn se">Se</span>): junta. Dice que sí a lo nuevo, salta de tema y deja abierto ("ya veremos").</li>
+  </ul>
+  <p>Con la letra S/N forma un cuadro de cuatro casillas, que sirve para verificar una moneda con la otra:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto"></th><th class="texto">Concreta (S)</th><th class="texto">Abstracta (N)</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Organiza (Oi)</td><td class="texto"><span class="fn si">Si</span></td><td class="texto">Ni</td></tr>
+        <tr><td class="texto">Junta (Oe)</td><td class="texto"><span class="fn se">Se</span></td><td class="texto">Ne</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="pareja-savior">Las tres juntas: la pareja de Savior</h3>
+  <p>Las tres necesidades fijan exactamente la pareja de Savior. Di/De y Oi/Oe dan el animal Savior, que es el primer animal: Oi + Di es Sleep, Oe + De es Play, Oe + Di es Consume y Oi + De es Blast. Observer o Decider dice cuál de las dos funciones va primero. Dos lados por moneda dan ocho casos, y son los mismos ocho grupos con forma (estándar o jumper) de la pestaña <a href="@cruces">Mismo orden, dos grupos</a>:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Grupo</th><th class="texto">Forma</th><th class="texto">Primera</th><th class="texto">Di / De</th><th class="texto">Oi / Oe</th><th class="texto">Animal Savior</th><th class="texto">Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">IxxP</td><td class="texto">estándar</td><td class="texto">Decider</td><td class="texto">Di</td><td class="texto">Oe</td><td class="texto">Consume</td><td class="texto">Fi/Ne</td></tr>
+        <tr><td class="texto">IxxP</td><td class="texto">jumper</td><td class="texto">Decider</td><td class="texto">Di</td><td class="texto">Oi</td><td class="texto">Sleep</td><td class="texto">Ti/Ni</td></tr>
+        <tr><td class="texto">ExxP</td><td class="texto">estándar</td><td class="texto">Observer</td><td class="texto">Di</td><td class="texto">Oe</td><td class="texto">Consume</td><td class="texto">Ne/Ti</td></tr>
+        <tr><td class="texto">ExxP</td><td class="texto">jumper</td><td class="texto">Observer</td><td class="texto">De</td><td class="texto">Oe</td><td class="texto">Play</td><td class="texto">Ne/Fe</td></tr>
+        <tr><td class="texto">IxxJ</td><td class="texto">estándar</td><td class="texto">Observer</td><td class="texto">De</td><td class="texto">Oi</td><td class="texto">Blast</td><td class="texto">Ni/Fe</td></tr>
+        <tr><td class="texto">IxxJ</td><td class="texto">jumper</td><td class="texto">Observer</td><td class="texto">Di</td><td class="texto">Oi</td><td class="texto">Sleep</td><td class="texto">Ni/Ti</td></tr>
+        <tr><td class="texto">ExxJ</td><td class="texto">estándar</td><td class="texto">Decider</td><td class="texto">De</td><td class="texto">Oi</td><td class="texto">Blast</td><td class="texto">Te/Ni</td></tr>
+        <tr><td class="texto">ExxJ</td><td class="texto">jumper</td><td class="texto">Decider</td><td class="texto">De</td><td class="texto">Oe</td><td class="texto">Play</td><td class="texto">Te/Se</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Las necesidades humanas ya contienen todo lo que hace falta para el nivel de un orden de animales (pestaña <a href="@python">Python</a>), antes de mirar las letras. La misma tabla muestra por qué las letras no alcanzan para deducirlas: hay IxxJ con Di Savior y ExxP con De Savior, que son los jumpers. Por eso OPS dice que se resuelven primero y se verifican aparte.</p>
+
+  <h3 id="ola">La ola de cada lado</h3>
+  <p>Cada lado acumula lo que descuida:</p>
+  <ul>
+    <li>El <strong>Di</strong> termina el año con un vacío entre él y la tribu; el <strong>De</strong>, con un vacío en su mundo interno, por no haberse permitido lo que quería. La salida que propone OPS tiene tres pasos: reconocer qué quiere uno, buscar de verdad la perspectiva de la tribu y equilibrar las dos.</li>
+    <li>Al <strong>Oi</strong>, la información nueva que fue apartando se le viene encima y arrasa con sus rutinas. El <strong>Oe</strong> deja una pila de caos que otros tienen que ordenar.</li>
+  </ul>
+
+  <h3 id="cautelas-necesidades">Cautelas <span class="etiqueta abierto">abierto</span></h3>
+  <ul>
+    <li><strong>Son tendencias de grupo.</strong> No son reglas para cada persona: un acto egoísta no prueba que alguien sea Di.</li>
+    <li><strong>El dolor le gana al miedo.</strong> OPS sostiene que, cuando la identidad está en riesgo, cualquier tipo vive un "infierno de Decider". Un Observer deprimido puede parecer Decider en ese momento: hay que leer cada caso en su contexto.</li>
+    <li><strong>No se deducen de las letras.</strong> Por los jumpers, conviene resolverlas antes y verificarlas aparte.</li>
+  </ul>
+</section>
+
+<section id="modalidades">
+  <h2>Sexualidad y modalidades <span class="etiqueta derivado">derivado</span></h2>
+  <p>La capa que OPS llama "Sexuals" se explica en tres pasos: qué es una función masculina o femenina, cómo eso arma las cuatro sexualidades y cómo cada sexualidad ordena las cuatro modalidades. Todo sale de los documentos de OPS, salvo la lectura como Top 3, que se marca como hipótesis.</p>
+  <p>OPS lo cuenta como 128 tipos (las 32 parejas de Savior por sus cuatro órdenes de animales) multiplicados por cuatro versiones sexuales: son las 512 configuraciones del modelo. Los colores siguen los de OPS: cada sexualidad tiene el suyo (<span class="sx sx-ff">FF</span> <span class="sx sx-fm">FM</span> <span class="sx sx-mf">MF</span> <span class="sx sx-mm">MM</span>), y cada modalidad lleva el de la sexualidad en la que va primera.</p>
+  <p class="nota">Nombres: <strong>sexualidad</strong> es FF, FM, MF o MM (en OPS, "combinación sexual") y <strong>modalidad</strong> es Tester, Visual, Audio o Kinesthetic.</p>
+
+  <h3 id="masculina-femenina">Funciones masculinas y femeninas</h3>
+  <p>Cada función de una persona puede ser masculina o femenina. No se refiere al sexo ni al género de la persona.</p>
+  <ul>
+    <li><strong>Masculina:</strong> firme, difícil de mover, que empuja e insiste. Es la función terca, la que siempre cree tener razón. OPS la resume como inflexible, agresiva, impositiva y persistente.</li>
+    <li><strong>Femenina:</strong> flexible, que cede, tranquila, olvidadiza. OPS la resume como flexible, tranquila, no confrontacional y olvidadiza.</li>
+  </ul>
+  <p>La pregunta práctica para distinguirlas es qué cede y qué no cede en la persona. Se decide con dos monedas:</p>
+  <ul>
+    <li><strong>Sensorial M/F:</strong> la función sensorial (<span class="fn si">Si</span> o <span class="fn se">Se</span>), esté donde esté en el stack.</li>
+    <li><strong>De M/F:</strong> el Decider extravertido (Fe o Te), esté donde esté.</li>
+  </ul>
+  <p>El resto sale por pares opuestos: si la sensorial es masculina, la intuición es femenina; si el De es masculino, el Di del mismo eje es femenino. Cada persona queda con dos funciones masculinas y dos femeninas. Para cualquier tipo, las letras quedan así (las filas marcadas son las dos monedas; las otras dos salen por oposición):</p>
+  <div class="tabla-envoltura">
+    <table class="letras-sexuales">
+      <thead><tr><th class="texto">Función</th><th><span class="sx sx-ff">FF</span></th><th><span class="sx sx-fm">FM</span></th><th><span class="sx sx-mf">MF</span></th><th><span class="sx sx-mm">MM</span></th></tr></thead>
+      <tbody>
+        <tr class="moneda"><td class="texto">Sensorial (Se/Si)</td><td>F</td><td>F</td><td>M</td><td>M</td></tr>
+        <tr><td class="texto">Intuición (Ne/Ni)</td><td>M</td><td>M</td><td>F</td><td>F</td></tr>
+        <tr class="moneda"><td class="texto">De (Fe/Te)</td><td>F</td><td>M</td><td>F</td><td>M</td></tr>
+        <tr><td class="texto">Di (Fi/Ti)</td><td>M</td><td>F</td><td>M</td><td>F</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El ejemplo de OPS es un Ne/Fi: en FF quedan masculinas Ne y Fi; en FM, Ne y Te; en MF, Fi y <span class="fn si">Si</span>; en MM, Te y <span class="fn si">Si</span>. En <span class="notacion">FM-Ni/Ti-SC/P(B)</span>:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Función</th><th class="texto">Ni</th><th class="texto">Ti</th><th class="texto">Fe</th><th class="texto"><span class="fn se">Se</span></th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Letra</td><td class="texto">M</td><td class="texto">F</td><td class="texto">M</td><td class="texto">F</td></tr>
+        <tr><td class="texto">De dónde sale</td><td class="texto">opuesta de la sensorial</td><td class="texto">opuesta del De</td><td class="texto">De masculino (la M)</td><td class="texto">sensorial femenina (la F)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="sexualidades">Las cuatro sexualidades</h3>
+  <p>Las dos letras del código son, en orden, la de la sensorial y la del De. Cada sexualidad tiene un nombre en OPS, una tendencia y una memoria asociada, que depende solo de la sensorial:</p>
+  <div class="tabla-envoltura">
+    <table class="tabla-sexualidades">
+      <thead><tr><th>Sexualidad</th><th>Sensorial</th><th>De</th><th class="texto">Nombre en OPS</th><th class="texto">Tiende a</th><th class="texto">Memoria</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sx sx-ff">FF</span></td><td>F</td><td>F</td><td class="texto">Double Feminine</td><td class="texto">sensibilidad a las vibraciones, las texturas y los cambios del entorno</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-fm">FM</span></td><td>F</td><td>M</td><td class="texto">"Visual"</td><td class="texto">fijarse en cómo se ve algo; notar lo que está fuera de lugar</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-mf">MF</span></td><td>M</td><td>F</td><td class="texto">"Audio"</td><td class="texto">captar y recordar sonidos y palabras</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+        <tr><td><span class="sx sx-mm">MM</span></td><td>M</td><td>M</td><td class="texto">Double Masculine</td><td class="texto">aprender con el espacio, el peso y el impulso</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Con sensorial femenina, la intuición es masculina y retiene los patrones. Con sensorial masculina, se retiene el orden de los eventos.</p>
+
+  <h3 id="las-cuatro">Las cuatro modalidades</h3>
+  <p>Cada modalidad es una combinación de las dos letras, igual que cada animal combina una letra Observer y una Decider. Se llama como la sexualidad en la que va primera:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Sensorial \ De</th><th class="texto">De F</th><th class="texto">De M</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Sensorial F</td><td class="texto m-ff">Tester (FF)</td><td class="texto m-fm">Visual (FM)</td></tr>
+        <tr><td class="texto">Sensorial M</td><td class="texto m-mf">Audio (MF)</td><td class="texto m-mm">Kinesthetic (MM)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <dl class="formula">
+    <dt>Tester</dt><dd>Conciencia situacional: sensibilidad a las vibraciones y a los olores, gusto por moverse. Recuerda los eventos como imágenes.</dd>
+    <dt>Visual</dt><dd>Aprender viendo: convertir las historias en imágenes, sensibilidad a la luz y al color.</dd>
+    <dt>Audio</dt><dd>Aprender escuchando: convertir lo escrito en frases, sensibilidad a los sonidos.</dd>
+    <dt>Kinesthetic</dt><dd>Conciencia espacial: del peso, del impulso y del movimiento. Recuerda los eventos en una línea de tiempo.</dd>
+  </dl>
+
+  <h3 id="orden">El orden de las modalidades</h3>
+  <p>Cada persona tiene las cuatro, ordenadas siempre con la misma regla: primero la propia, después la que comparte la letra sensorial, después la que comparte la del De y al final la opuesta. Las dos primeras son las dominantes y las dos últimas, las inferiores.</p>
+  <div class="modalidades-ops" role="group" aria-label="Orden de las modalidades por sexualidad, como en OPS">
+    <div>
+      <p class="cab">FF</p>
+      <p class="par sx-ff">Tester<br>Visual</p>
+      <p class="par sx-ff">Audio<br>Kinesthetic</p>
+    </div>
+    <div>
+      <p class="cab">FM</p>
+      <p class="par sx-fm">Visual<br>Tester</p>
+      <p class="par sx-fm">Kinesthetic<br>Audio</p>
+    </div>
+    <div>
+      <p class="cab">MF</p>
+      <p class="par sx-mf">Audio<br>Kinesthetic</p>
+      <p class="par sx-mf">Tester<br>Visual</p>
+    </div>
+    <div>
+      <p class="cab">MM</p>
+      <p class="par sx-mm">Kinesthetic<br>Audio</p>
+      <p class="par sx-mm">Visual<br>Tester</p>
+    </div>
+  </div>
+  <p class="nota">Así lo presenta OPS: en cada sexualidad, el cuadro de arriba son las dos dominantes y el de abajo, las dos inferiores.</p>
+  <div class="bloque-destacado">
+    <p><strong>La moneda sensorial elige qué par domina:</strong> con sensorial F, Tester y Visual; con sensorial M, Audio y Kinesthetic. Es la fila de la tabla de <a href="#las-cuatro">las cuatro modalidades</a>.</p>
+    <p><strong>La moneda del De elige el orden dentro de cada par:</strong> el De F pone primero a Tester o a Audio; el De M, a Visual o a Kinesthetic. Es la columna de esa tabla.</p>
+    <p>Por eso la letra sensorial pesa más que la del De.</p>
+  </div>
+
+  <h3 id="top3-modalidades">Relación con los Top 3 <span class="etiqueta hipotesis">hipótesis</span></h3>
+  <p>Leídas como Top 3 (pestaña <a href="@top3">Reglas</a>), lo que queda afuera de las modalidades es siempre la opuesta, la de las dos letras contrarias. Las dos letras propias aparecen dos veces en las tres primeras, así que la modalidad propia es la más reforzada. Las modalidades se comportan siempre como un orden de animales cuyo último es el opuesto del Savior: nunca se desordenan. OPS no habla de un Top 3 en esta capa; separa dos dominantes y dos inferiores.</p>
+
+  <h3 id="cautelas">Cautelas <span class="etiqueta abierto">abierto</span></h3>
+  <ul>
+    <li><strong>No son rasgos de personalidad.</strong> La modalidad marca más facilidad en un canal de percepción y aprendizaje, no un carácter.</li>
+    <li><strong>Tester está poco definido.</strong> Los documentos lo describen como conciencia situacional, pero qué es en concreto sigue abierto.</li>
+    <li><strong>Lo anecdótico va aparte.</strong> Las concentraciones de bailarines, diseñadores, músicos o atletas en cada grupo son observaciones de OPS, y las historias de la tribu antigua son ilustraciones. Lo que OPS dice sobre identidad de género o atracción lo presenta como un tema en investigación.</li>
+    <li><strong>Son monedas difíciles.</strong> No tienen un procedimiento propio fuera de preguntarse qué cede y qué no, y están entre las que más se corrigen cuando alguien vuelve a tiparse.</li>
+  </ul>
+
+  <h3 id="fuentes-modalidades">Fuentes</h3>
+  <p>De dónde sale cada parte de esta sección:</p>
+  <ul>
+    <li><strong><a href="../../05%20-%20ObjectivePersonality/Documentos/OPS%20traducido.html">OPS traducido</a></strong>, capítulo "Sexuales": la cuenta de 128 tipos por cuatro versiones sexuales, los adjetivos de las funciones masculinas y femeninas, el ejemplo Ne/Fi, los cuadros del orden de las modalidades con sus colores, la tendencia de cada sexualidad, la memoria asociada y las descripciones de las modalidades. Está reescrito, no copiado.</li>
+    <li><strong><a href="../../05%20-%20ObjectivePersonality/03%20-%20Documentos/Sexuals/Sexuals.txt">Sexuals.txt</a></strong>, sección 5: confirma el orden completo de las cuatro modalidades en cada sexualidad.</li>
+    <li><strong>Derivado aquí</strong>, sin supuestos nuevos: la tabla de letras por función, la tabla de las cuatro modalidades (sensorial por De) y la regla de las dos monedas, que explica el orden de los cuadros.</li>
+    <li><strong>Hipótesis:</strong> la lectura de las modalidades como Top 3. OPS no la plantea.</li>
+    <li><strong>Ajustes de presentación:</strong> los colores son los de OPS, pero FF lleva texto oscuro para que se lea. Las profesiones y los relatos de la tribu antigua quedan solo en las cautelas.</li>
+  </ul>
+</section>
+
+<section id="limites">
+  <h2>Límites y preguntas abiertas <span class="etiqueta abierto">abierto</span></h2>
+  <ol>
+    <li><strong>σ no es un dato.</strong> El valor 1,5 es una elección. Con uno más chico, los órdenes extremos serían más raros; con uno más grande, todos los órdenes tenderían a pesar igual.</li>
+    <li><strong>Pesos iguales.</strong> Cada tipo pesa 1/16 y cada pareja 1/32, sin prevalencias reales.</li>
+    <li><strong>Independencia.</strong> La sexualidad se supone independiente del tipo y del orden.</li>
+    <li><strong>La regla del uso de la inferior es una hipótesis.</strong> Sale de la lógica del sistema y de los ejemplos que dieron origen a este documento. No está confirmada por una fuente sin sesgo.</li>
+    <li><strong>Peso por tipo.</strong> Cada pareja tiene el mismo reparto de niveles, así que el modelo no distingue tipos por cuánto usan su inferior. Si se quiere un peso distinto por tipo, hay que definirlo.</li>
+    <li><strong>Animales con el mismo nivel.</strong> Dos órdenes del mismo nivel reciben el mismo peso aunque el animal sea distinto (por ejemplo <span class="notacion">CP/S(B)</span> y <span class="notacion">CP/B(S)</span>).</li>
+    <li><strong>Crianza.</strong> Si usar la inferior pronto produce presión sin desarrollo (pregunta P4 del cuaderno), la crianza puede pesar en cuánto se usa la inferior. Queda abierto: el modelo no distingue entre estructura y crianza.</li>
+    <li><strong>Muestra.</strong> No entra en ningún número. Para afinar σ o probar la regla de uso de la inferior hace falta una fuente que el canal no haya elegido.</li>
+    <li><strong>Cuaderno.</strong> La definición de lagarto de cristal del cuaderno <a href="../../workflow/02%20-%20Entendimiento%20del%20sistema/entendimiento.md">entendimiento.md</a> sigue en términos de la familia 1+3. Convendría actualizarla con la regla de uso de la inferior.</li>
+  </ol>
+  <h3 id="despues">Qué leer después</h3>
+  <p>Las páginas de <code>entrevistas/</code> miran el sistema desde los casos, función por función. Por ahora están en HTML <a href="../entrevistas/funciones/Fi.html">Fi</a> y <a href="../entrevistas/funciones/Ne.html">Ne</a>; las demás funciones y las fichas por tipo siguen en Markdown en la misma carpeta. Salen de la misma muestra elegida por el canal, así que sirven de referencia, no de prueba.</p>
+</section>
+
+<section id="hardware">
+  <h2>Analogía del hardware <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Una forma de pensar el sistema es tomar las funciones como componentes de una máquina. La analogía sirve para separar tres cosas que el modelo mezcla: capacidad, configuración y uso.</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">En el sistema</th><th class="texto">En hardware</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Función dominante (90 %)</td><td class="texto">Procesador principal</td></tr>
+        <tr><td class="texto">Inferior (10 %)</td><td class="texto">Componente de bajo tope: lento, no roto</td></tr>
+        <tr><td class="texto">Pila de cuatro posiciones</td><td class="texto">Prioridad de ejecución: 1, 2, 3, 4</td></tr>
+        <tr><td class="texto">Pareja de Savior</td><td class="texto">Arquitectura de la máquina; estándar y jumper son dos placas con los mismos componentes y distinto cableado</td></tr>
+        <tr><td class="texto">Observer y Decider</td><td class="texto">Sensores (N, S) y unidades de decisión (T, F)</td></tr>
+        <tr><td class="texto">Animal</td><td class="texto">Bus que conecta un sensor con una unidad de decisión</td></tr>
+        <tr><td class="texto">Uso temprano de la inferior</td><td class="texto">Componente lento en la ruta crítica: el sistema rinde peor</td></tr>
+        <tr><td class="texto">Sombra de la inferior</td><td class="texto">Sobrecalentamiento: sostener el cuello de botella lo estrangula</td></tr>
+        <tr><td class="texto">Crianza</td><td class="texto">Configuración de fábrica y de usuario, que no cambia el silicio</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Con esta lectura, la penalización del modelo tiene sentido: poner el componente lento en la ruta crítica empeora el resultado. La rareza tampoco necesita que alguien la elija. Si una configuración así se sostiene mal, quedan menos máquinas de ese diseño en pie. Es un efecto de selección, no una ley.</p>
+  <p>La pregunta P4 se puede reformular con dos conceptos. La frecuencia base es la capacidad del componente. El throughput efectivo es lo que rinde en la práctica, y puede subir con entrenamiento sin que suba la base. Así, P4 sería: ¿el uso sube el throughput de la inferior sin tocar su base?</p>
+  <div class="bloque-destacado">
+    <p><strong>Dónde se rompe la analogía.</strong> Un humano no es una máquina con configuración fija: elige, se adapta y se cansa. En hardware, uso y carga son lo mismo; en personas, la presión puede venir de la crianza y no de la estructura. Esa parte no cabe en la analogía, y por eso queda abierta.</p>
+  </div>
+</section>

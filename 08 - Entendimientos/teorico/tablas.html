@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablas de modalidades y tipos · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  /* Bloques de los 16 tipos guiados por .modalidades-ops */
+  .grupo-tipos {
+    margin: 1.8rem 0 2.2rem;
+  }
+  .grupo-tipos h3 {
+    margin-top: 0;
+    margin-bottom: 0.9rem;
+  }
+  .tipos-ops {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0.8rem 0 0.6rem;
+    font-family: var(--sans);
+    text-align: center;
+  }
+  .tipos-ops p { margin: 0 0 0.45rem; }
+  .tipos-ops .cab {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--texto);
+    margin-bottom: 0.35rem;
+    letter-spacing: 0.02em;
+  }
+  .tipos-ops .par {
+    display: block;
+    border-radius: 4px;
+    overflow: hidden;
+    font-weight: 700;
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+  .tipos-ops .fn-fila {
+    display: block;
+    padding: 0.28rem 0.4rem;
+    color: var(--fondo);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .tipos-ops .fn-fila + .fn-fila {
+    border-top: 1px solid color-mix(in srgb, var(--fondo) 28%, transparent);
+  }
+  /* Cuadro inferior un 10% más pequeño que el superior (modalidades y tipos) */
+  .modalidades-ops .par:last-of-type {
+    width: 90%;
+    margin: 0 auto 0.45rem;
+    padding: 0.27rem;
+    font-size: 0.81rem;
+  }
+  .tipos-ops .par:last-of-type {
+    width: 90%;
+    margin: 0 auto 0.45rem;
+    font-size: 0.85rem;
+  }
+  .tipos-ops .par:last-of-type .fn-fila {
+    padding: 0.25rem 0.36rem;
+  }
+  .tipos-ops .subcab {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--tenue);
+    margin: -0.2rem 0 0.4rem;
+    letter-spacing: 0.01em;
+  }
+  .fn-bg-te { background: var(--c-te); }
+  .fn-bg-ti { background: var(--c-ti); }
+  .fn-bg-fe { background: var(--c-fe); }
+  .fn-bg-fi { background: var(--c-fi); }
+  .fn-bg-se { background: var(--c-se); }
+  .fn-bg-si { background: var(--c-si); }
+  .fn-bg-ne { background: var(--c-ne); }
+  .fn-bg-ni { background: var(--c-ni); }
+
+  /* Referencia cromática compacta */
+  .leyenda-fn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.65rem;
+    margin: 0.8rem 0 1.6rem;
+    font-family: var(--sans);
+    font-size: 0.84rem;
+  }
+  .leyenda-fn .chip {
+    display: inline-block;
+    padding: 0.14rem 0.55rem;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    font-weight: 700;
+    color: var(--fondo);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  @media (max-width: 34rem) {
+    .tipos-ops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  /* Matriz Observer x Decider (16 pares de funciones y 4 animales) */
+  table.matriz-fn th, table.matriz-fn td { text-align: left; }
+  table.matriz-fn thead th:not(:first-child) { text-align: center; }
+  table.matriz-fn td.celda-par {
+    text-align: center;
+    padding: 0.65rem 0.45rem;
+    line-height: 1.35;
+  }
+  table.matriz-fn .animal-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin-bottom: 0.15rem;
+  }
+  table.matriz-fn .tipos-par {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--texto);
+    margin-top: 0.18rem;
+  }
+  table.matriz-fn colgroup, table.matriz-fn .borde-der { border-right: 2px solid var(--linea); }
+  table.matriz-fn tr.borde-inf td, table.matriz-fn tr.borde-inf th { border-bottom: 2px solid var(--linea); }
+
+  /* Tres tonos para órdenes de animales: blanco (doblemente activado), gris (los dos balanceados) y opaco (último) */
+  :root {
+    --g-doble-bg: #ffffff; --g-doble-fg: #2b251e;
+    --g-med-bg:   #a8a298; --g-med-fg:   #1f1a14;
+    --g-last-bg:  #e3ddd1; --g-last-fg:  #4e4840;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --g-doble-bg: #f2f3f5; --g-doble-fg: #16171a;
+      --g-med-bg:   #525661; --g-med-fg:   #eceef2;
+      --g-last-bg:  #24262b; --g-last-fg:  #a3a6ad;
+    }
+    :root:has(#tema:checked) {
+      --g-doble-bg: #ffffff; --g-doble-fg: #2b251e;
+      --g-med-bg:   #a8a298; --g-med-fg:   #1f1a14;
+      --g-last-bg:  #e3ddd1; --g-last-fg:  #4e4840;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      --g-doble-bg: #f2f3f5; --g-doble-fg: #16171a;
+      --g-med-bg:   #525661; --g-med-fg:   #eceef2;
+      --g-last-bg:  #24262b; --g-last-fg:  #a3a6ad;
+    }
+  }
+  #ordenes-animales .tipos-ops .par {
+    border: 1px solid var(--linea);
+  }
+  #ordenes-animales .tipos-ops .fn-fila + .fn-fila {
+    border-top: 1px solid var(--linea);
+  }
+  .tipos-ops .g-doble, .leyenda-fn .g-doble {
+    background: var(--g-doble-bg);
+    color: var(--g-doble-fg);
+  }
+  .leyenda-fn .g-doble { border-color: var(--linea); }
+  .tipos-ops .g-med, .leyenda-fn .g-med   { background: var(--g-med-bg);   color: var(--g-med-fg); }
+  .tipos-ops .g-last, .leyenda-fn .g-last { background: var(--g-last-bg);  color: var(--g-last-fg); }
+
+  @media print {
+    .tipos-ops, .grupo-tipos { break-inside: avoid; }
+    .tipos-ops .fn-fila, .leyenda-fn .chip { color: #fff; }
+    #ordenes-animales .tipos-ops .par { border-color: #999; }
+    #ordenes-animales .tipos-ops .fn-fila + .fn-fila { border-top-color: #999; }
+    .tipos-ops .g-doble, .leyenda-fn .g-doble { background: #fff; color: #000; }
+    .leyenda-fn .g-doble { border-color: #999; }
+    .tipos-ops .g-med,   .leyenda-fn .g-med   { background: #a8a298; color: #000; }
+    .tipos-ops .g-last,  .leyenda-fn .g-last  { background: #e3ddd1; color: #333; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html" aria-current="page">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Entendimiento del sistema · Teórico</p>
+  </div>
+  <h1>Tablas de modalidades y los 16 tipos</h1>
+  <p class="etiquetas"><span class="etiqueta derivado">referencia rápida</span></p>
+  <p class="lema">Referencia visual de las cuatro sexualidades, sus combinaciones de modalidades, la pila de funciones con colores para cada uno de los dieciséis tipos y todas las combinaciones posibles entre funciones.</p>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#modalidades-orden">Orden de las modalidades (FF, FM, MF, MM)</a></li>
+      <li><a href="#modalidades-combinaciones">Combinaciones de sexualidad, letras M/F y memoria</a></li>
+      <li><a href="#tipos-funciones">Funciones de los 16 tipos con colores</a></li>
+      <li><a href="#combinaciones-funciones">Combinaciones de las funciones (por animal, matriz y bloques)</a></li>
+      <li><a href="#ordenes-animales">Los 16 órdenes de animales y tótems (escala de grises)</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="modalidades-orden">
+  <h2><span class="num">1</span>Orden de las modalidades (<span class="sx sx-ff">FF</span> <span class="sx sx-fm">FM</span> <span class="sx sx-mf">MF</span> <span class="sx sx-mm">MM</span>)</h2>
+  <p>En cada sexualidad, el bloque superior muestra las dos modalidades dominantes (1ª y 2ª) y el bloque inferior las dos inferiores (3ª y 4ª). Tomado de <a href="03%20-%20Sexualidad%20y%20modalidades.html#orden">Sexualidad y modalidades</a>.</p>
+
+  <div class="modalidades-ops" role="group" aria-label="Orden de las modalidades por sexualidad">
+    <div>
+      <p class="cab">FF</p>
+      <p class="par sx-ff">Tester<br>Visual</p>
+      <p class="par sx-ff">Audio<br>Kinesthetic</p>
+    </div>
+    <div>
+      <p class="cab">FM</p>
+      <p class="par sx-fm">Visual<br>Tester</p>
+      <p class="par sx-fm">Kinesthetic<br>Audio</p>
+    </div>
+    <div>
+      <p class="cab">MF</p>
+      <p class="par sx-mf">Audio<br>Kinesthetic</p>
+      <p class="par sx-mf">Tester<br>Visual</p>
+    </div>
+    <div>
+      <p class="cab">MM</p>
+      <p class="par sx-mm">Kinesthetic<br>Audio</p>
+      <p class="par sx-mm">Visual<br>Tester</p>
+    </div>
+  </div>
+  <p class="nota">La letra sensorial decide qué par domina (Sensorial F → Tester/Visual; Sensorial M → Audio/Kinesthetic) y la letra del De decide cuál va primero en cada par.</p>
+</section>
+
+<section id="modalidades-combinaciones">
+  <h2><span class="num">2</span>Combinaciones de sexualidad, letras M/F y memoria</h2>
+
+  <h3>Matriz de las cuatro modalidades (Sensorial × De)</h3>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Sensorial \ De</th><th class="texto">De F</th><th class="texto">De M</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Sensorial F</td><td class="texto m-ff">Tester (FF)</td><td class="texto m-fm">Visual (FM)</td></tr>
+        <tr><td class="texto">Sensorial M</td><td class="texto m-mf">Audio (MF)</td><td class="texto m-mm">Kinesthetic (MM)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Polaridad M/F de cada función según la sexualidad</h3>
+  <div class="tabla-envoltura">
+    <table class="letras-sexuales">
+      <thead><tr><th class="texto">Función</th><th><span class="sx sx-ff">FF</span></th><th><span class="sx sx-fm">FM</span></th><th><span class="sx sx-mf">MF</span></th><th><span class="sx sx-mm">MM</span></th></tr></thead>
+      <tbody>
+        <tr class="moneda"><td class="texto">Sensorial (<span class="fn"><span class="se">Se</span>/<span class="si">Si</span></span>)</td><td>F</td><td>F</td><td>M</td><td>M</td></tr>
+        <tr><td class="texto">Intuición (<span class="fn"><span class="ne">Ne</span>/<span class="ni">Ni</span></span>)</td><td>M</td><td>M</td><td>F</td><td>F</td></tr>
+        <tr class="moneda"><td class="texto">De (<span class="fn"><span class="fe">Fe</span>/<span class="te">Te</span></span>)</td><td>F</td><td>M</td><td>F</td><td>M</td></tr>
+        <tr><td class="texto">Di (<span class="fn"><span class="fi">Fi</span>/<span class="ti">Ti</span></span>)</td><td>M</td><td>F</td><td>M</td><td>F</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Resumen de las cuatro sexualidades</h3>
+  <div class="tabla-envoltura">
+    <table class="tabla-sexualidades">
+      <thead><tr><th>Sexualidad</th><th>Sensorial</th><th>De</th><th class="texto">Nombre en OPS</th><th class="texto">Tiende a</th><th class="texto">Memoria</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sx sx-ff">FF</span></td><td>F</td><td>F</td><td class="texto">Double Feminine</td><td class="texto">sensibilidad a las vibraciones, las texturas y los cambios del entorno</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-fm">FM</span></td><td>F</td><td>M</td><td class="texto">"Visual"</td><td class="texto">fijarse en cómo se ve algo; notar lo que está fuera de lugar</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-mf">MF</span></td><td>M</td><td>F</td><td class="texto">"Audio"</td><td class="texto">captar y recordar sonidos y palabras</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+        <tr><td><span class="sx sx-mm">MM</span></td><td>M</td><td>M</td><td class="texto">Double Masculine</td><td class="texto">aprender con el espacio, el peso y el impulso</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="tipos-funciones">
+  <h2><span class="num">3</span>Funciones de los 16 tipos con colores</h2>
+  <p>Siguiendo el mismo formato de dos bloques apilados que el orden de las modalidades: el bloque superior reúne la 1ª y la 2ª función (Dominante y Auxiliar), y el bloque inferior la 3ª y la 4ª (Terciaria e Inferior). Los colores siguen la <a href="../entrevistas/funciones/Pauta%20de%20html%20por%20funcion.html#visual">Pauta de html por función</a>: <strong>T</strong> en azul, <strong>F</strong> en rojo, <strong>S</strong> en verde y <strong>N</strong> en amarillo (con el tono extravertido más intenso que el introvertido).</p>
+
+  <div class="leyenda-fn" aria-label="Colores de las ocho funciones">
+    <span class="chip fn-bg-te">Te</span>
+    <span class="chip fn-bg-ti">Ti</span>
+    <span class="chip fn-bg-fe">Fe</span>
+    <span class="chip fn-bg-fi">Fi</span>
+    <span class="chip fn-bg-se">Se</span>
+    <span class="chip fn-bg-si">Si</span>
+    <span class="chip fn-bg-ne">Ne</span>
+    <span class="chip fn-bg-ni">Ni</span>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>IxxP · Decider introvertido dominante</h3>
+    <div class="tipos-ops" role="group" aria-label="Tipos IxxP">
+      <div>
+        <p class="cab">INTP</p>
+        <p class="par"><span class="fn-fila fn-bg-ti">Ti</span><span class="fn-fila fn-bg-ne">Ne</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">ISTP</p>
+        <p class="par"><span class="fn-fila fn-bg-ti">Ti</span><span class="fn-fila fn-bg-se">Se</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">INFP</p>
+        <p class="par"><span class="fn-fila fn-bg-fi">Fi</span><span class="fn-fila fn-bg-ne">Ne</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+      <div>
+        <p class="cab">ISFP</p>
+        <p class="par"><span class="fn-fila fn-bg-fi">Fi</span><span class="fn-fila fn-bg-se">Se</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>ExxP · Observer extravertido dominante</h3>
+    <div class="tipos-ops" role="group" aria-label="Tipos ExxP">
+      <div>
+        <p class="cab">ENTP</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-fe">Fe</span><span class="fn-fila fn-bg-si">Si</span></p>
+      </div>
+      <div>
+        <p class="cab">ESTP</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-fe">Fe</span><span class="fn-fila fn-bg-ni">Ni</span></p>
+      </div>
+      <div>
+        <p class="cab">ENFP</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-te">Te</span><span class="fn-fila fn-bg-si">Si</span></p>
+      </div>
+      <div>
+        <p class="cab">ESFP</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-te">Te</span><span class="fn-fila fn-bg-ni">Ni</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>IxxJ · Observer introvertido dominante</h3>
+    <div class="tipos-ops" role="group" aria-label="Tipos IxxJ">
+      <div>
+        <p class="cab">INTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-fi">Fi</span><span class="fn-fila fn-bg-se">Se</span></p>
+      </div>
+      <div>
+        <p class="cab">ISTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-fi">Fi</span><span class="fn-fila fn-bg-ne">Ne</span></p>
+      </div>
+      <div>
+        <p class="cab">INFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ti">Ti</span><span class="fn-fila fn-bg-se">Se</span></p>
+      </div>
+      <div>
+        <p class="cab">ISFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ti">Ti</span><span class="fn-fila fn-bg-ne">Ne</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>ExxJ · Decider extravertido dominante</h3>
+    <div class="tipos-ops" role="group" aria-label="Tipos ExxJ">
+      <div>
+        <p class="cab">ENTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-te">Te</span><span class="fn-fila fn-bg-ni">Ni</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">ESTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-te">Te</span><span class="fn-fila fn-bg-si">Si</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">ENFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-fe">Fe</span><span class="fn-fila fn-bg-ni">Ni</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+      <div>
+        <p class="cab">ESFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-fe">Fe</span><span class="fn-fila fn-bg-si">Si</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="combinaciones-funciones">
+  <h2><span class="num">4</span>Combinaciones de las funciones</h2>
+  <p>Siguiendo el mismo formato visual de bloques apilados (arriba el par combinado; abajo, un 10% más chico, sus dos funciones opuestas), las 16 combinaciones posibles entre un Observer y un Decider se organizan por <strong>Animal</strong>.</p>
+
+  <h3>Por Animal (arriba el par que forma el animal; abajo, sus opuestas)</h3>
+
+  <div class="grupo-tipos">
+    <h3>Sleep (S · Oi + Di)</h3>
+    <div class="tipos-ops" role="group" aria-label="Combinaciones Sleep">
+      <div>
+        <p class="cab">Ni / Ti</p>
+        <p class="subcab">NT</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">Ni / Fi</p>
+        <p class="subcab">NF</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+      <div>
+        <p class="cab">Si / Ti</p>
+        <p class="subcab">ST</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">Si / Fi</p>
+        <p class="subcab">SF</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Consume (C · Oe + Di)</h3>
+    <div class="tipos-ops" role="group" aria-label="Combinaciones Consume">
+      <div>
+        <p class="cab">Ne / Ti</p>
+        <p class="subcab">NT · ENTP · INTP</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">Ne / Fi</p>
+        <p class="subcab">NF · ENFP · INFP</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+      <div>
+        <p class="cab">Se / Ti</p>
+        <p class="subcab">ST · ESTP · ISTP</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+      </div>
+      <div>
+        <p class="cab">Se / Fi</p>
+        <p class="subcab">SF · ESFP · ISFP</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-te">Te</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Blast (B · Oi + De)</h3>
+    <div class="tipos-ops" role="group" aria-label="Combinaciones Blast">
+      <div>
+        <p class="cab">Ni / Te</p>
+        <p class="subcab">NT · INTJ · ENTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">Ni / Fe</p>
+        <p class="subcab">NF · INFJ · ENFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+      <div>
+        <p class="cab">Si / Te</p>
+        <p class="subcab">ST · ISTJ · ESTJ</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">Si / Fe</p>
+        <p class="subcab">SF · ISFJ · ESFJ</p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Play (P · Oe + De)</h3>
+    <div class="tipos-ops" role="group" aria-label="Combinaciones Play">
+      <div>
+        <p class="cab">Ne / Te</p>
+        <p class="subcab">NT</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">Ne / Fe</p>
+        <p class="subcab">NF</p>
+        <p class="par"><span class="fn-fila fn-bg-ne">Ne</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-si">Si</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+      <div>
+        <p class="cab">Se / Te</p>
+        <p class="subcab">ST</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-te">Te</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-fi">Fi</span></p>
+      </div>
+      <div>
+        <p class="cab">Se / Fe</p>
+        <p class="subcab">SF</p>
+        <p class="par"><span class="fn-fila fn-bg-se">Se</span><span class="fn-fila fn-bg-fe">Fe</span></p>
+        <p class="par"><span class="fn-fila fn-bg-ni">Ni</span><span class="fn-fila fn-bg-ti">Ti</span></p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Matriz Observer × Decider (16 combinaciones)</h3>
+  <div class="tabla-envoltura">
+    <table class="matriz-fn">
+      <thead>
+        <tr>
+          <th>Observer \ Decider</th>
+          <th><span class="fn ti">Ti</span> (Di)</th>
+          <th class="borde-der"><span class="fn fi">Fi</span> (Di)</th>
+          <th><span class="fn te">Te</span> (De)</th>
+          <th><span class="fn fe">Fe</span> (De)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th><span class="fn ni">Ni</span> (Oi)</th>
+          <td class="celda-par"><span class="animal-tag">Sleep</span><br><span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span><span class="tipos-par">NT</span></td>
+          <td class="celda-par borde-der"><span class="animal-tag">Sleep</span><br><span class="fn"><span class="ni">Ni</span>/<span class="fi">Fi</span></span><span class="tipos-par">NF</span></td>
+          <td class="celda-par"><span class="animal-tag">Blast</span><br><span class="fn"><span class="ni">Ni</span>/<span class="te">Te</span></span><span class="tipos-par">INTJ · ENTJ</span></td>
+          <td class="celda-par"><span class="animal-tag">Blast</span><br><span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span><span class="tipos-par">INFJ · ENFJ</span></td>
+        </tr>
+        <tr class="borde-inf">
+          <th><span class="fn si">Si</span> (Oi)</th>
+          <td class="celda-par"><span class="animal-tag">Sleep</span><br><span class="fn"><span class="si">Si</span>/<span class="ti">Ti</span></span><span class="tipos-par">ST</span></td>
+          <td class="celda-par borde-der"><span class="animal-tag">Sleep</span><br><span class="fn"><span class="si">Si</span>/<span class="fi">Fi</span></span><span class="tipos-par">SF</span></td>
+          <td class="celda-par"><span class="animal-tag">Blast</span><br><span class="fn"><span class="si">Si</span>/<span class="te">Te</span></span><span class="tipos-par">ISTJ · ESTJ</span></td>
+          <td class="celda-par"><span class="animal-tag">Blast</span><br><span class="fn"><span class="si">Si</span>/<span class="fe">Fe</span></span><span class="tipos-par">ISFJ · ESFJ</span></td>
+        </tr>
+        <tr>
+          <th><span class="fn ne">Ne</span> (Oe)</th>
+          <td class="celda-par"><span class="animal-tag">Consume</span><br><span class="fn"><span class="ne">Ne</span>/<span class="ti">Ti</span></span><span class="tipos-par">ENTP · INTP</span></td>
+          <td class="celda-par borde-der"><span class="animal-tag">Consume</span><br><span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span><span class="tipos-par">ENFP · INFP</span></td>
+          <td class="celda-par"><span class="animal-tag">Play</span><br><span class="fn"><span class="ne">Ne</span>/<span class="te">Te</span></span><span class="tipos-par">NT</span></td>
+          <td class="celda-par"><span class="animal-tag">Play</span><br><span class="fn"><span class="ne">Ne</span>/<span class="fe">Fe</span></span><span class="tipos-par">NF</span></td>
+        </tr>
+        <tr>
+          <th><span class="fn se">Se</span> (Oe)</th>
+          <td class="celda-par"><span class="animal-tag">Consume</span><br><span class="fn"><span class="se">Se</span>/<span class="ti">Ti</span></span><span class="tipos-par">ESTP · ISTP</span></td>
+          <td class="celda-par borde-der"><span class="animal-tag">Consume</span><br><span class="fn"><span class="se">Se</span>/<span class="fi">Fi</span></span><span class="tipos-par">ESFP · ISFP</span></td>
+          <td class="celda-par"><span class="animal-tag">Play</span><br><span class="fn"><span class="se">Se</span>/<span class="te">Te</span></span><span class="tipos-par">ST</span></td>
+          <td class="celda-par"><span class="animal-tag">Play</span><br><span class="fn"><span class="se">Se</span>/<span class="fe">Fe</span></span><span class="tipos-par">SF</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="nota">Las combinaciones de <strong>Blast</strong> (<span class="animal-tag">Oi+De</span>) y <strong>Consume</strong> (<span class="animal-tag">Oe+Di</span>) coinciden con el par Dominante–Auxiliar de los 16 tipos básicos; las de <strong>Sleep</strong> (<span class="animal-tag">Oi+Di</span>) y <strong>Play</strong> (<span class="animal-tag">Oe+De</span>) cruzan las dos funciones de igual orientación.</p>
+
+  <h3>Las combinaciones según el Animal (Oi/Oe × Di/De)</h3>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Animal</th><th class="texto">Fórmula</th><th class="texto">Pares de funciones</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="texto"><strong>Sleep</strong> (S)</td>
+          <td class="texto">Oi + Di</td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="ni">Ni</span>/<span class="fi">Fi</span></span> · <span class="fn"><span class="si">Si</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="si">Si</span>/<span class="fi">Fi</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Consume</strong> (C)</td>
+          <td class="texto">Oe + Di</td>
+          <td class="texto"><span class="fn"><span class="ne">Ne</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span> · <span class="fn"><span class="se">Se</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="se">Se</span>/<span class="fi">Fi</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Blast</strong> (B)</td>
+          <td class="texto">Oi + De</td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="te">Te</span></span> · <span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span> · <span class="fn"><span class="si">Si</span>/<span class="te">Te</span></span> · <span class="fn"><span class="si">Si</span>/<span class="fe">Fe</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Play</strong> (P)</td>
+          <td class="texto">Oe + De</td>
+          <td class="texto"><span class="fn"><span class="ne">Ne</span>/<span class="te">Te</span></span> · <span class="fn"><span class="ne">Ne</span>/<span class="fe">Fe</span></span> · <span class="fn"><span class="se">Se</span>/<span class="te">Te</span></span> · <span class="fn"><span class="se">Se</span>/<span class="fe">Fe</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Los 4 bloques por letras (NT, NF, ST, SF)</h3>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Bloque</th><th class="texto">Blast / Consume (Oi+De / Oe+Di)</th><th class="texto">Sleep / Play (Oi+Di / Oe+De)</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="texto"><strong>NT</strong></td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="te">Te</span></span> (INTJ · ENTJ) · <span class="fn"><span class="ne">Ne</span>/<span class="ti">Ti</span></span> (ENTP · INTP)</td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="ne">Ne</span>/<span class="te">Te</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>NF</strong></td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span> (INFJ · ENFJ) · <span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span> (ENFP · INFP)</td>
+          <td class="texto"><span class="fn"><span class="ni">Ni</span>/<span class="fi">Fi</span></span> · <span class="fn"><span class="ne">Ne</span>/<span class="fe">Fe</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>ST</strong></td>
+          <td class="texto"><span class="fn"><span class="si">Si</span>/<span class="te">Te</span></span> (ISTJ · ESTJ) · <span class="fn"><span class="se">Se</span>/<span class="ti">Ti</span></span> (ESTP · ISTP)</td>
+          <td class="texto"><span class="fn"><span class="si">Si</span>/<span class="ti">Ti</span></span> · <span class="fn"><span class="se">Se</span>/<span class="te">Te</span></span></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>SF</strong></td>
+          <td class="texto"><span class="fn"><span class="si">Si</span>/<span class="fe">Fe</span></span> (ISFJ · ESFJ) · <span class="fn"><span class="se">Se</span>/<span class="fi">Fi</span></span> (ESFP · ISFP)</td>
+          <td class="texto"><span class="fn"><span class="si">Si</span>/<span class="fi">Fi</span></span> · <span class="fn"><span class="se">Se</span>/<span class="fe">Fe</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="ordenes-animales">
+  <h2><span class="num">5</span>Los 16 órdenes de animales y tótems (escala de grises)</h2>
+  <p>Separados según su primer animal (<strong>Sleep</strong>, <strong>Consume</strong>, <strong>Blast</strong> o <strong>Play</strong>), con su tótem y puntaje de <a href="../../07%20-%20Entrevistas/_herramientas/tipo.py"><code>TOTEMS</code></a> (<code>-7</code> a <code>+7</code>). El bloque superior agrupa los tres animales activos y el inferior (10% más chico) marca el <strong>4º animal (último)</strong>. Se usan solo tres tonos: <strong>blanco</strong> para el animal doblemente activado (opuesto del último), <strong>gris</strong> para los dos balanceados del Top 3 y <strong>opaco</strong> para el último.</p>
+
+  <div class="leyenda-fn" aria-label="Escala de tres tonos de activación">
+    <span class="chip g-doble">Doblemente activado (blanco)</span>
+    <span class="chip g-med">Los dos balanceados (gris)</span>
+    <span class="chip g-last">4º último (opaco)</span>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Sleep (S) primero</h3>
+    <div class="tipos-ops" role="group" aria-label="Órdenes que empiezan con Sleep">
+      <div>
+        <p class="cab">🦉 Owls (-7)</p>
+        <p class="subcab">SC/B(P)</p>
+        <p class="par"><span class="fn-fila g-doble">Sleep</span><span class="fn-fila g-med">Consume</span><span class="fn-fila g-med">Blast</span></p>
+        <p class="par"><span class="fn-fila g-last">Play</span></p>
+      </div>
+      <div>
+        <p class="cab">🦔 Hedgehogs (-5)</p>
+        <p class="subcab">SC/P(B)</p>
+        <p class="par"><span class="fn-fila g-med">Sleep</span><span class="fn-fila g-doble">Consume</span><span class="fn-fila g-med">Play</span></p>
+        <p class="par"><span class="fn-fila g-last">Blast</span></p>
+      </div>
+      <div>
+        <p class="cab">🦏 Rhinos (-2)</p>
+        <p class="subcab">SB/C(P)</p>
+        <p class="par"><span class="fn-fila g-doble">Sleep</span><span class="fn-fila g-med">Blast</span><span class="fn-fila g-med">Consume</span></p>
+        <p class="par"><span class="fn-fila g-last">Play</span></p>
+      </div>
+      <div>
+        <p class="cab">🦫 Beavers (+1)</p>
+        <p class="subcab">SB/P(C)</p>
+        <p class="par"><span class="fn-fila g-med">Sleep</span><span class="fn-fila g-doble">Blast</span><span class="fn-fila g-med">Play</span></p>
+        <p class="par"><span class="fn-fila g-last">Consume</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Consume (C) primero</h3>
+    <div class="tipos-ops" role="group" aria-label="Órdenes que empiezan con Consume">
+      <div>
+        <p class="cab">🐢 Turtles (-6)</p>
+        <p class="subcab">CS/B(P)</p>
+        <p class="par"><span class="fn-fila g-med">Consume</span><span class="fn-fila g-doble">Sleep</span><span class="fn-fila g-med">Blast</span></p>
+        <p class="par"><span class="fn-fila g-last">Play</span></p>
+      </div>
+      <div>
+        <p class="cab">🐼 Pandas (-4)</p>
+        <p class="subcab">CS/P(B)</p>
+        <p class="par"><span class="fn-fila g-doble">Consume</span><span class="fn-fila g-med">Sleep</span><span class="fn-fila g-med">Play</span></p>
+        <p class="par"><span class="fn-fila g-last">Blast</span></p>
+      </div>
+      <div>
+        <p class="cab">🐇 Hares (-0)</p>
+        <p class="subcab">CP/S(B)</p>
+        <p class="par"><span class="fn-fila g-doble">Consume</span><span class="fn-fila g-med">Play</span><span class="fn-fila g-med">Sleep</span></p>
+        <p class="par"><span class="fn-fila g-last">Blast</span></p>
+      </div>
+      <div>
+        <p class="cab">🦓 Zebras (+3)</p>
+        <p class="subcab">CP/B(S)</p>
+        <p class="par"><span class="fn-fila g-med">Consume</span><span class="fn-fila g-doble">Play</span><span class="fn-fila g-med">Blast</span></p>
+        <p class="par"><span class="fn-fila g-last">Sleep</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Blast (B) primero</h3>
+    <div class="tipos-ops" role="group" aria-label="Órdenes que empiezan con Blast">
+      <div>
+        <p class="cab">🦌 Deer (-3)</p>
+        <p class="subcab">BS/C(P)</p>
+        <p class="par"><span class="fn-fila g-med">Blast</span><span class="fn-fila g-doble">Sleep</span><span class="fn-fila g-med">Consume</span></p>
+        <p class="par"><span class="fn-fila g-last">Play</span></p>
+      </div>
+      <div>
+        <p class="cab">🦝 Raccoons (+0)</p>
+        <p class="subcab">BS/P(C)</p>
+        <p class="par"><span class="fn-fila g-doble">Blast</span><span class="fn-fila g-med">Sleep</span><span class="fn-fila g-med">Play</span></p>
+        <p class="par"><span class="fn-fila g-last">Consume</span></p>
+      </div>
+      <div>
+        <p class="cab">🦦 Otters (+4)</p>
+        <p class="subcab">BP/S(C)</p>
+        <p class="par"><span class="fn-fila g-doble">Blast</span><span class="fn-fila g-med">Play</span><span class="fn-fila g-med">Sleep</span></p>
+        <p class="par"><span class="fn-fila g-last">Consume</span></p>
+      </div>
+      <div>
+        <p class="cab">🦘 Kangaroos (+6)</p>
+        <p class="subcab">BP/C(S)</p>
+        <p class="par"><span class="fn-fila g-med">Blast</span><span class="fn-fila g-doble">Play</span><span class="fn-fila g-med">Consume</span></p>
+        <p class="par"><span class="fn-fila g-last">Sleep</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grupo-tipos">
+    <h3>Play (P) primero</h3>
+    <div class="tipos-ops" role="group" aria-label="Órdenes que empiezan con Play">
+      <div>
+        <p class="cab">🐅 Tigers (-1)</p>
+        <p class="subcab">PC/S(B)</p>
+        <p class="par"><span class="fn-fila g-med">Play</span><span class="fn-fila g-doble">Consume</span><span class="fn-fila g-med">Sleep</span></p>
+        <p class="par"><span class="fn-fila g-last">Blast</span></p>
+      </div>
+      <div>
+        <p class="cab">🦊 Foxes (+2)</p>
+        <p class="subcab">PC/B(S)</p>
+        <p class="par"><span class="fn-fila g-doble">Play</span><span class="fn-fila g-med">Consume</span><span class="fn-fila g-med">Blast</span></p>
+        <p class="par"><span class="fn-fila g-last">Sleep</span></p>
+      </div>
+      <div>
+        <p class="cab">🦭 Seals (+5)</p>
+        <p class="subcab">PB/S(C)</p>
+        <p class="par"><span class="fn-fila g-med">Play</span><span class="fn-fila g-doble">Blast</span><span class="fn-fila g-med">Sleep</span></p>
+        <p class="par"><span class="fn-fila g-last">Consume</span></p>
+      </div>
+      <div>
+        <p class="cab">🐬 Dolphins (+7)</p>
+        <p class="subcab">PB/C(S)</p>
+        <p class="par"><span class="fn-fila g-doble">Play</span><span class="fn-fila g-med">Blast</span><span class="fn-fila g-med">Consume</span></p>
+        <p class="par"><span class="fn-fila g-last">Sleep</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="tidal-waves.html">← Tidal waves</a> <a class="siguiente" href="anexos.html">Anexos →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Documento complementario de las pestañas de <code>08 - Entendimientos/teorico/</code>, usando la hoja común <a href="estilo.css"><code>estilo.css</code></a>. Tablas visuales de modalidades y los dieciséis tipos.</p>
+</footer>
+
+</div>
+</body>
+</html>

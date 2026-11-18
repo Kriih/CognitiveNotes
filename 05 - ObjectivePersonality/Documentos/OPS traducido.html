@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPS traducido</title>
+<style>
+  :root {
+    color-scheme: light;
+    --rotulo-tema: "Tema oscuro";
+    --fondo: #f8f1de;
+    --texto: #3d2e1e;
+    --tenue: #6b5a46;
+    --linea: #dcc9a6;
+    --panel: #efe4c8;
+    --acento: #3b4250;
+    --tinte: color-mix(in srgb, var(--acento) 6%, var(--fondo));
+    /* Un color por función (pauta, criterio visual 3) */
+    --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+    --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+    /* Fondos de las tablas del original */
+    --t-ixp: #efefef; --t-ixj: #c9daf8; --t-exp: #d9ead3; --t-exj: #f4cccc;
+    --t-int: #cfe2f3; --t-ext: #f4cccc; --t-info: #fff2cc; --t-energy: #b6d7a8;
+    --t-cab: #cfe2f3; --t-gris: #efefef; --t-letra: #b7b7b7;
+    --t-texto: #000;
+    --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --medida: 78ch;
+    --medida-ancha: 62rem;
+  }
+  /* El tema sigue al sistema; el botón de la cabecera lo invierte. */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #c9ccd3;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+      --t-ixp: #2b2d31; --t-ixj: #1e3150; --t-exp: #1f3a26; --t-exj: #4a2326;
+      --t-int: #1d3446; --t-ext: #4a2326; --t-info: #43391a; --t-energy: #24432a;
+      --t-cab: #1d3446; --t-gris: #2b2d31; --t-letra: #4a4c52;
+      --t-texto: #e6e4df;
+    }
+    :root:has(#tema:checked) {
+      color-scheme: light;
+      --rotulo-tema: "Tema oscuro";
+      --fondo: #f8f1de;
+      --texto: #3d2e1e;
+      --tenue: #6b5a46;
+      --linea: #dcc9a6;
+      --panel: #efe4c8;
+      --acento: #3b4250;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+      --t-ixp: #efefef; --t-ixj: #c9daf8; --t-exp: #d9ead3; --t-exj: #f4cccc;
+      --t-int: #cfe2f3; --t-ext: #f4cccc; --t-info: #fff2cc; --t-energy: #b6d7a8;
+      --t-cab: #cfe2f3; --t-gris: #efefef; --t-letra: #b7b7b7;
+      --t-texto: #000;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #c9ccd3;
+      --c-te: #67b0f9; --c-ti: #9fb0ee; --c-fe: #fb8274; --c-fi: #ee92b3;
+      --c-se: #73d484; --c-si: #7fd1a6; --c-ne: #f5ba26; --c-ni: #e3b560;
+      --t-ixp: #2b2d31; --t-ixj: #1e3150; --t-exp: #1f3a26; --t-exj: #4a2326;
+      --t-int: #1d3446; --t-ext: #4a2326; --t-info: #43391a; --t-energy: #24432a;
+      --t-cab: #1d3446; --t-gris: #2b2d31; --t-letra: #4a4c52;
+      --t-texto: #e6e4df;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--serif);
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+    line-height: 1.65;
+  }
+  .hoja { padding: 0 1.25rem 5rem; }
+  .col { max-width: var(--medida); margin-inline: auto; }
+  .ancho { max-width: var(--medida-ancha); margin-inline: auto; }
+
+  p { margin: 0 0 1.1em; }
+  em { font-style: italic; }
+  a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 0.15em; }
+
+  /* Funciones, cada una con su color */
+  .fn {
+    font-family: var(--sans);
+    font-size: 0.88em;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  /* ---------- Cabecera ---------- */
+  .portada { padding: 4.5rem 0 2.5rem; }
+  .sobretitulo {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--tenue);
+    margin: 0 0 1rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(2.1rem, 1.5rem + 3vw, 3.1rem);
+    line-height: 1.12;
+    margin: 0 0 2.2rem;
+    text-wrap: balance;
+  }
+
+  /* Recursos y definiciones oficiales (cuadro inicial del original) */
+  .recursos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 0 2.4rem;
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+    overflow: hidden;
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .recursos > div + div { border-left: 1px solid var(--linea); }
+  .recursos .cab {
+    margin: 0;
+    padding: 0.45rem 1rem;
+    background: var(--t-cab);
+    font-size: 0.95rem;
+    font-weight: 400;
+    text-align: center;
+  }
+  .recursos ul { list-style: none; margin: 0; padding: 0.7rem 1rem 0.8rem; }
+  .recursos li { padding-left: 0.9em; text-indent: -0.9em; }
+  .recursos li::before { content: "- "; }
+
+  .indice { font-family: var(--sans); font-size: 0.92rem; }
+  .indice ol { margin: 0; padding: 0; list-style: none; counter-reset: sec; }
+  .indice li { counter-increment: sec; border-top: 1px solid var(--linea); }
+  .indice li:last-child { border-bottom: 1px solid var(--linea); }
+  .indice a {
+    display: flex;
+    gap: 0.9rem;
+    padding: 0.55rem 0;
+    text-decoration: none;
+    color: var(--texto);
+  }
+  .indice a::before {
+    content: counter(sec);
+    color: var(--acento);
+    font-weight: 700;
+    min-width: 1ch;
+  }
+  .indice a:hover, .indice a:focus-visible { color: var(--acento); }
+
+  /* ---------- Secciones ---------- */
+  section { padding-top: 3.6rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.65rem);
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 1.5rem;
+    padding-top: 1.4rem;
+    border-top: 2px solid var(--texto);
+    text-wrap: balance;
+  }
+  h2 .num {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    color: var(--acento);
+    margin-bottom: 0.35rem;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-size: 1.12rem;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 2.2rem 0 0.8rem;
+  }
+  h2 + h3, h2 + .col > h3:first-child { margin-top: 0; }
+  h4 {
+    font-family: var(--sans);
+    font-size: 0.98rem;
+    line-height: 1.35;
+    font-weight: 700;
+    margin: 1.8rem 0 0.6rem;
+  }
+
+  /* Listas con viñeta del original */
+  ul.vinetas { margin: 0 0 1.4rem; padding-left: 1.3rem; }
+  ul.vinetas > li { margin: 0 0 0.9rem; }
+  ul.vinetas > li > p:last-child { margin-bottom: 0; }
+  ul.vinetas.cortas > li { margin-bottom: 0.25rem; }
+  ul.vinetas strong, .definicion strong { font-family: var(--sans); font-size: 0.94em; }
+
+  /* Elimination Tool */
+  .eliminacion { margin: 0 auto 0.6rem; font-family: var(--sans); font-size: 0.82rem; line-height: 1.35; }
+  .eliminacion .titulo-tabla { text-align: center; margin: 0 0 0.4rem; font-size: 0.92rem; }
+  .eliminacion table { width: 100%; border-collapse: collapse; border: 1px solid var(--linea); }
+  .eliminacion td { padding: 0.45rem 0.6rem; border-top: 1px solid var(--linea); vertical-align: middle; }
+  .eliminacion td.izq { text-align: right; width: 40%; }
+  .eliminacion td.der { text-align: center; width: 40%; }
+  .eliminacion td.letra {
+    background: var(--t-letra);
+    color: var(--t-texto);
+    text-align: center;
+    white-space: nowrap;
+    width: 6%;
+  }
+  .eliminacion td.min { text-align: center; width: 6%; white-space: nowrap; }
+  .eliminacion .pie-tabla { text-align: center; margin: 0.4rem 0 2.4rem; font-size: 0.92rem; }
+
+  /* Tablas de animales: un bloque por animal, como en el original */
+  .animales { margin: 2.4rem auto 0.4rem; font-family: var(--sans); }
+  .animales .bloques {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+  .animales table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .animales caption { font-size: 1rem; padding: 0 0 0.25rem; white-space: nowrap; }
+  .animales caption b { margin-left: 0.4em; }
+  .animales th { font-weight: 400; font-size: 0.92em; padding: 0.2rem 0.1rem 0.35rem; white-space: nowrap; }
+  .animales th b { font-weight: 700; }
+  .animales tbody { border: 3px solid var(--linea); }
+  .animales td { padding: 0.28rem 0.1rem; color: var(--t-texto); white-space: nowrap; }
+  .ixp { background: var(--t-ixp); } .ixj { background: var(--t-ixj); }
+  .exp { background: var(--t-exp); } .exj { background: var(--t-exj); }
+  .int { background: var(--t-int); } .ext { background: var(--t-ext); }
+  .info { background: var(--t-info); } .energy { background: var(--t-energy); }
+  .leyenda {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.5rem 0 0;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+  }
+  .leyenda span { padding: 0.05rem 0.35rem; color: var(--t-texto); }
+
+  /* Sexuales */
+  hr { border: none; border-top: 1px solid var(--linea); margin: 2rem 0; }
+  .sexuales {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.2rem;
+    margin: 0 auto 2.2rem;
+    font-family: var(--sans);
+  }
+  .sexuales table { width: 100%; border-collapse: collapse; text-align: center; font-size: 0.95rem; }
+  .sexuales caption { font-size: 1.1rem; padding-bottom: 0.2rem; }
+  .sexuales th { background: var(--t-gris); color: var(--t-texto); font-weight: 400; font-size: 0.75rem; padding: 0.2rem; }
+  .sexuales th, .sexuales td { border: 2px solid var(--linea); }
+  .sexuales td { padding: 0.2rem; }
+
+  .modalidades {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.2rem;
+    max-width: 44rem;
+    margin: 0 auto 2.4rem;
+    font-family: var(--sans);
+    text-align: center;
+  }
+  .modalidades h4 { margin: 0 0 0.2rem; font-size: 1.1rem; }
+  .modalidades p {
+    margin: 0 0 0.45rem;
+    padding: 0.25rem 0.3rem;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .ff { background: #c27ba0; } .fm { background: #a64d79; }
+  .mf { background: #674ea7; } .mm { background: #351c75; }
+  .marca { color: #000; padding: 0 0.1em; }
+  .marca.tester { background: #f4cccc; } .marca.visual { background: #ea9999; }
+  .marca.audio { background: #8e7cc3; } .marca.kinesthetic { background: #674ea7; }
+  .definicion { margin: 0 0 0.35rem; }
+
+  /* Color de cada función */
+  .fn.te { color: var(--c-te); } .fn.ti { color: var(--c-ti); }
+  .fn.fe { color: var(--c-fe); } .fn.fi { color: var(--c-fi); }
+  .fn.se { color: var(--c-se); } .fn.si { color: var(--c-si); }
+  .fn.ne { color: var(--c-ne); } .fn.ni { color: var(--c-ni); }
+
+  footer {
+    margin-top: 4.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--linea);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--tenue);
+  }
+
+  /* ---------- Botón de tema (sin JavaScript: casilla oculta + :has) ---------- */
+  .arriba {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 1rem;
+  }
+  .arriba .sobretitulo { margin: 0; }
+  .tema-casilla {
+    position: absolute;
+    width: 1px; height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .tema-boton {
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--tenue);
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .tema-boton::after { content: var(--rotulo-tema); }
+  .tema-boton:hover { color: var(--texto); border-color: var(--tenue); }
+  .tema-casilla:focus-visible + .tema-boton { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  /* ---------- Adaptación ---------- */
+  @media (max-width: 62rem) {
+    .animales .bloques { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.4rem; }
+  }
+  @media (max-width: 45rem) {
+    .portada { padding-top: 2.8rem; }
+    .recursos { grid-template-columns: 1fr; }
+    .recursos > div + div { border-left: none; border-top: 1px solid var(--linea); }
+    .sexuales, .modalidades { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Cada fila de la Elimination Tool pasa a ser una ficha de dos pares */
+    .eliminacion table, .eliminacion tbody { display: block; }
+    .eliminacion tr {
+      display: grid;
+      grid-template-columns: 3.4rem 1fr;
+      border-top: 1px solid var(--linea);
+    }
+    .eliminacion td { border-top: none; width: auto !important; text-align: left !important; }
+    .eliminacion td.letra { display: flex; align-items: center; justify-content: center; }
+    .eliminacion td.izq { grid-column: 2; grid-row: 1; }
+    .eliminacion td.letra.l1 { grid-column: 1; grid-row: 1; }
+    .eliminacion td.letra.l2 { grid-column: 1; grid-row: 2; }
+    .eliminacion td.der { grid-column: 2; grid-row: 2; }
+    .eliminacion td.min { grid-column: 1 / -1; grid-row: 3; text-align: center !important; padding-top: 0.2rem; }
+  }
+  @media (max-width: 30rem) {
+    .animales .bloques { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  /* ---------- Impresión ---------- */
+  @page { size: A4; margin: 2.2cm; }
+  @media print {
+    :root, :root:has(#tema:checked) {
+      color-scheme: light;
+      --fondo: #fff; --texto: #000; --tenue: #444; --linea: #bbb;
+      --panel: #fff; --acento: #3b4250; --tinte: #fff;
+      --c-te: #0a64b2; --c-ti: #3d4f8f; --c-fe: #be241f; --c-fi: #a23b63;
+      --c-se: #227637; --c-si: #2b6e4f; --c-ne: #8c6802; --c-ni: #8a5a00;
+      --t-ixp: #efefef; --t-ixj: #c9daf8; --t-exp: #d9ead3; --t-exj: #f4cccc;
+      --t-int: #cfe2f3; --t-ext: #f4cccc; --t-info: #fff2cc; --t-energy: #b6d7a8;
+      --t-cab: #cfe2f3; --t-gris: #efefef; --t-letra: #b7b7b7;
+      --t-texto: #000;
+    }
+    body { font-size: 10.5pt; line-height: 1.5; }
+    .hoja { padding: 0; }
+    .indice, .tema-boton { display: none; }
+    .portada { padding-top: 0; }
+    section { padding-top: 1.6rem; }
+    .col, .ancho { max-width: none; }
+    .recursos, .eliminacion, .animales, .sexuales, .modalidades, ul.vinetas > li { break-inside: avoid; }
+    .recursos .cab, .eliminacion td, .animales td, .leyenda span, .sexuales th, .modalidades p, .marca { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    h2, h3, h4 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Objective Personality</p>
+    <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+    <label for="tema" class="tema-boton"></label>
+  </div>
+  <h1>OPS traducido</h1>
+
+  <div class="recursos">
+    <div>
+      <p class="cab">Useful Resources</p>
+      <ul>
+        <li><a href="https://www.objectivepersonality.com/elimination-tool">Elimination Tool</a>: What we use for typing people</li>
+        <li><a href="https://www.objectivepersonality.com/ebook">Ebook</a>: The best beginner guide</li>
+        <li><a href="https://www.objectivepersonality.com/terms-list">Terms</a>: Look up specific words in detail</li>
+        <li><a href="https://www.objectivepersonality.com/celebrity-archive">Celebrity Archive</a>: See others of your same type</li>
+      </ul>
+    </div>
+    <div>
+      <p class="cab">Official Definitions</p>
+      <ul>
+        <li><a href="https://docs.google.com/document/d/1lDw-g7P56_gnOHjtbz9a0CQnZRK2VmuM-yYScn69rVQ/edit">Human Needs</a>: Di, Oi, Oe, De, Saviors, Demons</li>
+        <li><a href="https://docs.google.com/document/d/1LkCiCVM2cG5ErqB7pzYdDtoR4IuLS5z-ZTBVKKmoTHY/edit">Functions</a>: Feeling, Intuition, Sensing, Thinking, <span class="fn fi">Fi</span>, <span class="fn ti">Ti</span>, <span class="fn ni">Ni</span>, <span class="fn si">Si</span>, <span class="fn ne">Ne</span>, <span class="fn se">Se</span>, <span class="fn fe">Fe</span>, <span class="fn te">Te</span></li>
+        <li><a href="https://docs.google.com/document/d/18ih6KacnX60LEE0u4uFYLHlmNuqmU131BnuU-VaFpqc/edit">Animals</a>: Sleep, Consume, Blast, Play, Info, Energy, I/E Person</li>
+        <li><a href="https://docs.google.com/document/d/1kmbAvg5f3FFqygEGhwsFeUtOf8AEkgWp_Onlg6msiCo/edit">Sexuals</a>: Tester, Visual, Audio, Kienestic, FF, FM, MF, MM</li>
+        <li><a href="https://docs.google.com/document/d/106Y1W3ui8IUMptspLebPQTfdBLXaF-wg359vUcR-kkQ/edit">Socials</a>: Friendship, Specialization, Responsibility, Flex, #4, #3, #2, #1</li>
+      </ul>
+    </div>
+  </div>
+
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#eliminacion">Elimination Tool</a></li>
+      <li><a href="#necesidades">Necesidades Humanas</a></li>
+      <li><a href="#letras">Letras</a></li>
+      <li><a href="#funciones">Funciones específicas</a></li>
+      <li><a href="#animales">Animales</a></li>
+      <li><a href="#sexuales">Sexuales</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ 1 ============ -->
+<section id="eliminacion">
+  <div class="col">
+    <h2><span class="num">1</span>Elimination Tool</h2>
+  </div>
+
+  <figure class="eliminacion ancho">
+    <p class="titulo-tabla"><a href="https://www.objectivepersonality.com/elimination-tool">Elimination Tool</a></p>
+    <table>
+      <tbody>
+        <tr><td class="izq">Stuck on info &amp; pathways, not stuck on others point of view</td><td class="letra l1">O</td><td class="min"><a href="https://drive.google.com/file/d/1ksEv93XHfRlluTtvyf-d-CLNxISfLDFW/view?usp=sharing">5m</a></td><td class="letra l2">D</td><td class="der">Stuck on people, judgment, fairness, not stuck on missing info</td></tr>
+        <tr><td class="izq">Me-story, what I want, I'm allowed, leaves the tribe behind</td><td class="letra l1">Di</td><td class="min"><a href="https://drive.google.com/file/d/1VpNjhMFkiMVreDS0cVdp7A4dvU7uKgZK/view?usp=sharing">5m</a></td><td class="letra l2">De</td><td class="der">We-story, drags in others, void in what they want, not allowed</td></tr>
+        <tr><td class="izq">Has a way, same story, concludes, narrows, shoves away new</td><td class="letra l1">Oi</td><td class="min"><a href="https://drive.google.com/file/d/1Pf5iJQ7mKnLiNHDJd4Efqp0WOJeD0VoN/view?usp=sharing">4m</a></td><td class="letra l2">Oe</td><td class="der">Channel change, we'll see, wants control - but doesn't</td></tr>
+        <tr><td class="izq">Summarizing, categories, abstract, void in supporting facts</td><td class="letra l1">N</td><td class="min"><a href="https://drive.google.com/file/d/1qaILBdbL89GVYemvxkyg43C-_0N9S9jo/view?usp=sharing">5m</a></td><td class="letra l2">S</td><td class="der">Proving, gives facts, grounded, not jumping or summarizing</td></tr>
+        <tr><td class="izq">Values, likes, hates, weak reasons, won't make it work</td><td class="letra l1">F</td><td class="min"><a href="https://drive.google.com/file/d/1x9hOZkCr3m-grtPJ2aeQJgFcudLic_S8/view?usp=sharing">3m</a></td><td class="letra l2">T</td><td class="der">Works, get it done, logic, reasons, unowned emotions</td></tr>
+        <tr><td class="izq">Same story about self, processed, resolved, won't jump in</td><td class="letra l1">S</td><td class="min"><a href="https://drive.google.com/file/d/1zCvbYbe7pOZL5YugpVNCQF42wvgb3qUt/view?usp=sharing">3m</a></td><td class="letra l2">P</td><td class="der">Random story about others, unresolved, won't hit the brakes</td></tr>
+        <tr><td class="izq">Random story about self, takes you along, trails off, not ready</td><td class="letra l1">C</td><td class="min"><a href="https://drive.google.com/file/d/13zP6Rj2pxbu5tr5Eqtb-cj3mD-OEokyU/view?usp=sharing">2m</a></td><td class="letra l2">B</td><td class="der">Same story about others, lessons, jumps in, overextended</td></tr>
+        <tr><td class="izq">Balance in learning and sharing info, works/rests in swings</td><td class="letra l1">Info</td><td class="min"><a href="https://drive.google.com/file/d/1X3nwa5eHKzq2HBVPvJp06EtD9ZJi0TFb/view?usp=sharing">1m</a></td><td class="letra l2">Energy</td><td class="der">Balance in work and rest, learns/talks in swings</td></tr>
+        <tr><td class="izq">Always "kicked" by the tribe to talk and move, outbursts later</td><td class="letra l1">I</td><td class="min"><a href="https://drive.google.com/file/d/1Wrbf9HPllLLlhu5GphlyPX-rr94vTiXf/view?usp=sharing">4m</a></td><td class="letra l2">E</td><td class="der">Always tiring out self and tribe, then crashes later</td></tr>
+      </tbody>
+    </table>
+    <p class="pie-tabla"><a href="https://drive.google.com/file/d/1lV2afRg20w06zBPqYltAGfJp5mOyiue3/view?usp=sharing">Play All (33m)</a></p>
+  </figure>
+
+  <div class="col">
+    <h3>Observer/Decider</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(O):</strong> Atascado en información y caminos, pero no en el punto de vista de los demás.</li>
+      <li><strong>(D):</strong> Atascado en personas, juicios, equidad, pero no en información faltante.</li>
+    </ul>
+
+    <h3>Decider Introverted/Extroverted</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(Di):</strong> Historia personal (Me-story), lo que quiero, lo que se me permite, deja al grupo (tribe) atrás</li>
+      <li><strong>(De):</strong> Historia colectiva (*We-story*), involucra a otros, vacío en lo que quieren, no permitido.</li>
+    </ul>
+
+    <h3>Observer Introverted/Extroverted</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(Oi):</strong> Tiene un camino, la misma historia, concluye, reduce, rechaza lo nuevo.</li>
+      <li><strong>(Oe):</strong> Cambia de canal, "ya veremos", quiere control, pero no lo tiene.</li>
+    </ul>
+
+    <h3>Intuición/Sensación</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(N):</strong> Resumen, categorías, abstracto, vacío en hechos de soporte.</li>
+      <li><strong>(S):</strong> Prueba, da hechos, fundamentado, no salta ni resume.</li>
+    </ul>
+
+    <h3>Feeling/Thinking</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(F):</strong> Valores, gustos, odios, razones débiles, no lo hará funcionar.</li>
+      <li><strong>(T):</strong> Funciona, lo logra, lógica, razones, emociones no asumidas.</li>
+    </ul>
+
+    <h3>Sleep/Play</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(S):</strong> La misma historia sobre sí mismo, procesada, resuelta, no salta.</li>
+      <li><strong>(P):</strong> Historia aleatoria sobre otros, no resuelta, no se detiene.</li>
+    </ul>
+
+    <h3>Consume/Blast</h3>
+    <ul class="vinetas cortas">
+      <li><strong>(C):</strong> Historia aleatoria sobre sí mismo, te lleva consigo, se dispersa, no está listo.</li>
+      <li><strong>(B):</strong> La misma historia sobre otros, lecciones, salta, se sobreextiende.</li>
+    </ul>
+
+    <h3>Info/Energy</h3>
+    <ul class="vinetas cortas">
+      <li><strong>Info:</strong> Equilibrio entre aprender y compartir información, trabaja/descansa en ciclos.</li>
+      <li><strong>Energy:</strong> Equilibrio entre trabajar y descansar, aprende/habla en ciclos.</li>
+    </ul>
+
+    <h3>Introverted/Extroverted</h3>
+    <ul class="vinetas cortas">
+      <li><strong>Introverted:</strong> Siempre "impulsado" por el grupo (tribe) para hablar y moverse, con estallidos más tarde.</li>
+      <li><strong>Extroverted:</strong> Siempre se agota a sí mismo y al grupo, y luego se derrumba más tarde.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 2 ============ -->
+<section id="necesidades" class="col">
+  <h2><span class="num">2</span>Necesidades Humanas</h2>
+
+  <h3>Salvadores / Demonios</h3>
+  <ul class="vinetas">
+    <li><p><strong>Salvadores:</strong> <em>Obligación, adicción inconsciente, responsabilidad, subestimación, vistos como la solución, acumulación de vida, mejores que la mayoría de las personas en ello.</em> Cuanto más dominante sea una función, más la usamos sin siquiera darnos cuenta. Tus Salvadores son <em>"tan reales"</em> que ni siquiera te detienes a verlos. Cada vez que hablas o escribes un correo electrónico, hay muchas funciones que NO estás usando. Tu ciclo de vida predecible se debe a que <em>abusas adictivamente de tus funciones salvadoras, descuidas y culpas a tus demonios, y no te das cuenta.</em> Los Salvadores son lo que realmente haces todo el día, lo que es tu responsabilidad, lo que no puedes dejar de hacer, incluso si no lo ves. Los Salvadores no tienen nada que ver con lo que "te gusta" o "quieres". Por ejemplo, el Salvador Oe dirá que <em>"ama y quiere"</em> el control. Sin embargo, NO lo está haciendo. No es esa persona que, comparada con 100 otras, está realmente controlando la información y apartando lo nuevo. Nuestros Salvadores son lo que hacemos en exceso y que causa que nuestras olas recurrentes de vida se repitan (la acumulación de demonios descuidados). <em>Es nuestra teoría que la mente cambiará tus interpretaciones de Salvadores/Demonios para proteger la historia falsa de ti mismo de colapsar.</em></p></li>
+    <li><p><strong>Demonios:</strong> <em>Evitar, culpar, desear, presumir, algún día tener, forzar este vacío en los demás.</em> Cuanto más dominante sea una función Salvador, más inconsciente y culpable será el lado opuesto de esa moneda. Vemos con claridad que las personas no solo <em>"no prefieren"</em> su lado inferior, sino que lo demonizan activamente. Esto es la fuerza más fuerte y predecible en la vida de una persona. Podemos identificar objetivamente a las personas simplemente observando lo que están haciendo en exceso (Salvadores) y lo que están evitando (Demonios). Por ejemplo, una persona con Salvador Di se verá a sí misma como <em>muy cariñosa y generosa con la tribu (aunque obviamente no lo es).</em> No entenderán por qué todos están en su contra. El Di entonces se refugia en su camino y se aleja de la tribu. <em>Es nuestra teoría que la evolución nos quiere ciegos y delirantes para que causemos problemas (culpando y descuidando a nuestros demonios) y luego corramos a salvar a todos con nuestros Salvadores.</em> Si los humanos fueran equilibrados y pacíficos, no lucharíamos (y por lo tanto nos extinguiríamos rápidamente). Tiene que haber un "villano" en la vida para que tengamos la motivación de avanzar. Por eso, a medida que envejeces, <em>sin importar a dónde vayas, esas mismas olas recurrentes siguen acechándote.</em></p></li>
+  </ul>
+
+  <h4>Observadores (IxxJ, ExxP)</h4>
+  <p><em>Cosas, caminos, hechos, entendimientos, información faltante, noticias, secretos, conspiraciones, ansiedad.</em></p>
+  <p>Debido a que sus funciones de Sensación e Intuición están en los polos, siempre están atrapados tratando de procesar control, caos, hechos faltantes y/o comprensión. Incluso si los Observadores pueden estar atravesando más problemas y dificultades personales que sus amigos Decisores, aún pueden <em>tomar decisiones dobles</em> con facilidad. Es decir, todos los Observadores pueden comprender fácilmente el punto de vista de otra persona.</p>
+  <p><em>"Sí, sé que fueron muy malos, pero yo también lo sería si estuviera en su lugar... De todos modos, tengo montones de papeleo de la escuela y no puedo entenderlo. Me causó demasiada ansiedad, así que simplemente lo tiré."</em></p>
+  <p>De alguna forma, la ola de vida de los Observadores proviene de la gran acumulación de <em>información faltante sobre cosas, no personas.</em></p>
+
+  <h4>Decisores (IxxP, ExxJ)</h4>
+  <p><em>Personas, juicios, justicia, culpa, mi manera, tu manera, acción, drama, depresión.</em></p>
+  <p>Debido a que sus funciones de Sentimiento y Pensamiento están en los polos, siempre están atrapados tratando de procesar a las personas. Justicia, juicio, malos tratos, vergüenza, nerviosismo, etc. Incluso si los Decisores pueden causar más frustración con el control/caos que sus amigos Observadores, no se sienten permanentemente atrapados por ello. Es decir, el Decisor también se frustra con las actualizaciones del teléfono, las reparaciones del auto y el cable de la aspiradora como todos los demás. Pero no convierten eso en el mayor drama de sus vidas.</p>
+  <p>Los Decisores tienen dificultades para ver con facilidad lo que los demás están atravesando y cómo los están afectando.</p>
+  <p><em>"Sí, realmente apesta que hayas chocado el auto, lo arreglaremos... De todos modos, ¿por qué fuiste a conducir sin mí? ¿Me odias? ¿Te gusta más esa otra persona que yo? ¡Yo nunca te haría esto! ¿Por qué eres tan injusto sin razón?"</em></p>
+  <p>De alguna forma, la ola de vida de los Decisores surge por la falta de equilibrio y flujo entre <em>personas, no cosas.</em></p>
+
+  <h3>Subtipos de Decisores y Observadores</h3>
+
+  <h4>(Di) Decisor Introvertido (<span class="fn fi">Fi</span>, <span class="fn ti">Ti</span>):</h4>
+  <p><em>Tiene un camino, está permitido, se siente por encima de los demás, sabe lo que quiere, la tribu no está a la altura de sus estándares.</em></p>
+  <p>Debido a que su función De es un <em>demonio</em>, causan un vacío acumulado entre ellos y la tribu. Los Di tienen un camino y "están permitidos" a ir directamente a su Di sin consultar con todos los demás primero, como lo hacen los De. Al escuchar a un Di, siempre estarán hablando principalmente sobre lo que quieren y rara vez mencionarán o incluirán a otros en su historia. Cuando el Di menciona a otros, siempre es desde una postura de desdén.</p>
+  <p><em>"Realmente quiero esto, algún día voy a hacer aquello, siempre he querido... De todos modos, el tonto de Johnny dice que nunca lo haré. ¿Qué sabe él? Es un idiota."</em></p>
+  <p>De alguna forma, al final del año, el Di ha acumulado un vacío entre ellos y la tribu.</p>
+
+  <h4>(De) Decisor Extrovertido (<span class="fn fe">Fe</span>, <span class="fn te">Te</span>):</h4>
+  <p><em>Tiene un camino, pero no está permitido; se siente inferior, busca integrar personas, una persona es el narcisista, la tribu es mejor que ellos.</em></p>
+  <p>Debido a que su función Di es un <em>demonio</em>, están obligados a primero pedir permiso, consultar con la tribu y asegurarse de que está bien con todos antes de "permitirse" hacer su Di. Al final, todos son Di, pero los Salvadores De añaden este paso adicional antes de realizar su Di de todos modos. Al escuchar una historia de un De, constantemente estarán haciendo referencias a otras personas e integrándolas en su relato.</p>
+  <p>Lo positivo de esto es que el De no parece egoísta ni solitario en sus puntos de vista. Sin embargo, por otro lado, culpan a todos los demás cuando algo sale mal.</p>
+  <p><em>"Bueno, ¿qué quieres? ¿Qué crees que debería hacer? Bueno, Johnny dijo que debería hacer esto; él sabría mejor que yo, que soy insignificante."</em></p>
+  <p>De alguna forma, al final del año, el De ha acumulado un vacío en su mundo interno y <em>"no se ha permitido"</em> hacer lo que realmente quieren.</p>
+
+  <ul class="vinetas">
+    <li>
+      <p><strong>Observador (IxxJ, ExxP):</strong> <em>Cosas, caminos, hechos, entendimientos, información faltante, noticias, secretos, conspiraciones, ansiedad.</em> Debido a que sus funciones de Sensación e Intuición están en los polos, siempre están atascados intentando procesar el control, el caos, los hechos faltantes y/o la comprensión.</p>
+      <p>Aunque los Observadores pueden estar atravesando más dolor y problemas interpersonales que sus amigos Decisores, todavía pueden <em>doblemente decidir</em> (Double Decide). Es decir, todos los Observadores pueden fácilmente ver y entender el punto de vista de la otra persona.</p>
+      <p><em>"Sí, sé que fueron muy malos, pero yo también lo sería si estuviera en su lugar... De todas formas, tengo pilas de papeleo de la escuela y no puedo descifrarlo. Me dio tanta ansiedad que simplemente lo tiré a la basura."</em></p>
+      <p>De alguna forma, el <em>tsunami de vida</em> del Observador proviene de la acumulación masiva de información faltante sobre <em>cosas</em>, no personas.</p>
+    </li>
+    <li>
+      <p><strong>Decisor (IxxP, ExxJ):</strong> <em>Personas, juicios, equidad, culpa, mi camino, tu camino, acciones, drama, depresión.</em> Debido a que sus funciones de Sentimiento y Pensamiento están en los polos, siempre están atascados intentando procesar a las personas. <em>Equidad, juicios, me trataron mal, vergüenza, nerviosismo, etc.</em></p>
+      <p>Aunque los Decisores pueden causar más frustración en el control/caos que sus amigos Observadores, no se sienten permanentemente atrapados por ello. Es decir, los Decisores también se frustran por la actualización del teléfono, las reparaciones del auto y el cable de la aspiradora como todos los demás. Pero no hacen de esto su mayor drama en la vida.</p>
+      <p>Los Decisores tienen dificultades para ver con facilidad lo que otros están atravesando y cómo los están afectando.</p>
+      <p><em>"Sí, es realmente malo que chocaste el auto, lo arreglaremos... De todas formas, ¿por qué saliste a conducir sin mí? ¿Me odias? ¿Te gusta más esa otra persona? ¡Yo nunca te haría esto! ¿Por qué eres tan injusto sin razón?"</em></p>
+      <p>De alguna forma, el <em>tsunami de vida</em> del Decisor se construye debido a la falta de equilibrio y flujo entre las personas, no las cosas.</p>
+    </li>
+  </ul>
+
+  <h3>Decisores</h3>
+  <ul class="vinetas">
+    <li>
+      <p><strong>(Di) Decisor Introvertido (<span class="fn fi">Fi</span>, <span class="fn ti">Ti</span>):</strong> <em>Tiene un camino, permitido, por encima de otros, sabe lo que quiere, la tribu no está a la altura de sus estándares.</em> Debido a que su función De es un <em>demonio</em>, están causando un vacío de acumulación entre ellos mismos y la tribu. Los Di <em>tienen un camino y "se les permite" ir directamente a su Di</em> sin consultar primero con los demás, como deben hacerlo los De. Cuando escuches a un Di, siempre estarán hablando principalmente sobre lo que quieren y apenas mencionarán o incluirán a otros en su historia. Cuando los Di mencionan a otros, siempre es con desdén:</p>
+      <p><em>"Totalmente quiero esto, algún día haré aquello, siempre he querido... En fin, Johnny el tonto dice que nunca lo lograré. ¿Qué sabe él? Es un idiota."</em></p>
+      <p>De alguna forma, al final del año, el Di ha acumulado un vacío entre ellos mismos y la tribu.</p>
+    </li>
+    <li>
+      <p><strong>(De) Decisor Extrovertido (<span class="fn fe">Fe</span>, <span class="fn te">Te</span>):</strong> <em>Tiene un camino, pero no se le permite, por debajo de otros, incluye a las personas, una persona es el narcisista, la tribu es mejor que ellos.</em> Debido a que su función Di es un <em>demonio</em>, están obligados primero a pedir permiso, consultar con la tribu y asegurarse de que está bien con todos los demás antes de que se les "permita" hacer su Di.</p>
+      <p>Al final, todos son Di; solo que los Salvadores De agregan este paso adicional antes de hacer su Di de todos modos.</p>
+      <p>Cuando escuches una historia De, estarán constantemente <em>haciendo referencia e incluyendo a los demás.</em> Lo positivo de esto es que el De no parece egoísta o solo en sus puntos de vista. Pero, por otro lado, el De luego culpa a todos los demás cuando las cosas salen mal:</p>
+      <p><em>"Bueno, ¿qué quieres? ¿Qué piensas que debería hacer? Bueno, Johnny dijo que debería hacer esto, él lo sabría mejor que yo."</em></p>
+      <p>De alguna forma, al final del año, el De ha acumulado un vacío en su mundo interior y "no se ha permitido" hacer lo que realmente quiere.</p>
+    </li>
+  </ul>
+
+  <h3>Observadores</h3>
+  <ul class="vinetas">
+    <li>
+      <p><strong>(Oi) Observador Introvertido (<span class="fn ni">Ni</span>, <span class="fn si">Si</span>):</strong> <em>Tiene un camino, reduce opciones, concluye, repasa lo mismo, aparta lo nuevo, sin saberlo restringe y, por lo tanto, fuerza el caos.</em> Debido a que su función Oe es un <em>demonio</em>, están apartando la información nueva necesaria. Cuando escuches la historia de un Oi, siempre estarán hablando en capítulos: tienen un camino, están reduciendo opciones y concluyendo. Incluso si están hablando de una manera caótica, busca su responsabilidad de volver a encarrilarse y concluir. Para el Oi, hay una gran tranquilidad en <em>eliminar información irrelevante y concluir en cada conversación:</em></p>
+      <p><em>"Y luego hicimos esto, y luego pasó aquello, y luego esta cosa aleatoria... En fin, así terminó y esto es lo que voy a implementar para asegurarme de que todo eso nunca vuelva a suceder."</em></p>
+      <p>De alguna forma, al final del año, el Oi ha acumulado una ola de información nueva descuidada que se estrella y arrasa con sus rutinas obsoletas.</p>
+    </li>
+    <li>
+      <p><strong>(Oe) Observador Extrovertido (<span class="fn ne">Ne</span>, <span class="fn se">Se</span>):</strong> <em>Emocionado por nuevas opciones, se distrae fácilmente, divaga, cambia de canal, explora, sin saberlo fuerza al mundo exterior a controlarlos.</em> Debido a que su función Oi es un <em>demonio</em> (y todos tienen algo de Oi en su interior), siempre dirán que quieren control, pero no verán que no lo están haciendo.</p>
+      <p>La función Salvador Oe está obligada a <em>mirar cada pieza de nueva información que llega.</em> Donde el Oi dice "No" 10 veces al día, el Oe dice "Sí" a todo. Incluso si son una persona muy introvertida con Salvador Oe, todavía tendrán una especie de "adicción" a buscar lo nuevo y sentir la incomodidad asociada con reducir opciones y ser controlados por fuerzas externas:</p>
+      <p><em>"Y luego hicimos esto, y luego pasó aquello, y luego esta cosa aleatoria... En fin, pasemos a esta otra cosa aleatoria por aquí. Oh, ¿te conté sobre Johnny? ¡Tienes que escuchar esta historia!"</em></p>
+      <p>De alguna forma, al final del año, el Oe tiene una pila gigante de caos que otros se ven obligados a entrar y reducir.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ 3 ============ -->
+<section id="letras" class="col">
+  <h2><span class="num">3</span>Letras</h2>
+  <ul class="vinetas">
+    <li>
+      <p><strong>(S) Sensación (<span class="fn si">Si</span>, <span class="fn se">Se</span>):</strong> <em>Pruebas, hechos, detalles, un registro de lo que sucedió, con muy pocas conjeturas, saltos o suposiciones.</em> Debido a que su función de Intuición es un <em>demonio</em>, tardarán en realizar conjeturas abstractas sin hechos que las respalden. La Sensación como función salvadora está obligada a <em>probar, fundamentar y proporcionar hechos de lo que realmente ocurrió</em>. Solo después de establecer los hechos se les "permite" adivinar. La diferencia con la Intuición como función salvadora es que esta última hará puntos completos basados únicamente en conjeturas (y obtendrán los hechos "después"). No todos los Sensores Salvadores son iguales, como todas las funciones, hay un espectro. Aquellos que tienen una Sensación femenina (<em>Feminine Sensory</em>) en el medio usarán mucho más su Intuición en comparación con, por ejemplo, los que tienen una Sensación masculina (<em>Masculine Sensory</em>) al frente. Comparen este reporte sensorial de rutina matutina con uno intuitivo:</p>
+      <p><em>"Cuando me levanto por la mañana, primero bebo un poco de agua, luego reviso mis correos electrónicos, después me ducho y finalmente desayuno. En general, mi rutina matutina es bastante eficiente".</em></p>
+      <p>La vida del Sensor Salvador es una acumulación de <em>hechos, detalles e información sobre lo que ocurrió</em>, pero no pueden ver fácilmente las conexiones, categorías y conceptos. <em>"No entiendo"</em> es algo que dicen mucho. De alguna forma, el Sensor Salvador está obligado a <em>proporcionar los hechos antes de saltar a las conjeturas y la comprensión después.</em></p>
+    </li>
+    <li>
+      <p><strong>(N) Intuición (<span class="fn ni">Ni</span>, <span class="fn ne">Ne</span>):</strong> <em>Categorías, resúmenes, conjeturas, suposiciones, comprensión, relación con analogías, con muy pocos hechos y detalles de apoyo.</em> Debido a que su función de Sensación es un <em>demonio</em>, les será difícil decir lo obvio. Para ellos, parece que están fingiendo, pero cuando se les pide que den más detalles de una situación, realmente comienzan a tropezar. El Intuitivo busca el <em>resumen, el concepto, a qué se parece, la conclusión</em>, y por lo tanto evita los detalles. Para el Intuitivo, los detalles no representan el todo. Aquellos solo fueron detalles de un caso, y si solo miras eso, te perderás el panorama general, la categoría y el concepto. Como todas las funciones, algunos Intuitivos Salvadores hacen esto peor que otros, pero todos lo hacen hasta cierto punto.</p>
+      <p><em>"Mi rutina matutina es eficiente. Me levanto, hago todas mis cosas de la mañana y luego me voy al trabajo. ¡Hago más que un caballo de carreras promedio!"</em> (<em>¿Qué rayos?</em>)</p>
+      <p>La vida del Intuitivo Salvador es una acumulación de <em>conjeturas, conceptos, analogías, pero no tienen hechos que lo respalden.</em> <em>"Esto me recuerda a..."</em> es algo que dicen mucho. De alguna forma, el Intuitivo Salvador está obligado a proporcionar el resumen, la visión general y la comprensión del porqué. <em>Dependerá de ti sacarle los hechos.</em></p>
+    </li>
+    <li>
+      <p><strong>(T) Pensamiento (<span class="fn ti">Ti</span>, <span class="fn te">Te</span>):</strong> <em>Razones, lógica, funcionamiento, dificultad, facilidad, hacerlo, enfrentarse a problemas, colapsos emocionales posteriores.</em> Debido a que su función de Sentimiento es un <em>demonio</em>, les resulta difícil identificar los sentimientos propios y los de los demás. El Pensador simplemente comenzará a trabajar en lo que debe hacerse sin notar el ambiente incómodo en la sala. Los Pensadores tienen emociones fuertes como cualquier otra persona, pero están obligados a terminar el trabajo primero. En sus mentes, <em>cuanto más trabajo resuelvan y completen, menos sentimientos negativos tendrán todos más tarde.</em></p>
+      <p><em>"Me quedé despierto hasta tarde y resolví este gran problema en el trabajo. ¡Todos estarán muy contentos el lunes al ver que yo lo resolví!"</em></p>
+      <p><em>(Luego duermen hasta tarde el lunes porque están emocionalmente agotados, otra vez).</em></p>
+      <p>De alguna forma, el Pensador está obligado a <em>descifrarlo, terminarlo, resolver cosas difíciles, usar la lógica y encontrar razones.</em> Cuanto más trabajo hagan, menos malos sentimientos tendrán los demás más tarde.</p>
+    </li>
+    <li>
+      <p><strong>(F) Sentimiento (<span class="fn fi">Fi</span>, <span class="fn fe">Fe</span>):</strong> <em>Valores, sentimientos, emociones, expresiones, gustos, disgustos, deseos, dificultad para hacer que algo funcione.</em> Debido a que su función de Pensamiento es un <em>demonio</em>, les resulta difícil implementar lo que valoran en la práctica. Por ejemplo, el Sentimental Salvador ama la idea de que todos disfruten una buena comida juntos a las 5 p.m., pero simplemente <em>no puede hacer que funcione.</em> No consideran los horarios de trabajo de los demás, si tenemos suficientes sillas, cómo funciona la nueva olla de cocción lenta, si compraron los alimentos correctos a tiempo, etc. Puedes desear, amar y valorar algo todo el día, pero ¿puedes poner el trabajo duro para luchar y hacerlo realidad? El Pensador puede, pero trabaja en cosas que nadie realmente valora. El Sentimental sabe qué es valioso, pero no se quedará despierto toda la noche para hacerlo realidad. De alguna forma, el Sentimental Salvador <em>se enfoca directamente en lo que es valioso, pero tropieza al tratar de hacer el esfuerzo para que funcione.</em></p>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ 4 ============ -->
+<section id="funciones" class="col">
+  <h2><span class="num">4</span>Funciones específicas</h2>
+  <ul class="vinetas">
+    <li><p><strong>Intuición Introvertida (<span class="fn ni">Ni</span>):</strong> El Salvador <span class="fn ni">Ni</span> está constantemente <em>descartando cualquier hecho nuevo que no puedan conectar con sus patrones personales previos.</em> Impulsados por el miedo al caos físico aleatorio que pueda arruinar su camino, el <span class="fn ni">Ni</span> constantemente <em>acumula patrones en su visión personal del mundo.</em> Cuando hablan, ni siquiera se dan cuenta de que están contando la misma historia otra vez y no están proporcionando detalles específicos para probar lo que dicen. Quedarás con la sensación de vacío al pedir hechos, detalles y verificar si han tomado en cuenta nueva información que de alguna manera han ignorado. El mayor miedo para el <span class="fn ni">Ni</span> es que <em>los hechos nuevos colapsen su visión abstracta y anticuada del mundo que construyeron dentro de su cabeza.</em></p></li>
+    <li><p><strong>Sensación Extrovertida (<span class="fn se">Se</span>):</strong> El Salvador <span class="fn se">Se</span> tiene dificultades para <em>centrarse en un solo tema, reducirlo y ver cómo esta experiencia es similar a las anteriores y a las que vendrán.</em> Impulsados por el miedo y el deseo de control <span class="fn ni">Ni</span>, el <span class="fn se">Se</span> constantemente <em>escanea y proporciona hechos con la esperanza de que algún día encuentren control.</em> Cuando hablan, ni siquiera se dan cuenta de que están dando demasiados hechos y ejemplos, y están tomando tiempo extra para probar todo. Te dejarán con la sensación de vacío de tener que hacer conjeturas, llegar a conclusiones y simplificar lo que están diciendo en una categoría conocida. El mayor miedo para el <span class="fn se">Se</span> es descubrir algún día que, aunque <em>“parecía nuevo”</em> en su momento, en realidad estaban atrapados en los mismos círculos.</p></li>
+    <li><p><strong>Intuición Extrovertida (<span class="fn ne">Ne</span>):</strong> El Salvador <span class="fn ne">Ne</span> tiene dificultades para <em>centrarse en un solo tema, reducirlo y proporcionar detalles específicos.</em> Impulsados por el miedo a ser físicamente controlados, el <span class="fn ne">Ne</span> está constantemente <em>escaneando nuevos conceptos, entendimientos y posibilidades.</em> Cuando hablan, no se dan cuenta de que están saltando de una categoría a otra, proporcionando una visión general y un entendimiento, pero no detalles específicos. Te dejarán con la sensación de vacío de tener que crear control físico para protegerte. El mayor miedo para el <span class="fn ne">Ne</span> es que algún <em>controlador</em> tenga su información física encerrada.</p></li>
+    <li><p><strong>Sensación Introvertida (<span class="fn si">Si</span>):</strong> El Salvador <span class="fn si">Si</span> está constantemente <em>descartando nuevos conceptos, entendimientos y posibilidades para poder repasar y refinar sus hechos personales conocidos.</em> Impulsados por el miedo a que <em>“cualquier cosa pueda pasar”</em>, el <span class="fn si">Si</span> está constantemente <em>controlando cosas físicamente dentro de su caja.</em> Cuando hablan, no se dan cuenta de que solo te están dando los mismos hechos y detalles sobre su vida limitada. Te dejarán con la sensación de vacío de preguntar por qué, intentar entender y mostrarles nuevas posibilidades. El mayor miedo para el <span class="fn si">Si</span> es que <em>un caos aleatorio que nunca podrían predecir caiga del cielo y destruya todo lo que han construido.</em></p></li>
+    <li><p><strong>Sentimiento Introvertido (<span class="fn fi">Fi</span>):</strong> El Salvador <span class="fn fi">Fi</span> está constantemente <em>descartando todo el trabajo que la tribu necesita, para poder hacer más de lo que ama.</em> Impulsados por el miedo de no ser útiles para la tribu, el <span class="fn fi">Fi</span> invierte completamente en lo que aman, con la esperanza de que otros vean su pasión y, de alguna manera, hagan el trabajo por ellos. Cuando hablan, no se dan cuenta de cuánto están expresando lo que aman y odian. Te dejarán con la sensación de vacío de preguntar cómo funciona, qué van a lograr. El mayor miedo para el <span class="fn fi">Fi</span> es que la tribu les diga que lo que aman es estúpido y que tendrán que hacer trabajo que odian para ser realmente valiosos.</p></li>
+    <li><p><strong>Pensamiento Extrovertido (<span class="fn te">Te</span>):</strong> El Salvador <span class="fn te">Te</span> tiene dificultades para <em>enfocarse en todas las cosas que necesitan hacerse y elegir la que tenga un mayor valor para ellos mismos.</em> Impulsados por el miedo de no ser amados por sí mismos, el <span class="fn te">Te</span> hará todo el trabajo de la tribu para que todos tengan que amarlos. Cuando hablan, ni siquiera se dan cuenta de cuánto simplemente están reportando lo que otras personas están haciendo. Te dejarán con la sensación de vacío de preguntar qué es importante para ellos y cómo se sienten. El mayor miedo para el <span class="fn te">Te</span> es que <em>hagan todo el trabajo duro y, aun así, nadie los ame.</em></p></li>
+    <li><p><strong>Pensamiento Introvertido (<span class="fn ti">Ti</span>):</strong> El Salvador <span class="fn ti">Ti</span> está constantemente <em>descartando lo que todos los demás aman y quieren hacer, para poder trabajar en lo que saben que es verdad para ellos mismos.</em> Impulsados por el miedo de no estar emocionalmente conectados con la tribu, el <span class="fn ti">Ti</span> construirá algo increíble para que otros tengan que amarlos. Cuando hablan, no se dan cuenta de cuánto incomodan emocionalmente a todos porque solo hablan de lo que están trabajando. El mayor miedo para el <span class="fn ti">Ti</span> es que <em>pasen años descubriendo la verdad, construyendo algo increíble, solo para descubrir que a la tribu ni siquiera le importa.</em></p></li>
+    <li><p><strong>Sentimiento Extrovertido (<span class="fn fe">Fe</span>):</strong> El Salvador <span class="fn fe">Fe</span> tiene dificultades para <em>centrarse en lo que todos aman y seguir lo que saben que es verdad (aunque todos lo odien).</em> Impulsados por el miedo de no descubrir la verdad por sí mismos, el <span class="fn fe">Fe</span> intentará constantemente hacer felices a todos para que puedan ayudarlos con su trabajo personal. Cuando hablan, no tienen idea de cuánto se están avergonzando al intentar desesperadamente hacer felices a todos. El mayor miedo para el <span class="fn fe">Fe</span> es darse cuenta de que <em>todos esos años de preocuparse por los demás los han dejado inseguros y sin la capacidad de hacer que las cosas funcionen para ellos mismos.</em></p></li>
+  </ul>
+</section>
+
+<!-- ============ 5 ============ -->
+<section id="animales">
+  <div class="col">
+    <h2><span class="num">5</span>Animales</h2>
+
+    <h3>Sleep (Di+Oi)</h3>
+    <p>Las personas con <em>Savior Sleep</em> "pisan los frenos", preservan, introspectan y procesan desde el principio. En cambio, las personas con <em>Savior Play</em> saltan a la acción, gastan energía, causan caos, aprenden y luego procesan un poco al final. La energía de <em>Sleep</em> ocurre cuando tus dos funciones <em>Introverted</em> trabajan juntas. Son esos momentos tranquilos en tu día cuando no hay distracciones ni estímulos externos. Solo tú, dentro de tu mente, repasando tu información conocida.</p>
+    <p><em>"¿Por qué sigue ocurriendo esto? ¿Cómo puedo evitar tropezar con los mismos problemas todos los días? ¿Quién quiero ser? ¿Cómo voy a lograrlo?"</em></p>
+    <p>Cuando hablan, las personas con <em>Sleep</em> se expresan desde un estado más resuelto, procesado, enfocado y con menos "rebotes", en comparación con las personas con <em>Play</em>. El desafío para las personas con <em>Savior Sleep</em> es que tienden a no lanzarse a cosas nuevas y al azar con el grupo (<em>tribe</em>). Aunque esto les ahorra energía, pierden nuevas oportunidades de crecimiento y experiencias. De alguna manera, la conversación de <em>Sleep</em> trata sobre la misma información conocida sobre sí mismos.</p>
+
+    <h3>Play (De+Oe)</h3>
+    <p>Las personas con <em>Savior Play</em> aprenden interactuando con otros, lanzándose, probando y hablando de ello. Los <em>Play</em> aprenden rápido, pero también olvidan rápido. Al no realizar el <em>Sleep-downloading</em>, gran parte de su día consiste en reaprender la misma información como si fuera nueva. Mientras que las personas con <em>Sleep</em> gastan mucha energía al principio para ahorrar en el futuro, <em>Play energy</em> es simplemente tus funciones <em>De</em> y <em>Oe</em> trabajando juntas para aprender rápido con el grupo (<em>tribe</em>):</p>
+    <p><em>"¡Puedo ayudar con eso! ¡Hagámoslo ahora juntos! ¿Qué necesitas que haga? ¡Aquí tienes esto! ¡Yay, lo estamos haciendo juntos!"</em></p>
+    <p>Cuando hablan, las personas con <em>Play</em> están en un estado menos procesado, redescubriendo su propia información mientras hablan y buscando retroalimentación del otro. De alguna manera, la conversación de <em>Play</em> siempre trata sobre información nueva y al azar sobre los demás.</p>
+
+    <h3>Consume (Di+Oe)</h3>
+    <p>Las personas con <em>Savior Consume</em> aprenden absorbiendo nueva información por sí mismas. Prefieren tener tiempo a solas para leer, estudiar y absorber tanta información aleatoria como puedan sobre un tema elegido.</p>
+    <p>Como tienen <em>Demon Blast</em>, les resulta difícil reducir la información y comunicarla de manera clara al grupo (<em>tribe</em>). Los <em>Consume</em> nunca sienten que están listos para empezar, ya que siempre hay más que aprender.</p>
+    <p>Al hablar, las personas con <em>Consume</em> suelen divagar y saltar entre múltiples "archivos abiertos" en su mente:</p>
+    <p><em>"Estuve investigando un nuevo programa que podríamos usar para el trabajo, lo encontré aquí, y este artículo tiene muchos puntos buenos. Por cierto, esto es lo que más me gusta de él..."</em></p>
+    <p>(Ok, ¿de qué trata esto? ¿Para qué es esto? ¿Realmente necesitamos esto?).</p>
+    <p>El grupo (<em>tribe</em>) se queda con el vacío de tener que reducir y aplicar la información para otros (<em>Blast</em>). De alguna manera, la conversación de <em>Consume</em> siempre trata sobre información nueva y aleatoria relacionada con los intereses propios.</p>
+
+    <h3>Blast (De+Oi)</h3>
+    <p>Las personas con <em>Savior Blast</em> aprenden lanzándose, probando y enseñando a otros. Los <em>Blasters</em> pueden tomar un poco de información y rápidamente sentirse listos para probarla y enseñarla a otros.</p>
+    <p>Los <em>Blasters</em> reducen y comparten información automáticamente, usualmente en forma de lección. Esto puede ser útil al principio, pero otros pronto notan que están "vacíos". Mientras que los <em>Consumers</em> tienen una proporción de 5:1 en tomar información versus compartirla, los <em>Blasters</em> operan al revés:</p>
+    <p><em>"¡Acabo de ver un video sobre este tema nuevo, déjame explicártelo! Estoy hablando con un tono autoritario, aunque no tengo idea de lo que estoy diciendo. ¡No importa, lo descubriré mientras avanzo!"</em></p>
+    <p>Aunque obtienen resultados rápidamente, el grupo (<em>tribe</em>) puede notar que están operando sin suficiente información. De alguna manera, la conversación de <em>Blast</em> siempre trata sobre la misma información conocida sobre los demás.</p>
+  </div>
+
+  <figure class="animales ancho">
+    <div class="bloques">
+      <table>
+        <caption>Di/Oi<b>Sleep</b></caption>
+        <thead><tr><th scope="col"><em><b>S</b>C/B(P)</em></th><th scope="col">S<b>C</b>/P(B)</th><th scope="col"><em><b>S</b>B/C(P)</em></th><th scope="col">S<b>B</b>/P(C)</th></tr></thead>
+        <tbody>
+          <tr><td class="ixp">Fi/Ni</td><td class="ixp">Fi/Ni</td><td class="ixp">Fi/Ni</td><td class="ixp">Fi/Ni</td></tr>
+          <tr><td class="ixp">Fi/Si</td><td class="ixp">Fi/Si</td><td class="ixp">Fi/Si</td><td class="ixp">Fi/Si</td></tr>
+          <tr><td class="ixj">Ni/Fi</td><td class="ixj">Ni/Fi</td><td class="ixj">Ni/Fi</td><td class="ixj">Ni/Fi</td></tr>
+          <tr><td class="ixj">Ni/Ti</td><td class="ixj">Ni/Ti</td><td class="ixj">Ni/Ti</td><td class="ixj">Ni/Ti</td></tr>
+          <tr><td class="ixj">Si/Fi</td><td class="ixj">Si/Fi</td><td class="ixj">Si/Fi</td><td class="ixj">Si/Fi</td></tr>
+          <tr><td class="ixj">Si/Ti</td><td class="ixj">Si/Ti</td><td class="ixj">Si/Ti</td><td class="ixj">Si/Ti</td></tr>
+          <tr><td class="ixp">Ti/Ni</td><td class="ixp">Ti/Ni</td><td class="ixp">Ti/Ni</td><td class="ixp">Ti/Ni</td></tr>
+          <tr><td class="ixp">Ti/Si</td><td class="ixp">Ti/Si</td><td class="ixp">Ti/Si</td><td class="ixp">Ti/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>Di/Oe<b>Consume</b></caption>
+        <thead><tr><th scope="col"><em>C<b>S</b>/B(P)</em></th><th scope="col"><b>C</b>S/P(B)</th><th scope="col"><b>C</b>P/S(B)</th><th scope="col"><em>C<b>P</b>/B(S)</em></th></tr></thead>
+        <tbody>
+          <tr><td class="ixp">Fi/Ne</td><td class="ixp">Fi/Ne</td><td class="ixp">Fi/Ne</td><td class="ixp">Fi/Ne</td></tr>
+          <tr><td class="ixp">Fi/Se</td><td class="ixp">Fi/Se</td><td class="ixp">Fi/Se</td><td class="ixp">Fi/Se</td></tr>
+          <tr><td class="ixp">Ti/Ne</td><td class="ixp">Ti/Ne</td><td class="ixp">Ti/Ne</td><td class="ixp">Ti/Ne</td></tr>
+          <tr><td class="ixp">Ti/Se</td><td class="ixp">Ti/Se</td><td class="ixp">Ti/Se</td><td class="ixp">Ti/Se</td></tr>
+          <tr><td class="exp">Ne/Fi</td><td class="exp">Ne/Fi</td><td class="exp">Ne/Fi</td><td class="exp">Ne/Fi</td></tr>
+          <tr><td class="exp">Ne/Ti</td><td class="exp">Ne/Ti</td><td class="exp">Ne/Ti</td><td class="exp">Ne/Ti</td></tr>
+          <tr><td class="exp">Se/Fi</td><td class="exp">Se/Fi</td><td class="exp">Se/Fi</td><td class="exp">Se/Fi</td></tr>
+          <tr><td class="exp">Se/Ti</td><td class="exp">Se/Ti</td><td class="exp">Se/Ti</td><td class="exp">Se/Ti</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oi<b>Blast</b></caption>
+        <thead><tr><th scope="col"><em>B<b>S</b>/C(P)</em></th><th scope="col"><b>B</b>S/P(C)</th><th scope="col"><b>B</b>P/S(C)</th><th scope="col"><em>B<b>P</b>/C(S)</em></th></tr></thead>
+        <tbody>
+          <tr><td class="ixj">Ni/Fe</td><td class="ixj">Ni/Fe</td><td class="ixj">Ni/Fe</td><td class="ixj">Ni/Fe</td></tr>
+          <tr><td class="ixj">Ni/Te</td><td class="ixj">Ni/Te</td><td class="ixj">Ni/Te</td><td class="ixj">Ni/Te</td></tr>
+          <tr><td class="ixj">Si/Fe</td><td class="ixj">Si/Fe</td><td class="ixj">Si/Fe</td><td class="ixj">Si/Fe</td></tr>
+          <tr><td class="ixj">Si/Te</td><td class="ixj">Si/Te</td><td class="ixj">Si/Te</td><td class="ixj">Si/Te</td></tr>
+          <tr><td class="exj">Fe/Ni</td><td class="exj">Fe/Ni</td><td class="exj">Fe/Ni</td><td class="exj">Fe/Ni</td></tr>
+          <tr><td class="exj">Fe/Si</td><td class="exj">Fe/Si</td><td class="exj">Fe/Si</td><td class="exj">Fe/Si</td></tr>
+          <tr><td class="exj">Te/Ni</td><td class="exj">Te/Ni</td><td class="exj">Te/Ni</td><td class="exj">Te/Ni</td></tr>
+          <tr><td class="exj">Te/Si</td><td class="exj">Te/Si</td><td class="exj">Te/Si</td><td class="exj">Te/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oe<b>Play</b></caption>
+        <thead><tr><th scope="col">P<b>C</b>/S(B)</th><th scope="col"><em><b>P</b>C/B(S)</em></th><th scope="col">P<b>B</b>/S(C)</th><th scope="col"><em><b>P</b>B/C(S)</em></th></tr></thead>
+        <tbody>
+          <tr><td class="exj">Fe/Ne</td><td class="exj">Fe/Ne</td><td class="exj">Fe/Ne</td><td class="exj">Fe/Ne</td></tr>
+          <tr><td class="exj">Fe/Se</td><td class="exj">Fe/Se</td><td class="exj">Fe/Se</td><td class="exj">Fe/Se</td></tr>
+          <tr><td class="exp">Ne/Fe</td><td class="exp">Ne/Fe</td><td class="exp">Ne/Fe</td><td class="exp">Ne/Fe</td></tr>
+          <tr><td class="exp">Ne/Te</td><td class="exp">Ne/Te</td><td class="exp">Ne/Te</td><td class="exp">Ne/Te</td></tr>
+          <tr><td class="exp">Se/Fe</td><td class="exp">Se/Fe</td><td class="exp">Se/Fe</td><td class="exp">Se/Fe</td></tr>
+          <tr><td class="exp">Se/Te</td><td class="exp">Se/Te</td><td class="exp">Se/Te</td><td class="exp">Se/Te</td></tr>
+          <tr><td class="exj">Te/Ne</td><td class="exj">Te/Ne</td><td class="exj">Te/Ne</td><td class="exj">Te/Ne</td></tr>
+          <tr><td class="exj">Te/Se</td><td class="exj">Te/Se</td><td class="exj">Te/Se</td><td class="exj">Te/Se</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption class="leyenda"><span class="ixp">IxxP</span> <span class="ixj">IxxJ</span> <span class="exp">ExxP</span> <span class="exj">ExxJ</span></figcaption>
+  </figure>
+  <figure class="animales ancho">
+    <div class="bloques">
+      <table>
+        <caption>Di/Oi<b>Sleep</b></caption>
+        <thead><tr><th scope="col"><b>S</b>C/B(P)</th><th scope="col">S<b>C</b>/P(B)</th><th scope="col"><b>S</b>B/C(P)</th><th scope="col">S<b>B</b>/P(C)</th></tr></thead>
+        <tbody>
+          <tr><td class="int">Fi/Ni</td><td class="int">Fi/Ni</td><td class="int">Fi/Ni</td><td class="ext">Fi/Ni</td></tr>
+          <tr><td class="int">Fi/Si</td><td class="int">Fi/Si</td><td class="int">Fi/Si</td><td class="ext">Fi/Si</td></tr>
+          <tr><td class="int">Ni/Fi</td><td class="int">Ni/Fi</td><td class="int">Ni/Fi</td><td class="ext">Ni/Fi</td></tr>
+          <tr><td class="int">Ni/Ti</td><td class="int">Ni/Ti</td><td class="int">Ni/Ti</td><td class="ext">Ni/Ti</td></tr>
+          <tr><td class="int">Si/Fi</td><td class="int">Si/Fi</td><td class="int">Si/Fi</td><td class="ext">Si/Fi</td></tr>
+          <tr><td class="int">Si/Ti</td><td class="int">Si/Ti</td><td class="int">Si/Ti</td><td class="ext">Si/Ti</td></tr>
+          <tr><td class="int">Ti/Ni</td><td class="int">Ti/Ni</td><td class="int">Ti/Ni</td><td class="ext">Ti/Ni</td></tr>
+          <tr><td class="int">Ti/Si</td><td class="int">Ti/Si</td><td class="int">Ti/Si</td><td class="ext">Ti/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>Di/Oe<b>Consume</b></caption>
+        <thead><tr><th scope="col">C<b>S</b>/B(P)</th><th scope="col"><b>C</b>S/P(B)</th><th scope="col"><b>C</b>P/S(B)</th><th scope="col">C<b>P</b>/B(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="int">Fi/Ne</td><td class="int">Fi/Ne</td><td class="int">Fi/Ne</td><td class="ext">Fi/Ne</td></tr>
+          <tr><td class="int">Fi/Se</td><td class="int">Fi/Se</td><td class="int">Fi/Se</td><td class="ext">Fi/Se</td></tr>
+          <tr><td class="int">Ti/Ne</td><td class="int">Ti/Ne</td><td class="int">Ti/Ne</td><td class="ext">Ti/Ne</td></tr>
+          <tr><td class="int">Ti/Se</td><td class="int">Ti/Se</td><td class="int">Ti/Se</td><td class="ext">Ti/Se</td></tr>
+          <tr><td class="int">Ne/Fi</td><td class="int">Ne/Fi</td><td class="int">Ne/Fi</td><td class="ext">Ne/Fi</td></tr>
+          <tr><td class="int">Ne/Ti</td><td class="int">Ne/Ti</td><td class="int">Ne/Ti</td><td class="ext">Ne/Ti</td></tr>
+          <tr><td class="int">Se/Fi</td><td class="int">Se/Fi</td><td class="int">Se/Fi</td><td class="ext">Se/Fi</td></tr>
+          <tr><td class="int">Se/Ti</td><td class="int">Se/Ti</td><td class="int">Se/Ti</td><td class="ext">Se/Ti</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oi<b>Blast</b></caption>
+        <thead><tr><th scope="col">B<b>S</b>/C(P)</th><th scope="col"><b>B</b>S/P(C)</th><th scope="col"><b>B</b>P/S(C)</th><th scope="col">B<b>P</b>/C(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="int">Ni/Fe</td><td class="ext">Ni/Fe</td><td class="ext">Ni/Fe</td><td class="ext">Ni/Fe</td></tr>
+          <tr><td class="int">Ni/Te</td><td class="ext">Ni/Te</td><td class="ext">Ni/Te</td><td class="ext">Ni/Te</td></tr>
+          <tr><td class="int">Si/Fe</td><td class="ext">Si/Fe</td><td class="ext">Si/Fe</td><td class="ext">Si/Fe</td></tr>
+          <tr><td class="int">Si/Te</td><td class="ext">Si/Te</td><td class="ext">Si/Te</td><td class="ext">Si/Te</td></tr>
+          <tr><td class="int">Fe/Ni</td><td class="ext">Fe/Ni</td><td class="ext">Fe/Ni</td><td class="ext">Fe/Ni</td></tr>
+          <tr><td class="int">Fe/Si</td><td class="ext">Fe/Si</td><td class="ext">Fe/Si</td><td class="ext">Fe/Si</td></tr>
+          <tr><td class="int">Te/Ni</td><td class="ext">Te/Ni</td><td class="ext">Te/Ni</td><td class="ext">Te/Ni</td></tr>
+          <tr><td class="int">Te/Si</td><td class="ext">Te/Si</td><td class="ext">Te/Si</td><td class="ext">Te/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oe<b>Play</b></caption>
+        <thead><tr><th scope="col">P<b>C</b>/S(B)</th><th scope="col"><b>P</b>C/B(S)</th><th scope="col">P<b>B</b>/S(C)</th><th scope="col"><b>P</b>B/C(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="int">Fe/Ne</td><td class="ext">Fe/Ne</td><td class="ext">Fe/Ne</td><td class="ext">Fe/Ne</td></tr>
+          <tr><td class="int">Fe/Se</td><td class="ext">Fe/Se</td><td class="ext">Fe/Se</td><td class="ext">Fe/Se</td></tr>
+          <tr><td class="int">Ne/Fe</td><td class="ext">Ne/Fe</td><td class="ext">Ne/Fe</td><td class="ext">Ne/Fe</td></tr>
+          <tr><td class="int">Ne/Te</td><td class="ext">Ne/Te</td><td class="ext">Ne/Te</td><td class="ext">Ne/Te</td></tr>
+          <tr><td class="int">Se/Fe</td><td class="ext">Se/Fe</td><td class="ext">Se/Fe</td><td class="ext">Se/Fe</td></tr>
+          <tr><td class="int">Se/Te</td><td class="ext">Se/Te</td><td class="ext">Se/Te</td><td class="ext">Se/Te</td></tr>
+          <tr><td class="int">Te/Ne</td><td class="ext">Te/Ne</td><td class="ext">Te/Ne</td><td class="ext">Te/Ne</td></tr>
+          <tr><td class="int">Te/Se</td><td class="ext">Te/Se</td><td class="ext">Te/Se</td><td class="ext">Te/Se</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption class="leyenda"><span class="int">Introvert</span> <span class="ext">Extrovert</span></figcaption>
+  </figure>
+  <figure class="animales ancho">
+    <div class="bloques">
+      <table>
+        <caption>Di/Oi<b>Sleep</b></caption>
+        <thead><tr><th scope="col"><b>S</b>C/B(P)</th><th scope="col">S<b>C</b>/P(B)</th><th scope="col"><b>S</b>B/C(P)</th><th scope="col">S<b>B</b>/P(C)</th></tr></thead>
+        <tbody>
+          <tr><td class="info">Fi/Ni</td><td class="energy">Fi/Ni</td><td class="info">Fi/Ni</td><td class="energy">Fi/Ni</td></tr>
+          <tr><td class="info">Fi/Si</td><td class="energy">Fi/Si</td><td class="info">Fi/Si</td><td class="energy">Fi/Si</td></tr>
+          <tr><td class="info">Ni/Fi</td><td class="energy">Ni/Fi</td><td class="info">Ni/Fi</td><td class="energy">Ni/Fi</td></tr>
+          <tr><td class="info">Ni/Ti</td><td class="energy">Ni/Ti</td><td class="info">Ni/Ti</td><td class="energy">Ni/Ti</td></tr>
+          <tr><td class="info">Si/Fi</td><td class="energy">Si/Fi</td><td class="info">Si/Fi</td><td class="energy">Si/Fi</td></tr>
+          <tr><td class="info">Si/Ti</td><td class="energy">Si/Ti</td><td class="info">Si/Ti</td><td class="energy">Si/Ti</td></tr>
+          <tr><td class="info">Ti/Ni</td><td class="energy">Ti/Ni</td><td class="info">Ti/Ni</td><td class="energy">Ti/Ni</td></tr>
+          <tr><td class="info">Ti/Si</td><td class="energy">Ti/Si</td><td class="info">Ti/Si</td><td class="energy">Ti/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>Di/Oe<b>Consume</b></caption>
+        <thead><tr><th scope="col">C<b>S</b>/B(P)</th><th scope="col"><b>C</b>S/P(B)</th><th scope="col"><b>C</b>P/S(B)</th><th scope="col">C<b>P</b>/B(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="info">Fi/Ne</td><td class="energy">Fi/Ne</td><td class="energy">Fi/Ne</td><td class="info">Fi/Ne</td></tr>
+          <tr><td class="info">Fi/Se</td><td class="energy">Fi/Se</td><td class="energy">Fi/Se</td><td class="info">Fi/Se</td></tr>
+          <tr><td class="info">Ti/Ne</td><td class="energy">Ti/Ne</td><td class="energy">Ti/Ne</td><td class="info">Ti/Ne</td></tr>
+          <tr><td class="info">Ti/Se</td><td class="energy">Ti/Se</td><td class="energy">Ti/Se</td><td class="info">Ti/Se</td></tr>
+          <tr><td class="info">Ne/Fi</td><td class="energy">Ne/Fi</td><td class="energy">Ne/Fi</td><td class="info">Ne/Fi</td></tr>
+          <tr><td class="info">Ne/Ti</td><td class="energy">Ne/Ti</td><td class="energy">Ne/Ti</td><td class="info">Ne/Ti</td></tr>
+          <tr><td class="info">Se/Fi</td><td class="energy">Se/Fi</td><td class="energy">Se/Fi</td><td class="info">Se/Fi</td></tr>
+          <tr><td class="info">Se/Ti</td><td class="energy">Se/Ti</td><td class="energy">Se/Ti</td><td class="info">Se/Ti</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oi<b>Blast</b></caption>
+        <thead><tr><th scope="col">B<b>S</b>/C(P)</th><th scope="col"><b>B</b>S/P(C)</th><th scope="col"><b>B</b>P/S(C)</th><th scope="col">B<b>P</b>/C(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="info">Ni/Fe</td><td class="energy">Ni/Fe</td><td class="energy">Ni/Fe</td><td class="info">Ni/Fe</td></tr>
+          <tr><td class="info">Ni/Te</td><td class="energy">Ni/Te</td><td class="energy">Ni/Te</td><td class="info">Ni/Te</td></tr>
+          <tr><td class="info">Si/Fe</td><td class="energy">Si/Fe</td><td class="energy">Si/Fe</td><td class="info">Si/Fe</td></tr>
+          <tr><td class="info">Si/Te</td><td class="energy">Si/Te</td><td class="energy">Si/Te</td><td class="info">Si/Te</td></tr>
+          <tr><td class="info">Fe/Ni</td><td class="energy">Fe/Ni</td><td class="energy">Fe/Ni</td><td class="info">Fe/Ni</td></tr>
+          <tr><td class="info">Fe/Si</td><td class="energy">Fe/Si</td><td class="energy">Fe/Si</td><td class="info">Fe/Si</td></tr>
+          <tr><td class="info">Te/Ni</td><td class="energy">Te/Ni</td><td class="energy">Te/Ni</td><td class="info">Te/Ni</td></tr>
+          <tr><td class="info">Te/Si</td><td class="energy">Te/Si</td><td class="energy">Te/Si</td><td class="info">Te/Si</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>De/Oe<b>Play</b></caption>
+        <thead><tr><th scope="col">P<b>C</b>/S(B)</th><th scope="col"><b>P</b>C/B(S)</th><th scope="col">P<b>B</b>/S(C)</th><th scope="col"><b>P</b>B/C(S)</th></tr></thead>
+        <tbody>
+          <tr><td class="energy">Fe/Ne</td><td class="info">Fe/Ne</td><td class="energy">Fe/Ne</td><td class="info">Fe/Ne</td></tr>
+          <tr><td class="energy">Fe/Se</td><td class="info">Fe/Se</td><td class="energy">Fe/Se</td><td class="info">Fe/Se</td></tr>
+          <tr><td class="energy">Ne/Fe</td><td class="info">Ne/Fe</td><td class="energy">Ne/Fe</td><td class="info">Ne/Fe</td></tr>
+          <tr><td class="energy">Ne/Te</td><td class="info">Ne/Te</td><td class="energy">Ne/Te</td><td class="info">Ne/Te</td></tr>
+          <tr><td class="energy">Se/Fe</td><td class="info">Se/Fe</td><td class="energy">Se/Fe</td><td class="info">Se/Fe</td></tr>
+          <tr><td class="energy">Se/Te</td><td class="info">Se/Te</td><td class="energy">Se/Te</td><td class="info">Se/Te</td></tr>
+          <tr><td class="energy">Te/Ne</td><td class="info">Te/Ne</td><td class="energy">Te/Ne</td><td class="info">Te/Ne</td></tr>
+          <tr><td class="energy">Te/Se</td><td class="info">Te/Se</td><td class="energy">Te/Se</td><td class="info">Te/Se</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption class="leyenda"><span class="info">Info</span> <span class="energy">Energy</span></figcaption>
+  </figure>
+</section>
+
+<!-- ============ 6 ============ -->
+<section id="sexuales">
+  <div class="col">
+    <h2><span class="num">6</span>Sexuales</h2>
+
+    <h3>Variaciones Sexuales</h3>
+    <p>La manera en que vemos todo esto es que existen 128 tipos, multiplicados por 4 versiones sexuales. Cada persona tiene 2 funciones <em>Feminine</em> y 2 funciones <em>Masculine</em>. Al igual que todo lo demás, estas funcionan en pares binarios. Por ejemplo, si tu función <em>Sensory</em> es <em>Masculine</em>, entonces tu función <em>Intuition</em> será <em>Feminine</em>. Si tu función <em>Thinking</em> es <em>Feminine</em>, entonces tu función <em>Feeling</em> será <em>Masculine</em>.</p>
+    <p>Al observar el conjunto de funciones de una persona (<em>Function stack</em>), las dos funciones clave a las que prestar atención son su <em>Sensory</em> y su <em>Extroverted Decider</em> (<em>De</em>, <em><span class="fn fe">Fe</span></em> o <em><span class="fn te">Te</span></em>). Estas son las funciones que determinan la sexualidad de las funciones y modalidades de alguien.</p>
+    <ul class="vinetas cortas">
+      <li><strong>Funciones Femeninas:</strong> Flexibles, tranquilas, no confrontacionales, olvidadizas.</li>
+      <li><strong>Funciones Masculinas:</strong> Inflexibles, agresivas, impositivas, persistentes.</li>
+    </ul>
+    <hr>
+  </div>
+
+  <div class="sexuales ancho">
+    <table>
+      <caption><b>FF</b>-<span class="fn ne">Ne</span>/<span class="fn fi">Fi</span></caption>
+      <thead><tr><th scope="col">Sexual</th><th scope="col">Functions</th></tr></thead>
+      <tbody>
+        <tr><td>M</td><td><span class="fn ne">Ne</span></td></tr>
+        <tr><td>M</td><td><span class="fn fi">Fi</span></td></tr>
+        <tr><td><b>F</b></td><td><span class="fn te">Te</span></td></tr>
+        <tr><td><b>F</b></td><td><span class="fn si">Si</span></td></tr>
+      </tbody>
+    </table>
+    <table>
+      <caption><b>FM</b>-<span class="fn ne">Ne</span>/<span class="fn fi">Fi</span></caption>
+      <thead><tr><th scope="col">Sexual</th><th scope="col">Functions</th></tr></thead>
+      <tbody>
+        <tr><td>M</td><td><span class="fn ne">Ne</span></td></tr>
+        <tr><td>F</td><td><span class="fn fi">Fi</span></td></tr>
+        <tr><td><b>M</b></td><td><span class="fn te">Te</span></td></tr>
+        <tr><td><b>F</b></td><td><span class="fn si">Si</span></td></tr>
+      </tbody>
+    </table>
+    <table>
+      <caption><b>MF</b>-<span class="fn ne">Ne</span>/<span class="fn fi">Fi</span></caption>
+      <thead><tr><th scope="col">Sexual</th><th scope="col">Functions</th></tr></thead>
+      <tbody>
+        <tr><td>F</td><td><span class="fn ne">Ne</span></td></tr>
+        <tr><td>M</td><td><span class="fn fi">Fi</span></td></tr>
+        <tr><td><b>F</b></td><td><span class="fn te">Te</span></td></tr>
+        <tr><td><b>M</b></td><td><span class="fn si">Si</span></td></tr>
+      </tbody>
+    </table>
+    <table>
+      <caption><b>MM</b>-<span class="fn ne">Ne</span>/<span class="fn fi">Fi</span></caption>
+      <thead><tr><th scope="col">Sexual</th><th scope="col">Functions</th></tr></thead>
+      <tbody>
+        <tr><td>F</td><td><span class="fn ne">Ne</span></td></tr>
+        <tr><td>F</td><td><span class="fn fi">Fi</span></td></tr>
+        <tr><td><b>M</b></td><td><span class="fn te">Te</span></td></tr>
+        <tr><td><b>M</b></td><td><span class="fn si">Si</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="modalidades">
+    <div>
+      <h4>FF</h4>
+      <p class="ff">Tester<br>Visual</p>
+      <p class="ff">Audio<br>Kinesthetic</p>
+    </div>
+    <div>
+      <h4>FM</h4>
+      <p class="fm">Visual<br>Tester</p>
+      <p class="fm">Kinesthetic<br>Audio</p>
+    </div>
+    <div>
+      <h4>MF</h4>
+      <p class="mf">Audio<br>Kinesthetic</p>
+      <p class="mf">Tester<br>Visual</p>
+    </div>
+    <div>
+      <h4>MM</h4>
+      <p class="mm">Kinesthetic<br>Audio</p>
+      <p class="mm">Visual<br>Tester</p>
+    </div>
+  </div>
+
+  <div class="col">
+    <h3>Modalidades Dominantes</h3>
+    <p class="definicion"><strong><span class="marca tester">Tester</span>:</strong> Conciencia situacional, vibraciones, olores, le gusta moverse, recuerda eventos de forma visual.</p>
+    <p class="definicion"><strong><span class="marca visual">Visual</span>:</strong> Prefiere ver para aprender, convierte historias en imágenes, sensible a la luz y al color.</p>
+    <p class="definicion"><strong><span class="marca audio">Audio</span>:</strong> Prefiere escuchar para aprender, convierte material escrito en frases, sensible a los sonidos.</p>
+    <p class="definicion"><strong><span class="marca kinesthetic">Kinesthetic</span>:</strong> Conciencia espacial, peso, impulso, movimiento, recuerda eventos en una línea de tiempo.</p>
+
+    <h3>Tipos de Modalidades Sexuales</h3>
+
+    <h4>Double Feminine (FF):</h4>
+    <p>Todos los tipos que tienen <em>Feminine Sensory</em> y un <em>Feminine Extroverted Decider</em>. Las modalidades dominantes para este tipo son <em>Tester</em> y <em>Visual</em>, con <em>Audio</em> y <em>Kinesthetic</em> como modalidades inferiores.</p>
+    <p>Las personas <em>Double Feminine</em> tienden a ser muy sensibles a las vibraciones, texturas y cambios en el entorno. Se observa una concentración de bailarines y usuarios de olores en este tipo. En tiempos antiguos, serían los primeros en alertarse ante vibraciones en el suelo, cambios en la atmósfera o el olor del peligro.</p>
+    <p>Con <em>Masculine Intuition</em>, tienden a recordar los patrones, pero olvidan la línea de tiempo de los eventos.</p>
+
+    <h4>Visual (FM):</h4>
+    <p>Todos los tipos que tienen <em>Feminine Sensory</em> y un <em>Masculine Extroverted Decider</em>. Las modalidades dominantes para este tipo son <em>Visual</em> y <em>Tester</em>, con <em>Kinesthetic</em> y <em>Audio</em> como inferiores.</p>
+    <p>Los <em>Visuals</em> suelen preocuparse más por cómo se ve algo. Hay una concentración de maquilladores y diseñadores visuales en este tipo. En tiempos antiguos, serían los primeros en notar algo fuera de lugar o en diseñar pinturas de guerra para intimidar a otros grupos.</p>
+    <p>Con <em>Masculine Intuition</em>, tienden a recordar patrones, pero olvidan la línea de tiempo.</p>
+
+    <h4>Audio (MF):</h4>
+    <p>Todos los tipos que tienen <em>Masculine Sensory</em> y un <em>Feminine Extroverted Decider</em>. Las modalidades dominantes para este tipo son <em>Audio</em> y <em>Kinesthetic</em>, con <em>Tester</em> y <em>Visual</em> como inferiores.</p>
+    <p>Los <em>Audio types</em> tienden a captar y recordar sonidos y palabras. Hay una concentración de músicos y comediantes en este tipo. En tiempos antiguos, serían los más sensibles a los sonidos en los arbustos.</p>
+    <p>Con <em>Masculine Sensory</em>, tienden a recordar la línea de tiempo de los eventos, pero olvidan los patrones.</p>
+
+    <h4>Double Masculine (MM):</h4>
+    <p>Todos los tipos que tienen <em>Masculine Sensory</em> y un <em>Masculine Extroverted Decider</em>. Las modalidades dominantes para este tipo son <em>Kinesthetic</em> y <em>Audio</em>, con <em>Visual</em> y <em>Tester</em> como inferiores.</p>
+    <p>Los <em>Double Masculines</em> aprenden mejor con conciencia espacial, peso e impulso. Hay una concentración de atletas de deportes extremos en este tipo. En tiempos antiguos, serían los que podrían levantar y lanzar una lanza pesada hacia un objetivo en movimiento.</p>
+    <p>Con <em>Masculine Sensory</em>, tienden a recordar la línea de tiempo de los eventos, pero olvidan los patrones.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="col">
+  Versión HTML de <code>OPS traducido.pdf</code>, en esta misma carpeta. Es una migración de formato: el texto, las tablas y los enlaces son los del PDF. Estilo visual según la Pauta de html por función 1.7.
+</footer>
+
+</div>
+</body>
+</html>

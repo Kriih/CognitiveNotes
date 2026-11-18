@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendiente · Ilustraciones de las 8 funciones</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .estado-pendiente {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.14rem 0.5rem;
+    border-radius: 4px;
+    border: 1px solid var(--linea);
+    background: var(--tinte);
+    color: var(--tenue);
+  }
+  .estado-ok {
+    background: color-mix(in srgb, var(--c-si) 16%, transparent);
+    color: var(--texto);
+  }
+  .grid-listas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+    margin: 1.2rem 0 1.8rem;
+  }
+  @media (max-width: 44rem) {
+    .grid-listas { grid-template-columns: minmax(0, 1fr); }
+  }
+  .tarjeta-fn {
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .tarjeta-fn header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 0.8rem;
+  }
+  .tarjeta-fn h3 { margin: 0; }
+  .tarjeta-fn figure { margin: 0; }
+  .tarjeta-fn img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--linea);
+  }
+  .prompt-bloque {
+    margin: 0.8rem 0 1.6rem;
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  .prompt-bloque header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 0.8rem;
+    margin-bottom: 0.55rem;
+  }
+  .prompt-bloque h3 { margin: 0; }
+  .prompt-bloque pre {
+    margin: 0.5rem 0 0;
+    padding: 0.85rem;
+    background: var(--tinte);
+    border: 1px solid var(--linea);
+    border-radius: 6px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+  .ruta-destino {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--tenue);
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Trabajo pendiente · Teórico</p>
+  </div>
+  <h1>Pendiente: ilustraciones de las 8 funciones</h1>
+  <p class="etiquetas"><span class="etiqueta abierto">pendiente (2/8 listas)</span></p>
+  <p class="lema">Registro de las láminas abstractas de las 8 funciones cognitivas (en la misma estética sobria que los cuatro animales de <a href="anexos.html">Anexos</a>). Se interrumpió tras generar <strong>Ti</strong> y <strong>Te</strong> por límite de cuota (<code>429 RESOURCE_EXHAUSTED</code> en <code>gemini-3.1-flash-image</code>, con reinicio indicado alrededor de <code>2026-11-17T22:52Z</code>).</p>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#ya-generadas">Ya generadas y guardadas (Ti, Te)</a></li>
+      <li><a href="#pendientes-prompts">Prompts pendientes (Fi, Fe, Si, Se, Ni, Ne)</a></li>
+      <li><a href="#pasos-retomar">Cómo retomar</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="ya-generadas">
+  <h2><span class="num">1</span>Ya generadas y guardadas (2/8)</h2>
+  <p>Ambas láminas ya están guardadas en <code>08 - Entendimientos/teorico/img/</code> listas para sumarse a <a href="anexos.html">Anexos</a> en cuanto estén las seis restantes.</p>
+
+  <div class="grid-listas">
+    <article class="tarjeta-fn">
+      <header>
+        <h3><span class="fn ti">Ti</span> · Introverted Thinking</h3>
+        <span class="estado-pendiente estado-ok">Guardada</span>
+      </header>
+      <figure>
+        <img src="img/ti-abstracto.jpg" alt="Ilustración abstracta de Ti: planos geométricos entrelazados y ejes ortogonales equilibrados hacia un fulcro central en tinta sepia y aguada gris azulada">
+      </figure>
+      <p class="ruta-destino">img/ti-abstracto.jpg</p>
+      <details>
+        <summary>Ver prompt usado</summary>
+        <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Ti" (Introverted Thinking: internal structural precision, self-consistent deductive framework, stripping away excess down to clean interlocking principles).
+
+Abstract visual composition (NO people, NO faces, NO literal objects, NO text):
+- Centered composition surrounded by generous calm negative space: crisp dark ink fine-line architectural planes, calibrated orthogonal axes, and interlocking geometric joints that verify and balance one another inward around an exact internal fulcrum.
+- Austerely logical, razor-sharp inner symmetry with subtle internal subdivisions, completely self-contained.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft cool stone-gray watercolor washes, and just an ultra-faint muted dusty slate-blue whisper.
+- Strictly NO people, NO animals, NO recognizable literal objects, NO text, NO letters, NO numbers, NO symbols like "Ti".</code></pre>
+      </details>
+    </article>
+
+    <article class="tarjeta-fn">
+      <header>
+        <h3><span class="fn te">Te</span> · Extraverted Thinking</h3>
+        <span class="estado-pendiente estado-ok">Guardada</span>
+      </header>
+      <figure>
+        <img src="img/te-abstracto.jpg" alt="Ilustración abstracta de Te: barras modulares, pasos de cuadrícula y nodos conectados en secuencia eficiente hacia afuera en tinta sepia y aguada azul grisácea">
+      </figure>
+      <p class="ruta-destino">img/te-abstracto.jpg</p>
+      <details>
+        <summary>Ver prompt usado</summary>
+        <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Te" (Extraverted Thinking: objective external organization, measurable systems, efficient coordination and step-by-step sequence moving outward).
+
+Abstract visual composition (NO people, NO faces, NO literal objects, NO text):
+- Crisp dark ink modular bars, calibrated grid steps, directional linkage lines, and measured geometric nodes aligned across the canvas in clear external functional order, showing efficient progression and alignment across separate elements.
+- Clean, structured, systematic external momentum with generous negative space.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft neutral slate-gray watercolor washes, and a subtle muted dusty steel-blue accent wash.
+- Strictly NO people, NO animals, NO recognizable literal objects, NO text, NO letters, NO numbers, NO symbols like "Te".</code></pre>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section id="pendientes-prompts">
+  <h2><span class="num">2</span>Prompts pendientes (6/8)</h2>
+  <p>Prompts listos para mantener exactamente la misma estética (papel crema <code>#f8f1de</code>, tinta sepia <code>#2b251e</code>, aguada gris piedra y apenas un susurro desaturado acorde a la familia de la función).</p>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn fi">Fi</span> · Introverted Feeling</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/fi-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Fi" (Introverted Feeling: deep inner moral core, quiet personal authenticity, clear boundary around an intimate resonant center).
+
+Abstract visual composition (NO people, NO faces, NO literal hearts, NO text):
+- Surrounded by generous quiet negative space: an organic-yet-defined dark focal core nestled inside soft protective crescent layers and delicate fine-line boundary contours.
+- Gentle concentric ripple lines emanate strictly within the inner boundary without spilling outward — quiet dignity, personal conviction, emotional depth held inward.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft warm stone-gray watercolor washes, and an ultra-faint muted dusty rose-terracotta whisper at the core.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Fi".</code></pre>
+  </article>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn fe">Fe</span> · Extraverted Feeling</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/fe-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Fe" (Extraverted Feeling: shared emotional resonance, empathetic harmony, relational waves bridging multiple distinct points).
+
+Abstract visual composition (NO people, NO faces, NO literal objects, NO text):
+- Multiple smooth circular nodes distributed thoughtfully across the canvas, bridged by flowing harmonic sine waves, graceful shared arcs, and balanced resonant curves that weave the separate points into one unified relational rhythm.
+- Warmth, mutual attunement, outward relational flow with generous negative space.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft warm gray watercolor washes, and a subtle muted dusty terracotta-clay accent wash.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Fe".</code></pre>
+  </article>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn si">Si</span> · Introverted Sensing</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/si-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Si" (Introverted Sensing: concrete continuity, steady archived sequence of tangible facts, step-by-step grounded stability).
+
+Abstract visual composition (NO people, NO faces, NO literal books/clocks, NO text):
+- Centered, calm, grounded horizontal strata and finely ruled parallel bands stacked in quiet orderly continuity, marked by evenly spaced small anchor dots and measured sedimentary layers that rest firmly at the base.
+- Unhurried permanence, concrete memory, disciplined step-by-step sequence surrounded by generous negative space.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft warm stone-gray watercolor washes, and just an ultra-faint muted dusty sage-gray whisper.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Si".</code></pre>
+  </article>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn se">Se</span> · Extraverted Sensing</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/se-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Se" (Extraverted Sensing: direct physical presence, sharp clarity of the immediate present moment, decisive real-world impact without haze).
+
+Abstract visual composition (NO people, NO faces, NO literal objects, NO text):
+- Crisp, tactile, solid angular forms in sharp foreground focus with bold clean charcoal ink edges, distinct high-contrast contact shadows, and an immediate kinetic strike/imprint on a clear horizontal ground plane.
+- No mist, no vagueness — pure immediacy, physical sharpness, and direct presence in the here-and-now.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: crisp dark charcoal-sepia ink linework (#2b251e), bold neutral graphite-gray washes, and a subtle muted mineral sage-green accent wash.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Se".</code></pre>
+  </article>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn ni">Ni</span> · Introverted Intuition</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/ni-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Ni" (Introverted Intuition: hidden patterns converging over time into a single unified insight or distant focal point).
+
+Abstract visual composition (NO people, NO eyes, NO literal objects, NO text):
+- From faint misty outer layers, many delicate translucent ink curves slowly gather and narrow through subtle overlapping veils, converging cleanly into a single sharp distant apex or vertical axis pointing toward one inevitable focal point.
+- Quiet depth, singular synthesis, foresight distilled from subtle patterns, with generous negative space.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: dark charcoal-sepia ink linework (#2b251e), soft smoke-gray watercolor washes, and just an ultra-faint muted pale ochre whisper near the apex.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Ni".</code></pre>
+  </article>
+
+  <article class="prompt-bloque">
+    <header>
+      <h3><span class="fn ne">Ne</span> · Extraverted Intuition</h3>
+      <span class="estado-pendiente">Pendiente</span>
+    </header>
+    <p class="ruta-destino">Destino previsto: img/ne-abstracto.jpg</p>
+    <pre><code>Generate a square (1:1) minimalist abstract ink-and-wash artwork representing the cognitive function "Ne" (Extraverted Intuition: divergent ideation, playful associative leaps, open branching possibilities spreading outward).
+
+Abstract visual composition (NO people, NO lightbulbs, NO literal trees/objects, NO text):
+- Airy constellation of open hollow nodes connected by light branching lines, unexpected dotted associative bridges, and delicate diverging arcs springing outward in fresh new directions across open space.
+- Curious, weightless, non-linear exploration with generous breathing room.
+
+Style &amp; strictly muted palette (cohesive 8-piece minimalist series):
+- Warm cream-ivory parchment background (#f8f1de) with subtle natural paper grain.
+- Almost monochrome palette: fine dark charcoal-sepia ink linework (#2b251e), light warm gray watercolor washes, and a subtle muted antique sand-ochre accent whisper.
+- Strictly NO people, NO animals, NO literal objects, NO text, NO letters, NO numbers, NO symbols like "Ne".</code></pre>
+  </article>
+</section>
+
+<section id="pasos-retomar">
+  <h2><span class="num">3</span>Cómo retomar</h2>
+  <ol>
+    <li>Esperar a que se restablezca la cuota del generador de imágenes (indicado tras ~4h17m desde <code>2026-11-17T18:35Z</code>).</li>
+    <li>Generar las 6 láminas restantes usando los prompts de la sección 2 y guardarlas en <code>08 - Entendimientos/teorico/img/</code> como <code>fi-abstracto.jpg</code>, <code>fe-abstracto.jpg</code>, <code>si-abstracto.jpg</code>, <code>se-abstracto.jpg</code>, <code>ni-abstracto.jpg</code> y <code>ne-abstracto.jpg</code>.</li>
+    <li>Incorporar la sección de las 8 funciones (junto con <code>ti-abstracto.jpg</code> y <code>te-abstracto.jpg</code>) en <a href="anexos.html">anexos.html</a> y retirar este archivo si ya no hace falta.</li>
+  </ol>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Volver">
+  <a class="anterior" href="anexos.html">← Volver a Anexos</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Archivo temporal de seguimiento para completar las láminas de las 8 funciones en <code>08 - Entendimientos/teorico/</code>.</p>
+</footer>
+
+</div>
+</body>
+</html>

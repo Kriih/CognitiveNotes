@@ -1,6 +1,6 @@
 # Pauta de html por función (`08 - Entendimientos/entrevistas/funciones/<FUNCION>.html`)
 
-Versión 1.6 (2026-11-10)
+Versión 1.8 (2026-11-17)
 
 ## Propósito y alcance
 
@@ -73,7 +73,7 @@ El orden es fijo y sigue las cinco secciones de la pauta de entendimiento por fu
 ## Criterios visuales
 
 1. **Tipografía.** Cuerpo en serif del sistema (Georgia y equivalentes), entre 17 y 19 px, interlineado 1,65. Títulos y rótulos en sans del sistema. Es la misma pareja que usa `01 - Edicion Comentada de Jung/build/libro.html`.
-2. **Ancho de lectura y alineación.** La columna de texto no pasa de unos 70 caracteres por línea y va centrada. Todo lo que pertenece al texto (títulos, rótulos, párrafos, listas, bloques destacados) se alinea a esa misma columna: nada sobresale hacia los márgenes ni queda colgado a un costado. La única pieza más ancha son las tarjetas de las ramas, con sus dos variantes en paralelo, centradas sobre el mismo eje para que la página se lea como un solo bloque.
+2. **Ancho de lectura y alineación.** La columna de texto no pasa de unos 78 caracteres por línea y va centrada. Todo lo que pertenece al texto (títulos, rótulos, párrafos, listas, bloques destacados) se alinea a esa misma columna: nada sobresale hacia los márgenes ni queda colgado a un costado. La única pieza más ancha son las tarjetas de las ramas, con sus dos variantes en paralelo, centradas sobre el mismo eje para que la página se lea como un solo bloque.
 3. **Un color por función.** Cada una de las ocho funciones tiene un color fijo, con un tono para el tema claro y otro para el oscuro. Hacen falta los dos porque un tono que se lee bien sobre fondo claro queda apagado y sin contraste sobre fondo oscuro, y al revés: el tono oscuro es más profundo y el claro, más luminoso, pero los dos son el mismo color. Al imprimir se usan los tonos del tema claro.
 
    | Función | Color | Tema claro | Tema oscuro |
@@ -89,18 +89,24 @@ El orden es fijo y sigue las cinco secciones de la pauta de entendimiento por fu
 
    Debajo de la tabla, la versión HTML de esta pauta muestra cada función como una molécula: un círculo pintado con su color y con su nombre adentro, unido a la otra función de su misma letra. Las moléculas siguen el tema elegido, así que con el botón se ven en claro y en oscuro.
 
-   Fondo claro `#fbfaf7`, texto `#1f2126`. Fondo oscuro `#16171a`, texto `#e6e4df`.
+   Fondo claro sepia `#f8f1de`, texto `#3d2e1e`. Fondo oscuro `#16171a`, texto `#e6e4df`.
 
    - **Una familia por letra.** Las dos funciones de cada letra comparten familia de color: F en rojos ([Fe] rojo vivo, [Fi] rojo frambuesa), N en amarillos ([Ne] amarillo dorado, [Ni] amarillo ocre), S en verdes ([Se] verde vivo, [Si] verde esmeralda) y T en azules ([Te] azul intenso, [Ti] azul índigo). Así se reconoce de un vistazo de qué letra es cada función.
    - **Extravertidas más intensas.** Dentro de cada familia, la función extravertida tiene un tono un poco más fuerte que la introvertida: más saturado y vivo, mientras que la introvertida es más sobria. Las introvertidas son la base de cada familia, y cada extravertida se elige en su misma familia con más intensidad de color y un contraste parecido.
    - **Opuestos en familias distintas.** Cada pareja de opuestos fijos cambia de letra ([Te] y [Fi], [Ti] y [Fe], [Se] y [Ni], [Si] y [Ne]), así que los opuestos quedan siempre en familias distintas: azul frente a rojo y verde frente a amarillo.
-   - **Contraste.** Todos los tonos tienen un contraste de al menos 4,5:1 con el fondo de su tema, así que se leen bien dentro del texto. Medido, va de 4,9:1 en el peor caso del tema claro ([Ne]) a 10,2:1 en el mejor del oscuro (también [Ne]).
+   - **Contraste.** Todos los tonos tienen un contraste de al menos 4,5:1 con el fondo de su tema, así que se leen bien dentro del texto. Medido, va de 4,55:1 en el peor caso del tema claro ([Ne]) a 10,2:1 en el mejor del oscuro (también [Ne]).
    - **Acento del archivo.** El color de la función del archivo es además su acento: se usa en el título, la barra 90/10, los rótulos y los bordes de los bloques destacados. En `Fi.html` el acento es el rojo frambuesa y en `Ne.html`, el amarillo dorado. El resto de la página es neutro.
    - **Puntos débiles conocidos.** El amarillo tiene que ser oscuro para leerse sobre fondo claro, y tan oscuro casi no admite más intensidad: en el tema claro [Ne] es apenas más vivo y más amarillo que [Ni], y la diferencia se nota sobre todo en el tema oscuro. Además, dentro de cada familia los dos tonos se parecen a propósito. Si hace falta separar más dos funciones de la misma familia, se ajusta el tono de una sin salir de la familia, y se registra en el historial.
 4. **Funciones entre corchetes, cada una con su color.** Cada `[Fi]`, `[Te]`, etc. va en un `<span class="fn xx">` (donde `xx` es la función en minúscula: `fi`, `te`...), con letra sans, sin corte de línea y pintada con el color de esa función según la tabla del punto 3, en claro, en oscuro y al imprimir. Vale para todas las funciones del documento, no solo la del archivo: en `Fi.html`, `[Te]` va en azul y `[Ne]` en amarillo. En las pilas de cuatro (`[Fi, Ne, Si, Te]`) cada función lleva su color y los corchetes y comas quedan en el color del texto que las rodea.
-5. **Jerarquía sobria.** Bordes finos y fondos apenas teñidos. Sin sombras fuertes, sin degradados, sin animaciones.
-6. **Adaptación.** Por debajo de 720 px de ancho, las dos columnas y las tarjetas pasan a una sola columna. No hay desplazamiento horizontal.
-7. **Impresión.** Fondo blanco, texto negro, sin índice ni botón de tema, cualquiera sea el tema elegido en pantalla. Las tarjetas y los bloques no se cortan entre páginas cuando es posible.
+5. **Colores de monedas y términos OPS (páginas teóricas).** Cuando una página teórica resalta las once monedas de OPS (por ejemplo `08 - Entendimientos/teorico/tidal-waves.html`), se usa esta convención:
+   - `N`/`S` (04) y `F`/`T` (05): familia de su letra según la tabla del punto 3 (amarillo `N`, verde `S`, rojo `F`, azul `T`).
+   - `O`/`D` (01) y `Oi`/`Oe` (03): verde oliva, tono medio entre el verde de `S` y el amarillo de `N` (en claro `#59660f` sobre `#e9edd0` / `#4f6b0c` sobre `#e5ecd0`; en oscuro `#c5cf4e` sobre `#2c3118` / `#bce053` sobre `#263317`).
+   - `I`/`E` (09): azul claro para `Introverted` (`#183f66` sobre `#cfe2f3` claro; `#8ec5f7` sobre `#1d3446` oscuro) y rojo suave para `Extroverted` (`#7a1f1f` sobre `#f4cccc` claro; `#f79494` sobre `#4a2326` oscuro), igual que en `OPS traducido.html`.
+   - Modalidades y sexualidades `M`/`F` (10 y 11): gama violeta/malva de `estilo.css` (hacia violeta para `M` y hacia rosa-malva para `F`).
+   - Resto de monedas y términos (`02. Di/De`, `06. Sleep/Play`, `07. Consume/Blast`, `08. Info/Energy`, `Savior`/`Demon`): un gris neutro constante (`#47433e` sobre `#e6e2da` en claro; `#c5c8cf` sobre `#2b2d33` en oscuro), para reservar el color a los ejes de función, `I/E` y modalidades.
+6. **Jerarquía sobria.** Bordes finos y fondos apenas teñidos. Sin sombras fuertes, sin degradados, sin animaciones.
+7. **Adaptación.** Por debajo de 720 px de ancho, las dos columnas y las tarjetas pasan a una sola columna. No hay desplazamiento horizontal.
+8. **Impresión.** Fondo blanco, texto negro, sin índice ni botón de tema, cualquiera sea el tema elegido en pantalla. Las tarjetas y los bloques no se cortan entre páginas cuando es posible.
 
 ---
 
@@ -121,3 +127,5 @@ El orden es fijo y sigue las cinco secciones de la pauta de entendimiento por fu
 - **1.4 (2026-11-10).** A pedido del usuario, se agrega un botón para alternar entre tema claro y oscuro (antes la página solo seguía al sistema). Se hace con CSS, sin JavaScript. El criterio visual 3 explica por qué cada color tiene dos tonos. `Fi.html` y `Pauta de html por funcion.html` regenerados.
 - **1.5 (2026-11-10).** A pedido del usuario, los colores se ordenan por familias según la letra de la función: F rojo, N amarillo, S verde, T azul. Se conservan seis tonos de la paleta anterior, reasignados ([Ti] pasa al índigo y [Ni] al ocre), y se suman dos: verde esmeralda para [Se] y amarillo dorado para [Ne]. Salen el verde azulado y el violeta. `Fi.html`, `Ne.html` y `Pauta de html por funcion.html` regenerados.
 - **1.6 (2026-11-10).** A pedido del usuario, las funciones extravertidas pasan a tener un tono un poco más fuerte que las introvertidas de su familia. Las introvertidas quedan como base: [Fi] y [Ni] se mantienen, [Si] toma el verde esmeralda que tenía [Se] y [Ti] sigue en índigo. Las extravertidas se recalculan más intensas: [Te] azul intenso, [Fe] rojo vivo, [Se] verde vivo y [Ne] amarillo dorado más vivo. Sale el verde oliva. La versión HTML de la pauta suma una molécula por función debajo de la tabla. `Fi.html`, `Ne.html` y `Pauta de html por funcion.html` regenerados.
+- **1.7 (2026-11-10).** A pedido del usuario, el tema claro pasa a ser sepia (fondo `#f8f1de`, texto `#3d2e1e`, con el panel, los bordes y el gris secundario ajustados al mismo tono). El ancho de lectura sube de unos 70 a unos 78 caracteres por línea, para que la columna no quede angosta. Se revisó el contraste del sepia: el peor caso del tema claro sigue siendo [Ne], ahora con 4,55:1. Los tonos de función no cambian. `Fi.html` y `Ne.html` actualizados con los mismos valores; la referencia de OPS en `05 - ObjectivePersonality/Documentos/` ya usa el mismo tema y ancho.
+- **1.8 (2026-11-17).** A pedido del usuario, se agrega el criterio visual 5 para los colores de monedas y términos OPS en páginas teóricas: `O/D` y `Oi/Oe` en verde oliva medio entre `S` y `N`; `N/S`, `F/T`, `I/E` y modalidades `M/F` con los colores ya definidos en el proyecto; y el resto de monedas (`Di/De`, `Sleep/Play`, `Consume/Blast`, `Info/Energy`, `Savior/Demon`) en un gris neutro constante. Aplicado en `08 - Entendimientos/teorico/tidal-waves.html` y `Pauta de html por funcion.html`.

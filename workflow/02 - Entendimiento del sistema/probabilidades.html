@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probabilidades de las configuraciones OPS</title>
+<style>
+  :root {
+    --bg: #f8f1de; --fg: #3d2e1e; --muted: #7a6a55; --line: #dccfb2; --panel: #f1e7cc;
+    --accent: #8a5a00; --cero: #2b6e4f; --aviso: #8a3b1f;
+    --c1: #2b6e4f; --c2: #8a5a00; --c3: #8a3b1f;
+    --s1: #8a5a00; --s2: #b89b64; --s3: #2b6e4f; --s4: #73a98c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16171a; --fg: #e6e4df; --muted: #9a968e; --line: #33353b; --panel: #1f2024;
+      --accent: #e3b560; --cero: #73d4a0; --aviso: #e8977a;
+      --c1: #73d4a0; --c2: #e3b560; --c3: #e8977a;
+      --s1: #e3b560; --s2: #c9a25a; --s3: #73d4a0; --s4: #a8d8bb;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--fg); font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px; line-height: 1.65; }
+  h1, h2, h3, h4, .sobretitulo, th, .etiqueta, nav, .marca, .valor-grafico, .etiqueta-grafico {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .columna { max-width: 780px; margin: 0 auto; padding: 0 16px; }
+  header.cabecera { border-bottom: 1px solid var(--line); padding: 40px 0 24px; }
+  .sobretitulo { color: var(--muted); font-size: 13px; letter-spacing: 0.08em;
+    text-transform: uppercase; margin: 0 0 8px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; color: var(--accent); }
+  .subtitulo { color: var(--muted); margin: 0 0 18px; }
+  nav.indice { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 14px; }
+  nav.indice a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--line); }
+  nav.indice a:hover { color: var(--accent); }
+  main { padding-bottom: 48px; }
+  section { padding-top: 28px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+  section:last-child { border-bottom: none; }
+  h2 { font-size: 22px; margin: 0 0 14px; line-height: 1.3; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .etiqueta { display: inline-block; font-size: 11px; letter-spacing: 0.06em;
+    text-transform: uppercase; padding: 2px 8px; border-radius: 3px; border: 1px solid var(--line);
+    color: var(--muted); vertical-align: middle; margin-left: 6px; }
+  .etiqueta.derivado { color: var(--cero); border-color: var(--cero); }
+  .etiqueta.hipotesis { color: var(--accent); border-color: var(--accent); }
+  .etiqueta.abierto { color: var(--aviso); border-color: var(--aviso); }
+  .bloque-destacado { background: var(--panel); border-left: 3px solid var(--accent);
+    padding: 14px 18px; margin: 18px 0; }
+  .bloque-destacado p:last-child { margin-bottom: 0; }
+  .formula { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px;
+    background: var(--panel); border: 1px solid var(--line); padding: 14px 18px; margin: 14px 0;
+    overflow-x: auto; }
+  dl.formula dt { color: var(--accent); }
+  dl.formula dd { margin: 0 0 6px 0; font-family: Georgia, serif; font-size: 16px; }
+  .formula-titulo { font-family: system-ui, sans-serif; font-size: 12px; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+  .figura { margin: 18px 0 22px; }
+  .figura figcaption { font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted);
+    margin-top: 6px; }
+  .grafico { width: 100%; height: auto; display: block; }
+  .grafico .eje { stroke: var(--line); stroke-width: 1; }
+  .grafico .trazo { stroke: var(--accent); stroke-width: 2.4; }
+  .grafico .trazo-suave { stroke: var(--muted); stroke-width: 1.4; }
+  .grafico .punto { stroke: var(--bg); stroke-width: 2; }
+  .grafico .marca { font-size: 12px; fill: var(--muted); }
+  .grafico .valor-grafico { font-size: 12px; fill: var(--fg); }
+  .grafico .etiqueta-grafico { font-size: 13px; fill: var(--fg); }
+  .tabla-envoltura { overflow-x: auto; margin: 14px 0 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { padding: 7px 9px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+  th:first-child, td:first-child { text-align: left; }
+  td:first-child { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  td.texto { white-space: normal; text-align: left; }
+  .fila-destacada td { background: var(--panel); }
+  .orden { border-top: 1px solid var(--line); padding: 12px 0 8px; }
+  .orden h4 { font-size: 15px; margin: 0 0 6px; color: var(--accent); }
+  .orden dl { margin: 0; }
+  .orden dt { font-family: system-ui, sans-serif; font-size: 12px; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--muted); margin-top: 6px; }
+  .orden dd { margin: 0 0 2px 0; }
+  footer { border-top: 1px solid var(--line); padding: 18px 0 40px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 720px) { body { font-size: 16px; } h1 { font-size: 25px; } }
+  @media print {
+    :root, :root[data-theme="dark"] { --bg: #ffffff; --fg: #000000; --muted: #444444; --line: #bbbbbb;
+      --panel: #ffffff; --accent: #000000; --cero: #000000; --aviso: #000000; }
+    body { background: #ffffff; color: #000000; }
+    nav.indice { display: none; }
+    section { break-inside: avoid-page; }
+    .tabla-envoltura { overflow: visible; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="columna">
+    <p class="sobretitulo">Entendimiento del sistema · Probabilidades</p>
+    <h1>Cuán probable es cada configuración</h1>
+    <p class="subtitulo">Inferencia a partir de la lógica del sistema. La muestra del canal solo sirve de referencia. Notas de Claude, 14 de noviembre de 2026.</p>
+    <nav class="indice" aria-label="Índice">
+      <a href="#breve">En breve</a>
+      <a href="#datos">1. Datos</a>
+      <a href="#lectura">2. Cómo se lee</a>
+      <a href="#validez">3. Validez e inferior</a>
+      <a href="#uso">4. Uso de la inferior</a>
+      <a href="#hardware">5. Lectura de hardware</a>
+      <a href="#normal">6. Curva normal</a>
+      <a href="#grupos">7. Ocho órdenes por grupo</a>
+      <a href="#observaciones">8. Observaciones por grupo</a>
+      <a href="#tipo">9. Último animal por tipo</a>
+      <a href="#prob">10. Probabilidad</a>
+      <a href="#ejemplos">11. Tus dos ejemplos</a>
+      <a href="#extremos">12. Más y menos probables</a>
+      <a href="#limites">13. Límites</a>
+    </nav>
+  </div>
+</header>
+
+<main class="columna">
+
+<section id="breve">
+  <h2>En breve</h2>
+  <ul>
+    <li>Las probabilidades salen de la lógica del sistema, no de contar la muestra. Cada orden de animales se mide por cuánto usa el tipo su función inferior en las primeras posiciones, y esa medida cae en una curva normal.</li>
+    <li>Hay cuatro grupos por letra: IxxP, ExxP, IxxJ y ExxJ. Cada uno tiene ocho órdenes válidos, y el reparto de esos ocho en 100 sale de la misma regla.</li>
+    <li>Del total de configuraciones, los órdenes centrales pesan 62,3 %, los medios 24,9 % y los extremos 12,8 %.</li>
+    <li>Sexualidad fijada: FF 38 %, MF 35 %, MM 20 % y FM 7 %.</li>
+    <li>Tus dos ejemplos de INFJ tienen la misma probabilidad en el modelo: unos 0,12 casos cada uno en 424 títulos.</li>
+  </ul>
+</section>
+
+<section id="datos">
+  <h2>1. Datos <span class="etiqueta derivado">referencia</span></h2>
+  <p>La muestra tiene 424 títulos con código completo, de entrevistas que el canal eligió. No es una muestra de la población, por tres razones:</p>
+  <ul>
+    <li>El canal entrevista a unos tipos mucho más que a otros. ESFP tiene 60 títulos y ENFJ 8.</li>
+    <li>Algunos casos llaman más la atención. Los lagartos de cristal de INFJ, por ejemplo, son un tema que el propio cuaderno destaca.</li>
+    <li>Un título de la carpeta ENFP trae código ISFP (Fi-Se). El título dice "Interviewed by ENFP Male", y eso indica el entrevistador, no el tipo de la persona.</li>
+  </ul>
+  <p>Por eso ningún número de este documento sale de la muestra. Sirve para entender el sistema y para saber qué probar con datos sin sesgo (sección 13).</p>
+</section>
+
+<section id="lectura">
+  <h2>2. Cómo se lee una configuración <span class="etiqueta derivado">derivado</span></h2>
+  <p>Así se lee la notación de los títulos, con el ejemplo <code>FM-Ni/Ti-SC/P(B)</code>:</p>
+  <dl class="formula">
+    <dt>FM</dt><dd>Sexualidad. Hay cuatro: FF, FM, MF y MM. La modalidad es otra cosa (Tester, Visual, Audio, Kinesthetic).</dd>
+    <dt>Ni/Ti</dt><dd>Pareja de Savior: las dos primeras funciones. Ni y Ti son ambas introvertidas, así que es un jumper.</dd>
+    <dt>SC/P(B)</dt><dd>Orden de animales: los dos primeros, luego el tercero, y entre paréntesis el último.</dd>
+  </dl>
+  <p>Una configuración tiene tres partes: la pareja de Savior (32 posibles), la sexualidad (4) y el orden de animales (4 válidos por pareja). Son 512 combinaciones en total.</p>
+</section>
+
+<section id="validez">
+  <h2>3. Validez e inferior <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta derivado">derivado</span></h2>
+  <p>El primer animal es siempre el que forman las dos Savior. Los dos siguientes deben ser uno de Sleep o Play y uno de Consume o Blast. Esto deja cuatro órdenes válidos por cada Savior. Cada grupo por letra tiene dos Savior posibles, así que ocho órdenes.</p>
+  <p>La función inferior siempre queda en cuarta posición. La orientación del animal que la contiene define el grupo:</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Grupo</th><th>Savior (ejemplo)</th><th>Inferior</th><th>Animales que la usan</th><th>Tipos</th></tr></thead><tbody><tr><td>IxxP</td><td class='texto'>C (Ti/Se), S (Ti/Ni)</td><td>De</td><td class='texto'>Play y Blast</td><td class='texto'>ISTP, INTP, ISFP, INFP</td></tr><tr><td>ExxP</td><td class='texto'>C (Ne/Fi), P (Ne/Te)</td><td>Oi</td><td class='texto'>Sleep y Blast</td><td class='texto'>ENFP, ENTP, ESFP, ESTP</td></tr><tr><td>IxxJ</td><td class='texto'>B (Ni/Fe), S (Ni/Ti)</td><td>Oe</td><td class='texto'>Play y Consume</td><td class='texto'>INFJ, INTJ, ISTJ, ISFJ</td></tr><tr><td>ExxJ</td><td class='texto'>B (Te/Ni), P (Te/Se)</td><td>Di</td><td class='texto'>Sleep y Consume</td><td class='texto'>ENTJ, ESTJ, ENFJ, ESFJ</td></tr></tbody></table></div>
+</section>
+
+<section id="uso">
+  <h2>4. Uso de la inferior <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Un animal usa la inferior si la contiene. Usarla pronto pesa, y usarla al final no:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Posición del animal</th><th>Peso del uso</th></tr></thead>
+      <tbody>
+        <tr class="fila-destacada"><td>2º</td><td>1</td></tr>
+        <tr><td>3º</td><td>0,5</td></tr>
+        <tr><td>4º</td><td>0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El uso de un orden es la suma de esos pesos. La distancia es d = 2 · (uso − uso mínimo de la pareja), así que hay tres niveles: 0 (central), 1 (medio) y 2 (extremo).</p>
+  <div class="bloque-destacado">
+    <p>En un ExxP con inferior Oi, por ejemplo ENFP, Sleep o Blast último (CPSB, CPBS) es central. PB/C(S) o CS/P(B) pesan medio, porque Sleep o Blast queda en 2º. Play o Consume último (CSBP) es extremo, porque la inferior ocupa 2º y 3º.</p>
+  </div>
+</section>
+
+<section id="hardware">
+  <h2>5. Lectura de hardware <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Una forma de pensar el sistema es tomar las funciones como componentes de una máquina. La analogía sirve para separar tres cosas que el modelo mezcla: capacidad, configuración y uso.</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>En el sistema</th><th>En hardware</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Función dominante (90 %)</td><td class="texto">Procesador principal</td></tr>
+        <tr><td class="texto">Inferior (10 %)</td><td class="texto">Componente de bajo tope: lento, no roto</td></tr>
+        <tr><td class="texto">Pila de cuatro posiciones</td><td class="texto">Prioridad de ejecución: 1, 2, 3, 4</td></tr>
+        <tr><td class="texto">Pareja de Savior</td><td class="texto">Arquitectura de la máquina; estándar y jumper son dos placas con los mismos componentes y distinto cableado</td></tr>
+        <tr><td class="texto">Observer y Decider</td><td class="texto">Sensores (N, S) y unidades de decisión (T, F)</td></tr>
+        <tr><td class="texto">Animal</td><td class="texto">Bus que conecta un sensor con una unidad de decisión</td></tr>
+        <tr><td class="texto">Uso temprano de la inferior</td><td class="texto">Componente lento en la ruta crítica: el sistema rinde peor</td></tr>
+        <tr><td class="texto">Sombra de la inferior</td><td class="texto">Sobrecalentamiento: sostener el cuello de botella lo estrangula</td></tr>
+        <tr><td class="texto">Crianza</td><td class="texto">Configuración de fábrica y de usuario, que no cambia el silicio</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Con esta lectura, la penalización del modelo tiene sentido: poner el componente lento en la ruta crítica empeora el resultado. La rareza tampoco necesita que alguien la elija. Si una configuración así se sostiene mal, quedan menos máquinas de ese diseño en pie. Es un efecto de selección, no una ley.</p>
+  <p>La pregunta P4 se puede reformular con dos conceptos. La frecuencia base es la capacidad del componente. El throughput efectivo es lo que rinde en la práctica, y puede subir con entrenamiento sin que suba la base. Así, P4 sería: ¿el uso sube el throughput de la inferior sin tocar su base?</p>
+  <div class="bloque-destacado">
+    <p><strong>Dónde se rompe la analogía.</strong> Un humano no es una máquina con configuración fija: elige, se adapta y se cansa. En hardware, uso y carga son lo mismo; en personas, la presión puede venir de la crianza y no de la estructura. Esa parte no cabe en la analogía, y por eso queda abierta.</p>
+  </div>
+</section>
+
+<section id="normal">
+  <h2>6. Curva normal <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>La rareza crece con la distancia d desde el centro, y los pesos siguen una normal:</p>
+  <div class="formula">
+    <div class="formula-titulo">Peso de un orden dentro de su pareja</div>
+    peso(d) = exp(−d² / (2σ²)) &nbsp;&nbsp; P(orden | pareja) = peso(d) / Σ pesos de los 4 órdenes
+  </div>
+  <p>Con σ = 1,5 (valor de partida), los órdenes centrales pesan 62,3 %, los medios 24,9 % y los extremos 12,8 %.</p>
+  <figure class="figura">
+    <svg viewBox="0 0 640 340" role="img" aria-label="Curva normal de la distancia d" class="grafico"><rect x="56.0" y="16" width="88.1" height="262" style="fill:var(--c1)" opacity="0.13"/><rect x="144.1" y="16" width="176.2" height="262" style="fill:var(--c2)" opacity="0.13"/><rect x="320.4" y="16" width="299.6" height="262" style="fill:var(--c3)" opacity="0.13"/><line x1="56" y1="278" x2="620" y2="278" class="eje"/><line x1="56" y1="16" x2="56" y2="278" class="eje"/><text x="56.0" y="296" class="marca" text-anchor="middle">d = 0</text><text x="232.2" y="296" class="marca" text-anchor="middle">d = 1</text><text x="408.5" y="296" class="marca" text-anchor="middle">d = 2</text><text x="584.8" y="296" class="marca" text-anchor="middle">d = 3</text><text x="338" y="326" class="marca" text-anchor="middle">distancia d: uso temprano de la función inferior</text><polyline points="56.0,-59.2 58.8,-59.1 61.6,-59.0 64.5,-58.8 67.3,-58.5 70.1,-58.1 72.9,-57.6 75.7,-57.1 78.6,-56.4 81.4,-55.7 84.2,-54.9 87.0,-54.0 89.8,-53.0 92.7,-52.0 95.5,-50.8 98.3,-49.6 101.1,-48.3 103.9,-46.9 106.8,-45.5 109.6,-43.9 112.4,-42.3 115.2,-40.7 118.0,-38.9 120.9,-37.1 123.7,-35.2 126.5,-33.2 129.3,-31.2 132.1,-29.1 135.0,-27.0 137.8,-24.8 140.6,-22.5 143.4,-20.1 146.2,-17.8 149.1,-15.3 151.9,-12.8 154.7,-10.2 157.5,-7.6 160.3,-5.0 163.2,-2.3 166.0,0.5 168.8,3.3 171.6,6.1 174.4,9.0 177.3,11.9 180.1,14.8 182.9,17.8 185.7,20.8 188.5,23.9 191.4,26.9 194.2,30.0 197.0,33.2 199.8,36.3 202.6,39.5 205.5,42.7 208.3,45.9 211.1,49.1 213.9,52.3 216.7,55.5 219.6,58.8 222.4,62.1 225.2,65.3 228.0,68.6 230.8,71.9 233.7,75.1 236.5,78.4 239.3,81.7 242.1,84.9 244.9,88.2 247.8,91.4 250.6,94.7 253.4,97.9 256.2,101.1 259.0,104.4 261.9,107.5 264.7,110.7 267.5,113.9 270.3,117.0 273.1,120.1 276.0,123.2 278.8,126.3 281.6,129.4 284.4,132.4 287.2,135.4 290.1,138.4 292.9,141.4 295.7,144.3 298.5,147.2 301.3,150.0 304.2,152.9 307.0,155.7 309.8,158.4 312.6,161.2 315.4,163.9 318.3,166.6 321.1,169.2 323.9,171.8 326.7,174.4 329.5,176.9 332.4,179.4 335.2,181.8 338.0,184.3 340.8,186.6 343.6,189.0 346.5,191.3 349.3,193.6 352.1,195.8 354.9,198.0 357.7,200.1 360.6,202.2 363.4,204.3 366.2,206.4 369.0,208.3 371.8,210.3 374.7,212.2 377.5,214.1 380.3,216.0 383.1,217.8 385.9,219.5 388.8,221.3 391.6,223.0 394.4,224.6 397.2,226.2 400.0,227.8 402.9,229.4 405.7,230.9 408.5,232.4 411.3,233.8 414.1,235.2 417.0,236.6 419.8,237.9 422.6,239.2 425.4,240.5 428.2,241.8 431.1,243.0 433.9,244.1 436.7,245.3 439.5,246.4 442.3,247.5 445.2,248.5 448.0,249.6 450.8,250.6 453.6,251.5 456.4,252.5 459.3,253.4 462.1,254.3 464.9,255.1 467.7,256.0 470.5,256.8 473.4,257.6 476.2,258.3 479.0,259.1 481.8,259.8 484.6,260.5 487.5,261.2 490.3,261.8 493.1,262.4 495.9,263.0 498.7,263.6 501.6,264.2 504.4,264.7 507.2,265.3 510.0,265.8 512.8,266.3 515.7,266.8 518.5,267.2 521.3,267.7 524.1,268.1 526.9,268.5 529.8,268.9 532.6,269.3 535.4,269.7 538.2,270.0 541.0,270.4 543.9,270.7 546.7,271.0 549.5,271.3 552.3,271.6 555.1,271.9 558.0,272.2 560.8,272.4 563.6,272.7 566.4,272.9 569.2,273.1 572.1,273.4 574.9,273.6 577.7,273.8 580.5,274.0 583.3,274.2 586.2,274.3 589.0,274.5 591.8,274.7 594.6,274.8 597.4,275.0 600.3,275.1 603.1,275.3 605.9,275.4 608.7,275.5 611.5,275.7 614.4,275.8 617.2,275.9 620.0,276.0" class="trazo-suave" stroke-dasharray="1,5" fill="none"/><polyline points="56.0,109.4 58.8,109.4 61.6,109.4 64.5,109.5 67.3,109.5 70.1,109.5 72.9,109.6 75.7,109.7 78.6,109.8 81.4,109.9 84.2,110.0 87.0,110.1 89.8,110.2 92.7,110.3 95.5,110.5 98.3,110.6 101.1,110.8 103.9,111.0 106.8,111.2 109.6,111.4 112.4,111.6 115.2,111.8 118.0,112.0 120.9,112.2 123.7,112.5 126.5,112.8 129.3,113.0 132.1,113.3 135.0,113.6 137.8,113.9 140.6,114.2 143.4,114.5 146.2,114.8 149.1,115.2 151.9,115.5 154.7,115.9 157.5,116.3 160.3,116.6 163.2,117.0 166.0,117.4 168.8,117.8 171.6,118.2 174.4,118.7 177.3,119.1 180.1,119.5 182.9,120.0 185.7,120.5 188.5,120.9 191.4,121.4 194.2,121.9 197.0,122.4 199.8,122.9 202.6,123.4 205.5,123.9 208.3,124.4 211.1,125.0 213.9,125.5 216.7,126.1 219.6,126.6 222.4,127.2 225.2,127.8 228.0,128.3 230.8,128.9 233.7,129.5 236.5,130.1 239.3,130.7 242.1,131.3 244.9,132.0 247.8,132.6 250.6,133.2 253.4,133.9 256.2,134.5 259.0,135.2 261.9,135.8 264.7,136.5 267.5,137.2 270.3,137.9 273.1,138.5 276.0,139.2 278.8,139.9 281.6,140.6 284.4,141.3 287.2,142.1 290.1,142.8 292.9,143.5 295.7,144.2 298.5,144.9 301.3,145.7 304.2,146.4 307.0,147.2 309.8,147.9 312.6,148.7 315.4,149.4 318.3,150.2 321.1,150.9 323.9,151.7 326.7,152.5 329.5,153.2 332.4,154.0 335.2,154.8 338.0,155.6 340.8,156.4 343.6,157.2 346.5,157.9 349.3,158.7 352.1,159.5 354.9,160.3 357.7,161.1 360.6,161.9 363.4,162.7 366.2,163.5 369.0,164.3 371.8,165.2 374.7,166.0 377.5,166.8 380.3,167.6 383.1,168.4 385.9,169.2 388.8,170.0 391.6,170.8 394.4,171.7 397.2,172.5 400.0,173.3 402.9,174.1 405.7,174.9 408.5,175.7 411.3,176.6 414.1,177.4 417.0,178.2 419.8,179.0 422.6,179.8 425.4,180.7 428.2,181.5 431.1,182.3 433.9,183.1 436.7,183.9 439.5,184.7 442.3,185.5 445.2,186.3 448.0,187.2 450.8,188.0 453.6,188.8 456.4,189.6 459.3,190.4 462.1,191.2 464.9,192.0 467.7,192.8 470.5,193.6 473.4,194.4 476.2,195.2 479.0,195.9 481.8,196.7 484.6,197.5 487.5,198.3 490.3,199.1 493.1,199.8 495.9,200.6 498.7,201.4 501.6,202.2 504.4,202.9 507.2,203.7 510.0,204.4 512.8,205.2 515.7,206.0 518.5,206.7 521.3,207.5 524.1,208.2 526.9,208.9 529.8,209.7 532.6,210.4 535.4,211.1 538.2,211.9 541.0,212.6 543.9,213.3 546.7,214.0 549.5,214.7 552.3,215.4 555.1,216.1 558.0,216.8 560.8,217.5 563.6,218.2 566.4,218.9 569.2,219.6 572.1,220.3 574.9,220.9 577.7,221.6 580.5,222.3 583.3,222.9 586.2,223.6 589.0,224.2 591.8,224.9 594.6,225.5 597.4,226.2 600.3,226.8 603.1,227.4 605.9,228.1 608.7,228.7 611.5,229.3 614.4,229.9 617.2,230.5 620.0,231.1" class="trazo-suave" stroke-dasharray="5,4" fill="none"/><polyline points="56.0,53.2 58.8,53.2 61.6,53.3 64.5,53.3 67.3,53.4 70.1,53.5 72.9,53.7 75.7,53.8 78.6,54.0 81.4,54.3 84.2,54.5 87.0,54.8 89.8,55.1 92.7,55.4 95.5,55.7 98.3,56.1 101.1,56.5 103.9,56.9 106.8,57.3 109.6,57.8 112.4,58.3 115.2,58.8 118.0,59.3 120.9,59.9 123.7,60.5 126.5,61.1 129.3,61.7 132.1,62.4 135.0,63.0 137.8,63.7 140.6,64.4 143.4,65.2 146.2,65.9 149.1,66.7 151.9,67.5 154.7,68.4 157.5,69.2 160.3,70.1 163.2,70.9 166.0,71.9 168.8,72.8 171.6,73.7 174.4,74.7 177.3,75.7 180.1,76.7 182.9,77.7 185.7,78.7 188.5,79.8 191.4,80.8 194.2,81.9 197.0,83.0 199.8,84.1 202.6,85.3 205.5,86.4 208.3,87.6 211.1,88.8 213.9,89.9 216.7,91.2 219.6,92.4 222.4,93.6 225.2,94.8 228.0,96.1 230.8,97.4 233.7,98.7 236.5,99.9 239.3,101.2 242.1,102.6 244.9,103.9 247.8,105.2 250.6,106.6 253.4,107.9 256.2,109.3 259.0,110.6 261.9,112.0 264.7,113.4 267.5,114.8 270.3,116.2 273.1,117.6 276.0,119.0 278.8,120.4 281.6,121.8 284.4,123.2 287.2,124.7 290.1,126.1 292.9,127.5 295.7,129.0 298.5,130.4 301.3,131.9 304.2,133.3 307.0,134.8 309.8,136.2 312.6,137.7 315.4,139.1 318.3,140.6 321.1,142.0 323.9,143.5 326.7,144.9 329.5,146.4 332.4,147.8 335.2,149.3 338.0,150.7 340.8,152.2 343.6,153.6 346.5,155.1 349.3,156.5 352.1,157.9 354.9,159.4 357.7,160.8 360.6,162.2 363.4,163.7 366.2,165.1 369.0,166.5 371.8,167.9 374.7,169.3 377.5,170.7 380.3,172.1 383.1,173.5 385.9,174.8 388.8,176.2 391.6,177.6 394.4,178.9 397.2,180.3 400.0,181.6 402.9,182.9 405.7,184.3 408.5,185.6 411.3,186.9 414.1,188.2 417.0,189.5 419.8,190.8 422.6,192.1 425.4,193.3 428.2,194.6 431.1,195.8 433.9,197.1 436.7,198.3 439.5,199.5 442.3,200.7 445.2,201.9 448.0,203.1 450.8,204.3 453.6,205.5 456.4,206.6 459.3,207.8 462.1,208.9 464.9,210.0 467.7,211.1 470.5,212.3 473.4,213.3 476.2,214.4 479.0,215.5 481.8,216.6 484.6,217.6 487.5,218.7 490.3,219.7 493.1,220.7 495.9,221.7 498.7,222.7 501.6,223.7 504.4,224.6 507.2,225.6 510.0,226.6 512.8,227.5 515.7,228.4 518.5,229.3 521.3,230.2 524.1,231.1 526.9,232.0 529.8,232.9 532.6,233.7 535.4,234.6 538.2,235.4 541.0,236.2 543.9,237.0 546.7,237.8 549.5,238.6 552.3,239.4 555.1,240.2 558.0,240.9 560.8,241.7 563.6,242.4 566.4,243.1 569.2,243.9 572.1,244.6 574.9,245.2 577.7,245.9 580.5,246.6 583.3,247.3 586.2,247.9 589.0,248.5 591.8,249.2 594.6,249.8 597.4,250.4 600.3,251.0 603.1,251.6 605.9,252.2 608.7,252.7 611.5,253.3 614.4,253.8 617.2,254.4 620.0,254.9" class="trazo" fill="none"/><circle cx="56.0" cy="53.2" r="5" style="fill:var(--c1)" class="punto"/><text x="64.0" y="45.2" class="etiqueta-grafico">central: 62 %</text><circle cx="232.2" cy="98.0" r="5" style="fill:var(--c2)" class="punto"/><text x="240.2" y="90.0" class="etiqueta-grafico">medio: 25 %</text><circle cx="408.5" cy="185.6" r="5" style="fill:var(--c3)" class="punto"/><text x="416.5" y="177.6" class="etiqueta-grafico">extremo: 13 %</text><text x="616" y="30" class="marca" text-anchor="end">línea sólida: σ = 1,5 · punteadas: σ = 1 y σ = 2</text></svg>
+    <figcaption>Figura 1. Curva normal de la distancia d, con σ = 1,5 como línea sólida. Las bandas marcan las tres categorías.</figcaption>
+  </figure>
+  <p>σ no sale de los datos: es la amplitud de la curva y se elige. Con σ = 1 los extremos bajan a 4,9 %; con σ = 2 suben a 17,4 %. Se toma σ = 1,5 como punto medio, con un rango de 1 a 2.</p>
+  <figure class="figura">
+    <svg viewBox="0 0 640 300" role="img" aria-label="Peso de cada categoría de orden según sigma" class="grafico"><line x1="56" y1="244" x2="620" y2="244" class="eje"/><rect x="117.0" y="48.9" width="18" height="195.1" style="fill:var(--s1)"/><text x="126.0" y="43.9" class="valor-grafico" text-anchor="middle">73</text><rect x="139.0" y="77.4" width="18" height="166.6" style="fill:var(--s2)"/><text x="148.0" y="72.4" class="valor-grafico" text-anchor="middle">62</text><rect x="161.0" y="90.7" width="18" height="153.3" style="fill:var(--s3)"/><text x="170.0" y="85.7" class="valor-grafico" text-anchor="middle">57</text><text x="150.0" y="264" class="marca" text-anchor="middle">central</text><rect x="305.0" y="184.8" width="18" height="59.2" style="fill:var(--s1)"/><text x="314.0" y="179.8" class="valor-grafico" text-anchor="middle">22</text><rect x="327.0" y="177.3" width="18" height="66.7" style="fill:var(--s2)"/><text x="336.0" y="172.3" class="valor-grafico" text-anchor="middle">25</text><rect x="349.0" y="176.3" width="18" height="67.7" style="fill:var(--s3)"/><text x="358.0" y="171.3" class="valor-grafico" text-anchor="middle">25</text><text x="338.0" y="264" class="marca" text-anchor="middle">medio</text><rect x="493.0" y="230.8" width="18" height="13.2" style="fill:var(--s1)"/><text x="502.0" y="225.8" class="valor-grafico" text-anchor="middle">5</text><rect x="515.0" y="209.8" width="18" height="34.2" style="fill:var(--s2)"/><text x="524.0" y="204.8" class="valor-grafico" text-anchor="middle">13</text><rect x="537.0" y="197.5" width="18" height="46.5" style="fill:var(--s3)"/><text x="546.0" y="192.5" class="valor-grafico" text-anchor="middle">17</text><text x="526.0" y="264" class="marca" text-anchor="middle">extremo</text><rect x="56" y="282" width="12" height="12" style="fill:var(--s1)"/><text x="74" y="293" class="marca">σ = 1</text><rect x="166" y="282" width="12" height="12" style="fill:var(--s2)"/><text x="184" y="293" class="marca">σ = 1,5</text><rect x="276" y="282" width="12" height="12" style="fill:var(--s3)"/><text x="294" y="293" class="marca">σ = 2</text><text x="48" y="12" class="marca" text-anchor="end">%</text></svg>
+    <figcaption>Figura 2. Peso de cada categoría según σ.</figcaption>
+  </figure>
+</section>
+
+<section id="grupos">
+  <h2>7. Los ocho órdenes de cada grupo <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta derivado">derivado</span></h2>
+  <p>Cada grupo tiene dos familias de Savior con el mismo peso, así que sus ocho órdenes suman 100. Las tablas muestran ese reparto con σ = 1,5, y como referencia con σ = 1 y σ = 2.</p>
+
+  <h3>IxxP</h3>
+  <p>Inferior De, que usan Play y Blast. Centrales: 62 % del reparto.</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Orden</th><th>Savior</th><th>Uso</th><th>Nivel</th><th>σ = 1,5</th><th>σ = 1</th><th>σ = 2</th></tr></thead><tbody><tr><td>CS/P(B)</td><td>C</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>CS/B(P)</td><td>C</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>CP/S(B)</td><td>C</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>CP/B(S)</td><td>C</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>SC/P(B)</td><td>S</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>SC/B(P)</td><td>S</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>SB/P(C)</td><td>S</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>SB/C(P)</td><td>S</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr></tbody></table></div>
+
+  <h3>ExxP</h3>
+  <p>Inferior Oi, que usan Sleep y Blast. Centrales: 62 % del reparto.</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Orden</th><th>Savior</th><th>Uso</th><th>Nivel</th><th>σ = 1,5</th><th>σ = 1</th><th>σ = 2</th></tr></thead><tbody><tr><td>CS/P(B)</td><td>C</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>CS/B(P)</td><td>C</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>CP/S(B)</td><td>C</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>CP/B(S)</td><td>C</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>PC/S(B)</td><td>P</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>PC/B(S)</td><td>P</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>PB/S(C)</td><td>P</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>PB/C(S)</td><td>P</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr></tbody></table></div>
+
+  <h3>IxxJ</h3>
+  <p>Inferior Oe, que usan Play y Consume. Centrales: 62 % del reparto.</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Orden</th><th>Savior</th><th>Uso</th><th>Nivel</th><th>σ = 1,5</th><th>σ = 1</th><th>σ = 2</th></tr></thead><tbody><tr><td>BS/P(C)</td><td>B</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>BS/C(P)</td><td>B</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>BP/S(C)</td><td>B</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>BP/C(S)</td><td>B</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>SC/P(B)</td><td>S</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>SC/B(P)</td><td>S</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>SB/P(C)</td><td>S</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>SB/C(P)</td><td>S</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr></tbody></table></div>
+
+  <h3>ExxJ</h3>
+  <p>Inferior Di, que usan Sleep y Consume. Centrales: 62 % del reparto.</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Orden</th><th>Savior</th><th>Uso</th><th>Nivel</th><th>σ = 1,5</th><th>σ = 1</th><th>σ = 2</th></tr></thead><tbody><tr><td>BS/P(C)</td><td>B</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>BS/C(P)</td><td>B</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>BP/S(C)</td><td>B</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>BP/C(S)</td><td>B</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>PC/S(B)</td><td>P</td><td>1,5</td><td>extremo</td><td>6,4</td><td>2,5</td><td>8,7</td></tr><tr><td>PC/B(S)</td><td>P</td><td>1,0</td><td>medio</td><td>12,5</td><td>11,1</td><td>12,6</td></tr><tr><td>PB/S(C)</td><td>P</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr><tr><td>PB/C(S)</td><td>P</td><td>0,5</td><td>central</td><td>15,6</td><td>18,2</td><td>14,3</td></tr></tbody></table></div>
+</section>
+
+<section id="observaciones">
+  <h2>8. Observaciones por grupo <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta derivado">referencia</span></h2>
+  <p>Para cada grupo, las ocho combinaciones válidas ordenadas de central a extremo. El nivel y la posición de la inferior salen del modelo. Las cuatro lecturas son hipótesis: “Lo perciben otros” sale de la sección “cómo se ve desde afuera” de las guías de tipo (ISTP, ENFP, INFJ, ESTJ) y de las notas de los casos, no de cada entrevista. Donde un caso no encaja con el nivel, lo marco como tensión.</p>
+  <h3>8.1 IxxP</h3>
+  <div class='orden'><h4>CS/P(B) · central · inferior: 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Sleep segundo organiza; la inferior llega después y se nota como ajuste.</dd><dt>Influye en la persona</dt><dd>Concentración en el criterio propio; la inferior aparece cuando el grupo lo exige.</dd><dt>Lo perciben otros</dt><dd>Lo ven concentrado y poco expresivo al principio. El ajuste social llega tarde y puede parecer desconexión.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>CS/B(P) · central · inferior: 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>La energía social aparece después de la lógica: Ti y Se primero, y Play cierra. Se escucha antes de hablar y se suelta cuando ya tiene el panorama.</dd><dt>Influye en la persona</dt><dd>Sociabilidad sin urgencia; la inferior no pesa en el arranque, así que el desgaste social es moderado.</dd><dt>Lo perciben otros</dt><dd>Lo ven tranquilo y de pocas palabras, que al final se integra a la conversación. La sociabilidad se nota aprendida, no como primera reacción.</dd><dt>Referencia (cualitativa)</dt><dd>ISTP/04 (Play último; sensibilidad al clima de la tribu).</dd></dl></div><div class='orden'><h4>SC/P(B) · central · inferior: 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Consume temprano, con foco en hechos y experiencias; Play tercero, con la inferior llegando tarde; Blast al final.</dd><dt>Influye en la persona</dt><dd>La inferior aparece como ajuste. La persona se mueve más por datos y experiencias que por la imagen.</dd><dt>Lo perciben otros</dt><dd>Lo ven involucrado con lo práctico, y se abre al grupo cuando hace falta.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>SC/B(P) · central · inferior: 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>Consume y Blast antes que la inferior; Play al final, como cierre social.</dd><dt>Influye en la persona</dt><dd>Poco desgaste social: la energía de grupo sale al final.</dd><dt>Lo perciben otros</dt><dd>Lo ven reservado al principio y luego sociable. El cierre es amable.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>CP/S(B) · medio · inferior: 2º Play</h4><dl><dt>Se manifiesta</dt><dd>Play temprano: la preocupación por la tribu aparece antes que la lógica, y Sleep tercero la sostiene.</dd><dt>Influye en la persona</dt><dd>Presión social temprana, con una lógica que ordena después.</dd><dt>Lo perciben otros</dt><dd>Se nota la fluidez social y el camuflaje. A veces lo ven como alguien que se adapta rápido, sin que se note el costo.</dd><dt>Referencia (cualitativa)</dt><dd>ISTP/02 (Play segundo; Fe dentro de Play como facilidad social, con oscilación emocional ante el conflicto).</dd></dl></div><div class='orden'><h4>SB/C(P) · medio · inferior: 2º Blast</h4><dl><dt>Se manifiesta</dt><dd>Blast temprano con Fe: se nota la tensión del grupo. Consume tercero y Play al cierre.</dd><dt>Influye en la persona</dt><dd>Tensión moderada del clima; el cierre social ayuda a descargar.</dd><dt>Lo perciben otros</dt><dd>Lo ven atento a las tensiones y luego sociable. Puede pasar por reservado con momentos de estallido.</dd><dt>Referencia (cualitativa)</dt><dd>ISTP/01 (Play último, jumper; preocupación intensa por la reputación; tensión, el modelo lo ubica medio).</dd></dl></div><div class='orden'><h4>CP/B(S) · extremo · inferior: 2º Play, 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>Imagen y fluidez social como exigencia constante desde el inicio; Sleep queda como refugio que se usa poco.</dd><dt>Influye en la persona</dt><dd>Desgaste alto: puede agotarse y necesitar descanso largo. La energía se gasta rápido en situaciones sociales intensas.</dd><dt>Lo perciben otros</dt><dd>Lo ven muy atento al clima y al juicio ajeno. El cansancio se nota después de los eventos, y a veces se confunde con un ENFP o un INFJ.</dd><dt>Referencia (cualitativa)</dt><dd>ISTP/17 (Sleep último; Fe inferior entrenada como habilidad social estratégica).</dd></dl></div><div class='orden'><h4>SB/P(C) · extremo · inferior: 2º Blast, 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Blast y Play tempranos: el componente lento domina la secuencia. Reacciona al clima del grupo y a las emociones ajenas antes de pensar; Consume queda como salida.</dd><dt>Influye en la persona</dt><dd>Hipervigilancia del clima. Agotamiento y necesidad de recogerse; la lógica llega tarde.</dd><dt>Lo perciben otros</dt><dd>Lo ven tenso o susceptible, con estallidos cortos. A veces brusco ante invasiones del grupo, con dificultad para explicarse.</dd><dt>Referencia (cualitativa)</dt><dd>ISTP/15 (Consume último; hipervigilancia del clima de la tribu y miedo a dañarla).</dd></dl></div>
+  <h3>8.2 ExxP</h3>
+  <div class='orden'><h4>CP/S(B) · central · inferior: 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Play temprano; Sleep tercero, con la inferior lejos del arranque; Blast al final.</dd><dt>Influye en la persona</dt><dd>Desgaste moderado. La inferior aparece cuando hace falta, con el Savior sosteniendo.</dd><dt>Lo perciben otros</dt><dd>Lo ven competente sin prioridad en las rutinas: se usa poco y sale bien cuando sale.</dd><dt>Referencia (cualitativa)</dt><dd>ESFP/02 (Blast último; competente sin prioridad, sale bien cuando sale).</dd></dl></div><div class='orden'><h4>CP/B(S) · central · inferior: 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>Play temprano; Blast tercero; Sleep último, donde queda el refugio de rutina.</dd><dt>Influye en la persona</dt><dd>La persona descansa poco en su propia rutina. Puede costarle dormir o cerrarse a solas.</dd><dt>Lo perciben otros</dt><dd>Lo ven activo y sociable; cuando se queda sola se nota la fatiga. Puede parecer que nunca se detiene.</dd><dt>Referencia (cualitativa)</dt><dd>ESTP/06 (Sleep último; la inferior sale fluida en Blast y casi nula en Sleep).</dd></dl></div><div class='orden'><h4>PC/S(B) · central · inferior: 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Consume temprano, con conexión y recolección; Sleep tercero; Blast al final.</dd><dt>Influye en la persona</dt><dd>La inferior aparece como ajuste después de Consume. Buen balance.</dd><dt>Lo perciben otros</dt><dd>Lo ven con energía de conexión y luego con pausa. A veces la inferior se nota en la forma de planificar.</dd><dt>Referencia (cualitativa)</dt><dd>ENFP/01 (jumper, Blast último; el Fi se vive con claridad como Demon).</dd></dl></div><div class='orden'><h4>PC/B(S) · central · inferior: 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>Consume temprano; Blast tercero; Sleep último.</dd><dt>Influye en la persona</dt><dd>Igual que CPBS en un jumper, con Consume al inicio: la rutina llega al final.</dd><dt>Lo perciben otros</dt><dd>Lo ven muy activo socialmente y reservado en la rutina.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>CS/P(B) · medio · inferior: 2º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Sleep segundo: rutina y orden como exigencia temprana. Play tercero y Blast último.</dd><dt>Influye en la persona</dt><dd>Presión de rutina y cuidado personal. El cansancio llega cuando se rompe el orden.</dd><dt>Lo perciben otros</dt><dd>Lo ven como alguien que cuida hábitos y espacios, y se incomoda si cambian el plan. Con Si masculino, la guía advierte que se confunde con un ISTJ o un ISFJ.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>PB/C(S) · medio · inferior: 2º Blast</h4><dl><dt>Se manifiesta</dt><dd>Blast temprano: la inferior en 2º. Consume tercero y Sleep último.</dd><dt>Influye en la persona</dt><dd>Presión de la inferior en la forma de lidiar con el grupo. Sleep como refugio que cuesta.</dd><dt>Lo perciben otros</dt><dd>Lo ven cuidadoso y tenso. El cansancio aparece cuando se le exige.</dd><dt>Referencia (cualitativa)</dt><dd>ESFP/01 (jumper, Sleep último; la inferior se nota en que no detecta patrones).</dd></dl></div><div class='orden'><h4>CS/B(P) · extremo · inferior: 2º Sleep, 3º Blast</h4><dl><dt>Se manifiesta</dt><dd>Sleep y Blast tempranos: rutina y estado interno como exigencia desde el inicio. Play al final, como salida.</dd><dt>Influye en la persona</dt><dd>Presión constante, con compensaciones fuertes desde la función demonio. El esfuerzo se ve y agota.</dd><dt>Lo perciben otros</dt><dd>Lo ven ordenado con esfuerzo, rígido en lo cotidiano y muy exigente consigo mismo. El desgaste se nota.</dd><dt>Referencia (cualitativa)</dt><dd>ENFP/18 (Play último; Si como presión constante y lucha por mejorar). ESFP/10 (Play último; Ni exigido, con resultados: tensión, a favor de desarrollo).</dd></dl></div><div class='orden'><h4>PB/S(C) · extremo · inferior: 2º Blast, 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Blast y Sleep tempranos: la inferior en la ruta dos veces, con rutina y clima. Consume como salida.</dd><dt>Influye en la persona</dt><dd>Desgaste doble: puede necesitar retirarse para recuperarse.</dd><dt>Lo perciben otros</dt><dd>Lo ven ansioso por la rutina y atento al grupo a la vez. Es difícil de leer por los cambios.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div>
+  <h3>8.3 IxxJ</h3>
+  <div class='orden'><h4>BS/P(C) · central · inferior: 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Sleep y Blast tempranos, sin inferior. Play tercero y Consume último: la inferior llega tarde.</dd><dt>Influye en la persona</dt><dd>Vida interna estable. La inferior se usa cuando hace falta, por ejemplo ante un cambio de plan.</dd><dt>Lo perciben otros</dt><dd>Lo ven estable y con criterio, y a veces reacio a lo nuevo hasta que lo prueba. La guía de INFJ habla de un “no” automático a planes nuevos, que se ablanda si lo sorprenden.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BS/C(P) · central · inferior: 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Consume tercero y Play al cierre: la inferior se usa como cierre de la jornada.</dd><dt>Influye en la persona</dt><dd>Pocas exigencias tempranas. La energía externa llega al final.</dd><dt>Lo perciben otros</dt><dd>Lo ven reservado y luego curioso o sociable. En el INFJ, la inferior se nota en el “no” que se ablanda cuando lo sorprenden.</dd><dt>Referencia (cualitativa)</dt><dd>ISFJ/06 (Play último; inferior Ne vivida como certeza). INFJ/09 (Play último; ciclo de desgaste con Se; tensión, el modelo lo ubica central).</dd></dl></div><div class='orden'><h4>SB/P(C) · central · inferior: 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Blast segundo: visión y marco interno primero. Play tercero y Consume final.</dd><dt>Influye en la persona</dt><dd>El criterio interno se activa primero; la inferior de experiencia llega tarde.</dd><dt>Lo perciben otros</dt><dd>Lo ven con visión y poco práctico en lo inmediato, y luego se abre.</dd><dt>Referencia (cualitativa)</dt><dd>INFJ/10 (Consume último con Blast doble; el Consume bloqueado, sin urgencia por salir a buscar datos).</dd></dl></div><div class='orden'><h4>SB/C(P) · central · inferior: 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Blast segundo; Consume tercero; Play al final.</dd><dt>Influye en la persona</dt><dd>Poca presión de la inferior; el cierre social es amable.</dd><dt>Lo perciben otros</dt><dd>Lo ven concentrado y luego conversador. Se abren de a poco.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BP/S(C) · medio · inferior: 2º Play</h4><dl><dt>Se manifiesta</dt><dd>Play segundo: la inferior temprana en la energía social; Sleep tercero; Consume al final.</dd><dt>Influye en la persona</dt><dd>Presión social. La inferior se nota en la exigencia de conexión y en el cansancio.</dd><dt>Lo perciben otros</dt><dd>Lo ven sociable con esfuerzo; el cansancio es visible.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>SC/B(P) · medio · inferior: 2º Consume</h4><dl><dt>Se manifiesta</dt><dd>Consume segundo: la inferior temprana. Blast tercero y Play al cierre.</dd><dt>Influye en la persona</dt><dd>Presión moderada en la energía externa; el cierre social ayuda.</dd><dt>Lo perciben otros</dt><dd>Lo ven práctico y atento a lo que se puede medir. Luego se abre.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BP/C(S) · extremo · inferior: 2º Play, 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Play y Consume tempranos: la inferior en 2º y 3º. Sleep al final, donde queda la vida interna.</dd><dt>Influye en la persona</dt><dd>Exigencia social y energética desde el inicio. El cansancio aparece y el descanso cuesta.</dd><dt>Lo perciben otros</dt><dd>Lo ven muy sociable y a la vez agotado. Se nota el pánico ante cambios pequeños de plan que describe la guía de INFJ.</dd><dt>Referencia (cualitativa)</dt><dd>INFJ/02 (Sleep último; responde bien al caos grande, pero entra en pánico ante cambios pequeños de plan). ISTJ/03 (Sleep último; Play doble con Ne).</dd></dl></div><div class='orden'><h4>SC/P(B) · extremo · inferior: 2º Consume, 3º Play</h4><dl><dt>Se manifiesta</dt><dd>Consume y Play tempranos; Blast al final. Es el lagarto de cristal: la inferior extravertida funciona como exigencia temprana.</dd><dt>Influye en la persona</dt><dd>Sobrecarga de energía externa. La vida interna queda al final y la persona se concentra en lo práctico con mucho esfuerzo.</dd><dt>Lo perciben otros</dt><dd>Lo ven cálido y con mucha energía al principio, y luego como un bloque pesado que cuesta poner en marcha. La guía lo describe como saltar a conclusiones sin explicar el contexto ni avisar cuando cambian de plan.</dd><dt>Referencia (cualitativa)</dt><dd>INFJ/04 e INFJ/13 (Blast último; exigencia que se puede entrenar). INTJ/04 (Blast último; consumo intenso pero impreciso).</dd></dl></div>
+  <h3>8.4 ExxJ</h3>
+  <div class='orden'><h4>BP/S(C) · central · inferior: 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Play segundo sostiene la energía. Sleep tercero, con la inferior; Consume último.</dd><dt>Influye en la persona</dt><dd>Energía social primero, decisión interna después. Desgaste moderado.</dd><dt>Lo perciben otros</dt><dd>Lo ven sociables y decididos. El criterio interno aparece después y sorprende.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BP/C(S) · central · inferior: 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Play temprano; Consume tercero, con la inferior; Sleep último.</dd><dt>Influye en la persona</dt><dd>Sleep último: cuesta dormirse y poner límites. El cierre del día es cuando reaccionan.</dd><dt>Lo perciben otros</dt><dd>Lo ven con energía social y sensibles a los límites. A veces se nota irritabilidad al final del día.</dd><dt>Referencia (cualitativa)</dt><dd>ENTJ/05 (Sleep último; el último débil solo en la inferior Fi; tensión, el modelo lo ubica central).</dd></dl></div><div class='orden'><h4>PB/S(C) · central · inferior: 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Blast segundo; Sleep tercero, con la inferior; Consume final.</dd><dt>Influye en la persona</dt><dd>Desgaste moderado. Las decisiones internas llegan después.</dd><dt>Lo perciben otros</dt><dd>Lo ven práctico y con criterio, y luego reflexivo.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>PB/C(S) · central · inferior: 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Blast segundo; Consume tercero, con la inferior; Sleep último.</dd><dt>Influye en la persona</dt><dd>El descanso y el límite llegan tarde.</dd><dt>Lo perciben otros</dt><dd>Lo ven activos. La reflexión aparece al final.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BS/P(C) · medio · inferior: 2º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Sleep temprano: decisiones internas, valores y coherencia pesan antes que la acción. Consume al final.</dd><dt>Influye en la persona</dt><dd>Presión de valor propio, que se nota en la vida cotidiana y en los vínculos.</dd><dt>Lo perciben otros</dt><dd>Lo ven serio, con criterio firme. Les cuesta responder qué sienten: la guía de ESTJ habla de un rodeo teórico cuando se les pregunta por lo afectivo.</dd><dt>Referencia (cualitativa)</dt><dd>ESTJ/04 (Consume último; Sleep en 2º, con Fi inferior como herida y miedo a no valer). ENTJ/02 (Consume último; Fi inferior móvil, siempre cambiando de dirección).</dd></dl></div><div class='orden'><h4>PC/B(S) · medio · inferior: 2º Consume</h4><dl><dt>Se manifiesta</dt><dd>Consume temprano, con la inferior en 2º; Blast tercero; Sleep último.</dd><dt>Influye en la persona</dt><dd>Presión moderada del valor propio. El descanso llega con el cierre.</dd><dt>Lo perciben otros</dt><dd>Lo ven sociables al inicio y sensibles después.</dd><dt>Referencia (cualitativa)</dt><dd>—</dd></dl></div><div class='orden'><h4>BS/C(P) · extremo · inferior: 2º Sleep, 3º Consume</h4><dl><dt>Se manifiesta</dt><dd>Sleep y Consume tempranos: la inferior en 2º y 3º. Play al final.</dd><dt>Influye en la persona</dt><dd>Presión interna doble. El valor personal se vuelve exigencia y cuesta cambiar juicios.</dd><dt>Lo perciben otros</dt><dd>Lo ven muy firmes y con dificultad para expresar lo que sienten. Si se les presiona, se cierran.</dd><dt>Referencia (cualitativa)</dt><dd>ESTJ/08 (Play último; se ve competente sin prioridad: tensión, el modelo lo ubica extremo).</dd></dl></div><div class='orden'><h4>PC/S(B) · extremo · inferior: 2º Consume, 3º Sleep</h4><dl><dt>Se manifiesta</dt><dd>Consume y Sleep tempranos: la inferior dos veces cerca del inicio. Blast al final.</dd><dt>Influye en la persona</dt><dd>Presión sobre el valor propio. El estilo de decidir se vuelve tajante o se cierra.</dd><dt>Lo perciben otros</dt><dd>Lo ven con mucha conexión y reserva interna. A veces no se sabe qué sienten.</dd><dt>Referencia (cualitativa)</dt><dd>ESFJ/01 (Blast último, jumper; lo usa con naturalidad en versión suave: tensión, el modelo lo ubica extremo).</dd></dl></div>
+</section>
+
+<section id="tipo">
+  <h2>9. Último animal por tipo <span class="etiqueta hipotesis">hipótesis</span> <span class="etiqueta derivado">derivado</span></h2>
+  <p>Cada tipo tiene dos parejas (estándar y jumper), con el mismo peso. La distribución de cada tipo es el promedio de sus dos parejas. El extremo sale igual de probable en todos los tipos (12,8 %), porque cada pareja tiene el mismo reparto de niveles. Lo que cambia es qué animal queda último, según cuál es la inferior.</p>
+  <figure class="figura">
+    <svg viewBox="0 0 640 422" role="img" aria-label="Último animal por tipo" class="grafico"><text x="88" y="29" class="marca" text-anchor="end">INFJ</text><rect x="96.0" y="14" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="14" width="33.9" height="17" style="fill:var(--s2)"/><rect x="163.8" y="14" width="231.1" height="17" style="fill:var(--s3)"/><text x="279.4" y="28" class="valor-grafico" text-anchor="middle">P 44</text><rect x="394.9" y="14" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="28" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="51" class="marca" text-anchor="end">INTJ</text><rect x="96.0" y="36" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="36" width="33.9" height="17" style="fill:var(--s2)"/><rect x="163.8" y="36" width="231.1" height="17" style="fill:var(--s3)"/><text x="279.4" y="50" class="valor-grafico" text-anchor="middle">P 44</text><rect x="394.9" y="36" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="50" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="73" class="marca" text-anchor="end">ISTJ</text><rect x="96.0" y="58" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="58" width="33.9" height="17" style="fill:var(--s2)"/><rect x="163.8" y="58" width="231.1" height="17" style="fill:var(--s3)"/><text x="279.4" y="72" class="valor-grafico" text-anchor="middle">P 44</text><rect x="394.9" y="58" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="72" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="95" class="marca" text-anchor="end">ISFJ</text><rect x="96.0" y="80" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="80" width="33.9" height="17" style="fill:var(--s2)"/><rect x="163.8" y="80" width="231.1" height="17" style="fill:var(--s3)"/><text x="279.4" y="94" class="valor-grafico" text-anchor="middle">P 44</text><rect x="394.9" y="80" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="94" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="117" class="marca" text-anchor="end">INTP</text><rect x="96.0" y="102" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="102" width="231.1" height="17" style="fill:var(--s2)"/><text x="245.5" y="116" class="valor-grafico" text-anchor="middle">B 44</text><rect x="361.0" y="102" width="231.1" height="17" style="fill:var(--s3)"/><text x="476.5" y="116" class="valor-grafico" text-anchor="middle">P 44</text><rect x="592.1" y="102" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="139" class="marca" text-anchor="end">ISTP</text><rect x="96.0" y="124" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="124" width="231.1" height="17" style="fill:var(--s2)"/><text x="245.5" y="138" class="valor-grafico" text-anchor="middle">B 44</text><rect x="361.0" y="124" width="231.1" height="17" style="fill:var(--s3)"/><text x="476.5" y="138" class="valor-grafico" text-anchor="middle">P 44</text><rect x="592.1" y="124" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="161" class="marca" text-anchor="end">ISFP</text><rect x="96.0" y="146" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="146" width="231.1" height="17" style="fill:var(--s2)"/><text x="245.5" y="160" class="valor-grafico" text-anchor="middle">B 44</text><rect x="361.0" y="146" width="231.1" height="17" style="fill:var(--s3)"/><text x="476.5" y="160" class="valor-grafico" text-anchor="middle">P 44</text><rect x="592.1" y="146" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="183" class="marca" text-anchor="end">INFP</text><rect x="96.0" y="168" width="33.9" height="17" style="fill:var(--s1)"/><rect x="129.9" y="168" width="231.1" height="17" style="fill:var(--s2)"/><text x="245.5" y="182" class="valor-grafico" text-anchor="middle">B 44</text><rect x="361.0" y="168" width="231.1" height="17" style="fill:var(--s3)"/><text x="476.5" y="182" class="valor-grafico" text-anchor="middle">P 44</text><rect x="592.1" y="168" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="205" class="marca" text-anchor="end">ENTJ</text><rect x="96.0" y="190" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="204" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="190" width="33.9" height="17" style="fill:var(--s2)"/><rect x="361.0" y="190" width="33.9" height="17" style="fill:var(--s3)"/><rect x="394.9" y="190" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="204" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="227" class="marca" text-anchor="end">ESTJ</text><rect x="96.0" y="212" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="226" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="212" width="33.9" height="17" style="fill:var(--s2)"/><rect x="361.0" y="212" width="33.9" height="17" style="fill:var(--s3)"/><rect x="394.9" y="212" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="226" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="249" class="marca" text-anchor="end">ESFJ</text><rect x="96.0" y="234" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="248" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="234" width="33.9" height="17" style="fill:var(--s2)"/><rect x="361.0" y="234" width="33.9" height="17" style="fill:var(--s3)"/><rect x="394.9" y="234" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="248" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="271" class="marca" text-anchor="end">ENFJ</text><rect x="96.0" y="256" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="270" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="256" width="33.9" height="17" style="fill:var(--s2)"/><rect x="361.0" y="256" width="33.9" height="17" style="fill:var(--s3)"/><rect x="394.9" y="256" width="231.1" height="17" style="fill:var(--s4)"/><text x="510.5" y="270" class="valor-grafico" text-anchor="middle">C 44</text><text x="88" y="293" class="marca" text-anchor="end">ENTP</text><rect x="96.0" y="278" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="292" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="278" width="231.1" height="17" style="fill:var(--s2)"/><text x="442.6" y="292" class="valor-grafico" text-anchor="middle">B 44</text><rect x="558.2" y="278" width="33.9" height="17" style="fill:var(--s3)"/><rect x="592.1" y="278" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="315" class="marca" text-anchor="end">ENFP</text><rect x="96.0" y="300" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="314" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="300" width="231.1" height="17" style="fill:var(--s2)"/><text x="442.6" y="314" class="valor-grafico" text-anchor="middle">B 44</text><rect x="558.2" y="300" width="33.9" height="17" style="fill:var(--s3)"/><rect x="592.1" y="300" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="337" class="marca" text-anchor="end">ESTP</text><rect x="96.0" y="322" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="336" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="322" width="231.1" height="17" style="fill:var(--s2)"/><text x="442.6" y="336" class="valor-grafico" text-anchor="middle">B 44</text><rect x="558.2" y="322" width="33.9" height="17" style="fill:var(--s3)"/><rect x="592.1" y="322" width="33.9" height="17" style="fill:var(--s4)"/><text x="88" y="359" class="marca" text-anchor="end">ESFP</text><rect x="96.0" y="344" width="231.1" height="17" style="fill:var(--s1)"/><text x="211.5" y="358" class="valor-grafico" text-anchor="middle">S 44</text><rect x="327.1" y="344" width="231.1" height="17" style="fill:var(--s2)"/><text x="442.6" y="358" class="valor-grafico" text-anchor="middle">B 44</text><rect x="558.2" y="344" width="33.9" height="17" style="fill:var(--s3)"/><rect x="592.1" y="344" width="33.9" height="17" style="fill:var(--s4)"/><rect x="96" y="380" width="12" height="12" style="fill:var(--s1)"/><text x="114" y="390" class="marca">último = S</text><rect x="196" y="380" width="12" height="12" style="fill:var(--s2)"/><text x="214" y="390" class="marca">último = B</text><rect x="296" y="380" width="12" height="12" style="fill:var(--s3)"/><text x="314" y="390" class="marca">último = P</text><rect x="396" y="380" width="12" height="12" style="fill:var(--s4)"/><text x="414" y="390" class="marca">último = C</text></svg>
+    <figcaption>Figura 3. Probabilidad del último animal por tipo (modelo con σ = 1,5). En un ExxP dominan Sleep y Blast; en un IxxJ, Play y Consume. En tipos con inferior Decider el par cambia.</figcaption>
+  </figure>
+  <div class='tabla-envoltura'><table><thead><tr><th>Tipo</th><th>Sleep último</th><th>Blast último</th><th>Play último</th><th>Consume último</th><th>Extremo último</th></tr></thead><tbody><tr><td>INFJ</td><td>6,4</td><td>6,4</td><td>43,6</td><td>43,6</td><td>12,8</td></tr><tr><td>INTJ</td><td>6,4</td><td>6,4</td><td>43,6</td><td>43,6</td><td>12,8</td></tr><tr><td>ISTJ</td><td>6,4</td><td>6,4</td><td>43,6</td><td>43,6</td><td>12,8</td></tr><tr><td>ISFJ</td><td>6,4</td><td>6,4</td><td>43,6</td><td>43,6</td><td>12,8</td></tr><tr><td>INTP</td><td>6,4</td><td>43,6</td><td>43,6</td><td>6,4</td><td>12,8</td></tr><tr><td>ISTP</td><td>6,4</td><td>43,6</td><td>43,6</td><td>6,4</td><td>12,8</td></tr><tr><td>ISFP</td><td>6,4</td><td>43,6</td><td>43,6</td><td>6,4</td><td>12,8</td></tr><tr><td>INFP</td><td>6,4</td><td>43,6</td><td>43,6</td><td>6,4</td><td>12,8</td></tr><tr><td>ENTJ</td><td>43,6</td><td>6,4</td><td>6,4</td><td>43,6</td><td>12,8</td></tr><tr><td>ESTJ</td><td>43,6</td><td>6,4</td><td>6,4</td><td>43,6</td><td>12,8</td></tr><tr><td>ESFJ</td><td>43,6</td><td>6,4</td><td>6,4</td><td>43,6</td><td>12,8</td></tr><tr><td>ENFJ</td><td>43,6</td><td>6,4</td><td>6,4</td><td>43,6</td><td>12,8</td></tr><tr><td>ENTP</td><td>43,6</td><td>43,6</td><td>6,4</td><td>6,4</td><td>12,8</td></tr><tr><td>ENFP</td><td>43,6</td><td>43,6</td><td>6,4</td><td>6,4</td><td>12,8</td></tr><tr><td>ESTP</td><td>43,6</td><td>43,6</td><td>6,4</td><td>6,4</td><td>12,8</td></tr><tr><td>ESFP</td><td>43,6</td><td>43,6</td><td>6,4</td><td>6,4</td><td>12,8</td></tr></tbody></table></div>
+</section>
+
+<section id="prob">
+  <h2>10. Probabilidad de una configuración <span class="etiqueta hipotesis">inferencia</span></h2>
+  <p>La sexualidad sigue los objetivos fijados: FF 38 %, MF 35 %, MM 20 % y FM 7 %. Se supone independiente del tipo y del orden.</p>
+  <p>Cada tipo tiene dos parejas (estándar y jumper), con 1/32 cada una. La muestra no sirve para decidir ese reparto.</p>
+  <div class="formula">
+    <div class="formula-titulo">Probabilidad de una configuración</div>
+    P(configuración) = (1/32) × P(sexualidad) × P(orden | pareja)
+  </div>
+  <div class="formula">
+    <div class="formula-titulo">Casos esperados en N títulos</div>
+    esperados = N × P(configuración)
+  </div>
+  <p>Son 512 configuraciones, y suman 1. Cada probabilidad es una inferencia: sale del supuesto de la curva, no de contar casos. Si aparece una fuente sin sesgo, la probabilidad se puede actualizar con ella.</p>
+  <p>El modelo está en <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, y este documento se genera con <code>generar_probabilidades_html.py</code>. Reproduce todas las cifras.</p>
+</section>
+
+<section id="ejemplos">
+  <h2>11. Tus dos ejemplos <span class="etiqueta derivado">derivado</span></h2>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Configuración</th><th>Uso</th><th>Nivel</th><th>Casos esperados en 424</th></tr></thead>
+      <tbody>
+        <tr><td>FM Ni/Ti SC/P(B)</td><td>1,5</td><td>extremo</td><td>0,12</td></tr>
+        <tr><td>FM Ni/Fe BP/C(S)</td><td>1,5</td><td>extremo</td><td>0,12</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Las dos tienen uso 1,5, el máximo, y sexualidad FM. En el modelo son iguales. Con 512 configuraciones y 424 títulos, cada una espera menos de un caso, así que ninguna se puede separar con los datos que hay.</p>
+</section>
+
+<section id="extremos">
+  <h2>12. Más y menos probables <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Las más probables son órdenes centrales con sexualidad FF:</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Tipo</th><th>Pareja</th><th>Sexualidad</th><th>Orden</th><th>d</th><th>Casos esperados en 424</th></tr></thead><tbody><tr><td>INTJ</td><td>Ni/Fi</td><td>FF</td><td>SB/P(C)</td><td>0</td><td>1,57</td></tr><tr><td>INTJ</td><td>Ni/Fi</td><td>FF</td><td>SB/C(P)</td><td>0</td><td>1,57</td></tr><tr><td>ISFP</td><td>Fi/Ni</td><td>FF</td><td>SC/P(B)</td><td>0</td><td>1,57</td></tr><tr><td>ISFP</td><td>Fi/Ni</td><td>FF</td><td>SC/B(P)</td><td>0</td><td>1,57</td></tr><tr><td>INFJ</td><td>Ni/Fe</td><td>FF</td><td>BS/P(C)</td><td>0</td><td>1,57</td></tr><tr><td>INFJ</td><td>Ni/Fe</td><td>FF</td><td>BS/C(P)</td><td>0</td><td>1,57</td></tr></tbody></table></div>
+  <p>Las menos probables son órdenes con mucho uso temprano de la inferior y sexualidad FM:</p>
+  <div class='tabla-envoltura'><table><thead><tr><th>Tipo</th><th>Pareja</th><th>Sexualidad</th><th>Orden</th><th>d</th><th>Casos esperados en 424</th></tr></thead><tbody><tr><td>INTJ</td><td>Ni/Fi</td><td>FM</td><td>SC/P(B)</td><td>2</td><td>0,12</td></tr><tr><td>ISFP</td><td>Fi/Ni</td><td>FM</td><td>SB/P(C)</td><td>2</td><td>0,12</td></tr><tr><td>INFJ</td><td>Ni/Fe</td><td>FM</td><td>BP/C(S)</td><td>2</td><td>0,12</td></tr><tr><td>ENFJ</td><td>Fe/Ni</td><td>FM</td><td>BS/C(P)</td><td>2</td><td>0,12</td></tr><tr><td>INFJ</td><td>Ni/Ti</td><td>FM</td><td>SC/P(B)</td><td>2</td><td>0,12</td></tr><tr><td>ISTP</td><td>Ti/Ni</td><td>FM</td><td>SB/P(C)</td><td>2</td><td>0,12</td></tr></tbody></table></div>
+  <div class="bloque-destacado">
+    <p>Con σ = 1,5, la categoría central pesa unas 4.9 veces más que la extrema. Los números absolutos son pequeños; lo que importa es el orden relativo.</p>
+  </div>
+</section>
+
+<section id="limites">
+  <h2>13. Límites y preguntas abiertas <span class="etiqueta abierto">abierto</span></h2>
+  <ol>
+    <li><strong>σ no es un dato.</strong> El rango de 1 a 2 es una elección. Con σ = 4 o más, la curva se aplana y todos los órdenes pesan casi igual.</li>
+    <li><strong>Pesos iguales.</strong> Cada tipo pesa 1/16 y cada pareja 1/32, sin prevalencias reales.</li>
+    <li><strong>Independencia.</strong> La sexualidad se supone independiente del tipo y del orden.</li>
+    <li><strong>La regla del uso de la inferior es una hipótesis.</strong> Sale de la lógica del sistema y de los ejemplos que señalaste. No está confirmada por una fuente sin sesgo.</li>
+    <li><strong>Peso por tipo.</strong> Cada pareja tiene el mismo reparto de niveles, así que el modelo no distingue tipos por cuánto usan su inferior. Si se quiere un peso distinto por tipo, hay que definirlo.</li>
+    <li><strong>Animales con el mismo uso.</strong> Dos órdenes con el mismo uso reciben el mismo peso, aunque el animal sea distinto (por ejemplo CP/S(B) y CP/B(S)). El modelo no los distingue.</li>
+    <li><strong>Crianza.</strong> Si usar la inferior pronto produce presión sin desarrollo (pregunta P4 del cuaderno), la crianza puede pesar en cuánto se usa la inferior. Queda abierto: el modelo no distingue entre estructura y crianza.</li>
+    <li><strong>Muestra.</strong> No entra en ningún número. Para afinar σ o probar la regla de uso de la inferior, hace falta una fuente que el canal no haya elegido.</li>
+    <li><strong>Cuaderno.</strong> La definición de lagarto de cristal del cuaderno <a href="entendimiento.md">entendimiento.md</a> sigue en términos de la familia 1+3. Convendría actualizarla con la regla de uso de la inferior.</li>
+  </ol>
+</section>
+
+</main>
+
+<footer>
+  <div class="columna">
+    Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>. Generador: <code>generar_probabilidades_html.py</code>. Los gráficos son SVG dentro de este archivo; no hay recursos externos. Documento de trabajo, no publicado.
+  </div>
+</footer>
+
+</body>
+</html>

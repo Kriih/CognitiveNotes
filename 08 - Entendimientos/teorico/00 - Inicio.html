@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html" aria-current="page">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Entendimiento del sistema · Teórico</p>
+  </div>
+  <h1>Modelo de configuraciones OPS</h1>
+  <p class="lema">Cuán probable es cada configuración, inferido de la lógica del sistema. La muestra del canal solo sirve de referencia. Notas de Claude, 14 de noviembre de 2026.</p>
+  <dl class="ficha">
+    <div>
+      <dt>Configuraciones</dt>
+      <dd>512: 32 parejas de Savior, 4 sexualidades y 4 órdenes por pareja</dd>
+    </div>
+    <div>
+      <dt>Niveles de orden</dt>
+      <dd>central, medio y extremo</dd>
+    </div>
+    <div>
+      <dt>Amplitud de la curva</dt>
+      <dd>σ = 1,5</dd>
+    </div>
+    <div>
+      <dt>Muestra</dt>
+      <dd>424 títulos, solo como referencia</dd>
+    </div>
+  </dl>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#breve">En breve</a></li>
+      <li><a href="#datos">Datos</a></li>
+      <li><a href="#contenido">Pestañas</a></li>
+      <li><a href="#glosario">Glosario</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="breve">
+  <h2><span class="num">1</span>En breve</h2>
+  <ul>
+    <li>Las probabilidades salen de la lógica del sistema, no de contar la muestra.</li>
+    <li>Cada orden de animales se clasifica por cuánto usa el tipo su función inferior en las posiciones 2 y 3: central, medio o extremo. Con un peso normal sobre esa distancia (σ = 1,5), dentro de una pareja de Savior cada orden central pesa 31,1 %, el medio 24,9 % y el extremo 12,8 %.</li>
+    <li>La sexualidad va aparte, con un reparto fijado de antemano: FF 38 %, MF 35 %, MM 20 % y FM 7 %.</li>
+    <li>Con eso, las 512 configuraciones se reducen a 12 valores (<a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html#prob">tabla del modelo</a>): desde 1,57 casos esperados en 424 títulos (FF central) hasta 0,12 (FM extremo).</li>
+    <li>Los dos ejemplos de INFJ caen en la celda más baja. Con los datos que hay no se pueden distinguir.</li>
+    <li>Cada código de animales aparece en dos grupos y es central en uno solo. <span class="notacion">CS/B(P)</span>, por ejemplo, es el orden más cargado para un ExxP y uno de los más cómodos para un IxxP (pestaña <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>).</li>
+  </ul>
+  <h3 id="etiquetas">Etiquetas</h3>
+  <dl class="leyenda">
+    <dt><span class="etiqueta referencia">referencia</span></dt><dd>Viene de la muestra del canal. Solo cualitativa.</dd>
+    <dt><span class="etiqueta derivado">derivado</span></dt><dd>Sale de las reglas de OPS sin supuestos nuevos.</dd>
+    <dt><span class="etiqueta hipotesis">hipótesis</span></dt><dd>Depende de un supuesto de este modelo.</dd>
+    <dt><span class="etiqueta abierto">abierto</span></dt><dd>Sin resolver.</dd>
+  </dl>
+  <p>Cada sección lleva la etiqueta de su eslabón más débil.</p>
+</section>
+
+<section id="datos">
+  <h2><span class="num">2</span>Datos <span class="etiqueta referencia">referencia</span></h2>
+  <p>La muestra tiene 424 títulos con código completo, de entrevistas que el canal eligió. No es una muestra de la población, por tres razones:</p>
+  <ul>
+    <li>El canal entrevista a unos tipos mucho más que a otros. ESFP tiene 60 títulos y ENFJ 8.</li>
+    <li>Algunos casos llaman más la atención. Los lagartos de cristal de INFJ, por ejemplo, son un tema que el propio cuaderno destaca.</li>
+    <li>Un título de la carpeta ENFP trae código ISFP (<span class="fn"><span class="fi">Fi</span>-<span class="se">Se</span></span>). El título dice "Interviewed by ENFP Male", y eso indica el entrevistador, no el tipo de la persona.</li>
+  </ul>
+  <p>Por eso ningún número de este documento sale de la muestra. Sirve para entender el sistema y para saber qué probar con datos sin sesgo (pestaña <a href="07%20-%20Limites.html">Límites</a>).</p>
+</section>
+
+<section id="contenido">
+  <h2><span class="num">3</span>Pestañas</h2>
+  <dl class="contenido">
+    <dt><a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a></dt><dd>Observer o Decider, Di o De, Oi u Oe: las tres monedas que fijan la pareja de Savior y, con ella, el primer animal.</dd>
+    <dt><a href="02%20-%20Reglas.html">Reglas</a></dt><dd>Cómo se lee una configuración, qué órdenes de animales son válidos y cómo se cruzan los Top 3 de funciones, modalidades y animales.</dd>
+    <dt><a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a></dt><dd>Funciones masculinas y femeninas, las cuatro sexualidades y el orden de Tester, Visual, Audio y Kinesthetic.</dd>
+    <dt><a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a></dt><dd>La hipótesis del modelo: cómo se mide el uso de la inferior, la curva que da el peso de cada nivel, qué orden cae en cada nivel según el grupo, la tabla de las 512 configuraciones y una analogía para leerla.</dd>
+    <dt><a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a></dt><dd>Cómo se manifiesta cada uno de los ocho órdenes de cada grupo, con los casos de referencia.</dd>
+    <dt><a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a></dt><dd>Cada código de animales en los dos grupos donde aparece, y qué cambia de uno a otro.</dd>
+    <dt><a href="07%20-%20Limites.html">Límites</a></dt><dd>Los supuestos del modelo, las preguntas abiertas y qué leer después.</dd>
+    <dt><a href="comentarios.html">Comentarios</a></dt><dd>Qué describe el sistema, cómo valorarlo sin perder criterio científico, qué implicaría y qué pesa más en la jerarquía 90/10.</dd>
+    <dt><a href="tidal-waves.html">Tidal waves</a></dt><dd>Cómo el tipo 1/512 funciona como mapa de vulnerabilidad, las once monedas en orden y su lectura combinada.</dd>
+    <dt><a href="tablas.html">Tablas</a></dt><dd>Bloques visuales de las cuatro sexualidades y modalidades, y la pila de funciones con colores de los dieciséis tipos.</dd>
+    <dt><a href="anexos.html">Anexos</a></dt><dd>Ilustraciones conceptuales de los cuatro animales (Consume, Sleep, Blast y Play) según su dirección de energía y fórmula OPS.</dd>
+    <dt><a href="08%20-%20Regex%20de%20configuraciones.html">Python</a></dt><dd>La regex que dice si un código existe y en qué nivel cae, el script que la arma y el cuaderno para probarla.</dd>
+  </dl>
+</section>
+
+<section id="glosario">
+  <h2><span class="num">4</span>Glosario <span class="etiqueta derivado">derivado</span></h2>
+  <p>Los términos que usan estas pestañas, en el orden en que conviene aprenderlos.</p>
+  <h3 id="glosario-funciones">Funciones</h3>
+  <dl class="contenido">
+    <dt>Observer y Decider</dt><dd>Observers son las funciones de percepción: <span class="fn ne">Ne</span>, <span class="fn ni">Ni</span>, Se y Si. Deciders, las de juicio: <span class="fn fe">Fe</span>, <span class="fn fi">Fi</span>, <span class="fn te">Te</span> y <span class="fn ti">Ti</span>. Cada tipo tiene dos de cada clase.</dd>
+    <dt>Oi, Oe, Di, De</dt><dd>Observer introvertido (<span class="fn ni">Ni</span>, Si) o extravertido (<span class="fn ne">Ne</span>, Se); Decider introvertido (<span class="fn fi">Fi</span>, <span class="fn ti">Ti</span>) o extravertido (<span class="fn fe">Fe</span>, <span class="fn te">Te</span>).</dd>
+    <dt>Savior y Demon</dt><dd>Las dos Savior son las funciones del código, un Observer y un Decider: en <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span></span>, <span class="fn ni">Ni</span> y <span class="fn ti">Ti</span>. Las otras dos funciones del tipo son Demon.</dd>
+    <dt>Posiciones</dt><dd>1ª y 2ª son las dos Savior, en el orden del código. La 3ª es la opuesta de la 2ª y la 4ª, la opuesta de la 1ª. En estas pestañas se cuentan así también en los jumpers.</dd>
+    <dt>Inferior</dt><dd>La 4ª función, opuesta de la primera. Los opuestos son fijos: <span class="fn te">Te</span> y <span class="fn fi">Fi</span>, <span class="fn ti">Ti</span> y <span class="fn fe">Fe</span>, Se y <span class="fn ni">Ni</span>, Si y <span class="fn ne">Ne</span>.</dd>
+    <dt>Estándar y jumper</dt><dd>En un estándar, las dos Savior tienen actitud distinta (<span class="fn"><span class="ni">Ni</span>/<span class="te">Te</span></span>). En un jumper tienen la misma (<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>).</dd>
+    <dt>Grupo</dt><dd>Se fija por la primera función: IxxP si es Di, ExxP si es Oe, IxxJ si es Oi y ExxJ si es De.</dd>
+  </dl>
+  <h3 id="glosario-animales">Animales</h3>
+  <dl class="contenido">
+    <dt>Animal</dt><dd>Un Observer y un Decider juntos: Sleep es Oi + Di, Play es Oe + De, Consume es Oe + Di y Blast es Oi + De. Se escriben con su inicial: S, P, C y B.</dd>
+    <dt>Animal Savior</dt><dd>El que forman las dos Savior. Siempre va primero.</dd>
+    <dt>Orden de animales</dt><dd>Se escribe <span class="notacion">A1A2/A3(A4)</span>: los dos primeros, el tercero y, entre paréntesis, el último. El segundo es de la otra clase que el primero (Sleep y Play son una clase; Consume y Blast, la otra). Cada pareja de Savior tiene cuatro órdenes válidos.</dd>
+    <dt>Animal 1+3</dt><dd>El que forman la 1ª y la 3ª función. Comparte con el animal Savior la letra de la primera función y no tiene la inferior. También se lo llama gemelo del Savior.</dd>
+    <dt>Nivel</dt><dd>Central, medio o extremo, según el animal 1+3 quede 2º, 3º o 4º. Que el nivel mida cuánto se usa la inferior es la hipótesis del modelo (pestaña <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html#uso">Uso de la inferior y niveles</a>).</dd>
+    <dt>Top 3</dt><dd>Tiene dos sentidos: las tres primeras funciones o los tres primeros animales. Coinciden salvo en el nivel extremo (pestaña <a href="02%20-%20Reglas.html#top3">Reglas</a>).</dd>
+  </dl>
+  <h3 id="glosario-sexualidad">Sexualidad y modalidad</h3>
+  <dl class="contenido">
+    <dt>Sexualidad</dt><dd>FF, FM, MF o MM: si la función sensorial (Se o Si) y el Decider extravertido (<span class="fn fe">Fe</span> o <span class="fn te">Te</span>) son femeninos o masculinos.</dd>
+    <dt>Modalidad</dt><dd>Tester, Visual, Audio y Kinesthetic. Cada sexualidad las pone en un orden fijo (pestaña <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>).</dd>
+  </dl>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="siguiente" href="01%20-%20Necesidades%20humanas.html">Necesidades humanas →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, que calcula todas las cifras de estas páginas. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uso de la inferior y niveles · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html" aria-current="page">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Modelo de configuraciones OPS</p>
+  </div>
+  <h1>Uso de la inferior y niveles</h1>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#uso">Uso de la inferior</a></li>
+      <li><a href="#normal">Curva normal</a></li>
+      <li><a href="#grupos">Niveles por grupo</a></li>
+      <li><a href="#tipo">Último animal por tipo</a></li>
+      <li><a href="#prob">Tabla del modelo</a></li>
+      <li><a href="#hardware">Analogía del hardware</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="uso">
+  <h2><span class="num">1</span>Uso de la inferior <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Un animal usa la inferior si la contiene. Usarla pronto pesa, y usarla al final no:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th>Posición del animal</th><th>Peso del uso</th></tr></thead>
+      <tbody>
+        <tr><td>2º</td><td class="num">1</td></tr>
+        <tr><td>3º</td><td class="num">0,5</td></tr>
+        <tr><td>4º</td><td class="num">0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El uso de un orden es la suma de esos pesos. Como los dos animales con la inferior ocupan siempre dos de las posiciones 2 a 4, el uso va de 0,5 a 1,5 en todas las parejas. La distancia es d = 2 · (uso − 0,5), con tres niveles:</p>
+  <ul>
+    <li><strong>central</strong> (d = 0): un animal con la inferior en 3º y el otro en 4º. Dos órdenes por pareja.</li>
+    <li><strong>medio</strong> (d = 1): uno en 2º y el otro en 4º. Un orden por pareja.</li>
+    <li><strong>extremo</strong> (d = 2): uno en 2º y el otro en 3º. Un orden por pareja.</li>
+  </ul>
+  <p>De aquí en adelante se usa solo el nivel.</p>
+  <div class="bloque-destacado">
+    <p>Ejemplo: un ENFP, con inferior Oi y Savior C. Los órdenes con Sleep o Blast último, <span class="notacion">CP/S(B)</span> y <span class="notacion">CP/B(S)</span>, son centrales. <span class="notacion">CS/P(B)</span> es medio, porque Sleep queda en 2º. <span class="notacion">CS/B(P)</span> es extremo, porque la inferior ocupa 2º y 3º y el último es Play.</p>
+  </div>
+</section>
+
+<section id="normal">
+  <h2><span class="num">2</span>Curva normal <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Cuanto más lejos del centro está un orden, menos probable es. El peso baja siguiendo una curva normal. Su amplitud, σ, no sale de los datos: se fija en 1,5. Con ese valor, los cuatro órdenes de una pareja de Savior se reparten así:</p>
+  <figure class="figura">
+    <div class="reparto" role="img" aria-label="Central 31,1 %, central 31,1 %, medio 24,9 %, extremo 12,8 %">
+      <div class="seg n1" style="flex: 31.13">31,1 %</div>
+      <div class="seg n1" style="flex: 31.13">31,1 %</div>
+      <div class="seg n2" style="flex: 24.93">24,9 %</div>
+      <div class="seg n3" style="flex: 12.80">12,8 %</div>
+    </div>
+    <div class="reparto-etiquetas" aria-hidden="true">
+      <span style="flex: 62.26">central (dos órdenes)</span>
+      <span style="flex: 24.93">medio</span>
+      <span style="flex: 12.80">extremo</span>
+    </div>
+    <figcaption>Peso de cada uno de los cuatro órdenes dentro de su pareja. Suman 100 %.</figcaption>
+  </figure>
+  <p>Un orden central es 2,4 veces más probable que el extremo. Como hay dos órdenes centrales, el nivel central reúne el 62,3 % de la pareja. Ese peso por orden es el que usa la <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html#prob">tabla del modelo</a>.</p>
+</section>
+
+<section id="grupos">
+  <h2><span class="num">3</span>Niveles por grupo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Aplicando a cada grupo la regla del <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html#uso">uso de la inferior</a>, los ocho órdenes quedan así. Dentro de un tipo, cada pareja pesa la mitad, así que cada orden central vale 15,6 %, cada medio 12,5 % y cada extremo 6,4 %. Los ocho suman 100.</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th class="texto">Central (4 × 15,6 %)</th><th class="texto">Medio (2 × 12,5 %)</th><th class="texto">Extremo (2 × 6,4 %)</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP<br><small>inferior De</small></td><td class="texto notacion">CS/P(B)<br>CS/B(P)<br>SC/P(B)<br>SC/B(P)</td><td class="texto notacion">CP/S(B)<br>SB/C(P)</td><td class="texto notacion">CP/B(S)<br>SB/P(C)</td></tr>
+      <tr><td>ExxP<br><small>inferior Oi</small></td><td class="texto notacion">CP/S(B)<br>CP/B(S)<br>PC/S(B)<br>PC/B(S)</td><td class="texto notacion">CS/P(B)<br>PB/C(S)</td><td class="texto notacion">CS/B(P)<br>PB/S(C)</td></tr>
+      <tr><td>IxxJ<br><small>inferior Oe</small></td><td class="texto notacion">BS/P(C)<br>BS/C(P)<br>SB/P(C)<br>SB/C(P)</td><td class="texto notacion">BP/S(C)<br>SC/B(P)</td><td class="texto notacion">BP/C(S)<br>SC/P(B)</td></tr>
+      <tr><td>ExxJ<br><small>inferior Di</small></td><td class="texto notacion">BP/S(C)<br>BP/C(S)<br>PB/S(C)<br>PB/C(S)</td><td class="texto notacion">BS/P(C)<br>PC/B(S)</td><td class="texto notacion">BS/C(P)<br>PC/S(B)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Los mismos órdenes cambian de nivel según el grupo. <span class="notacion">CS/P(B)</span> es medio en un ExxP y central en un IxxP, porque la inferior está en otros animales. La pestaña <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a> compara cada código en sus dos grupos.</p>
+</section>
+
+<section id="tipo">
+  <h2><span class="num">4</span>Último animal por tipo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Los cuatro tipos de cada grupo tienen la misma distribución. El último animal es uno de los dos que contienen la inferior en el 87,2 % de los casos. Solo en los órdenes extremos (12,8 %) queda último uno de los otros dos.</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Grupo</th><th>Sleep último</th><th>Blast último</th><th>Play último</th><th>Consume último</th></tr></thead>
+    <tbody>
+      <tr><td>IxxP</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td></tr>
+      <tr><td>ExxP</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td><td class="num">6,4</td></tr>
+      <tr><td>IxxJ</td><td class="num">6,4</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td><td class="num"><strong>43,6</strong></td></tr>
+      <tr><td>ExxJ</td><td class="num"><strong>43,6</strong></td><td class="num">6,4</td><td class="num">6,4</td><td class="num"><strong>43,6</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>Valores en %. En negrita, los animales que contienen la inferior.</p>
+</section>
+
+<section id="prob">
+  <h2><span class="num">5</span>Tabla del modelo <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Cada configuración combina un nivel de orden y una sexualidad. Las 512 configuraciones caen en 12 casilleros, y todas las de un mismo casillero valen lo mismo.</p>
+  <div class="tabla-envoltura"><table class="mapa-calor">
+    <thead><tr><th></th><th>FF<br><small>38 %</small></th><th>MF<br><small>35 %</small></th><th>MM<br><small>20 %</small></th><th>FM<br><small>7 %</small></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">central</th><td style="--p:1.00">1,57</td><td style="--p:0.92">1,44</td><td style="--p:0.53">0,83</td><td style="--p:0.18">0,29</td></tr>
+      <tr><th scope="row">medio</th><td style="--p:0.80">1,26</td><td style="--p:0.74">1,16</td><td style="--p:0.42">0,66</td><td style="--p:0.15">0,23</td></tr>
+      <tr><th scope="row">extremo</th><td style="--p:0.41">0,64</td><td style="--p:0.38">0,59</td><td style="--p:0.22">0,34</td><td class="marcada" style="--p:0.08">0,12</td></tr>
+    </tbody>
+  </table></div>
+  <p class="nota">Casos esperados de cada configuración en 424 títulos. Cada casillero de la fila central reúne 64 configuraciones; los de medio y extremo, 32.</p>
+  <p>Cada cifra es N × P: los 424 títulos por la probabilidad de una configuración de ese casillero, que es el producto de la pareja (1/32), el orden dentro de la pareja y la sexualidad. Para FF central: 424 × 1/32 × 31,1 % × 38 % ≈ 1,57.</p>
+  <p>La más probable es un orden central con FF, y la menos probable, uno extremo con FM, unas 13 veces menos. La sexualidad separa más que el nivel.</p>
+  <p>Los dos ejemplos de INFJ, <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</span> y <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span>-BP/C(S)</span>, caen en el casillero marcado. En el modelo son iguales, y con los datos que hay no se pueden separar.</p>
+</section>
+
+<section id="hardware">
+  <h2><span class="num">6</span>Analogía del hardware <span class="etiqueta hipotesis">hipótesis</span></h2>
+  <p>Una forma de pensar el sistema es tomar las funciones como componentes de una máquina. La analogía sirve para separar tres cosas que el modelo mezcla: capacidad, configuración y uso.</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">En el sistema</th><th class="texto">En hardware</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Función dominante (90 %)</td><td class="texto">Procesador principal</td></tr>
+        <tr><td class="texto">Inferior (10 %)</td><td class="texto">Componente de bajo tope: lento, no roto</td></tr>
+        <tr><td class="texto">Pila de cuatro posiciones</td><td class="texto">Prioridad de ejecución: 1, 2, 3, 4</td></tr>
+        <tr><td class="texto">Pareja de Savior</td><td class="texto">Arquitectura de la máquina; estándar y jumper son dos placas con los mismos componentes y distinto cableado</td></tr>
+        <tr><td class="texto">Observer y Decider</td><td class="texto">Sensores (N, S) y unidades de decisión (T, F)</td></tr>
+        <tr><td class="texto">Animal</td><td class="texto">Bus que conecta un sensor con una unidad de decisión</td></tr>
+        <tr><td class="texto">Uso temprano de la inferior</td><td class="texto">Componente lento en la ruta crítica: el sistema rinde peor</td></tr>
+        <tr><td class="texto">Sombra de la inferior</td><td class="texto">Sobrecalentamiento: sostener el cuello de botella lo estrangula</td></tr>
+        <tr><td class="texto">Crianza</td><td class="texto">Configuración de fábrica y de usuario, que no cambia el silicio</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Con esta lectura, la penalización del modelo tiene sentido: poner el componente lento en la ruta crítica empeora el resultado. La rareza tampoco necesita que alguien la elija. Si una configuración así se sostiene mal, quedan menos máquinas de ese diseño en pie. Es un efecto de selección, no una ley.</p>
+  <p>La pregunta P4 se puede reformular con dos conceptos. La frecuencia base es la capacidad del componente. El throughput efectivo es lo que rinde en la práctica, y puede subir con entrenamiento sin que suba la base. Así, P4 sería: ¿el uso sube el throughput de la inferior sin tocar su base?</p>
+  <div class="bloque-destacado">
+    <p><strong>Dónde se rompe la analogía.</strong> Un humano no es una máquina con configuración fija: elige, se adapta y se cansa. En hardware, uso y carga son lo mismo; en personas, la presión puede venir de la crianza y no de la estructura. Esa parte no cabe en la analogía, y por eso queda abierta.</p>
+  </div>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="03%20-%20Sexualidad%20y%20modalidades.html">← Sexualidad y modalidades</a> <a class="siguiente" href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, que calcula todas las cifras de estas páginas. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

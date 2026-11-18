@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anexos visuales · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .anexos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 1.4rem 0 2rem;
+  }
+  @media (max-width: 44rem) {
+    .anexos-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+  .lamina {
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    break-inside: avoid;
+  }
+  .lamina header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 0.8rem;
+  }
+  .lamina h3 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+  .lamina .formula {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--tenue);
+    background: var(--tinte);
+    border: 1px solid var(--linea);
+    border-radius: 4px;
+    padding: 0.14rem 0.5rem;
+  }
+  .lamina figure {
+    margin: 0;
+  }
+  .lamina img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--linea);
+  }
+  .lamina .meta-animal {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--tenue);
+    margin: 0;
+  }
+  .lamina p.desc {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones por orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html" aria-current="page">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Entendimiento del sistema · Teórico</p>
+  </div>
+  <h1>Anexos visuales · Los cuatro animales</h1>
+  <p class="etiquetas"><span class="etiqueta derivado">ilustraciones</span></p>
+  <p class="lema">Láminas conceptuales de los cuatro animales de OPS (<strong>Consume</strong>, <strong>Sleep</strong>, <strong>Blast</strong> y <strong>Play</strong>), pensadas desde la dirección de su energía y la combinación de necesidades humanas (<span class="fn">Oi/Oe</span> × <span class="fn">Di/De</span>) que representa cada uno.</p>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#animales-abstractos">Láminas abstractas (flujo de energía)</a></li>
+      <li><a href="#animales-figurativos">Láminas figurativas (escenas humanas)</a></li>
+      <li><a href="#resumen-animales">Resumen de energía e información</a></li>
+      <li><a href="#cristales-y-entidades">Cristales y entidades (Observación × Decisión)</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="animales-abstractos">
+  <h2><span class="num">1</span>Láminas abstractas (flujo de energía)</h2>
+  <p>Cada animal cruza una función de observación (<span class="fn">Oe</span> u <span class="fn">Oi</span>) con una de decisión (<span class="fn">Di</span> o <span class="fn">De</span>): <strong>Consume</strong> y <strong>Blast</strong> forman el eje de <strong>Información</strong> (recoger o comunicar conocimiento), mientras que <strong>Sleep</strong> y <strong>Play</strong> forman el eje de <strong>Energía</strong> (conservarla adentro o gastarla en intercambio). Esta serie representa únicamente la dirección y geometría de cada flujo.</p>
+
+  <div class="anexos-grid">
+    <article class="lamina" id="animal-consume">
+      <header>
+        <h3>Consume (C)</h3>
+        <span class="formula">Oe + Di</span>
+      </header>
+      <figure>
+        <img src="img/consume-abstracto.jpg" alt="Ilustración abstracta de Consume: hilos y fragmentos dispersos desde el exterior convergen por curvas centrípetas a través de anillos filtrantes hacia un núcleo cóncavo oscuro en tinta sepia y aguada gris">
+      </figure>
+      <p class="meta-animal">Información · De afuera hacia adentro · Aprender para uno</p>
+      <p class="desc">Flujo centrípeto: recoge estímulos e información dispersa del entorno (<span class="fn">Oe</span>) para filtrarlos hasta condensar solo aquello que encaja con el criterio propio (<span class="fn">Di</span>).</p>
+    </article>
+
+    <article class="lamina" id="animal-sleep">
+      <header>
+        <h3>Sleep (S)</h3>
+        <span class="formula">Oi + Di</span>
+      </header>
+      <figure>
+        <img src="img/sleep-abstracto.jpg" alt="Ilustración abstracta de Sleep: espirales concéntricas en tinta sepia que se repliegan hacia adentro hasta condensarse en un octógono geométrico facetado sobre aguada gris">
+      </figure>
+      <p class="meta-animal">Energía (conservación) · Todo hacia adentro · Procesar y destilar</p>
+      <p class="desc">Recogimiento y síntesis interior: ordena hilos dispersos en una estructura coherente (<span class="fn">Oi</span>) alineada con la identidad interna (<span class="fn">Di</span>), conservando la energía cerrada hacia adentro.</p>
+    </article>
+
+    <article class="lamina" id="animal-blast">
+      <header>
+        <h3>Blast (B)</h3>
+        <span class="formula">Oi + De</span>
+      </header>
+      <figure>
+        <img src="img/blast-abstracto.jpg" alt="Ilustración abstracta de Blast: un poliedro geométrico denso y estructurado proyecta haces lineales y barras graduadas hacia afuera en una dirección firme">
+      </figure>
+      <p class="meta-animal">Información · De adentro hacia afuera · Enseñar y dirigir</p>
+      <p class="desc">Proyección estructurada: parte de un núcleo ya organizado internamente (<span class="fn">Oi</span>) y lanza vectores ordenados con dirección firme hacia el exterior (<span class="fn">De</span>).</p>
+    </article>
+
+    <article class="lamina" id="animal-play">
+      <header>
+        <h3>Play (P)</h3>
+        <span class="formula">Oe + De</span>
+      </header>
+      <figure>
+        <img src="img/play-abstracto.jpg" alt="Ilustración abstracta de Play: nodos circulares, arcos abiertos y trayectorias parabólicas discontinuas que rebotan entre sí en múltiples direcciones">
+      </figure>
+      <p class="meta-animal">Energía (gasto/impulso) · Todo hacia afuera · Ping-pong en vivo</p>
+      <p class="desc">Intercambio cinético en tiempo real: múltiples nodos abiertos y trayectorias que rebotan entre sí (<span class="fn">Oe</span> + <span class="fn">De</span>) en un ida y vuelta continuo sin un centro único fijo.</p>
+    </article>
+  </div>
+</section>
+
+<section id="animales-figurativos">
+  <h2><span class="num">2</span>Láminas figurativas (escenas humanas)</h2>
+  <p>Versión narrativa de los mismos cuatro animales ilustrada con escenas concretas para contrastar la postura individual frente al grupo.</p>
+
+  <div class="anexos-grid">
+    <article class="lamina" id="animal-consume-fig">
+      <header>
+        <h3>Consume (C)</h3>
+        <span class="formula">Oe + Di</span>
+      </header>
+      <figure>
+        <img src="img/consume-figurativo.jpg" alt="Ilustración figurativa de Consume: flujo centrípeto de libros, plantas y objetos del entorno hacia una persona que examina un cristal elegido con lupa">
+      </figure>
+      <p class="meta-animal">Información · De afuera hacia adentro · Aprender para uno</p>
+      <p class="desc">Examina una sola pieza elegida del entorno con lupa propia sin proyectar hacia ninguna audiencia.</p>
+    </article>
+
+    <article class="lamina" id="animal-sleep-fig">
+      <header>
+        <h3>Sleep (S)</h3>
+        <span class="formula">Oi + Di</span>
+      </header>
+      <figure>
+        <img src="img/sleep-figurativo.jpg" alt="Ilustración figurativa de Sleep: figura serena en un refugio iluminado por una lámpara mientras hilos giran hacia adentro hasta condensarse en un prisma junto a un diario cerrado">
+      </figure>
+      <p class="meta-animal">Energía (conservación) · Todo hacia adentro · Procesar y destilar</p>
+      <p class="desc">Refugio sereno a solas donde los pensamientos se destilan en un prisma y un diario cerrado.</p>
+    </article>
+
+    <article class="lamina" id="animal-blast-fig">
+      <header>
+        <h3>Blast (B)</h3>
+        <span class="formula">Oi + De</span>
+      </header>
+      <figure>
+        <img src="img/blast-figurativo.jpg" alt="Ilustración figurativa de Blast: figura firme sobre un escalón con un plano estructurado proyectando un haz ordenado de flechas hacia un grupo atento">
+      </figure>
+      <p class="meta-animal">Información · De adentro hacia afuera · Enseñar y dirigir</p>
+      <p class="desc">Comunica y moviliza al grupo entregando un plano ya organizado desde adentro hacia afuera.</p>
+    </article>
+
+    <article class="lamina" id="animal-play-fig">
+      <header>
+        <h3>Play (P)</h3>
+        <span class="formula">Oe + De</span>
+      </header>
+      <figure>
+        <img src="img/play-figurativo.jpg" alt="Ilustración figurativa de Play: cuatro personas en movimiento alrededor de una mesa intercambiando esferas luminosas, aviones de papel y chispas en arcos dinámicos">
+      </figure>
+      <p class="meta-animal">Energía (gasto/impulso) · Todo hacia afuera · Ping-pong en vivo</p>
+      <p class="desc">Colaboración espontánea y movimiento en vivo probando ideas de ida y vuelta alrededor de la mesa.</p>
+    </article>
+  </div>
+</section>
+
+<section id="resumen-animales">
+  <h2><span class="num">3</span>Resumen de energía e información</h2>
+  <div class="tabla-envoltura">
+    <table>
+      <thead>
+        <tr>
+          <th class="texto">Animal</th>
+          <th class="texto">Fórmula</th>
+          <th class="texto">Moneda Info / Energy</th>
+          <th class="texto">Dirección</th>
+          <th class="texto">Pares en el sistema</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="texto"><strong>Consume</strong> (C)</td>
+          <td class="texto">Oe + Di</td>
+          <td class="texto">Info</td>
+          <td class="texto">Afuera → adentro (para sí)</td>
+          <td class="texto"><a href="tablas.html#combinaciones-funciones">Ver pares Consume</a></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Blast</strong> (B)</td>
+          <td class="texto">Oi + De</td>
+          <td class="texto">Info</td>
+          <td class="texto">Adentro → afuera (a la tribu)</td>
+          <td class="texto"><a href="tablas.html#combinaciones-funciones">Ver pares Blast</a></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Sleep</strong> (S)</td>
+          <td class="texto">Oi + Di</td>
+          <td class="texto">Energy (conserva)</td>
+          <td class="texto">Adentro ↔ adentro</td>
+          <td class="texto"><a href="tablas.html#combinaciones-funciones">Ver pares Sleep</a></td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Play</strong> (P)</td>
+          <td class="texto">Oe + De</td>
+          <td class="texto">Energy (expande)</td>
+          <td class="texto">Afuera ↔ afuera</td>
+          <td class="texto"><a href="tablas.html#combinaciones-funciones">Ver pares Play</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="nota">Lectura relacionada: <a href="01%20-%20Necesidades%20humanas.html#pareja-savior">Las tres necesidades y la pareja de Savior</a>, <a href="tablas.html#ordenes-animales">Los 16 órdenes de animales y tótems</a> y <a href="../metaforas/02%20-%20Animales%20y%20dinamica%20de%20energia.md">Metáforas de Animales y Dinámica de Energía</a>.</p>
+</section>
+
+<section id="cristales-y-entidades">
+  <h2><span class="num">4</span>Cristales y entidades (Observación × Decisión)</h2>
+  <p>Como puente intuitivo entre las láminas y el modelo de <a href="01%20-%20Necesidades%20humanas.html#necesidades">Necesidades humanas</a>, las funciones se pueden pensar en dos planos complementarios:</p>
+  <ul>
+    <li><strong>Observación (<span class="fn">N</span> / <span class="fn">S</span>) como <em>cristales</em>:</strong> refiere a la información, la forma y el camino —lo impersonal que se percibe, se filtra o se estructura (el terreno del <em>miedo</em> al control o al caos). Dentro de ella, <strong>Oi</strong> (<span class="fn ni">Ni</span>, <span class="fn si">Si</span>) actúa como un <em>cristal ya tallado o lente convergente</em> que reduce y fija un cauce, mientras que <strong>Oe</strong> (<span class="fn ne">Ne</span>, <span class="fn se">Se</span>) actúa como <em>luz entrando, materia en bruto o facetas sueltas</em> antes de cerrarse en una forma.</li>
+    <li><strong>Decisión (<span class="fn">T</span> / <span class="fn">F</span>) como <em>entidades</em>:</strong> refiere a quién juzga y quién responde —el «yo» frente a «la tribu» (el terreno del <em>dolor</em> entre identidad y grupo). Dentro de ella, <strong>Di</strong> (<span class="fn ti">Ti</span>, <span class="fn fi">Fi</span>) es una <em>entidad soberana</em> que decide desde un núcleo autónomo (coherencia lógica o valor íntimo), mientras que <strong>De</strong> (<span class="fn te">Te</span>, <span class="fn fe">Fe</span>) es una <em>red o asamblea de entidades</em> que coordina sistemas externos o armoniza el clima compartido.</li>
+  </ul>
+
+  <div class="tabla-envoltura">
+    <table>
+      <thead>
+        <tr>
+          <th class="texto">Animal</th>
+          <th class="texto">Fórmula</th>
+          <th class="texto">Lectura en clave «cristales × entidades»</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="texto"><strong>Consume</strong> (C)</td>
+          <td class="texto">Oe + Di</td>
+          <td class="texto">Una <em>entidad propia</em> (Di) recoge y prueba <em>piezas o destellos sueltos</em> (Oe) del mundo para sí.</td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Sleep</strong> (S)</td>
+          <td class="texto">Oi + Di</td>
+          <td class="texto">Una <em>entidad propia</em> (Di) pule y guarda en silencio su <em>cristal interno</em> (Oi).</td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Blast</strong> (B)</td>
+          <td class="texto">Oi + De</td>
+          <td class="texto">Entrega un <em>cristal ya tallado</em> (Oi) a la <em>red de entidades</em> (De) para ordenar, resumir o enseñar.</td>
+        </tr>
+        <tr>
+          <td class="texto"><strong>Play</strong> (P)</td>
+          <td class="texto">Oe + De</td>
+          <td class="texto">Varias <em>entidades</em> (De) intercambian y rebotan <em>destellos y piezas crudas</em> (Oe) en vivo entre sí.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bloque-destacado">
+    <p><strong>Nota visual:</strong> en la carpeta de metáforas (<a href="../metaforas/01%20-%20Ejes%20de%20funciones%20y%20conciencias%20internas.md">Ejes de funciones y conciencias internas</a>) las funciones de decisión también aparecen personificadas como agentes (relojero, director de orquesta, jurado). El borrador para completar la serie visual de las 8 funciones sigue en <a href="pendiente.html">pendiente.html</a>.</p>
+  </div>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="tablas.html">← Tablas</a> <a class="siguiente" href="08%20-%20Regex%20de%20configuraciones.html">Python →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Anexo complementario de las pestañas de <code>08 - Entendimientos/teorico/</code>, usando la hoja común <a href="estilo.css"><code>estilo.css</code></a>. Ilustraciones almacenadas en <code>img/</code>.</p>
+</footer>
+
+</div>
+</body>
+</html>

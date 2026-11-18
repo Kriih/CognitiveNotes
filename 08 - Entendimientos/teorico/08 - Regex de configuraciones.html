@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regex de configuraciones · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html" aria-current="page">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Modelo de configuraciones OPS · Código</p>
+  </div>
+  <h1>Regex de configuraciones</h1>
+  <p class="lema">Una regex que dice si un código como <code>FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</code> existe y en qué nivel cae, armada desde la lógica del modelo y probada contra él. Documentación de <code>regex_configuraciones.py</code> y del cuaderno <code>probar_regex.ipynb</code>.</p>
+  <dl class="ficha">
+    <div>
+      <dt>Códigos válidos</dt>
+      <dd>512: 256 centrales, 128 medios y 128 extremos</dd>
+    </div>
+    <div>
+      <dt>Probados</dt>
+      <dd>7.685 contra el modelo, 0 errores</dd>
+    </div>
+    <div>
+      <dt>Sabores</dt>
+      <dd>Python, PCRE y JavaScript</dd>
+    </div>
+    <div>
+      <dt>Dependencias</dt>
+      <dd>ninguna fuera de la biblioteca estándar</dd>
+    </div>
+  </dl>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#archivos">Archivos</a></li>
+      <li><a href="#formato">Formato del código</a></li>
+      <li><a href="#validez">Reglas de validez</a></li>
+      <li><a href="#nivel">Regla del nivel</a></li>
+      <li><a href="#regex">Las dos regex</a></li>
+      <li><a href="#api">Qué hay en el script</a></li>
+      <li><a href="#uso">Línea de comandos</a></li>
+      <li><a href="#prueba">Cómo se prueba</a></li>
+      <li><a href="#cuaderno">El cuaderno</a></li>
+      <li><a href="#limites">Límites</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="archivos">
+  <h2><span class="num">1</span>Archivos</h2>
+  <p>El código vive junto al modelo, y el cuaderno para probarlo, en esta carpeta. Ninguno necesita más que la biblioteca estándar de Python.</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th class="texto">Archivo</th><th class="texto">Carpeta</th><th class="texto">Qué hace</th></tr></thead>
+    <tbody>
+      <tr><td class="texto"><code>regex_configuraciones.py</code></td><td class="texto"><code>workflow/02 - Entendimiento del sistema/</code></td><td class="texto">Arma las dos regex, clasifica códigos y prueba la regex contra el modelo.</td></tr>
+      <tr><td class="texto"><code>modelo_probabilidades.py</code></td><td class="texto"><code>workflow/02 - Entendimiento del sistema/</code></td><td class="texto">El modelo de las pestañas. Es la referencia contra la que se prueba la regex.</td></tr>
+      <tr><td class="texto"><code>probar_regex.ipynb</code></td><td class="texto"><code>08 - Entendimientos/teorico/</code></td><td class="texto">Cuaderno de Jupyter para probar códigos a mano y ver las tablas.</td></tr>
+      <tr><td class="texto"><code>_generar_pestanas.py</code>, <code>_fuente.html</code></td><td class="texto"><code>08 - Entendimientos/teorico/</code></td><td class="texto">El texto de todas las pestañas y el script que las arma, junto con <code>estilo.css</code> y esta página.</td></tr>
+      <tr><td class="texto"><code>_generar_notebook.py</code></td><td class="texto"><code>08 - Entendimientos/teorico/</code></td><td class="texto">Escribe el cuaderno.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="formato">
+  <h2><span class="num">2</span>Formato del código</h2>
+  <p>La regex lee los códigos con la notación de los títulos, sin espacios ni partes extra. Ejemplo: <code>FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</code>.</p>
+  <dl class="formula">
+    <dt>FM</dt><dd>Sexualidad: FF, MF, MM o FM.</dd>
+    <dt><span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span></dt><dd>Las dos Savior, la primera función a la izquierda.</dd>
+    <dt>SC</dt><dd>Los dos primeros animales.</dd>
+    <dt>/P</dt><dd>El tercer animal.</dd>
+    <dt>(B)</dt><dd>El cuarto animal, entre paréntesis.</dd>
+  </dl>
+  <p>Los animales se escriben con su inicial: S (Sleep), P (Play), C (Consume) y B (Blast).</p>
+</section>
+
+<section id="validez">
+  <h2><span class="num">3</span>Reglas de validez <span class="etiqueta derivado">derivado</span></h2>
+  <p>Un código es válido si cumple las cinco reglas. Son las mismas de la pestaña <a href="02%20-%20Reglas.html#validez">Reglas</a>.</p>
+  <ol>
+    <li><strong>Sexualidad.</strong> Una de las cuatro.</li>
+    <li><strong>Pareja.</strong> Un Observer (<span class="fn"><span class="ni">Ni</span></span>, <span class="fn"><span class="si">Si</span></span>, <span class="fn"><span class="ne">Ne</span></span>, <span class="fn"><span class="se">Se</span></span>) y un Decider (<span class="fn"><span class="fi">Fi</span></span>, <span class="fn"><span class="fe">Fe</span></span>, <span class="fn"><span class="ti">Ti</span></span>, <span class="fn"><span class="te">Te</span></span>), en cualquier orden. Las 32 parejas corresponden a los 16 tipos, dos por tipo.</li>
+    <li><strong>Primer animal.</strong> Lo fija la orientación de las dos Savior (tabla de abajo).</li>
+    <li><strong>Segundo animal.</strong> De la otra clase que el primero. Sleep y Play son una clase; Consume y Blast, la otra.</li>
+    <li><strong>Tercero y cuarto.</strong> Los dos animales que quedan, en cualquier orden.</li>
+  </ol>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Observer</th><th>Decider</th><th>Primer animal</th><th class="texto">Órdenes válidos</th></tr></thead>
+    <tbody>
+      <tr><td>Oi</td><td>Di</td><td>S</td><td class="texto notacion">SC/P(B), SC/B(P), SB/P(C), SB/C(P)</td></tr>
+      <tr><td>Oe</td><td>De</td><td>P</td><td class="texto notacion">PC/S(B), PC/B(S), PB/S(C), PB/C(S)</td></tr>
+      <tr><td>Oe</td><td>Di</td><td>C</td><td class="texto notacion">CS/P(B), CS/B(P), CP/S(B), CP/B(S)</td></tr>
+      <tr><td>Oi</td><td>De</td><td>B</td><td class="texto notacion">BS/P(C), BS/C(P), BP/S(C), BP/C(S)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Así quedan 32 parejas × 4 sexualidades × 4 órdenes = 512 códigos válidos.</p>
+</section>
+
+<section id="nivel">
+  <h2><span class="num">4</span>Regla del nivel <span class="etiqueta derivado">derivado</span></h2>
+  <p>El modelo clasifica cada orden como central, medio o extremo según cuánto usa la función inferior en las posiciones 2 y 3 (pestaña <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html#uso">Uso de la inferior y niveles</a>). La regex no hace esa cuenta: usa una regla equivalente que solo mira posiciones.</p>
+  <div class="bloque-destacado">
+    <p><strong>Hay un animal que comparte con el Savior la letra de la primera función y no contiene la inferior. Su posición da el nivel: 2º es central, 3º es medio y 4º es extremo.</strong></p>
+  </div>
+  <p>Ese animal es el 1+3: el que forman la primera y la tercera función. Por eso el nivel también se lee como cuánto coinciden los tres primeros animales con las tres primeras funciones (pestaña <a href="02%20-%20Reglas.html#top3">Reglas, Los tres Top 3</a>).</p>
+  <p>Cuál es depende de si la primera función es Observer o Decider:</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Primera función</th><th class="texto">Comparte</th><th class="texto">Pares de animales</th></tr></thead>
+    <tbody>
+      <tr><td>Observer</td><td class="texto">la O</td><td class="texto notacion">S–B, P–C</td></tr>
+      <tr><td>Decider</td><td class="texto">la D</td><td class="texto notacion">S–C, P–B</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Ejemplo.</strong> En <code>FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</code> el Savior es S y la primera función es <span class="fn"><span class="ni">Ni</span></span>, un Observer. El animal que marca el nivel es B, el que comparte la Oi. Está 4º, así que el orden es extremo.</p>
+  <h3>Por qué es la misma regla</h3>
+  <p>La inferior es la opuesta de la primera función, así que está en dos de los tres animales que siguen al Savior. El tercero es justamente el que comparte la letra de la primera función, y siempre es de la otra clase, así que puede ir 2º. Según dónde quede, el uso de la inferior es:</p>
+  <div class="tabla-envoltura"><table>
+    <thead><tr><th>Posición del animal</th><th>Uso de la inferior</th><th>d</th><th>Nivel</th></tr></thead>
+    <tbody>
+      <tr><td>2º</td><td class="num">0 + 0,5 = 0,5</td><td class="num">0</td><td><span class="n-central">central</span></td></tr>
+      <tr><td>3º</td><td class="num">1 + 0 = 1</td><td class="num">1</td><td><span class="n-medio">medio</span></td></tr>
+      <tr><td>4º</td><td class="num">1 + 0,5 = 1,5</td><td class="num">2</td><td><span class="n-extremo">extremo</span></td></tr>
+    </tbody>
+  </table></div>
+  <p>Con d = 2 · (uso − 0,5), igual que en el modelo. Si el animal va 2º, el 3º y el 4º se pueden intercambiar; por eso cada pareja tiene dos órdenes centrales, uno medio y uno extremo.</p>
+</section>
+
+<section id="regex">
+  <h2><span class="num">5</span>Las dos regex</h2>
+  <p>Las dos se arman en el script a partir de las tablas de arriba; no se escriben a mano. Aquí están en la forma de PCRE y JavaScript, que es la que acepta regex101. En Python los grupos con nombre se escriben <code style="white-space:nowrap">(?P&lt;nombre&gt;…)</code> y el resto es igual.</p>
+  <h3>Validez</h3>
+  <p>Cuatro ramas, una por animal Savior. Cada una une las parejas que dan ese Savior con sus cuatro órdenes válidos.</p>
+  <pre class="regex"><code>^(?:FF|MF|MM|FM)-(?:(?:[NS]i/[FT]i|[FT]i/[NS]i)-(?:SC/P\(B\)|SC/B\(P\)|SB/P\(C\)|SB/C\(P\))|(?:[NS]e/[FT]e|[FT]e/[NS]e)-(?:PC/S\(B\)|PC/B\(S\)|PB/S\(C\)|PB/C\(S\))|(?:[NS]e/[FT]i|[FT]i/[NS]e)-(?:CS/P\(B\)|CS/B\(P\)|CP/S\(B\)|CP/B\(S\))|(?:[NS]i/[FT]e|[FT]e/[NS]i)-(?:BS/P\(C\)|BS/C\(P\)|BP/S\(C\)|BP/C\(S\)))$</code></pre>
+  <h3>Validez y nivel</h3>
+  <p>Empieza con un lookahead, <code>(?=…)</code>, que exige la regex de validez. Después vienen tres grupos con nombre, <code>central</code>, <code>medio</code> y <code>extremo</code>. Cada uno busca el animal que marca el nivel en su posición, con una rama para la primera función Observer y otra para Decider. En un código válido participa exactamente uno de los tres grupos.</p>
+  <pre class="regex"><code>^(?=(?:FF|MF|MM|FM)-(?:(?:[NS]i/[FT]i|[FT]i/[NS]i)-(?:SC/P\(B\)|SC/B\(P\)|SB/P\(C\)|SB/C\(P\))|(?:[NS]e/[FT]e|[FT]e/[NS]e)-(?:PC/S\(B\)|PC/B\(S\)|PB/S\(C\)|PB/C\(S\))|(?:[NS]e/[FT]i|[FT]i/[NS]e)-(?:CS/P\(B\)|CS/B\(P\)|CP/S\(B\)|CP/B\(S\))|(?:[NS]i/[FT]e|[FT]e/[NS]i)-(?:BS/P\(C\)|BS/C\(P\)|BP/S\(C\)|BP/C\(S\)))$)(?:(?&lt;central&gt;..-(?:[NS]./[FT].-(?:SB/.\(.\)|PC/.\(.\)|CP/.\(.\)|BS/.\(.\))|[FT]./[NS].-(?:SC/.\(.\)|PB/.\(.\)|CS/.\(.\)|BP/.\(.\))))|(?&lt;medio&gt;..-(?:[NS]./[FT].-(?:S./B\(.\)|P./C\(.\)|C./P\(.\)|B./S\(.\))|[FT]./[NS].-(?:S./C\(.\)|P./B\(.\)|C./S\(.\)|B./P\(.\))))|(?&lt;extremo&gt;..-(?:[NS]./[FT].-(?:S./.\(B\)|P./.\(C\)|C./.\(P\)|B./.\(S\))|[FT]./[NS].-(?:S./.\(C\)|P./.\(B\)|C./.\(S\)|B./.\(P\)))))$</code></pre>
+</section>
+
+<section id="api">
+  <h2><span class="num">6</span>Qué hay en el script</h2>
+  <dl class="api">
+    <dt>PAREJA</dt><dd>Para cada animal Savior, las dos formas de pareja que lo dan (Observer primero o Decider primero), como fragmentos de regex.</dd>
+    <dt>OTRA_CLASE</dt><dd>Los animales que pueden ir segundos después de cada Savior.</dd>
+    <dt>GEMELO</dt><dd>El animal que marca el nivel, según el Savior y según si la primera función es Observer (<code>"obs"</code>) o Decider (<code>"dec"</code>).</dd>
+    <dt>animales_validos(sav)</dt><dd>Los cuatro órdenes válidos que empiezan por <code>sav</code>, ya escapados para la regex.</dd>
+    <dt>regex_validez()</dt><dd>Devuelve la regex de validez (sintaxis de Python).</dd>
+    <dt>regex_nivel()</dt><dd>Devuelve la regex de validez y nivel (sintaxis de Python).</dd>
+    <dt>para_js(rx)</dt><dd>Pasa una regex a la sintaxis de PCRE y JavaScript (<code style="white-space:nowrap">(?P&lt;</code> → <code style="white-space:nowrap">(?&lt;</code>).</dd>
+    <dt>VALIDEZ, NIVEL</dt><dd>Las dos regex ya compiladas.</dd>
+    <dt>clasificar(codigo)</dt><dd>Devuelve <code>"central"</code>, <code>"medio"</code>, <code>"extremo"</code> o <code>None</code> si el código no es válido.</dd>
+    <dt>probar()</dt><dd>La prueba completa contra el modelo (<a href="#prueba">sección 8</a>). Devuelve <code>True</code> si no hay errores.</dd>
+  </dl>
+</section>
+
+<section id="uso">
+  <h2><span class="num">7</span>Línea de comandos</h2>
+  <p>Desde <code>workflow/02 - Entendimiento del sistema/</code>:</p>
+  <h3>Imprimir las dos regex</h3>
+  <pre><code>python3 regex_configuraciones.py</code></pre>
+  <h3>Clasificar códigos</h3>
+  <p>Los códigos van entre comillas, porque el paréntesis tiene significado en la terminal.</p>
+  <pre><code>python3 regex_configuraciones.py &quot;FM-Ni/Ti-SC/P(B)&quot; &quot;FM-Si/Te-BS/C(P)&quot; &quot;FF-Ni/Ti-SP/C(B)&quot;
+<span class="salida">FM-Ni/Ti-SC/P(B): extremo
+FM-Si/Te-BS/C(P): central
+FF-Ni/Ti-SP/C(B): no válido</span></code></pre>
+  <h3>Probar contra el modelo</h3>
+  <pre><code>python3 regex_configuraciones.py --probar
+<span class="salida">7685 códigos probados, 512 válidos según el modelo, 0 errores.
+Válidos por nivel: {&#x27;central&#x27;: 256, &#x27;medio&#x27;: 128, &#x27;extremo&#x27;: 128}</span></code></pre>
+  <p>Si hay errores, imprime cada código que falla y termina con código de salida 1.</p>
+  <h3>Desde otro script</h3>
+  <pre><code>import regex_configuraciones as rc
+
+rc.clasificar(&quot;FM-Ni/Fe-BP/C(S)&quot;)    # &quot;extremo&quot;
+rc.VALIDEZ.match(&quot;FF-Ni/Ne-SC/P(B)&quot;)  # None: dos Observers</code></pre>
+</section>
+
+<section id="prueba">
+  <h2><span class="num">8</span>Cómo se prueba</h2>
+  <p><code>probar()</code> no compara la regex consigo misma: compara contra los niveles que calcula <code>modelo_probabilidades.py</code> con la regla del uso de la inferior. Para eso genera todos los códigos posibles con este formato:</p>
+  <ul>
+    <li>las 4 sexualidades y una inválida (<code>XX</code>);</li>
+    <li>las 64 parejas de dos funciones cualesquiera, también las que no son válidas (dos Observers, dos Deciders o la misma función dos veces);</li>
+    <li>los 24 órdenes de los cuatro animales.</li>
+  </ul>
+  <p>Son 5 × 64 × 24 = 7.680 códigos, más 5 con errores de formato (un espacio al final, minúsculas, sin barra ni paréntesis, guion en lugar de barra y el texto vacío). Para cada uno revisa dos cosas: que la regex de validez acepte exactamente los 512 códigos del modelo y que la de nivel dé el mismo nivel que el modelo.</p>
+  <p>Resultado: 7.685 códigos, 0 errores. La forma de JavaScript se probó aparte con Node, sobre los mismos 7.680 códigos, y da lo mismo que Python.</p>
+</section>
+
+<section id="cuaderno">
+  <h2><span class="num">9</span>El cuaderno</h2>
+  <p><code>probar_regex.ipynb</code> está en esta carpeta y busca los dos scripts subiendo desde donde se abre, así que funciona mientras siga dentro del proyecto. Tiene nueve partes:</p>
+  <ol>
+    <li><strong>Preparación.</strong> Importa los scripts.</li>
+    <li><strong>Las dos regex</strong>, para copiar.</li>
+    <li><strong>Tus códigos.</strong> Se edita la lista <code>codigos</code> y se vuelve a ejecutar la celda. Cada código sale con tres respuestas que tienen que coincidir: la de la regex, la regla explicada paso a paso (que dice qué regla falla si el código no es válido) y la del modelo.</li>
+    <li><strong>Una pareja.</strong> Con <code>pareja = "Ni/Ti"</code> muestra sus cuatro órdenes con el nivel, el uso de la inferior y la probabilidad.</li>
+    <li><strong>Los tres Top 3.</strong> Para cada código muestra los rankings de funciones, modalidades y animales con lo que queda afuera, cuántas veces aparece cada función en los tres primeros animales, el doblemente activado, las monedas I/E e Info/Energy y el lugar del 1+3. Compara la regla de las modalidades con la tabla de OPS.</li>
+    <li><strong>El sistema como autómata.</strong> Construye el autómata mínimo que lee el código pieza por pieza: 23 estados para la validez y 49 con el nivel, más uno de rechazo. Después de la 1ª función los estados son los cuatro grupos; después de la 2ª, el animal Savior (validez) o grupo × forma (nivel), y la sexualidad se lee y se olvida. Lo prueba contra la regex en los 7.680 códigos y lo dibuja. Con pesos, el producto de las flechas reproduce las probabilidades del modelo.</li>
+    <li><strong>Las 32 parejas</strong>, por grupo en el orden IxxP, ExxP, IxxJ, ExxJ, con sus órdenes centrales, el medio y el extremo.</li>
+    <li><strong>Prueba completa</strong> contra el modelo.</li>
+    <li><strong>regex101.</strong> Cómo pegar la regex (flag <code>m</code>, sabor PCRE2 o ECMAScript) y la lista de códigos para probarla allí.</li>
+  </ol>
+  <p>Para abrirlo hace falta un kernel de Jupyter. Con uv, desde esta carpeta:</p>
+  <pre><code>uv run --with jupyter jupyter lab probar_regex.ipynb</code></pre>
+  <p>También se abre en VS Code con la extensión de Jupyter, que ofrece instalar <code>ipykernel</code> al elegir el intérprete.</p>
+</section>
+
+<section id="limites">
+  <h2><span class="num">10</span>Límites <span class="etiqueta abierto">abierto</span></h2>
+  <ul>
+    <li><strong>Hereda la hipótesis.</strong> La regex valida la sintaxis del sistema, pero el nivel sale de la regla del uso de la inferior, que es una hipótesis del modelo (pestaña <a href="07%20-%20Limites.html">Límites</a>). Si esa regla cambia, hay que cambiar <code>GEMELO</code> o la regla, y volver a correr la prueba.</li>
+    <li><strong>No da el grupo.</strong> La regex dice validez y nivel, no si el código es IxxP, ExxP, IxxJ o ExxJ, ni si la pareja es estándar o jumper. El cuaderno lo calcula aparte con el modelo.</li>
+    <li><strong>Solo esta notación.</strong> No acepta espacios, minúsculas ni otras partes del tipo completo, como el sexual o el social.</li>
+    <li><strong>Es larga.</strong> La regex de nivel es difícil de leer. La versión legible es el script, que la arma desde tablas cortas.</li>
+  </ul>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="anexos.html">← Anexos</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Código: <code>workflow/02 - Entendimiento del sistema/regex_configuraciones.py</code>. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

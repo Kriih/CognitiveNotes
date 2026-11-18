@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sexualidad y modalidades · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html" aria-current="page">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Modelo de configuraciones OPS</p>
+  </div>
+  <h1>Sexualidad y modalidades</h1>
+  <p class="etiquetas"><span class="etiqueta derivado">derivado</span></p>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#masculina-femenina">Funciones masculinas y femeninas</a></li>
+      <li><a href="#sexualidades">Las cuatro sexualidades</a></li>
+      <li><a href="#las-cuatro">Las cuatro modalidades</a></li>
+      <li><a href="#orden">El orden de las modalidades</a></li>
+      <li><a href="#top3-modalidades">Relación con los Top 3</a></li>
+      <li><a href="#cautelas">Cautelas</a></li>
+      <li><a href="#fuentes-modalidades">Fuentes</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="modalidades">
+  <p>La capa que OPS llama "Sexuals" se explica en tres pasos: qué es una función masculina o femenina, cómo eso arma las cuatro sexualidades y cómo cada sexualidad ordena las cuatro modalidades. Todo sale de los documentos de OPS, salvo la lectura como Top 3, que se marca como hipótesis.</p>
+  <p>OPS lo cuenta como 128 tipos (las 32 parejas de Savior por sus cuatro órdenes de animales) multiplicados por cuatro versiones sexuales: son las 512 configuraciones del modelo. Los colores siguen los de OPS: cada sexualidad tiene el suyo (<span class="sx sx-ff">FF</span> <span class="sx sx-fm">FM</span> <span class="sx sx-mf">MF</span> <span class="sx sx-mm">MM</span>), y cada modalidad lleva el de la sexualidad en la que va primera.</p>
+  <p class="nota">Nombres: <strong>sexualidad</strong> es FF, FM, MF o MM (en OPS, "combinación sexual") y <strong>modalidad</strong> es Tester, Visual, Audio o Kinesthetic.</p>
+
+  <h3 id="masculina-femenina">Funciones masculinas y femeninas</h3>
+  <p>Cada función de una persona puede ser masculina o femenina. No se refiere al sexo ni al género de la persona.</p>
+  <ul>
+    <li><strong>Masculina:</strong> firme, difícil de mover, que empuja e insiste. Es la función terca, la que siempre cree tener razón. OPS la resume como inflexible, agresiva, impositiva y persistente.</li>
+    <li><strong>Femenina:</strong> flexible, que cede, tranquila, olvidadiza. OPS la resume como flexible, tranquila, no confrontacional y olvidadiza.</li>
+  </ul>
+  <p>La pregunta práctica para distinguirlas es qué cede y qué no cede en la persona. Se decide con dos monedas:</p>
+  <ul>
+    <li><strong>Sensorial M/F:</strong> la función sensorial (<span class="fn si">Si</span> o <span class="fn se">Se</span>), esté donde esté en el stack.</li>
+    <li><strong>De M/F:</strong> el Decider extravertido (<span class="fn fe">Fe</span> o <span class="fn te">Te</span>), esté donde esté.</li>
+  </ul>
+  <p>El resto sale por pares opuestos: si la sensorial es masculina, la intuición es femenina; si el De es masculino, el Di del mismo eje es femenino. Cada persona queda con dos funciones masculinas y dos femeninas. Para cualquier tipo, las letras quedan así (las filas marcadas son las dos monedas; las otras dos salen por oposición):</p>
+  <div class="tabla-envoltura">
+    <table class="letras-sexuales">
+      <thead><tr><th class="texto">Función</th><th><span class="sx sx-ff">FF</span></th><th><span class="sx sx-fm">FM</span></th><th><span class="sx sx-mf">MF</span></th><th><span class="sx sx-mm">MM</span></th></tr></thead>
+      <tbody>
+        <tr class="moneda"><td class="texto">Sensorial (<span class="fn"><span class="se">Se</span>/<span class="si">Si</span></span>)</td><td>F</td><td>F</td><td>M</td><td>M</td></tr>
+        <tr><td class="texto">Intuición (<span class="fn"><span class="ne">Ne</span>/<span class="ni">Ni</span></span>)</td><td>M</td><td>M</td><td>F</td><td>F</td></tr>
+        <tr class="moneda"><td class="texto">De (<span class="fn"><span class="fe">Fe</span>/<span class="te">Te</span></span>)</td><td>F</td><td>M</td><td>F</td><td>M</td></tr>
+        <tr><td class="texto">Di (<span class="fn"><span class="fi">Fi</span>/<span class="ti">Ti</span></span>)</td><td>M</td><td>F</td><td>M</td><td>F</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>El ejemplo de OPS es un <span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span>: en FF quedan masculinas <span class="fn ne">Ne</span> y <span class="fn fi">Fi</span>; en FM, <span class="fn ne">Ne</span> y <span class="fn te">Te</span>; en MF, <span class="fn fi">Fi</span> y <span class="fn si">Si</span>; en MM, <span class="fn te">Te</span> y <span class="fn si">Si</span>. En <span class="notacion">FM-<span class="fn"><span class="ni">Ni</span>/<span class="ti">Ti</span></span>-SC/P(B)</span>:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Función</th><th class="texto"><span class="fn ni">Ni</span></th><th class="texto"><span class="fn ti">Ti</span></th><th class="texto"><span class="fn fe">Fe</span></th><th class="texto"><span class="fn se">Se</span></th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Letra</td><td class="texto">M</td><td class="texto">F</td><td class="texto">M</td><td class="texto">F</td></tr>
+        <tr><td class="texto">De dónde sale</td><td class="texto">opuesta de la sensorial</td><td class="texto">opuesta del De</td><td class="texto">De masculino (la M)</td><td class="texto">sensorial femenina (la F)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="sexualidades">Las cuatro sexualidades</h3>
+  <p>Las dos letras del código son, en orden, la de la sensorial y la del De. Cada sexualidad tiene un nombre en OPS, una tendencia y una memoria asociada, que depende solo de la sensorial:</p>
+  <div class="tabla-envoltura">
+    <table class="tabla-sexualidades">
+      <thead><tr><th>Sexualidad</th><th>Sensorial</th><th>De</th><th class="texto">Nombre en OPS</th><th class="texto">Tiende a</th><th class="texto">Memoria</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sx sx-ff">FF</span></td><td>F</td><td>F</td><td class="texto">Double Feminine</td><td class="texto">sensibilidad a las vibraciones, las texturas y los cambios del entorno</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-fm">FM</span></td><td>F</td><td>M</td><td class="texto">"Visual"</td><td class="texto">fijarse en cómo se ve algo; notar lo que está fuera de lugar</td><td class="texto">patrones; olvida la línea de tiempo</td></tr>
+        <tr><td><span class="sx sx-mf">MF</span></td><td>M</td><td>F</td><td class="texto">"Audio"</td><td class="texto">captar y recordar sonidos y palabras</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+        <tr><td><span class="sx sx-mm">MM</span></td><td>M</td><td>M</td><td class="texto">Double Masculine</td><td class="texto">aprender con el espacio, el peso y el impulso</td><td class="texto">línea de tiempo; olvida los patrones</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Con sensorial femenina, la intuición es masculina y retiene los patrones. Con sensorial masculina, se retiene el orden de los eventos.</p>
+
+  <h3 id="las-cuatro">Las cuatro modalidades</h3>
+  <p>Cada modalidad es una combinación de las dos letras, igual que cada animal combina una letra Observer y una Decider. Se llama como la sexualidad en la que va primera:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead><tr><th class="texto">Sensorial \ De</th><th class="texto">De F</th><th class="texto">De M</th></tr></thead>
+      <tbody>
+        <tr><td class="texto">Sensorial F</td><td class="texto m-ff">Tester (FF)</td><td class="texto m-fm">Visual (FM)</td></tr>
+        <tr><td class="texto">Sensorial M</td><td class="texto m-mf">Audio (MF)</td><td class="texto m-mm">Kinesthetic (MM)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <dl class="formula">
+    <dt>Tester</dt><dd>Conciencia situacional: sensibilidad a las vibraciones y a los olores, gusto por moverse. Recuerda los eventos como imágenes.</dd>
+    <dt>Visual</dt><dd>Aprender viendo: convertir las historias en imágenes, sensibilidad a la luz y al color.</dd>
+    <dt>Audio</dt><dd>Aprender escuchando: convertir lo escrito en frases, sensibilidad a los sonidos.</dd>
+    <dt>Kinesthetic</dt><dd>Conciencia espacial: del peso, del impulso y del movimiento. Recuerda los eventos en una línea de tiempo.</dd>
+  </dl>
+
+  <h3 id="orden">El orden de las modalidades</h3>
+  <p>Cada persona tiene las cuatro, ordenadas siempre con la misma regla: primero la propia, después la que comparte la letra sensorial, después la que comparte la del De y al final la opuesta. Las dos primeras son las dominantes y las dos últimas, las inferiores.</p>
+  <div class="modalidades-ops" role="group" aria-label="Orden de las modalidades por sexualidad, como en OPS">
+    <div>
+      <p class="cab">FF</p>
+      <p class="par sx-ff">Tester<br>Visual</p>
+      <p class="par sx-ff">Audio<br>Kinesthetic</p>
+    </div>
+    <div>
+      <p class="cab">FM</p>
+      <p class="par sx-fm">Visual<br>Tester</p>
+      <p class="par sx-fm">Kinesthetic<br>Audio</p>
+    </div>
+    <div>
+      <p class="cab">MF</p>
+      <p class="par sx-mf">Audio<br>Kinesthetic</p>
+      <p class="par sx-mf">Tester<br>Visual</p>
+    </div>
+    <div>
+      <p class="cab">MM</p>
+      <p class="par sx-mm">Kinesthetic<br>Audio</p>
+      <p class="par sx-mm">Visual<br>Tester</p>
+    </div>
+  </div>
+  <p class="nota">Así lo presenta OPS: en cada sexualidad, el cuadro de arriba son las dos dominantes y el de abajo, las dos inferiores.</p>
+  <div class="bloque-destacado">
+    <p><strong>La moneda sensorial elige qué par domina:</strong> con sensorial F, Tester y Visual; con sensorial M, Audio y Kinesthetic. Es la fila de la tabla de <a href="#las-cuatro">las cuatro modalidades</a>.</p>
+    <p><strong>La moneda del De elige el orden dentro de cada par:</strong> el De F pone primero a Tester o a Audio; el De M, a Visual o a Kinesthetic. Es la columna de esa tabla.</p>
+    <p>Por eso la letra sensorial pesa más que la del De.</p>
+  </div>
+
+  <h3 id="top3-modalidades">Relación con los Top 3 <span class="etiqueta hipotesis">hipótesis</span></h3>
+  <p>Leídas como Top 3 (pestaña <a href="02%20-%20Reglas.html#top3">Reglas</a>), lo que queda afuera de las modalidades es siempre la opuesta, la de las dos letras contrarias. Las dos letras propias aparecen dos veces en las tres primeras, así que la modalidad propia es la más reforzada. Las modalidades se comportan siempre como un orden de animales cuyo último es el opuesto del Savior: nunca se desordenan. OPS no habla de un Top 3 en esta capa; separa dos dominantes y dos inferiores.</p>
+
+  <h3 id="cautelas">Cautelas <span class="etiqueta abierto">abierto</span></h3>
+  <ul>
+    <li><strong>No son rasgos de personalidad.</strong> La modalidad marca más facilidad en un canal de percepción y aprendizaje, no un carácter.</li>
+    <li><strong>Tester está poco definido.</strong> Los documentos lo describen como conciencia situacional, pero qué es en concreto sigue abierto.</li>
+    <li><strong>Lo anecdótico va aparte.</strong> Las concentraciones de bailarines, diseñadores, músicos o atletas en cada grupo son observaciones de OPS, y las historias de la tribu antigua son ilustraciones. Lo que OPS dice sobre identidad de género o atracción lo presenta como un tema en investigación.</li>
+    <li><strong>Son monedas difíciles.</strong> No tienen un procedimiento propio fuera de preguntarse qué cede y qué no, y están entre las que más se corrigen cuando alguien vuelve a tiparse.</li>
+  </ul>
+
+  <h3 id="fuentes-modalidades">Fuentes</h3>
+  <p>De dónde sale cada parte de esta sección:</p>
+  <ul>
+    <li><strong><a href="../../05%20-%20ObjectivePersonality/Documentos/OPS%20traducido.html">OPS traducido</a></strong>, capítulo "Sexuales": la cuenta de 128 tipos por cuatro versiones sexuales, los adjetivos de las funciones masculinas y femeninas, el ejemplo <span class="fn"><span class="ne">Ne</span>/<span class="fi">Fi</span></span>, los cuadros del orden de las modalidades con sus colores, la tendencia de cada sexualidad, la memoria asociada y las descripciones de las modalidades. Está reescrito, no copiado.</li>
+    <li><strong><a href="../../05%20-%20ObjectivePersonality/03%20-%20Documentos/Sexuals/Sexuals.txt">Sexuals.txt</a></strong>, sección 5: confirma el orden completo de las cuatro modalidades en cada sexualidad.</li>
+    <li><strong>Derivado aquí</strong>, sin supuestos nuevos: la tabla de letras por función, la tabla de las cuatro modalidades (sensorial por De) y la regla de las dos monedas, que explica el orden de los cuadros.</li>
+    <li><strong>Hipótesis:</strong> la lectura de las modalidades como Top 3. OPS no la plantea.</li>
+    <li><strong>Ajustes de presentación:</strong> los colores son los de OPS, pero FF lleva texto oscuro para que se lea. Las profesiones y los relatos de la tribu antigua quedan solo en las cautelas.</li>
+  </ul>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="02%20-%20Reglas.html">← Reglas</a> <a class="siguiente" href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Modelo: <code>workflow/02 - Entendimiento del sistema/modelo_probabilidades.py</code>, que calcula todas las cifras de estas páginas. Estilo según la Pauta de html por función 1.7, en una hoja común (<code>estilo.css</code>): excepción a la regla de archivo autocontenido. Documento de trabajo, no publicado.</p>
+</footer>
+
+</div>
+</body>
+</html>

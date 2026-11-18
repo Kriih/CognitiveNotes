@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidal waves, traumas y problemas por moneda · Modelo de configuraciones OPS</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+  :root {
+    /* 01 O/D y 03 Oi/Oe: verde oliva medio entre S (verde) y N (amarillo) */
+    --m-oliva-bg: #e9edd0; --m-oliva-fg: #59660f;
+    --m-oliva2-bg: #e5ecd0; --m-oliva2-fg: #4f6b0c;
+    /* 04 N/S y 05 F/T: colores de función del proyecto */
+    --m-n-bg:   #faefc6; --m-n-fg:   #7a5900;
+    --m-s-bg:   #d8f0df; --m-s-fg:   #195c2b;
+    --m-f-bg:   #fbdcd9; --m-f-fg:   #941c18;
+    --m-t-bg:   #d6e8fb; --m-t-fg:   #084c8a;
+    /* 09 I/E: tonos de OPS traducido.html */
+    --m-int-bg: #cfe2f3; --m-int-fg: #183f66;
+    --m-ext-bg: #f4cccc; --m-ext-fg: #7a1f1f;
+    /* 10-11 Modalidades M/F: gama violeta/malva de estilo.css */
+    --m-ms-bg:  #dfd6f5; --m-ms-fg:  #3b2375;
+    --m-fs-bg:  #f3dce8; --m-fs-fg:  #78244e;
+    /* 02 Di/De, 06 Sleep/Play, 07 Consume/Blast, 08 Info/Energy, Savior/Demon: gris constante */
+    --m-gris-bg: #e6e2da; --m-gris-fg: #47433e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --m-oliva-bg: #2c3118; --m-oliva-fg: #c5cf4e;
+      --m-oliva2-bg: #263317; --m-oliva2-fg: #bce053;
+      --m-n-bg:   #3d3212; --m-n-fg:   #f5c442;
+      --m-s-bg:   #193622; --m-s-fg:   #78de90;
+      --m-f-bg:   #451f1e; --m-f-fg:   #fc8f83;
+      --m-t-bg:   #17304a; --m-t-fg:   #74b9fc;
+      --m-int-bg: #1d3446; --m-int-fg: #8ec5f7;
+      --m-ext-bg: #4a2326; --m-ext-fg: #f79494;
+      --m-ms-bg:  #2d2247; --m-ms-fg:  #c4aef7;
+      --m-fs-bg:  #452135; --m-fs-fg:  #f29dc7;
+      --m-gris-bg: #2b2d33; --m-gris-fg: #c5c8cf;
+    }
+    :root:has(#tema:checked) {
+      --m-oliva-bg: #e9edd0; --m-oliva-fg: #59660f;
+      --m-oliva2-bg: #e5ecd0; --m-oliva2-fg: #4f6b0c;
+      --m-n-bg:   #faefc6; --m-n-fg:   #7a5900;
+      --m-s-bg:   #d8f0df; --m-s-fg:   #195c2b;
+      --m-f-bg:   #fbdcd9; --m-f-fg:   #941c18;
+      --m-t-bg:   #d6e8fb; --m-t-fg:   #084c8a;
+      --m-int-bg: #cfe2f3; --m-int-fg: #183f66;
+      --m-ext-bg: #f4cccc; --m-ext-fg: #7a1f1f;
+      --m-ms-bg:  #dfd6f5; --m-ms-fg:  #3b2375;
+      --m-fs-bg:  #f3dce8; --m-fs-fg:  #78244e;
+      --m-gris-bg: #e6e2da; --m-gris-fg: #47433e;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      --m-oliva-bg: #2c3118; --m-oliva-fg: #c5cf4e;
+      --m-oliva2-bg: #263317; --m-oliva2-fg: #bce053;
+      --m-n-bg:   #3d3212; --m-n-fg:   #f5c442;
+      --m-s-bg:   #193622; --m-s-fg:   #78de90;
+      --m-f-bg:   #451f1e; --m-f-fg:   #fc8f83;
+      --m-t-bg:   #17304a; --m-t-fg:   #74b9fc;
+      --m-int-bg: #1d3446; --m-int-fg: #8ec5f7;
+      --m-ext-bg: #4a2326; --m-ext-fg: #f79494;
+      --m-ms-bg:  #2d2247; --m-ms-fg:  #c4aef7;
+      --m-fs-bg:  #452135; --m-fs-fg:  #f29dc7;
+      --m-gris-bg: #2b2d33; --m-gris-fg: #c5c8cf;
+    }
+  }
+  .mon {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.86em;
+    font-weight: 700;
+    line-height: 1.35;
+    padding: 0.04em 0.42em;
+    border-radius: 4px;
+    white-space: nowrap;
+    vertical-align: baseline;
+  }
+  h3 .mon { font-size: 0.92em; }
+  .m-obs, .m-dec, .m-oi { background: var(--m-oliva-bg); color: var(--m-oliva-fg); }
+  .m-oe  { background: var(--m-oliva2-bg); color: var(--m-oliva2-fg); }
+  .m-n   { background: var(--m-n-bg);   color: var(--m-n-fg); }
+  .m-s   { background: var(--m-s-bg);   color: var(--m-s-fg); }
+  .m-f   { background: var(--m-f-bg);   color: var(--m-f-fg); }
+  .m-t   { background: var(--m-t-bg);   color: var(--m-t-fg); }
+  .m-int { background: var(--m-int-bg); color: var(--m-int-fg); }
+  .m-ext { background: var(--m-ext-bg); color: var(--m-ext-fg); }
+  .m-ms  { background: var(--m-ms-bg);  color: var(--m-ms-fg); }
+  .m-fs  { background: var(--m-fs-bg);  color: var(--m-fs-fg); }
+  .m-di, .m-de, .m-sl, .m-pl, .m-co, .m-bl, .m-inf, .m-eng, .m-sav, .m-dem {
+    background: var(--m-gris-bg);
+    color: var(--m-gris-fg);
+  }
+  @media print {
+    .mon { border: 1px solid var(--linea); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header class="barra">
+  <a class="sitio" href="00%20-%20Inicio.html">Modelo de configuraciones OPS</a>
+  <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+  <label for="tema" class="tema-boton"></label>
+  <nav class="pestanas" aria-label="Pestañas">
+    <a href="00%20-%20Inicio.html">Inicio</a>
+    <span class="grupo">Fundamentos</span>
+    <a href="01%20-%20Necesidades%20humanas.html">Necesidades humanas</a>
+    <a href="02%20-%20Reglas.html">Reglas</a>
+    <a href="03%20-%20Sexualidad%20y%20modalidades.html">Sexualidad y modalidades</a>
+    <span class="grupo">Modelo</span>
+    <a href="04%20-%20Uso%20de%20la%20inferior%20y%20niveles.html">Uso de la inferior y niveles</a>
+    <span class="grupo">Casos</span>
+    <a href="05%20-%20Observaciones%20por%20orden.html">Observaciones por orden</a>
+    <a href="06%20-%20Mismo%20orden%20en%20dos%20grupos.html">Mismo orden, dos grupos</a>
+    <span class="grupo">Cierre</span>
+    <a href="07%20-%20Limites.html">Límites</a>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="tidal-waves.html" aria-current="page">Tidal waves</a>
+    <a href="tablas.html">Tablas</a>
+    <a href="anexos.html">Anexos</a>
+    <span class="grupo">Código</span>
+    <a href="08%20-%20Regex%20de%20configuraciones.html">Python</a>
+  </nav>
+</header>
+
+<header class="portada col">
+  <div class="arriba">
+    <p class="sobretitulo">Entendimiento del sistema · Teórico</p>
+  </div>
+  <h1>Tidal waves, traumas y problemas por moneda</h1>
+  <p class="etiquetas"><span class="etiqueta hipotesis">síntesis</span></p>
+  <p class="lema">Cómo la estructura 1/512 funciona como mapa de vulnerabilidad selectiva ante las crisis, las once monedas en orden con sus olas y problemas típicos, y cómo se combinan en configuraciones concretas.</p>
+  <nav class="indice" aria-label="Índice">
+    <ol>
+      <li><a href="#mecanismo">Tipo 1/512, trauma y vulnerabilidad selectiva</a></li>
+      <li><a href="#monedas">Las once monedas en orden: miedos, olas y fracturas</a></li>
+      <li><a href="#firma">Lectura combinada: la "firma de fractura" de un tipo</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+
+<section id="mecanismo">
+  <h2><span class="num">1</span>Tipo 1/512, trauma y vulnerabilidad selectiva</h2>
+  <p>En <a href="../../05%20-%20ObjectivePersonality/03%20-%20Documentos/Metodologia/Tidal%20waves.txt">Tidal waves</a> se plantea que los traumas y las historias de vida se acumulan justo sobre las áreas donde la persona ya tenía rigidez o evitación de base. Si se lleva esa idea a la escala de <strong>1/512</strong>, la configuración completa actúa como el <strong>mapa previo de las líneas de fractura de un cristal</strong>: dos personas sometidas al mismo golpe externo no procesan el trauma por el mismo canal ni quedan heridas por la misma razón.</p>
+
+  <h3>Dos vías por las que un tipo desarrolla su herida</h3>
+  <ol>
+    <li><strong>Trauma por castigo o vergüenza sobre las <span class="mon m-sav">Savior</span> (el disfraz):</strong> el entorno ridiculiza o prohíbe justo lo que a la persona le sale natural —hablar y alinear en un <span class="mon m-bl">Blast</span>, explorar sin guion en un <span class="fn ne">Ne</span>, la suavidad empática en un hombre con <span class="mon m-fs">F-Fe</span> o la firmeza frontal en una mujer con <span class="mon m-ms">M-Te</span>—. Eso no borra el tipo, pero produce una persona enmascarada que vive sus funciones fuertes a escondidas o dentro de su cabeza.</li>
+    <li><strong>Trauma por impacto directo en la 4ª función o el último animal (la herida abierta):</strong> la realidad golpea de lleno donde el sistema tiene menor defensa (caos físico crónico para <span class="fn ni">Ni</span>/<span class="fn se">Se</span>, pérdida total de autonomía para <span class="fn ne">Ne</span>/<span class="fn si">Si</span>, exposición grupal humillante para <span class="mon m-pl">Play last</span> o vacío de rumbo para <span class="mon m-sl">Sleep last</span>), reforzando la huida hacia las <span class="mon m-sav">Savior</span>.</li>
+  </ol>
+
+  <div class="bloque-destacado">
+    <p><strong>Cautela contra la circularidad:</strong> si cualquier conducta observada se justifica diciendo "es ese tipo, pero reprimido por trauma", el modelo deja de ser refutable. El criterio para distinguir una <strong><span class="mon m-sav">Savior</span> reprimida por ansiedad o trauma</strong> de otro tipo real está en <strong>qué produce alivio frente a asfixia</strong> en un entorno seguro: quien tiene <span class="mon m-pl">Play last</span> genuino descansa en su cueva y siente la presión grupal como desgaste; quien reprimió <span class="mon m-pl">Play</span> o <span class="mon m-bl">Blast</span> por miedo siente asfixia al callar y alivio vital cuando por fin logra expresarlo afuera.</p>
+  </div>
+  <p class="nota">Pregunta abierta: queda sin resolver hasta qué punto el trauma muy temprano solo se apoya sobre un 1/512 genético ya fijado o si las heridas tempranas de apego también participan en consolidar qué defensa queda arriba.</p>
+</section>
+
+<section id="monedas">
+  <h2><span class="num">2</span>Las once monedas en orden: miedos, olas y fracturas</h2>
+  <p>Recorrido en el orden exacto de las monedas del sistema (<a href="01%20-%20Necesidades%20humanas.html">Monedas 01 a 03</a> y documentos de <code>Monedas/</code>), combinando las olas documentadas con los problemas recurrentes que suelen engancharse en cada polo.</p>
+
+  <h3>01 · <span class="mon m-obs">Observer</span> vs. <span class="mon m-dec">Decider</span></h3>
+  <ul>
+    <li><span class="mon m-obs">Observer (O)</span>: problemas dominados por <strong>el miedo y la ansiedad ante las cosas</strong> (incertidumbre, ataques de pánico, sensación de quedar atrapado o de falta de datos). Su <em>dark tidal wave</em> aparece en el centro: descuidar conflictos graves con personas por minimizarlos durante años.</li>
+    <li><span class="mon m-dec">Decider (D)</span>: problemas dominados por <strong>el dolor de identidad y vínculos</strong> (vergüenza, culpa, injusticia, rechazo, autoestima). Como advierte el sistema, <em>el dolor le gana al miedo</em>: si la identidad queda en riesgo, hasta un <span class="mon m-obs">Observer</span> entra en crisis de <span class="mon m-dec">Decider</span>.</li>
+  </ul>
+
+  <h3>02 · <span class="mon m-di">Di</span> vs. <span class="mon m-de">De</span></h3>
+  <ul>
+    <li><span class="mon m-di">Di</span> ("yo antes que la tribu"): herida de <strong>aislamiento e incomprensión</strong>; sentir que nadie valora ni acompaña lo que uno construye, dejar atrás a otros sin notarlo y acumular soledad relacional.</li>
+    <li><span class="mon m-de">De</span> ("la tribu antes que yo"): herida de <strong>autoanulación y vacío interno</strong>; vivir en rol de mártir pidiendo permiso, miedo a parecer egoísta, desconocimiento de los propios deseos y derrumbes en silencio por sentir que da todo y nadie lo valora.</li>
+  </ul>
+
+  <h3>03 · <span class="mon m-oi">Oi</span> vs. <span class="mon m-oe">Oe</span></h3>
+  <ul>
+    <li><span class="mon m-oi">Oi</span> (organizar): miedo al <strong>caos imprevisto</strong> que destruye su "caja" (imprevistos físicos, cambios bruscos, pérdidas repentinas; ansiedad cuando la realidad nueva arrasa con sus rutinas o planes cerrados).</li>
+    <li><span class="mon m-oe">Oe</span> (juntar): miedo al <strong>control y al encierro</strong> (autoridades rígidas, burocracia, horarios impuestos); deja tras de sí estelas de desorden, compromisos abiertos y proyectos sin cerrar.</li>
+  </ul>
+
+  <h3>04 · <span class="mon m-n">N</span> vs. <span class="mon m-s">S</span></h3>
+  <ul>
+    <li><span class="mon m-n">N</span> (Intuición arriba, Sensación <span class="mon m-dem">Demon</span>): problemas de <strong>desarraigo práctico</strong>: castillos teóricos sin base física, tropiezos con mantenimiento, dinero, salud o trámites, y vergüenza o enojo si lo llaman "poco realista".</li>
+    <li><span class="mon m-s">S</span> (Sensación arriba, Intuición <span class="mon m-dem">Demon</span>): problemas de <strong>parálisis ante lo ambiguo o inédito</strong>: sobre-recolectar datos por miedo a conjeturar, quedarse atado a lo probado y caer en engaños en situaciones turbias donde los hechos inmediatos no alcanzan.</li>
+  </ul>
+
+  <h3>05 · <span class="mon m-f">F</span> vs. <span class="mon m-t">T</span></h3>
+  <ul>
+    <li><span class="mon m-f">F</span> (Sentimiento arriba, Pensamiento <span class="mon m-dem">Demon</span>): frustración e impotencia por <strong>no lograr que lo que ama o valora funcione en la práctica</strong> (quedar en la intención sin eficacia material).</li>
+    <li><span class="mon m-t">T</span> (Pensamiento arriba, Sentimiento <span class="mon m-dem">Demon</span>): herida de <strong>represión afectiva</strong>: exigirse justificaciones lógicas para sentir, elegir caminos "razonables" que odia por dentro, quedar empapado en emociones negativas sin saber soltarlas y estallar de golpe de forma periódica.</li>
+  </ul>
+
+  <h3>06 · <span class="mon m-sl">Sleep</span> vs. <span class="mon m-pl">Play</span></h3>
+  <ul>
+    <li><span class="mon m-sl">Sleep</span> arriba (<span class="mon m-pl">Play last</span>): problemas de <strong>repliegue defensivo y alergia a la interrupción</strong>; vivir las demandas externas como saldo negativo, perder oportunidades por no lanzarse y desaparecer cuando el entorno exige presencia espontánea.</li>
+    <li><span class="mon m-pl">Play</span> arriba (<span class="mon m-sl">Sleep last</span>): problemas de <strong>agotamiento crónico y desconexión interna</strong>; no saber parar a procesar en silencio, usar la conversación ajena para escucharse a sí mismo (repitiendo preguntas), sueño desordenado y colapsos físicos.</li>
+  </ul>
+
+  <h3>07 · <span class="mon m-co">Consume</span> vs. <span class="mon m-bl">Blast</span></h3>
+  <ul>
+    <li><span class="mon m-co">Consume</span> arriba (<span class="mon m-bl">Blast last</span>): síndrome del <strong>"eterno aprendiz que nunca está listo"</strong>; perfeccionismo paralizante, miedo a exponerse o comunicar, y frustración al quedar invisible mientras otros menos preparados avanzan.</li>
+    <li><span class="mon m-bl">Blast</span> arriba (<span class="mon m-co">Consume last</span>): síndrome de <strong>actuar en piloto automático sin renovarse</strong>; quemarse repitiendo lo mismo, miedo a romper lo que funciona para aprender algo nuevo y sensación de operar "vacío" por falta de actualización.</li>
+  </ul>
+
+  <h3>08 · <span class="mon m-inf">Info</span> vs. <span class="mon m-eng">Energy</span></h3>
+  <p class="nota">Recuerda la <a href="02%20-%20Reglas.html">regla de la grilla</a>: <span class="mon m-sl">Sleep</span> o <span class="mon m-pl">Play</span> último dan <span class="mon m-inf">Info</span>; <span class="mon m-co">Consume</span> o <span class="mon m-bl">Blast</span> último dan <span class="mon m-eng">Energy</span>.</p>
+  <ul>
+    <li><span class="mon m-inf">Info Dominant</span>: su fractura crónica es <strong>energética</strong> —o se encierra procesando sin salir al mundo (<span class="mon m-pl">Play last</span>), o gasta energía sin frenar jamás a procesar (<span class="mon m-sl">Sleep last</span>)—.</li>
+    <li><span class="mon m-eng">Energy Dominant</span>: su fractura crónica es <strong>informacional</strong> —maneja el ritmo trabajo/descanso, pero o absorbe sin comunicar/ejecutar (<span class="mon m-bl">Blast last</span>), o ejecuta/repite sin incorporar nada nuevo (<span class="mon m-co">Consume last</span>)—.</li>
+  </ul>
+
+  <h3>09 · <span class="mon m-int">Introverted (I)</span> vs. <span class="mon m-ext">Extroverted (E)</span></h3>
+  <ul>
+    <li><span class="mon m-int">Introverted</span> (<span class="mon m-pl">Play</span> o <span class="mon m-bl">Blast last</span>): problemas de <strong>estancamiento, postergación y deuda de acción</strong>; bajo estrés se encierra todavía más mientras su entorno reclama que desaparece, no comunica o deja cosas colgadas.</li>
+    <li><span class="mon m-ext">Extroverted</span> (<span class="mon m-sl">Sleep</span> o <span class="mon m-co">Consume last</span>): problemas de <strong>hiperactividad defensiva y <em>burnout</em></strong>; bajo estrés acelera y hace todavía más hacia afuera en vez de frenar, hasta estrellarse por agotamiento.</li>
+  </ul>
+
+  <h3>10 · <span class="mon m-ms">M-Sensory</span> vs. <span class="mon m-fs">F-Sensory</span></h3>
+  <ul>
+    <li><span class="mon m-ms">M-Sensory</span> (con <span class="mon m-fs">F-Intuition</span>): rigidez o fijación literal con hechos y secuencia cronológica (incluso obsesiva en posición <span class="mon m-dem">Demon</span>), combinada con intuiciones volátiles (<span class="mon m-fs">F-N</span>) que se evaporan si no se anclan en notas u objetos físicos.</li>
+    <li><span class="mon m-fs">F-Sensory</span> (con <span class="mon m-ms">M-Intuition</span>): olvidos cotidianos de fechas, detalles y línea de tiempo (<span class="mon m-fs">F-S</span>), junto a proyecciones mentales (<span class="mon m-ms">M-N</span>) tan nítidas o fijas que pueden volverse catastrofistas o eclipsar la realidad inmediata.</li>
+  </ul>
+
+  <h3>11 · <span class="mon m-ms">M-De</span> vs. <span class="mon m-fs">F-De</span></h3>
+  <ul>
+    <li><span class="mon m-ms">M-De</span> (con <span class="mon m-fs">F-Di</span>): tensión entre <strong>coraza o empuje duro frente al grupo</strong> (miedo al ridículo, choques por imponerse o descargas emocionales/ejecutivas acumuladas) e <strong>inseguridad o permeabilidad íntima</strong> en su criterio o identidad (<span class="mon m-fs">F-Di</span>).</li>
+    <li><span class="mon m-fs">F-De</span> (con <span class="mon m-ms">M-Di</span>): tensión entre <strong>sobre-acomodación externa</strong> (ceder y suavizar para evitar roces) y <strong>juicios o valores de acero guardados por dentro</strong> (<span class="mon m-ms">M-Di</span>), que no se expresan a tiempo hasta generar distancia o cortes definitivos.</li>
+  </ul>
+</section>
+
+<section id="firma">
+  <h2><span class="num">3</span>Lectura combinada: la "firma de fractura" de un tipo</h2>
+  <p>Al cruzar las once monedas, cada configuración muestra por dónde suele quebrarse y qué tiende a compensar:</p>
+  <div class="tabla-envoltura">
+    <table>
+      <thead>
+        <tr>
+          <th class="texto">Configuración</th>
+          <th class="texto">Eje de miedo o dolor 90/10</th>
+          <th class="texto">Desgaste del último animal</th>
+          <th class="texto">Tensión de polaridad (M/F)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="texto notacion"><span class="sx sx-mf">MF</span>-<span class="fn"><span class="ni">Ni</span>/<span class="fe">Fe</span></span>-BP/C(S)</td>
+          <td class="texto">Pánico al caos físico que rompe su mapa (<span class="fn ni">Ni</span>/<span class="fn se">Se</span> · <span class="mon m-obs">O</span>/<span class="mon m-oi">Oi</span>/<span class="mon m-n">N</span>) + culpa al priorizarse (<span class="fn fe">Fe</span> · <span class="mon m-de">De</span> en el medio).</td>
+          <td class="texto"><span class="mon m-sl">Sleep last</span> (<span class="mon m-ext">E</span>, <span class="mon m-inf">Info</span>): corre hacia afuera ayudando y explicando sin frenar a procesar en silencio hasta colapsar.</td>
+          <td class="texto">Suave afuera (<span class="mon m-fs">F-Fe</span>), pero firme y tajante adentro en su lógica (<span class="mon m-ms">M-Ti</span>) y en su línea de tiempo literal (<span class="mon m-ms">M-Se</span>).</td>
+        </tr>
+        <tr>
+          <td class="texto notacion"><span class="sx sx-fm">FM</span>-<span class="fn"><span class="ne">Ne</span>/<span class="ti">Ti</span></span>-CS/B(P)</td>
+          <td class="texto">Alergia al control externo, burocracia y rutinas impuestas (<span class="fn ne">Ne</span>/<span class="fn si">Si</span> · <span class="mon m-obs">O</span>/<span class="mon m-oe">Oe</span>/<span class="mon m-n">N</span>) + vergüenza ante olvidos cotidianos.</td>
+          <td class="texto"><span class="mon m-pl">Play last</span> (<span class="mon m-int">I</span>, <span class="mon m-inf">Info</span>): se encierra en su cueva a consumir y depurar en silencio, evitando la exposición espontánea.</td>
+          <td class="texto">Lógica interna porosa (<span class="mon m-fs">F-Ti</span>) y amnesia de detalles (<span class="mon m-fs">F-Si</span>), frente a empuje conceptual duro (<span class="mon m-ms">M-Ne</span>) y sensibilidad defensiva al juicio grupal (<span class="mon m-ms">M-Fe</span>).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="col">
+<nav class="paso" aria-label="Pestaña anterior y siguiente">
+  <a class="anterior" href="comentarios.html">← Comentarios</a> <a class="siguiente" href="tablas.html">Tablas →</a>
+</nav>
+</div>
+
+</main>
+
+<footer class="col">
+  <p>Documento complementario de las pestañas de <code>08 - Entendimientos/teorico/</code>, usando la hoja común <a href="estilo.css"><code>estilo.css</code></a>. Síntesis sobre olas, traumas y vulnerabilidades por moneda.</p>
+</footer>
+
+</div>
+</body>
+</html>
