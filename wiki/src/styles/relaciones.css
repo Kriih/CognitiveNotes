@@ -1,0 +1,717 @@
+/* ==========================================================================
+   CognitiveNotes — Estilos de Relaciones (09 - Relaciones) y Atlas de Moléculas
+   Conserva los 4 colores por familia, gradientes 3D, rotador 100 % CSS y matriz 16×16
+   integrados al tema editorial claro/oscuro de Starlight.
+   ========================================================================== */
+
+:root {
+	/* Colores por familia de relación — modo oscuro */
+	--r-terreno: #74cfa0;
+	--r-parcial: #7cb6f2;
+	--r-contraste: #f08b8b;
+	--r-asimetrica: #e5b45c;
+
+	/* Esferas 3D de moléculas (4 colores vivos por letra) */
+	--orb-t-hi: #8cfef9; --orb-t-mid: #2bcff7; --orb-t-lo: #0a8db8;
+	--orb-f-hi: #fab0d6; --orb-f-mid: #e64c8c; --orb-f-lo: #a8083a;
+	--orb-s-hi: #94feb9; --orb-s-mid: #2ddd7e; --orb-s-lo: #07854a;
+	--orb-n-hi: #fefd84; --orb-n-mid: #f7de31; --orb-n-lo: #c99708;
+	--txt-esfera: #111111;
+	--eje-x: #a6adb9;
+
+	--tinte-terreno: color-mix(in srgb, var(--r-terreno) 14%, var(--sl-color-bg));
+	--tinte-parcial: color-mix(in srgb, var(--r-parcial) 14%, var(--sl-color-bg));
+	--tinte-contraste: color-mix(in srgb, var(--r-contraste) 14%, var(--sl-color-bg));
+	--tinte-asimetrica: color-mix(in srgb, var(--r-asimetrica) 16%, var(--sl-color-bg));
+}
+
+:root[data-theme='light'] {
+	/* Colores por familia de relación — modo claro (contraste >= 4.5:1) */
+	--r-terreno: #226b49;
+	--r-parcial: #23598c;
+	--r-contraste: #9c3535;
+	--r-asimetrica: #8c5a08;
+	--eje-x: #544b42;
+
+	--tinte-terreno: color-mix(in srgb, var(--r-terreno) 12%, var(--sl-color-bg));
+	--tinte-parcial: color-mix(in srgb, var(--r-parcial) 12%, var(--sl-color-bg));
+	--tinte-contraste: color-mix(in srgb, var(--r-contraste) 12%, var(--sl-color-bg));
+	--tinte-asimetrica: color-mix(in srgb, var(--r-asimetrica) 14%, var(--sl-color-bg));
+}
+
+/* Acento dinámico según la familia de relación (sincroniza con definiciones.css y Starlight) */
+:root:has(.cn-rel-marker.grupo-terreno) { --def-acento: var(--r-terreno); }
+:root:has(.cn-rel-marker.grupo-parcial) { --def-acento: var(--r-parcial); }
+:root:has(.cn-rel-marker.grupo-contraste) { --def-acento: var(--r-contraste); }
+:root:has(.cn-rel-marker.grupo-asimetrica) { --def-acento: var(--r-asimetrica); }
+
+:root:has(.cn-rel-marker) {
+	--sl-content-width: 60rem;
+}
+
+:root:has(.cn-rel-marker) .subtitulo-h1 {
+	font-family: var(--cn-font-sans);
+	font-size: 1.04rem;
+	font-weight: 500;
+	color: var(--cn-muted);
+	margin: 0 0 0.7rem;
+	line-height: 1.42;
+}
+
+:root:has(.cn-rel-marker) .ancho {
+	width: 100%;
+	margin: 0;
+}
+
+:root:has(.cn-rel-marker) .nota {
+	font-family: var(--cn-font-sans);
+	font-size: 0.86rem;
+	line-height: 1.55;
+	color: var(--cn-muted);
+}
+
+:root:has(.cn-rel-marker) .escena .etq-a { color: var(--def-acento); }
+:root:has(.cn-rel-marker) .escena .etq-b { color: var(--cn-muted); }
+
+/* ---------- Diagramas SVG y Moléculas 3D ---------- */
+:root:has(.cn-rel-marker) .dibujo {
+	padding: 0.9rem 0.7rem 0.65rem;
+	overflow-x: visible;
+}
+
+:root:has(.cn-rel-marker) .dibujo svg {
+	min-width: 0;
+}
+
+:root:has(.cn-rel-marker) .dibujo text {
+	font-family: var(--cn-font-sans);
+	fill: var(--cn-ink);
+}
+:root:has(.cn-rel-marker) .dibujo .tit { font-size: 14px; font-weight: 700; }
+:root:has(.cn-rel-marker) .dibujo .sub { font-size: 12.5px; fill: var(--cn-muted); }
+:root:has(.cn-rel-marker) .dibujo .etq-svg { font-size: 12px; font-weight: 600; fill: var(--cn-ink); }
+:root:has(.cn-rel-marker) .dibujo .caja { fill: var(--sl-color-bg); stroke: var(--cn-border-strong); stroke-width: 1.4; }
+:root:has(.cn-rel-marker) .dibujo .caja-acento { fill: color-mix(in srgb, var(--def-acento) 14%, var(--sl-color-bg)); stroke: var(--def-acento); stroke-width: 1.6; }
+:root:has(.cn-rel-marker) .dibujo .caja-tenue { fill: color-mix(in srgb, var(--cn-muted) 11%, var(--sl-color-bg)); stroke: var(--cn-muted); stroke-width: 1.4; }
+:root:has(.cn-rel-marker) .dibujo .flecha { stroke: var(--def-acento); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+:root:has(.cn-rel-marker) .dibujo .flecha-suave { stroke: var(--cn-muted); stroke-width: 1.7; fill: none; stroke-dasharray: 5 4; stroke-linecap: round; stroke-linejoin: round; }
+:root:has(.cn-rel-marker) .dibujo .punta { fill: var(--def-acento); }
+:root:has(.cn-rel-marker) .dibujo .punta-suave { fill: var(--cn-muted); }
+
+:root:has(.cn-rel-marker) svg .eje-x {
+	stroke: var(--eje-x);
+	stroke-width: 2.7;
+	stroke-linecap: round;
+}
+:root:has(.cn-rel-marker) svg .esfera {
+	stroke: color-mix(in srgb, var(--cn-ink) 16%, transparent);
+	stroke-width: 0.75;
+}
+:root:has(.cn-rel-marker) svg .brillo { pointer-events: none; }
+:root:has(.cn-rel-marker) svg .atomo-txt {
+	font-family: var(--cn-font-sans);
+	font-weight: 700;
+	fill: var(--txt-esfera);
+	letter-spacing: -0.015em;
+}
+:root:has(.cn-rel-marker) svg .mol-tit {
+	font-family: var(--cn-font-sans);
+	font-size: 16px;
+	font-weight: 800;
+	fill: var(--cn-ink);
+	letter-spacing: 0.04em;
+}
+:root:has(.cn-rel-marker) svg .mol-sub {
+	font-family: var(--cn-font-sans);
+	font-size: 11.5px;
+	font-weight: 600;
+	fill: var(--cn-muted);
+}
+:root:has(.cn-rel-marker) svg .mol-pill {
+	fill: var(--sl-color-bg);
+	stroke: var(--cn-border-strong);
+	stroke-width: 1.2;
+}
+:root:has(.cn-rel-marker) svg .mol-pill-acento {
+	fill: color-mix(in srgb, var(--def-acento) 14%, var(--sl-color-bg));
+	stroke: var(--def-acento);
+	stroke-width: 1.4;
+}
+:root:has(.cn-rel-marker) svg .mol-badge-txt {
+	font-family: var(--cn-font-sans);
+	font-size: 11.5px;
+	font-weight: 700;
+	fill: var(--def-acento);
+}
+
+/* ---------- Rotador / deslizador horizontal 100 % CSS ---------- */
+.rotador {
+	--pos: 1;
+	--total: 8;
+	position: relative;
+}
+.rot-radio {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	opacity: 0;
+	pointer-events: none;
+}
+.rotador .slide,
+.rotador .rot-etq,
+.rotador .rot-btn { display: none; }
+
+.rotador:has(#par-1:checked)  { --pos: 1; }
+.rotador:has(#par-2:checked)  { --pos: 2; }
+.rotador:has(#par-3:checked)  { --pos: 3; }
+.rotador:has(#par-4:checked)  { --pos: 4; }
+.rotador:has(#par-5:checked)  { --pos: 5; }
+.rotador:has(#par-6:checked)  { --pos: 6; }
+.rotador:has(#par-7:checked)  { --pos: 7; }
+.rotador:has(#par-8:checked)  { --pos: 8; }
+.rotador:has(#par-9:checked)  { --pos: 9; }
+.rotador:has(#par-10:checked) { --pos: 10; }
+.rotador:has(#par-11:checked) { --pos: 11; }
+.rotador:has(#par-12:checked) { --pos: 12; }
+.rotador:has(#par-13:checked) { --pos: 13; }
+.rotador:has(#par-14:checked) { --pos: 14; }
+.rotador:has(#par-15:checked) { --pos: 15; }
+.rotador:has(#par-16:checked) { --pos: 16; }
+
+.rotador:has(#par-1:checked)  .s1,
+.rotador:has(#par-2:checked)  .s2,
+.rotador:has(#par-3:checked)  .s3,
+.rotador:has(#par-4:checked)  .s4,
+.rotador:has(#par-5:checked)  .s5,
+.rotador:has(#par-6:checked)  .s6,
+.rotador:has(#par-7:checked)  .s7,
+.rotador:has(#par-8:checked)  .s8,
+.rotador:has(#par-9:checked)  .s9,
+.rotador:has(#par-10:checked) .s10,
+.rotador:has(#par-11:checked) .s11,
+.rotador:has(#par-12:checked) .s12,
+.rotador:has(#par-13:checked) .s13,
+.rotador:has(#par-14:checked) .s14,
+.rotador:has(#par-15:checked) .s15,
+.rotador:has(#par-16:checked) .s16 { display: block; }
+
+.rotador:has(#par-1:checked)  .e1,
+.rotador:has(#par-2:checked)  .e2,
+.rotador:has(#par-3:checked)  .e3,
+.rotador:has(#par-4:checked)  .e4,
+.rotador:has(#par-5:checked)  .e5,
+.rotador:has(#par-6:checked)  .e6,
+.rotador:has(#par-7:checked)  .e7,
+.rotador:has(#par-8:checked)  .e8,
+.rotador:has(#par-9:checked)  .e9,
+.rotador:has(#par-10:checked) .e10,
+.rotador:has(#par-11:checked) .e11,
+.rotador:has(#par-12:checked) .e12,
+.rotador:has(#par-13:checked) .e13,
+.rotador:has(#par-14:checked) .e14,
+.rotador:has(#par-15:checked) .e15,
+.rotador:has(#par-16:checked) .e16 { display: inline-flex; }
+
+.rotador:has(#par-1:checked)  .b1,
+.rotador:has(#par-2:checked)  .b2,
+.rotador:has(#par-3:checked)  .b3,
+.rotador:has(#par-4:checked)  .b4,
+.rotador:has(#par-5:checked)  .b5,
+.rotador:has(#par-6:checked)  .b6,
+.rotador:has(#par-7:checked)  .b7,
+.rotador:has(#par-8:checked)  .b8,
+.rotador:has(#par-9:checked)  .b9,
+.rotador:has(#par-10:checked) .b10,
+.rotador:has(#par-11:checked) .b11,
+.rotador:has(#par-12:checked) .b12,
+.rotador:has(#par-13:checked) .b13,
+.rotador:has(#par-14:checked) .b14,
+.rotador:has(#par-15:checked) .b15,
+.rotador:has(#par-16:checked) .b16 { display: inline-flex; }
+
+.rot-ctrl {
+	margin: 0.55rem 0.4rem 0.25rem;
+	padding: 0.7rem 0.9rem 0.75rem;
+	background: var(--sl-color-bg);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	font-family: var(--cn-font-sans);
+}
+.rot-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.6rem;
+	margin-bottom: 0.55rem;
+}
+.rot-etq {
+	align-items: baseline;
+	gap: 0.5rem;
+	font-size: 0.88rem;
+	font-weight: 800;
+	letter-spacing: 0.03em;
+	color: var(--cn-ink);
+}
+.rot-etq .rot-num {
+	font-family: var(--cn-font-mono);
+	font-size: 0.76rem;
+	font-weight: 600;
+	color: var(--def-acento);
+}
+.rot-ayuda {
+	font-size: 0.74rem;
+	color: var(--cn-muted);
+}
+.rot-fila {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+}
+.rot-btn {
+	align-items: center;
+	justify-content: center;
+	width: 1.95rem;
+	height: 1.95rem;
+	border-radius: 999px;
+	border: 1px solid var(--cn-border-strong);
+	background: var(--cn-surface);
+	color: var(--cn-ink);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1;
+	cursor: pointer;
+	user-select: none;
+	flex: none;
+}
+.rot-btn:hover {
+	border-color: var(--def-acento);
+	color: var(--def-acento);
+}
+.rot-pista {
+	position: relative;
+	flex: 1 1 auto;
+	display: flex;
+	align-items: center;
+	height: 1.75rem;
+}
+.rot-pista::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 50%;
+	height: 4px;
+	transform: translateY(-50%);
+	border-radius: 999px;
+	background: var(--cn-border-strong);
+}
+.rot-pista::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	height: 4px;
+	width: calc((var(--pos) - 0.5) / var(--total) * 100%);
+	transform: translateY(-50%);
+	border-radius: 999px;
+	background: var(--def-acento);
+	pointer-events: none;
+}
+.rot-paso {
+	position: relative;
+	z-index: 2;
+	flex: 1 1 0;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+.rot-paso::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--sl-color-bg);
+	border: 1.5px solid var(--cn-muted);
+	transition: transform 0.12s ease, background 0.12s ease;
+}
+.rot-paso:hover::before {
+	border-color: var(--def-acento);
+	transform: scale(1.25);
+}
+.rotador:has(#par-1:checked)  .p1::before,
+.rotador:has(#par-2:checked)  .p2::before,
+.rotador:has(#par-3:checked)  .p3::before,
+.rotador:has(#par-4:checked)  .p4::before,
+.rotador:has(#par-5:checked)  .p5::before,
+.rotador:has(#par-6:checked)  .p6::before,
+.rotador:has(#par-7:checked)  .p7::before,
+.rotador:has(#par-8:checked)  .p8::before,
+.rotador:has(#par-9:checked)  .p9::before,
+.rotador:has(#par-10:checked) .p10::before,
+.rotador:has(#par-11:checked) .p11::before,
+.rotador:has(#par-12:checked) .p12::before,
+.rotador:has(#par-13:checked) .p13::before,
+.rotador:has(#par-14:checked) .p14::before,
+.rotador:has(#par-15:checked) .p15::before,
+.rotador:has(#par-16:checked) .p16::before {
+	width: 15px;
+	height: 15px;
+	background: var(--def-acento);
+	border: 2.5px solid var(--sl-color-bg);
+	box-shadow: 0 0 0 2px var(--def-acento);
+}
+
+/* ---------- Galerías de pares, cadenas y pautas ---------- */
+.pares-mol {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.9rem;
+	margin: 1.1rem 0 1.5rem;
+}
+.par-mol-card,
+.cadena-mol-card {
+	margin: 0;
+	padding: 0.8rem 0.7rem 0.6rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	text-align: center;
+}
+.par-mol-card figcaption,
+.cadena-mol-card figcaption {
+	font-family: var(--cn-font-sans);
+	font-size: 0.9rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+	color: var(--cn-ink);
+	margin-bottom: 0.2rem;
+}
+.par-mol-card figcaption span,
+.cadena-mol-card figcaption span {
+	color: var(--def-acento);
+	font-weight: 600;
+	margin: 0 0.28rem;
+}
+.par-mol-card svg,
+.cadena-mol-card svg {
+	display: block;
+	width: 100%;
+	max-width: 24rem;
+	margin-inline: auto;
+	height: auto;
+}
+.cadena-mol-card svg { max-width: none; }
+.cadenas-mol {
+	display: grid;
+	gap: 0.95rem;
+	margin: 1.1rem 0 1.5rem;
+}
+
+.pautas {
+	display: grid;
+	gap: 0.9rem;
+	margin: 1.4rem 0 1.7rem;
+}
+.pauta-card {
+	padding: 1rem 1.25rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-left: 3px solid var(--def-acento);
+	border-radius: 0 6px 6px 0;
+}
+.pauta-card h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.45rem;
+	font-size: 0.97rem;
+	font-weight: 700;
+	color: var(--def-acento);
+}
+.pauta-card p {
+	font-family: var(--cn-font-serif);
+	font-size: 1.01rem;
+	line-height: 1.66;
+	margin: 0 0 0.6rem;
+	color: var(--cn-ink);
+}
+.pauta-card p:last-child { margin-bottom: 0; }
+
+/* ---------- Tarjetas de portada de Relaciones ---------- */
+.tarjeta-rel {
+	display: block;
+	text-decoration: none;
+	color: var(--cn-ink);
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-left: 4px solid var(--cn-border-strong);
+	border-radius: 6px;
+	padding: 0.95rem 1.1rem;
+	transition: border-color 0.15s ease, background 0.15s ease;
+}
+.tarjeta-rel:hover {
+	border-color: var(--cn-ink);
+	background: var(--cn-surface-hover);
+}
+.tarjeta-rel.t-terreno { border-left-color: var(--r-terreno); }
+.tarjeta-rel.t-parcial { border-left-color: var(--r-parcial); }
+.tarjeta-rel.t-contraste { border-left-color: var(--r-contraste); }
+.tarjeta-rel.t-asimetrica { border-left-color: var(--r-asimetrica); }
+.tarjeta-rel h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.35rem;
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--cn-ink);
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem;
+}
+.tarjeta-rel .cod {
+	font-family: var(--cn-font-mono);
+	font-size: 0.76rem;
+	color: var(--cn-muted);
+	font-weight: 600;
+}
+.tarjeta-rel p {
+	font-family: var(--cn-font-serif);
+	margin: 0 0 0.4rem;
+	font-size: 0.94rem;
+	line-height: 1.5;
+	color: var(--cn-ink);
+}
+.tarjeta-rel .meta {
+	margin: 0;
+	font-family: var(--cn-font-sans);
+	font-size: 0.77rem;
+	color: var(--cn-muted);
+}
+
+/* ---------- Matriz 16×16 ---------- */
+.matriz-envoltura {
+	overflow-x: auto;
+	margin: 1.35rem 0 1.2rem;
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	background: var(--sl-color-bg);
+}
+table.matriz {
+	border-collapse: collapse;
+	width: 100%;
+	min-width: 54rem;
+	table-layout: fixed;
+	font-family: var(--cn-font-sans);
+	font-size: 0.73rem;
+	line-height: 1.25;
+	margin: 0;
+}
+table.matriz th,
+table.matriz td {
+	border: 1px solid var(--cn-border);
+	padding: 0.3rem 0.12rem;
+	text-align: center;
+	vertical-align: middle;
+}
+table.matriz thead th {
+	background: var(--cn-surface);
+	color: var(--cn-ink);
+	font-weight: 700;
+	padding: 0.42rem 0.1rem;
+}
+table.matriz tbody th {
+	background: var(--cn-surface);
+	color: var(--cn-ink);
+	font-weight: 700;
+	width: 4.5rem;
+	position: sticky;
+	left: 0;
+	z-index: 2;
+}
+table.matriz thead th:first-child {
+	width: 4.5rem;
+	position: sticky;
+	left: 0;
+	z-index: 3;
+	color: var(--cn-muted);
+	font-size: 0.68rem;
+}
+table.matriz .q-col { border-right: 2px solid var(--cn-ink); }
+table.matriz tr.q-row > * { border-bottom: 2px solid var(--cn-ink); }
+table.matriz td { padding: 0; }
+table.matriz td a {
+	display: block;
+	padding: 0.36rem 0.1rem;
+	text-decoration: none;
+	font-family: var(--cn-font-mono);
+	font-size: 0.7rem;
+	font-weight: 600;
+	color: inherit;
+}
+table.matriz td a:hover,
+table.matriz td a:focus-visible {
+	outline: 2px solid var(--cn-ink);
+	outline-offset: -2px;
+}
+table.matriz td.m-terreno { background: var(--tinte-terreno); color: var(--r-terreno); }
+table.matriz td.m-parcial { background: var(--tinte-parcial); color: var(--r-parcial); }
+table.matriz td.m-contraste { background: var(--tinte-contraste); color: var(--r-contraste); }
+table.matriz td.m-asimetrica { background: var(--tinte-asimetrica); color: var(--r-asimetrica); }
+
+.leyenda-matriz {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.55rem 1.2rem;
+	margin: 0.85rem 0 1.45rem;
+	padding: 0.85rem 1.05rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	font-family: var(--cn-font-sans);
+	font-size: 0.84rem;
+	color: var(--cn-ink);
+}
+.leyenda-matriz div strong { font-family: var(--cn-font-mono); color: var(--r-asimetrica); }
+
+/* ---------- Tabla de 4 ejes y bits ---------- */
+table.estandar {
+	border-collapse: collapse;
+	width: 100%;
+	font-family: var(--cn-font-sans);
+	font-size: 0.9rem;
+	line-height: 1.48;
+	margin: 0;
+}
+table.estandar th,
+table.estandar td {
+	padding: 0.62rem 0.72rem;
+	border-bottom: 1px solid var(--cn-border);
+	text-align: left;
+	vertical-align: top;
+	color: var(--cn-ink);
+}
+table.estandar thead th {
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	color: var(--cn-muted);
+	border-bottom: 2px solid var(--cn-ink);
+}
+table.estandar a {
+	color: var(--def-acento);
+	text-decoration: underline;
+	text-decoration-color: var(--cn-border-strong);
+	text-underline-offset: 2px;
+}
+.bits {
+	display: inline-flex;
+	gap: 0.22rem;
+	font-family: var(--cn-font-mono);
+}
+.bit {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.45rem;
+	height: 1.45rem;
+	border-radius: 3px;
+	font-size: 0.78rem;
+	font-weight: 700;
+}
+.bit-1 { background: var(--def-acento); color: var(--sl-color-bg); }
+.bit-0 { background: var(--cn-surface); color: var(--cn-muted); border: 1px solid var(--cn-border-strong); }
+
+/* Diálogo en 15 - Inversas y límites */
+.dialogo {
+	margin: 1.35rem 0;
+	padding: 1rem 1.25rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-left: 3px solid var(--def-acento);
+	border-radius: 0 6px 6px 0;
+}
+.dialogo p {
+	font-family: var(--cn-font-serif);
+	margin: 0 0 0.7rem;
+	font-size: 0.98rem;
+	line-height: 1.65;
+	color: var(--cn-ink);
+}
+.dialogo p:last-child { margin-bottom: 0; }
+.dialogo strong { font-family: var(--cn-font-sans); font-size: 0.84rem; color: var(--def-acento); }
+
+/* ---------- Atlas de moléculas (/moleculas/) ---------- */
+.mol-leyenda {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.65rem 1.35rem;
+	margin: 0 0 1.4rem;
+	padding: 0.75rem 1rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	font-family: var(--cn-font-sans);
+	font-size: 0.84rem;
+	color: var(--cn-ink);
+}
+.mol-leyenda span {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.42rem;
+}
+.mol-dot {
+	display: inline-block;
+	width: 0.75rem;
+	height: 0.75rem;
+	border-radius: 50%;
+}
+.mol-dot.dot-t { background: var(--orb-t-mid); }
+.mol-dot.dot-f { background: var(--orb-f-mid); }
+.mol-dot.dot-s { background: var(--orb-s-mid); }
+.mol-dot.dot-n { background: var(--orb-n-mid); }
+
+.mol-grilla {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 0.95rem;
+	margin: 0 0 1.6rem;
+}
+.mol-card {
+	margin: 0;
+	padding: 0.8rem 0.5rem 0.55rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 8px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.mol-card figcaption {
+	font-family: var(--cn-font-sans);
+	font-size: 1.15rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+	line-height: 1.1;
+	color: var(--cn-ink);
+	margin-bottom: 0.15rem;
+}
+.mol-card svg {
+	display: block;
+	width: 100%;
+	max-width: 14rem;
+	height: auto;
+}
+
+@media (max-width: 56rem) {
+	.mol-grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 45rem) {
+	.pares-mol,
+	.leyenda-matriz { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 28rem) {
+	.mol-grilla { grid-template-columns: 1fr; }
+}

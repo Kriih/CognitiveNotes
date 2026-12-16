@@ -5,3 +5,9 @@
 
 # Archivos compilados de Python
 __pycache__/
+
+# Wiki (Astro + Starlight) y Firebase
+wiki/node_modules/
+wiki/dist/
+wiki/.astro/
+.firebase/

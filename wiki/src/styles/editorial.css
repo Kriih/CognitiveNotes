@@ -1,0 +1,580 @@
+/* ==========================================================================
+   CognitiveNotes — Tema Editorial / Tratado Clásico
+   Modo claro: papel cálido y tinta sepia/carbón
+   Modo oscuro: grafito cálido y acento ámbar/pergamino
+   ========================================================================== */
+
+:root {
+	/* Tipografía */
+	--cn-font-serif: 'Newsreader', Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+	--cn-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	--cn-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+	--sl-font: var(--cn-font-sans);
+	--sl-font-mono: var(--cn-font-mono);
+
+	/* Paleta oscura por defecto (Starlight aplica :root para dark) */
+	--sl-color-white: #f3ede4;
+	--sl-color-gray-1: #e4dccf;
+	--sl-color-gray-2: #bfb5a6;
+	--sl-color-gray-3: #928779;
+	--sl-color-gray-4: #595046;
+	--sl-color-gray-5: #312c26;
+	--sl-color-gray-6: #1f1c18;
+	--sl-color-black: #151311;
+
+	--sl-color-bg: #151311;
+	--sl-color-bg-nav: #1b1815;
+	--sl-color-bg-sidebar: #191613;
+	--sl-color-bg-inline-code: #24201b;
+	--sl-color-hairline-light: #2d2721;
+	--sl-color-hairline: #26211c;
+	--sl-color-hairline-shade: #0e0c0a;
+
+	--sl-color-accent-low: #2d1f15;
+	--sl-color-accent: #d4986a;
+	--sl-color-accent-high: #f2dac4;
+
+	--cn-surface: #1d1916;
+	--cn-surface-hover: #25201b;
+	--cn-border: #2f2923;
+	--cn-border-strong: #433a31;
+	--cn-muted: #9e9384;
+	--cn-ink: #eee7dc;
+	--cn-accent-soft: rgba(212, 152, 106, 0.12);
+}
+
+:root[data-theme='light'] {
+	--sl-color-white: #211d18;
+	--sl-color-gray-1: #352f28;
+	--sl-color-gray-2: #574e44;
+	--sl-color-gray-3: #7c7165;
+	--sl-color-gray-4: #a89d8f;
+	--sl-color-gray-5: #d9d0c3;
+	--sl-color-gray-6: #f2ece2;
+	--sl-color-gray-7: #f7f3ec;
+	--sl-color-black: #faf7f2;
+
+	--sl-color-bg: #faf7f2;
+	--sl-color-bg-nav: #f4eee4;
+	--sl-color-bg-sidebar: #f5efe6;
+	--sl-color-bg-inline-code: #efe8dc;
+	--sl-color-hairline-light: #e4dbcd;
+	--sl-color-hairline: #ddd3c4;
+	--sl-color-hairline-shade: #e9e1d5;
+
+	--sl-color-accent-low: #f3e4d7;
+	--sl-color-accent: #8c4a27;
+	--sl-color-accent-high: #592b12;
+
+	--cn-surface: #f5efe6;
+	--cn-surface-hover: #efe7da;
+	--cn-border: #e2d8c9;
+	--cn-border-strong: #cbbda9;
+	--cn-muted: #6c6155;
+	--cn-ink: #221d18;
+	--cn-accent-soft: rgba(140, 74, 39, 0.08);
+}
+
+/* ==========================================================================
+   Tipografía editorial en artículos y encabezados
+   ========================================================================== */
+
+.site-title {
+	font-family: var(--cn-font-serif);
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	font-size: 1.2rem;
+}
+
+.sl-markdown-content {
+	font-family: var(--cn-font-serif);
+	font-size: 1.08rem;
+	line-height: 1.78;
+	color: var(--cn-ink);
+}
+
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4,
+.content-panel h1 {
+	font-family: var(--cn-font-serif);
+	font-weight: 500;
+	letter-spacing: -0.015em;
+}
+
+.content-panel h1 {
+	font-size: clamp(1.9rem, 3vw, 2.55rem);
+	line-height: 1.18;
+}
+
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	display: block;
+	width: 100%;
+	margin-top: 2.25rem;
+	padding-bottom: 0.4rem;
+	border-bottom: 1px solid var(--cn-border);
+}
+
+.sl-markdown-content h2 {
+	margin-top: 0;
+	padding-bottom: 0;
+	border-bottom: none;
+	font-size: 1.55rem;
+}
+
+.sl-markdown-content h3 {
+	margin-top: 1.65rem;
+	font-size: 1.24rem;
+}
+
+/* Centrar siempre el contenedor principal y usar bien el ancho disponible */
+.content-panel .sl-container {
+	margin-inline: auto;
+}
+
+.sl-markdown-content p,
+.sl-markdown-content li {
+	max-width: none;
+	text-align: justify;
+}
+
+/* Mantener alineados a la izquierda rótulos cortos, tarjetas de portada, citas breves y tablas */
+.sl-markdown-content :is(.cn-card-desc, .cn-section-note, .cn-colophon, .cn-empty-state p, .sobretitulo, .rotulo, .etq, .eje-pie, .queja-cita, .cn-def-footer p, .tarjeta-fn p, .tarjeta-fn .op) {
+	text-align: left;
+}
+
+.sl-markdown-content blockquote {
+	border-inline-start: 2px solid var(--sl-color-accent);
+	background: var(--cn-surface);
+	padding: 0.9rem 1.25rem;
+	border-radius: 0 6px 6px 0;
+	font-style: italic;
+}
+
+/* Enlaces cruzados automáticos del glosario */
+.sl-markdown-content a[data-autolink='true'] {
+	text-decoration: underline;
+	text-decoration-style: dotted;
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+	color: var(--sl-color-accent-high);
+	transition: color 0.15s ease, background-color 0.15s ease;
+	border-radius: 3px;
+	padding: 0 0.1em;
+}
+
+.sl-markdown-content a[data-autolink='true']:hover {
+	text-decoration-style: solid;
+	background-color: var(--cn-accent-soft);
+}
+
+/* ==========================================================================
+   Portada curada (Splash)
+   ========================================================================== */
+
+[data-has-hero] .hero {
+	padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 4vw, 2.5rem);
+	border-bottom: 1px solid var(--cn-border);
+	grid-template-columns: 1fr;
+	text-align: left;
+}
+
+[data-has-hero] .hero .stack {
+	align-items: flex-start;
+	text-align: left;
+	max-width: 50rem;
+}
+
+[data-has-hero] .hero h1 {
+	font-family: var(--cn-font-serif);
+	font-weight: 500;
+	font-size: clamp(2.4rem, 5vw, 3.6rem);
+	letter-spacing: -0.025em;
+	line-height: 1.08;
+}
+
+[data-has-hero] .hero .tagline {
+	font-family: var(--cn-font-serif);
+	font-size: clamp(1.1rem, 1.8vw, 1.32rem);
+	line-height: 1.6;
+	color: var(--cn-muted);
+	max-width: 58ch;
+}
+
+[data-has-hero] .hero .actions {
+	justify-content: flex-start;
+	margin-top: 0.5rem;
+}
+
+/* Secciones editoriales en la portada */
+.cn-home-section {
+	margin-top: 3rem;
+}
+
+.cn-home-section:first-of-type {
+	margin-top: 1.5rem;
+}
+
+.cn-section-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.5rem 1.5rem;
+	margin-bottom: 1.25rem;
+	padding-bottom: 0.65rem;
+	border-bottom: 1px solid var(--cn-border);
+}
+
+.cn-eyebrow {
+	font-family: var(--cn-font-sans);
+	font-size: 0.72rem;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--sl-color-accent);
+	display: block;
+	margin-bottom: 0.25rem;
+}
+
+.cn-section-title {
+	font-family: var(--cn-font-serif);
+	font-size: 1.65rem;
+	font-weight: 500;
+	margin: 0 !important;
+	border: none !important;
+	padding: 0 !important;
+	color: var(--cn-ink);
+}
+
+.cn-section-note {
+	font-family: var(--cn-font-sans);
+	font-size: 0.85rem;
+	color: var(--cn-muted);
+	margin: 0;
+}
+
+/* Grid "Por dónde empezar" */
+.cn-start-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+	gap: 1rem;
+}
+
+.cn-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+	padding: 1.25rem 1.35rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 8px;
+	text-decoration: none !important;
+	color: inherit !important;
+	transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.cn-card:hover {
+	border-color: var(--sl-color-accent);
+	background: var(--cn-surface-hover);
+	transform: translateY(-2px);
+}
+
+.cn-card-num {
+	font-family: var(--cn-font-serif);
+	font-size: 0.85rem;
+	font-style: italic;
+	color: var(--sl-color-accent);
+}
+
+.cn-card-title {
+	font-family: var(--cn-font-serif);
+	font-size: 1.18rem;
+	font-weight: 500;
+	color: var(--cn-ink);
+	line-height: 1.25;
+}
+
+.cn-card-desc {
+	font-family: var(--cn-font-sans);
+	font-size: 0.86rem;
+	line-height: 1.55;
+	color: var(--cn-muted);
+	margin: 0;
+}
+
+.cn-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	width: fit-content;
+	margin-top: auto;
+	padding: 0.18rem 0.55rem;
+	border-radius: 999px;
+	font-family: var(--cn-font-sans);
+	font-size: 0.72rem;
+	font-weight: 500;
+	background: var(--cn-accent-soft);
+	color: var(--sl-color-accent-high);
+	border: 1px solid var(--cn-border);
+}
+
+/* Grid de las 8 funciones */
+.cn-axis-label {
+	font-family: var(--cn-font-sans);
+	font-size: 0.76rem;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--cn-muted);
+	margin: 1.25rem 0 0.65rem;
+}
+
+.cn-fn-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+	gap: 0.85rem;
+}
+
+.cn-fn-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 1rem 1.1rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 8px;
+	text-decoration: none !important;
+	color: inherit !important;
+	transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+.cn-fn-card:hover {
+	border-color: var(--sl-color-accent);
+	background: var(--cn-surface-hover);
+	transform: translateY(-2px);
+}
+
+.cn-fn-code {
+	font-family: var(--cn-font-serif);
+	font-size: 1.55rem;
+	font-weight: 600;
+	color: var(--sl-color-accent-high);
+	line-height: 1.1;
+}
+
+.cn-fn-name {
+	font-family: var(--cn-font-sans);
+	font-size: 0.83rem;
+	font-weight: 500;
+	color: var(--cn-ink);
+}
+
+.cn-fn-meta {
+	font-family: var(--cn-font-sans);
+	font-size: 0.74rem;
+	color: var(--cn-muted);
+}
+
+/* Matriz de los 16 tipos */
+.cn-types-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 0.65rem;
+}
+
+@media (max-width: 640px) {
+	.cn-types-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.cn-type-chip {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.4rem;
+	padding: 0.72rem 0.9rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	text-decoration: none !important;
+	color: inherit !important;
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.cn-type-chip:hover {
+	border-color: var(--sl-color-accent);
+	background: var(--cn-surface-hover);
+}
+
+.cn-type-code {
+	font-family: var(--cn-font-mono);
+	font-size: 0.92rem;
+	font-weight: 600;
+	color: var(--cn-ink);
+	letter-spacing: 0.04em;
+}
+
+.cn-type-stack {
+	font-family: var(--cn-font-sans);
+	font-size: 0.73rem;
+	color: var(--cn-muted);
+}
+
+/* Bloque editorial de espacio reservado (layout vacío) */
+.cn-placeholder {
+	margin: 1.5rem 0;
+	padding: 1.25rem 1.4rem;
+	background: var(--cn-surface);
+	border: 1px dashed var(--cn-border-strong);
+	border-radius: 8px;
+	font-family: var(--cn-font-sans);
+	font-size: 0.9rem;
+	line-height: 1.6;
+	color: var(--cn-muted);
+}
+
+.cn-placeholder strong {
+	color: var(--cn-ink);
+	font-weight: 600;
+}
+
+/* Aviso editorial al pie de la portada */
+.cn-colophon {
+	margin-top: 3.5rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--cn-border);
+	font-family: var(--cn-font-sans);
+	font-size: 0.84rem;
+	line-height: 1.65;
+	color: var(--cn-muted);
+	max-width: 70ch;
+}
+
+/* ==========================================================================
+   Visibilidad de páginas vacías (ocultas por defecto)
+   ========================================================================== */
+
+/* Evitar duplicar los controles dentro del menú móvil (ya viven en la cabecera) */
+.mobile-preferences {
+	display: none !important;
+}
+
+/* Estado por defecto: ocultar todo elemento marcado como vacío */
+:root[data-show-empty='false'] [data-empty='true'],
+:root:not([data-show-empty='true']) [data-empty='true'] {
+	display: none !important;
+}
+
+/* Ocultar barra de acciones del hero si todos sus botones apuntan a páginas vacías */
+:root[data-show-empty='false'] .hero .actions:not(:has(a:not([data-empty='true']))),
+:root:not([data-show-empty='true']) .hero .actions:not(:has(a:not([data-empty='true']))) {
+	display: none;
+}
+
+/* Ocultar secciones completas de la portada si todas sus tarjetas están vacías */
+:root[data-show-empty='false'] .cn-home-section:not(:has(a:not([data-empty='true']))),
+:root:not([data-show-empty='true']) .cn-home-section:not(:has(a:not([data-empty='true']))) {
+	display: none;
+}
+
+/* Ocultar encabezados de ejes dentro de Las 8 funciones si su grid queda vacío */
+:root[data-show-empty='false'] .cn-axis-label:has(+ .cn-fn-grid:not(:has(a:not([data-empty='true'])))),
+:root:not([data-show-empty='true']) .cn-axis-label:has(+ .cn-fn-grid:not(:has(a:not([data-empty='true'])))) {
+	display: none;
+}
+
+/* Ocultar enlaces y grupos vacíos en el menú lateral */
+:root[data-show-empty='false'] .sidebar-content li:has(> a[data-empty='true']),
+:root:not([data-show-empty='true']) .sidebar-content li:has(> a[data-empty='true']) {
+	display: none;
+}
+
+:root[data-show-empty='false'] .sidebar-content li:has(> details):not(:has(a:not([data-empty='true']))),
+:root:not([data-show-empty='true']) .sidebar-content li:has(> details):not(:has(a:not([data-empty='true']))) {
+	display: none;
+}
+
+/* Mensaje minimalista en el menú lateral cuando aún no hay páginas publicadas */
+:root[data-show-empty='false'] .sidebar-content ul.top-level:not(:has(a:not([data-empty='true'])))::before,
+:root:not([data-show-empty='true']) .sidebar-content ul.top-level:not(:has(a:not([data-empty='true'])))::before {
+	content: 'Sin páginas publicadas aún.';
+	display: block;
+	padding: 0.75rem 0.5rem;
+	font-family: var(--cn-font-sans);
+	font-size: 0.82rem;
+	color: var(--cn-muted);
+	font-style: italic;
+}
+
+/* Tarjeta minimalista de estado "Contenido en preparación" en la portada */
+.cn-empty-state {
+	display: none;
+	margin-top: 2rem;
+	padding: 1.75rem 1.85rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 10px;
+	max-width: 44rem;
+}
+
+.cn-empty-state h2 {
+	font-family: var(--cn-font-serif);
+	font-size: 1.4rem;
+	font-weight: 500;
+	margin: 0.25rem 0 0.65rem !important;
+	padding: 0 !important;
+	border: none !important;
+	color: var(--cn-ink);
+}
+
+.cn-empty-state p {
+	font-family: var(--cn-font-sans);
+	font-size: 0.92rem;
+	line-height: 1.65;
+	color: var(--cn-muted);
+	margin: 0;
+}
+
+/* Mostrar el bloque "Contenido en preparación" solo cuando las vacías están ocultas y no hay secciones publicadas */
+:root[data-show-empty='false'] .sl-markdown-content:not(:has(.cn-home-section a:not([data-empty='true']))) .cn-empty-state,
+:root:not([data-show-empty='true']) .sl-markdown-content:not(:has(.cn-home-section a:not([data-empty='true']))) .cn-empty-state {
+	display: block;
+}
+
+/* Estilo sutil para diferenciar páginas vacías cuando el usuario activa el ícono del ojo */
+:root[data-show-empty='true'] .cn-card[data-empty='true'],
+:root[data-show-empty='true'] .cn-fn-card[data-empty='true'],
+:root[data-show-empty='true'] .cn-type-chip[data-empty='true'] {
+	border-style: dashed;
+	opacity: 0.88;
+}
+
+:root[data-show-empty='true'] .sidebar-content a[data-empty='true'] {
+	opacity: 0.78;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.4rem;
+}
+
+:root[data-show-empty='true'] .sidebar-content a[data-empty='true']::after {
+	content: 'vacía';
+	flex-shrink: 0;
+	font-family: var(--cn-font-sans);
+	font-size: 0.65rem;
+	font-weight: 500;
+	letter-spacing: 0.03em;
+	padding: 0.08rem 0.42rem;
+	border-radius: 999px;
+	border: 1px dashed var(--cn-border-strong);
+	color: var(--cn-muted);
+}
+
+:root[data-show-empty='true'] .sidebar-content a[data-empty='true'][aria-current='page']::after {
+	border-color: currentColor;
+	color: inherit;
+}

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globos · 16 tipos</title>
+<style>
+  :root {
+    color-scheme: light;
+    --rotulo-tema: "Tema oscuro";
+    --fondo: #f8f1de;
+    --texto: #3d2e1e;
+    --tenue: #6b5a46;
+    --linea: #dcc9a6;
+    --panel: #efe4c8;
+    --acento: #6b4c9a;
+    /* Cuatro colores clásicos por letra (contraste >= 5.4:1 con tinta oscura) */
+    --gl-t: #5a96dc;
+    --gl-f: #ec585c;
+    --gl-s: #4cc462;
+    --gl-n: #f7e24b;
+    --gl-borde: #2b231b;
+    --gl-txt: #141210;
+    --sans: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #b9a2e6;
+      --gl-t: #67a5ec;
+      --gl-f: #f2686c;
+      --gl-s: #56cf6c;
+      --gl-n: #f7e354;
+      --gl-borde: #111216;
+      --gl-txt: #121214;
+    }
+    :root:has(#tema:checked) {
+      color-scheme: light;
+      --rotulo-tema: "Tema oscuro";
+      --fondo: #f8f1de;
+      --texto: #3d2e1e;
+      --tenue: #6b5a46;
+      --linea: #dcc9a6;
+      --panel: #efe4c8;
+      --acento: #6b4c9a;
+      --gl-t: #5a96dc;
+      --gl-f: #ec585c;
+      --gl-s: #4cc462;
+      --gl-n: #f7e24b;
+      --gl-borde: #2b231b;
+      --gl-txt: #141210;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root:has(#tema:checked) {
+      color-scheme: dark;
+      --rotulo-tema: "Tema claro";
+      --fondo: #16171a;
+      --texto: #e6e4df;
+      --tenue: #a3a6ad;
+      --linea: #34363c;
+      --panel: #1f2125;
+      --acento: #b9a2e6;
+      --gl-t: #67a5ec;
+      --gl-f: #f2686c;
+      --gl-s: #56cf6c;
+      --gl-n: #f7e354;
+      --gl-borde: #111216;
+      --gl-txt: #121214;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--sans);
+  }
+
+  .hoja {
+    max-width: 74rem;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 2.5rem;
+  }
+
+  header.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--linea);
+  }
+  header.barra h1 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--tenue);
+  }
+
+  .tema-casilla { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+  .tema-boton {
+    flex: none;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--tenue);
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    padding: 0.44rem 0.85rem;
+    cursor: pointer;
+    user-select: none;
+  }
+  .tema-boton::after { content: var(--rotulo-tema); }
+  .tema-boton:hover { color: var(--texto); border-color: var(--tenue); }
+  .tema-casilla:focus-visible + .tema-boton { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  .grilla {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .gl-card {
+    margin: 0;
+    padding: 0.85rem 0.45rem 0.65rem;
+    background: var(--panel);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .gl-card figcaption {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    color: var(--texto);
+    margin-bottom: 0.35rem;
+  }
+  .gl-card svg {
+    display: block;
+    width: 100%;
+    max-width: 16rem;
+    height: auto;
+  }
+
+  svg .ori-lbl {
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-weight: 600;
+    fill: var(--tenue);
+  }
+  svg .linea-centro {
+    stroke: var(--tenue);
+    stroke-width: 1.25;
+    stroke-dasharray: 4 3;
+  }
+  svg .linea-centro-frente {
+    stroke: var(--gl-borde);
+    stroke-width: 1.15;
+    stroke-dasharray: 4 3;
+    stroke-opacity: 0.4;
+    pointer-events: none;
+  }
+  svg .globo {
+    stroke: var(--gl-borde);
+    stroke-width: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  svg .gl-t { fill: var(--gl-t); }
+  svg .gl-f { fill: var(--gl-f); }
+  svg .gl-s { fill: var(--gl-s); }
+  svg .gl-n { fill: var(--gl-n); }
+  svg .gl-txt {
+    font-family: var(--sans);
+    font-weight: 700;
+    fill: var(--gl-txt);
+    letter-spacing: -0.01em;
+  }
+
+  @media (max-width: 56rem) {
+    .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 28rem) {
+    .grilla { grid-template-columns: 1fr; }
+  }
+
+  @page { size: A4; margin: 1.4cm; }
+  @media print {
+    :root, :root:has(#tema:checked) {
+      color-scheme: light;
+      --fondo: #fff; --texto: #000; --tenue: #444; --linea: #ccc; --panel: #fff;
+      --gl-borde: #222;
+    }
+    .hoja { max-width: none; padding: 0; }
+    .tema-boton { display: none; }
+    header.barra { margin-bottom: 0.8rem; padding-bottom: 0.5rem; }
+    .grilla { grid-template-columns: repeat(4, 1fr); gap: 0.55rem; }
+    .gl-card { padding: 0.45rem 0.25rem 0.25rem; break-inside: avoid; }
+    .gl-card figcaption { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <header class="barra">
+    <h1>Globos · 16 tipos</h1>
+    <input type="checkbox" id="tema" class="tema-casilla" aria-label="Alternar entre tema claro y oscuro">
+    <label for="tema" class="tema-boton"></label>
+  </header>
+
+  <main class="grilla">
+  <figure class="gl-card">
+    <figcaption>ISTJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ISTJ: Si, Te, Fi, Ne">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-s"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Si</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-t"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Te</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-f"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Fi</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-n"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ne</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ESTP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ESTP: Se, Ti, Fe, Ni">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-s"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Se</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-t"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ti</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-f"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Fe</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-n"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ni</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>INTP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="INTP: Ti, Ne, Si, Fe">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-t"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ti</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-n"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ne</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-s"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Si</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-f"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Fe</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ENTJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ENTJ: Te, Ni, Se, Fi">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-t"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Te</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-n"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ni</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-s"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Se</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-f"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Fi</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ISTP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ISTP: Ti, Se, Ni, Fe">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-t"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ti</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-s"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Se</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-n"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ni</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-f"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Fe</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ESTJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ESTJ: Te, Si, Ne, Fi">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-t"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Te</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-s"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Si</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-n"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ne</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-f"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Fi</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>INTJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="INTJ: Ni, Te, Fi, Se">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-n"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ni</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-t"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Te</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-f"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Fi</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-s"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Se</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ENTP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ENTP: Ne, Ti, Fe, Si">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-n"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ne</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-t"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ti</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-f"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Fe</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-s"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Si</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ISFP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ISFP: Fi, Se, Ni, Te">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-f"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Fi</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-s"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Se</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-n"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ni</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-t"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Te</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ESFJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ESFJ: Fe, Si, Ne, Ti">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-f"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Fe</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-s"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Si</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-n"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ne</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-t"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ti</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>INFP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="INFP: Fi, Ne, Si, Te">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-f"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Fi</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-n"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ne</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-s"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Si</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-t"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Te</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ENFJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ENFJ: Fe, Ni, Se, Ti">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-f"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Fe</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-n"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Ni</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-s"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Se</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-t"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ti</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ISFJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ISFJ: Si, Fe, Ti, Ne">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-s"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Si</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-f"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Fe</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-t"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ti</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-n"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ne</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ESFP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ESFP: Se, Fi, Te, Ni">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-s"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Se</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-f"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Fi</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-t"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Te</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-n"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Ni</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>INFJ</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="INFJ: Ni, Fe, Ti, Se">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="14.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-n"/>
+      <text x="86.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ni</text>
+      <rect x="102.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-f"/>
+      <text x="147.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Fe</text>
+      <rect x="74.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-t"/>
+      <text x="106.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Ti</text>
+      <rect x="121.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-s"/>
+      <text x="138.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Se</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  <figure class="gl-card">
+    <figcaption>ENFP</figcaption>
+    <svg viewBox="0 0 240 162" role="img" aria-label="ENFP: Ne, Fi, Te, Si">
+      <text x="113" y="14" text-anchor="end" class="ori-lbl">Introvertido</text>
+      <text x="127" y="14" text-anchor="start" class="ori-lbl">Extravertido</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro"/>
+      <rect x="82.0" y="26.0" width="144" height="32" rx="16.0" ry="16.0" class="globo gl-n"/>
+      <text x="154.0" y="49.0" text-anchor="middle" class="gl-txt" font-size="20.0">Ne</text>
+      <rect x="48.0" y="62.5" width="90" height="28" rx="14.0" ry="14.0" class="globo gl-f"/>
+      <text x="93.0" y="82.6" text-anchor="middle" class="gl-txt" font-size="17.5">Fi</text>
+      <rect x="102.0" y="95.0" width="64" height="25" rx="12.5" ry="12.5" class="globo gl-t"/>
+      <text x="134.0" y="112.9" text-anchor="middle" class="gl-txt" font-size="15.5">Te</text>
+      <rect x="85.0" y="124.5" width="34" height="24" rx="12.0" ry="12.0" class="globo gl-s"/>
+      <text x="102.0" y="141.2" text-anchor="middle" class="gl-txt" font-size="13.5">Si</text>
+      <line x1="120" y1="20" x2="120" y2="155" class="linea-centro-frente"/>
+    </svg>
+  </figure>
+  </main>
+</div>
+</body>
+</html>

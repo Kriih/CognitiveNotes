@@ -1,0 +1,830 @@
+/* ==========================================================================
+   CognitiveNotes — Estilos de Definiciones (08 - Entendimientos/definiciones)
+   Conserva exactamente la paleta de colores de acento y opuesta de estilo.css
+   en modo claro y modo oscuro, integrada al tema editorial de Starlight.
+   ========================================================================== */
+
+:root {
+	/* Paleta oscura (exacta de definiciones/estilo.css) */
+	--c-te: #67b0f9;
+	--c-ti: #9fb0ee;
+	--c-fe: #fb8274;
+	--c-fi: #ee92b3;
+	--c-se: #73d484;
+	--c-si: #7fd1a6;
+	--c-ne: #f5ba26;
+	--c-ni: #e3b560;
+
+	--def-acento: #b9a2e6;
+	--def-opuesta: #a3a6ad;
+	--def-tinte: color-mix(in srgb, var(--def-acento) 10%, var(--sl-color-bg));
+	--def-tinte-op: color-mix(in srgb, var(--def-opuesta) 10%, var(--sl-color-bg));
+}
+
+:root[data-theme='light'] {
+	/* Paleta clara (exacta de definiciones/estilo.css) */
+	--c-te: #0a64b2;
+	--c-ti: #3d4f8f;
+	--c-fe: #be241f;
+	--c-fi: #a23b63;
+	--c-se: #227637;
+	--c-si: #2b6e4f;
+	--c-ne: #8c6802;
+	--c-ni: #8a5a00;
+
+	--def-acento: #6b4c9a;
+	--def-opuesta: #6b5a46;
+	--def-tinte: color-mix(in srgb, var(--def-acento) 8%, var(--sl-color-bg));
+	--def-tinte-op: color-mix(in srgb, var(--def-opuesta) 8%, var(--sl-color-bg));
+}
+
+/* Acento y función opuesta por página de Definiciones */
+:root:has(.cn-def-marker.tema-te) { --def-acento: var(--c-te); --def-opuesta: var(--c-fi); }
+:root:has(.cn-def-marker.tema-ti) { --def-acento: var(--c-ti); --def-opuesta: var(--c-fe); }
+:root:has(.cn-def-marker.tema-fe) { --def-acento: var(--c-fe); --def-opuesta: var(--c-ti); }
+:root:has(.cn-def-marker.tema-fi) { --def-acento: var(--c-fi); --def-opuesta: var(--c-te); }
+:root:has(.cn-def-marker.tema-se) { --def-acento: var(--c-se); --def-opuesta: var(--c-ni); }
+:root:has(.cn-def-marker.tema-si) { --def-acento: var(--c-si); --def-opuesta: var(--c-ne); }
+:root:has(.cn-def-marker.tema-ne) { --def-acento: var(--c-ne); --def-opuesta: var(--c-si); }
+:root:has(.cn-def-marker.tema-ni) { --def-acento: var(--c-ni); --def-opuesta: var(--c-se); }
+
+/* Sincronizar acento de Starlight en páginas de Definiciones y aprovechar ancho sin TOC derecho */
+:root:has(.cn-def-marker) {
+	--sl-color-accent: var(--def-acento);
+	--sl-color-accent-high: var(--def-acento);
+	--sl-color-text-accent: var(--def-acento);
+	--sl-content-width: 56rem;
+	--def-tinte: color-mix(in srgb, var(--def-acento) 8%, var(--sl-color-bg));
+	--def-tinte-op: color-mix(in srgb, var(--def-opuesta) 8%, var(--sl-color-bg));
+}
+
+/* Enlace de vuelta a la portada en la sidebar exclusiva de Definiciones */
+.sidebar-content a.cn-back-link {
+	font-family: var(--cn-font-sans);
+	font-size: 0.8rem !important;
+	font-weight: 500 !important;
+	color: var(--cn-muted) !important;
+	padding-bottom: 0.65rem;
+	margin-bottom: 0.35rem;
+	border-bottom: 1px solid var(--cn-border);
+	border-radius: 0;
+}
+
+.sidebar-content a.cn-back-link:hover {
+	color: var(--def-acento) !important;
+}
+
+.cn-anchor {
+	display: block;
+	position: relative;
+	height: 0;
+	scroll-margin-top: calc(var(--sl-nav-height) + 1.25rem);
+}
+
+/* Índice compacto en línea propio de Definiciones */
+.indice {
+	font-family: var(--cn-font-sans);
+	font-size: 0.92rem;
+	margin: 0 0 2rem;
+}
+
+.indice ol {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: sec;
+}
+
+.indice li {
+	counter-increment: sec;
+	border-top: 1px solid var(--cn-border);
+	margin: 0;
+}
+
+.indice li:last-child {
+	border-bottom: 1px solid var(--cn-border);
+}
+
+.indice a {
+	display: flex;
+	gap: 0.9rem;
+	padding: 0.55rem 0;
+	text-decoration: none;
+	color: var(--cn-ink);
+	transition: color 0.15s ease;
+}
+
+.indice a::before {
+	content: counter(sec);
+	color: var(--def-acento);
+	font-weight: 700;
+	min-width: 1ch;
+}
+
+.indice a:hover,
+.indice a:focus-visible {
+	color: var(--def-acento);
+}
+
+:root[data-theme='dark']:has(.cn-def-marker) {
+	--def-tinte: color-mix(in srgb, var(--def-acento) 11%, var(--sl-color-bg));
+	--def-tinte-op: color-mix(in srgb, var(--def-opuesta) 11%, var(--sl-color-bg));
+}
+
+.cn-def-marker {
+	display: none;
+}
+
+/* ==========================================================================
+   Códigos de función [Te]..[Ni] y tarjetas coloreadas (portada y definiciones)
+   ========================================================================== */
+
+.fn {
+	font-family: var(--cn-font-sans);
+	font-size: 0.88em;
+	font-weight: 700;
+	white-space: nowrap;
+	letter-spacing: 0.01em;
+}
+
+.te, .fn.te { color: var(--c-te); }
+.ti, .fn.ti { color: var(--c-ti); }
+.fe, .fn.fe { color: var(--c-fe); }
+.fi, .fn.fi { color: var(--c-fi); }
+.se, .fn.se { color: var(--c-se); }
+.si, .fn.si { color: var(--c-si); }
+.ne, .fn.ne { color: var(--c-ne); }
+.ni, .fn.ni { color: var(--c-ni); }
+
+/* Tarjetas de portada principal con el borde izquierdo y código del color de cada función */
+.cn-fn-card.card-te { border-left: 4px solid var(--c-te); }
+.cn-fn-card.card-ti { border-left: 4px solid var(--c-ti); }
+.cn-fn-card.card-fe { border-left: 4px solid var(--c-fe); }
+.cn-fn-card.card-fi { border-left: 4px solid var(--c-fi); }
+.cn-fn-card.card-se { border-left: 4px solid var(--c-se); }
+.cn-fn-card.card-si { border-left: 4px solid var(--c-si); }
+.cn-fn-card.card-ne { border-left: 4px solid var(--c-ne); }
+.cn-fn-card.card-ni { border-left: 4px solid var(--c-ni); }
+
+.cn-fn-card.card-te .cn-fn-code { color: var(--c-te); }
+.cn-fn-card.card-ti .cn-fn-code { color: var(--c-ti); }
+.cn-fn-card.card-fe .cn-fn-code { color: var(--c-fe); }
+.cn-fn-card.card-fi .cn-fn-code { color: var(--c-fi); }
+.cn-fn-card.card-se .cn-fn-code { color: var(--c-se); }
+.cn-fn-card.card-si .cn-fn-code { color: var(--c-si); }
+.cn-fn-card.card-ne .cn-fn-code { color: var(--c-ne); }
+.cn-fn-card.card-ni .cn-fn-code { color: var(--c-ni); }
+
+/* ==========================================================================
+   Cabecera editorial, ficha de 4 datos y barra visual 90/10
+   ========================================================================== */
+
+.cn-def-intro {
+	margin: 0 0 1.4rem;
+}
+
+.cn-def-intro .sobretitulo {
+	font-family: var(--cn-font-sans);
+	font-size: 0.74rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--def-acento);
+	margin: 0 0 0.55rem;
+}
+
+.cn-def-intro .lema {
+	font-family: var(--cn-font-serif);
+	font-size: 1.12rem;
+	line-height: 1.6;
+	color: var(--cn-muted);
+	margin: 0;
+	max-width: none;
+}
+
+.ficha {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1.1rem 2rem;
+	margin: 1.4rem 0 1.8rem;
+	padding: 1.25rem 0;
+	border-top: 1px solid var(--cn-border);
+	border-bottom: 1px solid var(--cn-border);
+	font-family: var(--cn-font-sans);
+}
+
+.ficha dt {
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--cn-muted);
+	margin: 0 0 0.25rem;
+}
+
+.ficha dd {
+	margin: 0;
+	font-size: 0.94rem;
+	line-height: 1.48;
+	color: var(--cn-ink);
+}
+
+.ficha a {
+	color: var(--def-acento);
+	text-decoration: underline;
+	text-decoration-color: var(--cn-border-strong);
+	text-underline-offset: 2px;
+}
+
+.ficha a:hover {
+	text-decoration-color: var(--def-acento);
+}
+
+/* Barra visual 90/10 */
+.eje {
+	margin: 0 0 2.2rem;
+}
+
+.eje-barra {
+	display: flex;
+	gap: 3px;
+	height: 2.35rem;
+	font-family: var(--cn-font-sans);
+	font-size: 0.82rem;
+	font-weight: 700;
+}
+
+.eje-base {
+	flex: 9;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 0.85rem;
+	border-radius: 4px 2px 2px 4px;
+	background: var(--def-acento);
+	color: var(--sl-color-bg);
+	min-width: 0;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+.eje-inf {
+	flex: 1;
+	min-width: 3.9rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 0.45rem;
+	border-radius: 2px 4px 4px 2px;
+	background: var(--def-opuesta);
+	color: var(--sl-color-bg);
+	white-space: nowrap;
+}
+
+.eje-pie {
+	margin: 0.5rem 0 0;
+	font-family: var(--cn-font-sans);
+	font-size: 0.82rem;
+	line-height: 1.5;
+	color: var(--cn-muted);
+}
+
+/* Encabezados de sección numerados en páginas de Definiciones (línea superior al 100 % del ancho) */
+:root:has(.cn-def-marker) .sl-markdown-content .sl-heading-wrapper.level-h2 {
+	display: block;
+	width: 100%;
+	margin-top: 2.75rem;
+	padding-top: 1.25rem;
+	padding-bottom: 0;
+	border-top: 2px solid var(--cn-ink);
+	border-bottom: none;
+}
+
+:root:has(.cn-def-marker) .sl-markdown-content h2 {
+	margin-top: 0;
+	padding-top: 0;
+	padding-bottom: 0;
+	border-top: none;
+	border-bottom: none;
+	font-family: var(--cn-font-sans);
+	font-size: clamp(1.25rem, 1.1rem + 0.55vw, 1.52rem);
+	font-weight: 700;
+	line-height: 1.26;
+}
+
+:root:has(.cn-def-marker) .sl-markdown-content h2 .num {
+	display: inline-block;
+	margin-right: 0.45rem;
+	font-size: 0.85em;
+	font-weight: 700;
+	color: var(--def-acento);
+}
+
+/* ==========================================================================
+   Bloques destacados (acento base y sombra/punto ciego opuesto)
+   ========================================================================== */
+
+.bloque-destacado {
+	margin: 1.6rem 0;
+	padding: 1.15rem 1.35rem;
+	border-left: 3px solid var(--def-acento);
+	background: var(--def-tinte);
+	border-radius: 0 6px 6px 0;
+	font-family: var(--cn-font-serif);
+	font-size: 1.04rem;
+	line-height: 1.7;
+	color: var(--cn-ink);
+}
+
+.bloque-destacado.sombra {
+	border-left-color: var(--def-opuesta);
+	background: var(--def-tinte-op);
+}
+
+.bloque-destacado p {
+	margin: 0 0 0.7rem;
+	max-width: none;
+}
+
+.bloque-destacado p:last-child {
+	margin-bottom: 0;
+}
+
+.bloque-destacado .rotulo {
+	font-family: var(--cn-font-sans);
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--def-acento);
+	margin: 0 0 0.45rem;
+}
+
+.bloque-destacado.sombra .rotulo {
+	color: var(--def-opuesta);
+}
+
+/* ==========================================================================
+   Paneles de matices
+   ========================================================================== */
+
+.matices {
+	display: grid;
+	gap: 0.9rem;
+	margin: 1.5rem 0 1.7rem;
+}
+
+.matiz {
+	padding: 1rem 1.25rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+}
+
+.matiz h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.45rem;
+	font-size: 0.98rem;
+	font-weight: 700;
+	color: var(--def-acento);
+}
+
+.matiz p {
+	font-family: var(--cn-font-serif);
+	font-size: 1.02rem;
+	line-height: 1.68;
+	margin: 0;
+	color: var(--cn-ink);
+}
+
+/* ==========================================================================
+   Diagrama SVG minimalista
+   ========================================================================== */
+
+.dibujo {
+	margin: 1.6rem 0 1.8rem;
+	padding: 0.9rem 0.75rem 0.75rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 8px;
+	overflow-x: auto;
+}
+
+.dibujo svg {
+	display: block;
+	width: 100%;
+	min-width: 28rem;
+	height: auto;
+}
+
+.dibujo text {
+	font-family: var(--cn-font-sans);
+	fill: var(--cn-ink);
+}
+
+.dibujo text.te { fill: var(--c-te); }
+.dibujo text.ti { fill: var(--c-ti); }
+.dibujo text.fe { fill: var(--c-fe); }
+.dibujo text.fi { fill: var(--c-fi); }
+.dibujo text.se { fill: var(--c-se); }
+.dibujo text.si { fill: var(--c-si); }
+.dibujo text.ne { fill: var(--c-ne); }
+.dibujo text.ni { fill: var(--c-ni); }
+
+.dibujo .tit { font-size: 16px; font-weight: 700; }
+.dibujo .sub { font-size: 12px; fill: var(--cn-muted); }
+.dibujo .pie { font-size: 12.5px; fill: var(--cn-muted); }
+.dibujo .divisor { stroke: var(--cn-border-strong); }
+.dibujo .trazo-base { stroke: var(--def-acento); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dibujo .relleno-base { fill: var(--def-acento); }
+.dibujo .suave-base { fill: color-mix(in srgb, var(--def-acento) 16%, var(--sl-color-bg)); stroke: var(--def-acento); }
+.dibujo .trazo-inf { stroke: var(--cn-muted); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dibujo .trazo-alerta { stroke: var(--def-opuesta); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.dibujo .relleno-alerta { fill: var(--def-opuesta); }
+.dibujo .suave-inf { fill: color-mix(in srgb, var(--cn-muted) 14%, var(--sl-color-bg)); stroke: var(--cn-muted); }
+.dibujo .suave-alerta { fill: color-mix(in srgb, var(--def-opuesta) 15%, var(--sl-color-bg)); stroke: var(--def-opuesta); }
+
+.dibujo figcaption {
+	font-family: var(--cn-font-sans);
+	font-size: 0.82rem;
+	line-height: 1.5;
+	color: var(--cn-muted);
+	padding: 0.65rem 0.5rem 0.15rem;
+	border-top: 1px solid var(--cn-border);
+	margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   Escenas cotidianas lado a lado
+   ========================================================================== */
+
+.escena {
+	width: 100%;
+	margin: 1.5rem 0;
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+	overflow: hidden;
+	background: var(--sl-color-bg);
+}
+
+.escena h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0;
+	padding: 0.85rem 1.25rem;
+	background: var(--cn-surface);
+	border-bottom: 1px solid var(--cn-border);
+	font-size: 0.98rem;
+	font-weight: 700;
+	color: var(--cn-ink);
+}
+
+.escena .lados {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+.escena .lado {
+	padding: 1rem 1.25rem;
+}
+
+.escena .lado + .lado {
+	border-left: 1px solid var(--cn-border);
+}
+
+.escena .lado p {
+	font-family: var(--cn-font-serif);
+	font-size: 0.99rem;
+	line-height: 1.65;
+	color: var(--cn-ink);
+	margin: 0 0 0.55rem;
+}
+
+.escena .lado p:last-child {
+	margin-bottom: 0;
+}
+
+.escena .etq {
+	font-family: var(--cn-font-sans) !important;
+	font-size: 0.72rem !important;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin: 0 0 0.5rem !important;
+}
+
+.escena .etq-base { color: var(--def-acento) !important; }
+.escena .etq-inf { color: var(--cn-muted) !important; }
+
+.sl-markdown-content .escena .clave,
+.escena .clave {
+	margin: 0;
+	width: 100%;
+	max-width: none;
+	box-sizing: border-box;
+	padding: 0.85rem 1.25rem;
+	border-top: 1px solid var(--cn-border);
+	background: var(--def-tinte);
+	font-family: var(--cn-font-serif);
+	font-size: 0.96rem;
+	line-height: 1.58;
+	color: var(--cn-ink);
+}
+
+/* ==========================================================================
+   Quejas comunes
+   ========================================================================== */
+
+.quejas-grupo {
+	margin: 1.5rem 0 1.8rem;
+}
+
+.quejas-grupo h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.85rem;
+	font-size: 0.98rem;
+	font-weight: 700;
+	color: var(--def-acento);
+}
+
+.quejas-grupo.inf h3 {
+	color: var(--cn-muted);
+}
+
+.quejas-lista {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.85rem;
+}
+
+.sl-markdown-content .quejas-lista li,
+.quejas-lista li {
+	margin: 0;
+	width: 100%;
+	max-width: none;
+	box-sizing: border-box;
+	padding: 0.95rem 1.2rem 0.85rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-left: 3px solid var(--def-acento);
+	border-radius: 0 6px 6px 0;
+}
+
+.sl-markdown-content .quejas-lista p,
+.sl-markdown-content .bloque-destacado p,
+.sl-markdown-content .matiz p,
+.sl-markdown-content .confusion p,
+.sl-markdown-content .desempate li {
+	max-width: none;
+}
+
+.quejas-grupo.inf .quejas-lista li {
+	border-left-color: var(--cn-muted);
+	background: color-mix(in srgb, var(--cn-surface) 55%, var(--sl-color-bg));
+}
+
+.queja-cita {
+	margin: 0 0 0.45rem;
+	font-family: var(--cn-font-serif);
+	font-style: italic;
+	font-size: 1.04rem;
+	line-height: 1.5;
+	color: var(--cn-ink);
+}
+
+.queja-nota {
+	margin: 0;
+	font-family: var(--cn-font-sans);
+	font-size: 0.9rem;
+	line-height: 1.56;
+	color: var(--cn-muted);
+}
+
+/* ==========================================================================
+   Tabla comparativa
+   ========================================================================== */
+
+.tabla-envoltura {
+	overflow-x: auto;
+	margin: 1.3rem 0 1.6rem;
+}
+
+.tabla-envoltura table {
+	border-collapse: collapse;
+	width: 100%;
+	font-family: var(--cn-font-sans);
+	font-size: 0.9rem;
+	line-height: 1.5;
+}
+
+.tabla-envoltura th,
+.tabla-envoltura td {
+	padding: 0.68rem 0.78rem;
+	border-bottom: 1px solid var(--cn-border);
+	text-align: left;
+	vertical-align: top;
+	color: var(--cn-ink);
+}
+
+.tabla-envoltura thead th {
+	font-size: 0.73rem;
+	font-weight: 700;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	color: var(--cn-muted);
+	border-bottom: 2px solid var(--cn-ink);
+}
+
+.tabla-envoltura tbody th {
+	color: var(--cn-muted);
+	font-weight: 700;
+	width: 11.5rem;
+}
+
+/* ==========================================================================
+   Confusiones frecuentes y prueba de desempate
+   ========================================================================== */
+
+.confusion {
+	padding: 1rem 0 0.4rem;
+	border-top: 1px solid var(--cn-border);
+}
+
+.confusion:first-of-type {
+	border-top: none;
+	padding-top: 0.2rem;
+}
+
+.confusion h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.45rem;
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--cn-ink);
+}
+
+.confusion h3 a {
+	color: var(--def-acento);
+	text-decoration: underline;
+	text-decoration-color: var(--cn-border-strong);
+	text-underline-offset: 2px;
+}
+
+.confusion h3 a:hover {
+	text-decoration-color: var(--def-acento);
+}
+
+.confusion p {
+	font-family: var(--cn-font-serif);
+	font-size: 1.03rem;
+	line-height: 1.68;
+	margin: 0 0 0.5rem;
+	color: var(--cn-ink);
+}
+
+.desempate {
+	margin: 1.5rem 0;
+	padding: 1.15rem 1.35rem 0.75rem;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-radius: 6px;
+}
+
+.desempate h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.8rem;
+	font-size: 1rem;
+	font-weight: 700;
+	color: var(--def-acento);
+}
+
+.desempate ol {
+	margin: 0;
+	padding-left: 1.25rem;
+	font-family: var(--cn-font-serif);
+	font-size: 1.02rem;
+	line-height: 1.65;
+	color: var(--cn-ink);
+}
+
+.desempate li {
+	margin-bottom: 0.75rem;
+}
+
+/* ==========================================================================
+   Grid de 8 tarjetas dentro de /definiciones/ (00 - Inicio)
+   ========================================================================== */
+
+.familia-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.95rem;
+	margin: 1rem 0 2rem;
+}
+
+.tarjeta-fn {
+	display: block;
+	text-decoration: none !important;
+	color: var(--cn-ink) !important;
+	background: var(--cn-surface);
+	border: 1px solid var(--cn-border);
+	border-left: 4px solid var(--cn-border);
+	border-radius: 6px;
+	padding: 1rem 1.15rem;
+	transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.tarjeta-fn:hover {
+	border-color: var(--cn-ink);
+	background: var(--cn-surface-hover);
+	transform: translateY(-1px);
+}
+
+.tarjeta-fn.card-te { border-left-color: var(--c-te); }
+.tarjeta-fn.card-ti { border-left-color: var(--c-ti); }
+.tarjeta-fn.card-fe { border-left-color: var(--c-fe); }
+.tarjeta-fn.card-fi { border-left-color: var(--c-fi); }
+.tarjeta-fn.card-se { border-left-color: var(--c-se); }
+.tarjeta-fn.card-si { border-left-color: var(--c-si); }
+.tarjeta-fn.card-ne { border-left-color: var(--c-ne); }
+.tarjeta-fn.card-ni { border-left-color: var(--c-ni); }
+
+.tarjeta-fn h3 {
+	font-family: var(--cn-font-sans);
+	margin: 0 0 0.4rem;
+	font-size: 0.98rem;
+	font-weight: 700;
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem;
+	color: var(--cn-ink);
+}
+
+.tarjeta-fn p {
+	font-family: var(--cn-font-serif);
+	margin: 0 0 0.45rem;
+	font-size: 0.94rem;
+	line-height: 1.5;
+	color: var(--cn-ink);
+}
+
+.tarjeta-fn .op {
+	margin: 0;
+	font-family: var(--cn-font-sans);
+	font-size: 0.78rem;
+	color: var(--cn-muted);
+}
+
+/* Nota al pie de la página */
+.cn-def-footer {
+	margin-top: 2.5rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--cn-border);
+	font-family: var(--cn-font-sans);
+	font-size: 0.8rem;
+	line-height: 1.55;
+	color: var(--cn-muted);
+}
+
+.cn-def-footer p {
+	margin: 0;
+}
+
+/* Adaptación móvil */
+@media (max-width: 45rem) {
+	.ficha,
+	.escena .lados,
+	.familia-grid {
+		grid-template-columns: 1fr;
+	}
+	.escena .lado + .lado {
+		border-left: none;
+		border-top: 1px solid var(--cn-border);
+	}
+	.dibujo {
+		padding: 0.65rem 0.4rem 0.55rem;
+	}
+	.dibujo svg {
+		min-width: 0;
+		width: 100%;
+	}
+	.tabla-envoltura table {
+		font-size: 0.78rem;
+		line-height: 1.42;
+		table-layout: fixed;
+	}
+	.tabla-envoltura th,
+	.tabla-envoltura td {
+		padding: 0.5rem 0.45rem;
+		overflow-wrap: break-word;
+	}
+	.tabla-envoltura thead th:first-child,
+	.tabla-envoltura tbody th {
+		width: 28%;
+	}
+	.eje-barra {
+		font-size: 0.74rem;
+	}
+}

@@ -1,0 +1,23 @@
+{
+  "name": "wiki",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "sync:definiciones": "node scripts/sync-definiciones.mjs",
+    "sync:testimonios": "node scripts/sync-testimonios.mjs",
+    "sync:relaciones": "node scripts/sync-relaciones.mjs",
+    "sync:moleculas": "node scripts/sync-moleculas.mjs",
+    "sync": "npm run sync:definiciones && npm run sync:testimonios && npm run sync:relaciones && npm run sync:moleculas"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3"
+  }
+}

@@ -1,0 +1,14 @@
+{/* Inicializa tema (claro por defecto) y visibilidad de páginas vacías (ocultas por defecto) antes del primer pintado para evitar parpadeos. */}
+<script is:inline>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme = storedTheme === 'dark' ? 'dark' : 'light';
+		document.documentElement.dataset.theme = theme;
+
+		const storedShowEmpty =
+			typeof localStorage !== 'undefined' && localStorage.getItem('cn-show-empty');
+		const showEmpty = storedShowEmpty === 'true' ? 'true' : 'false';
+		document.documentElement.dataset.showEmpty = showEmpty;
+	})();
+</script>
